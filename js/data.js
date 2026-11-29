@@ -1116,6 +1116,8 @@ const BABY = {
       note:"授乳・おむつ替え・搾乳に使える個室。男性も使える。ソファ・スツール・コンセントあり。手続きは不要。", url:"https://www.city.yokohama.lg.jp/kotsu/sub/kosodate.html", src:"横浜市交通局「子育て応援」（駅の授乳スペース・2026年7月14日更新。利用者が送った本文、2026年11月29日）・mamaroはTrim（mamaroの会社）公式の設置場所一覧（神奈川県、利用者が送った本文、2026年11月29日）・横浜市交通局（2026年7月）" }
   ],
   "other": [
+    { n:"杉田劇場（磯子区民文化センター・らびすた新杉田4階）", where:"トイレにおむつ交換台・ベビーキープ／ベビーチェア／多目的トイレは2階（オストメイト対応）", d:true, f:false, w:null, ex:["車いす対応エレベーター1台"],
+      note:"横浜市のバリアフリー情報では授乳室は「なし」。お湯・電子レンジは記載なし。駐車場はビル（らびすた新杉田）の有料駐車場。新杉田駅から歩いて3分。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/kb5.html", src:"横浜市 福祉のまちづくり バリアフリー情報（杉田劇場、2024年9月19日更新）" },
     { n:"境川遊水地公園（泉区・戸塚区）", where:"境川遊水地情報センター（下飯田遊水地）：救護室を授乳室に使える（受付で声をかける）・おむつ替えベッド・子どもトイレ（補助便座）／今田管理センター（今田遊水地）：授乳施設・おむつ替えベッド・子どもトイレ", d:true, f:true, w:null, ex:["子どもトイレ（補助便座つき）"],
       note:"お湯・電子レンジは公式ページに記載なし。12/29〜1/3は休み。", url:"https://kanagawa-park.or.jp/sakaigawa/odekake.html", src:"県立境川遊水地公園 公式（おやこでおさんぽマップ・利用案内。神奈川県公園協会）" },
     { n:"相鉄ライフいずみ中央", where:"個室のベビーケアルーム「mamaro」（設置場所は施設で確かめて）", d:true, f:true, w:null, ex:["mamaro（授乳・おむつ替え・着替えに使える鍵付きの個室。性別を問わず使える）"],
@@ -1600,6 +1602,7 @@ const SPOT_ADDR = {
   "BASEGATE横浜関内（関内駅前）": { zip:"231-0017", ward:"中区", st:"港町1-1-1", src:"https://www.basegate-yokohama-kannai.com/service/", checked:"2026-11-27" },
   "横浜マリンタワー": { zip:"231-0023", ward:"中区", st:"山下町14-1", src:"https://marinetower.yokohama/", checked:"2026-11-27" },
   "モザイクモール港北": { zip:"224-0003", ward:"都筑区", st:"中川中央1-31-1-2", src:"https://www.mosaicmall.jp/facility/index.html", checked:"2026-11-27" },
+  "杉田劇場（磯子区民文化センター・らびすた新杉田4階）": { zip:"235-0033", ward:"磯子区", st:"杉田1-1-1", sub:"らびすた新杉田4階", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/kb5.html", checked:"2026-11-29" },
   "港北みなも（センター南）": { zip:"224-0003", ward:"都筑区", st:"中川中央2-7-1", src:"https://www.kohoku-minamo.com/about/", checked:"2026-11-29" },
   "たまプラーザ テラス": { zip:"225-8535", ward:"青葉区", st:"美しが丘1-1-2", src:"たまプラーザ テラス 公式（施設案内のページの下の住所。利用者が送った本文）", checked:"2026-11-29" },
   "横浜モアーズ（横浜駅西口）": { zip:"220-8533", ward:"西区", st:"南幸1-3-1", src:"横浜モアーズ 公式（施設・サービスのページの下の住所。利用者が送った本文）", checked:"2026-11-29" },
