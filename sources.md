@@ -49,7 +49,7 @@
 - コレットマーレ
 - BASEGATE横浜関内（関内駅前。イベント&ニュース：https://www.basegate-yokohama-kannai.com/ 。BALLPARK Xmasのグリーティングなど、横浜公園と連動した親子向けの催しが出る。利用者の希望で毎回の確認先に追加、2026年11月）
 - 横浜ベイクォーター／そごう横浜／ジョイナス
-- ららぽーと横浜
+- ららぽーと横浜（イベント一覧：https://mitsui-shopping-park.com/lalaport/yokohama/event/ 。古い個別のURLは「Not Found」になることがあるので一覧から入る。利用者の情報、2026年11月）
 - トレッサ横浜
 - ノースポート・モール／モザイクモール港北／港北TOKYU S.C.
 - ジョイナステラス二俣川
