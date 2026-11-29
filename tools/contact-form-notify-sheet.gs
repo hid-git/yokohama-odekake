@@ -13,9 +13,11 @@
  */
 
 const NOTIFY_TO = "info@kidstrip.jp";
+// 回答が入るスプレッドシート（アドレスの /d/ と /edit の間）
+const SHEET_ID = "1yA34lKi_UhR7f9CYDBd0pCkgBuTalzqX-7hUmDdsJxU";
 
 function setup() {
-  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  const ss = SpreadsheetApp.openById(SHEET_ID);
   ScriptApp.getProjectTriggers()
     .filter(t => t.getHandlerFunction() === "notify")
     .forEach(t => ScriptApp.deleteTrigger(t));
@@ -39,7 +41,7 @@ function notify(e) {
   const when = Utilities.formatDate(new Date(), "Asia/Tokyo", "yyyy/MM/dd HH:mm");
   const body = "KidsTrip のお問い合わせフォームに送信がありました（" + when + "）。\n\n" +
     lines.join("\n") +
-    "\n----\n回答のスプレッドシート：" + SpreadsheetApp.getActiveSpreadsheet().getUrl();
+    "\n----\n回答のスプレッドシート：" + "https://docs.google.com/spreadsheets/d/" + SHEET_ID + "/edit";
   const opt = { to: NOTIFY_TO, subject: "【KidsTrip お問い合わせ】" + first.slice(0, 30), body: body, name: "KidsTrip お問い合わせ" };
   if (replyTo) opt.replyTo = replyTo;
   MailApp.sendEmail(opt);
