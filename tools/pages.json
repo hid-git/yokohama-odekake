@@ -884,10 +884,10 @@
   },
   "18t5euo": {
    "added": "2026-11-25",
-   "chars": 1060,
-   "hash": "57314b985ce7",
-   "lastmod": "2026-11-28",
-   "links": 9,
+   "chars": 1072,
+   "hash": "8f92054d510a",
+   "lastmod": "2026-11-30",
+   "links": 10,
    "name": "ガッツ・びーと西「おもちゃ文庫」（西区・西横浜駅前）",
    "type": "TouristAttraction"
   },
@@ -3458,10 +3458,10 @@
   },
   "2j3mn1": {
    "added": "2026-11-24",
-   "chars": 1560,
-   "hash": "4bc4c733adbf",
-   "lastmod": "2026-11-29",
-   "links": 18,
+   "chars": 1572,
+   "hash": "d87866fee7db",
+   "lastmod": "2026-11-30",
+   "links": 19,
    "name": "tvkハウジングプラザ横浜 WINTER HOUSING FAIR（親子の体験）",
    "type": "Event"
   },
@@ -5645,10 +5645,10 @@
   },
   "lk26g9": {
    "added": "2026-11-21",
-   "chars": 1150,
-   "hash": "5509081a8781",
-   "lastmod": "2026-11-29",
-   "links": 17,
+   "chars": 1162,
+   "hash": "b69fbcb17227",
+   "lastmod": "2026-11-30",
+   "links": 18,
    "name": "毛糸でクリスマス工作（浅間コミュニティハウス）",
    "type": "Event"
   },
@@ -5944,10 +5944,10 @@
   },
   "p6vqs7": {
    "added": "2026-11-21",
-   "chars": 1146,
-   "hash": "6443e0b5cab2",
-   "lastmod": "2026-11-29",
-   "links": 17,
+   "chars": 1158,
+   "hash": "45fbe9e5d99d",
+   "lastmod": "2026-11-30",
+   "links": 18,
    "name": "親子のおはなし会（浅間コミュニティハウス）",
    "type": "Event"
   },
@@ -6403,19 +6403,19 @@
   },
   "td510n": {
    "added": "2026-11-25",
-   "chars": 1006,
-   "hash": "339a2472e823",
-   "lastmod": "2026-11-28",
-   "links": 9,
+   "chars": 1018,
+   "hash": "37f645530dfa",
+   "lastmod": "2026-11-30",
+   "links": 10,
    "name": "ろぜっと保育園の子育てひろば（西区・私立常設園）",
    "type": "TouristAttraction"
   },
   "tdj31e": {
    "added": "2026-11-25",
-   "chars": 1015,
-   "hash": "a29359fc194a",
-   "lastmod": "2026-11-29",
-   "links": 9,
+   "chars": 1027,
+   "hash": "bf8f5afcc977",
+   "lastmod": "2026-11-30",
+   "links": 10,
    "name": "南浅間保育園「カンガルークラブ」（西区・育児支援センター園）",
    "type": "TouristAttraction"
   },
@@ -7440,10 +7440,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 5820,
-   "hash": "e2c67112079d",
+   "chars": 5832,
+   "hash": "9f0f473257f1",
    "lastmod": "2026-11-30",
-   "links": 300,
+   "links": 301,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   }
@@ -8201,6 +8201,7 @@
   "15qjwmu": "f7c6ebdce019",
   "164e2xv": "7785b611c811",
   "16gskoe": "6a9f771261f6",
+  "16mmm3q": "f18381960529",
   "16rb2v4": "a92809b17388",
   "16y1gb7": "8c9807d93b1d",
   "1762nsq": "782d2d80a195",
@@ -8532,10 +8533,10 @@
   },
   "1234fgp": {
    "added": "2026-11-13",
-   "chars": 1004,
-   "hash": "f35bdd79590a",
+   "chars": 1016,
+   "hash": "132bf7867241",
    "lastmod": "2026-11-30",
-   "links": 47,
+   "links": 48,
    "name": "日産 グローバル本社ギャラリー",
    "type": "Museum"
   },
@@ -8568,10 +8569,10 @@
   },
   "12zefgy": {
    "added": "2026-11-13",
-   "chars": 2479,
-   "hash": "140fb14a139a",
+   "chars": 2491,
+   "hash": "fcb5a57841fd",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "横浜シティ・エア・ターミナル（YCAT）",
    "type": "BusStation"
   },
@@ -8640,10 +8641,10 @@
   },
   "14ubomp": {
    "added": "2026-11-13",
-   "chars": 1202,
-   "hash": "2842b072ece4",
+   "chars": 1214,
+   "hash": "981f1794f525",
    "lastmod": "2026-11-30",
-   "links": 46,
+   "links": 47,
    "name": "CeeU Yokohama（エディオン横浜西口本店）",
    "type": "Store"
   },
@@ -8667,19 +8668,19 @@
   },
   "14ws7oy": {
    "added": "2026-11-13",
-   "chars": 1425,
-   "hash": "35cddd0e43a4",
+   "chars": 1437,
+   "hash": "64c73e67692f",
    "lastmod": "2026-11-30",
-   "links": 52,
+   "links": 53,
    "name": "横浜市民防災センター",
    "type": "CivicStructure"
   },
   "14xdm7p": {
    "added": "2026-11-13",
-   "chars": 1262,
-   "hash": "08947da3880d",
+   "chars": 1274,
+   "hash": "b93621911828",
    "lastmod": "2026-11-30",
-   "links": 46,
+   "links": 47,
    "name": "横浜モアーズ（横浜駅西口）",
    "type": "ShoppingCenter"
   },
@@ -8719,6 +8720,15 @@
    "name": "神奈川県庁 本庁舎",
    "type": "GovernmentBuilding"
   },
+  "16mmm3q": {
+   "added": "2026-11-30",
+   "chars": 1760,
+   "hash": "614fb27a5dee",
+   "lastmod": "2026-11-30",
+   "links": 55,
+   "name": "ヨコハマくらし館（tvk ecom park・リフォームのショールーム）",
+   "type": "Place"
+  },
   "16rb2v4": {
    "added": "2026-11-29",
    "chars": 962,
@@ -8748,10 +8758,10 @@
   },
   "17bif9m": {
    "added": "2026-11-12",
-   "chars": 2522,
-   "hash": "3eeb8bffa33d",
+   "chars": 2534,
+   "hash": "ce9d5b3b1750",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "高島屋横浜店 6F（子ども服売り場）",
    "type": "DepartmentStore"
   },
@@ -8874,10 +8884,10 @@
   },
   "1blkzom": {
    "added": "2026-11-19",
-   "chars": 2079,
-   "hash": "4f98607eb8d4",
+   "chars": 2091,
+   "hash": "17463a06f6a6",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "シァル横浜（横浜駅ビル）",
    "type": "ShoppingCenter"
   },
@@ -8928,10 +8938,10 @@
   },
   "1d099gd": {
    "added": "2026-11-23",
-   "chars": 1968,
-   "hash": "941c06ea47f0",
+   "chars": 1980,
+   "hash": "bc0636bd9cd6",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "理容たていし（戸部・子どもカット）",
    "type": "HairSalon"
   },
@@ -9162,19 +9172,19 @@
   },
   "1iwprnc": {
    "added": "2026-11-19",
-   "chars": 2495,
-   "hash": "5822b0b7818a",
+   "chars": 2507,
+   "hash": "03d13705a247",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "横浜ビブレ（横浜駅西口）",
    "type": "ShoppingCenter"
   },
   "1ixhw31": {
    "added": "2026-11-19",
-   "chars": 2445,
-   "hash": "61c78071c0c9",
+   "chars": 2457,
+   "hash": "b5932e4e6d03",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "ヨドバシ横浜（横浜駅西口）",
    "type": "Store"
   },
@@ -9243,19 +9253,19 @@
   },
   "1kkyo59": {
    "added": "2026-11-12",
-   "chars": 2330,
-   "hash": "71283ff9242a",
+   "chars": 2342,
+   "hash": "fd884144aa6c",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "そごう横浜店",
    "type": "DepartmentStore"
   },
   "1kvsmt6": {
    "added": "2026-11-23",
-   "chars": 2154,
-   "hash": "3faae15f4e0b",
+   "chars": 2166,
+   "hash": "ef5eea941564",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "セブン-イレブン 横浜南幸2丁目店",
    "type": "ConvenienceStore"
   },
@@ -9270,10 +9280,10 @@
   },
   "1l1r9ml": {
    "added": "2026-11-23",
-   "chars": 2129,
-   "hash": "10a20dc8ee4c",
+   "chars": 2141,
+   "hash": "d0ce1f90c366",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "POLA 横浜西口",
    "type": "HealthAndBeautyBusiness"
   },
@@ -9342,10 +9352,10 @@
   },
   "1n7udwk": {
    "added": "2026-11-23",
-   "chars": 1406,
-   "hash": "f938752e22bb",
+   "chars": 1418,
+   "hash": "893db843a27f",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "藤棚調剤薬局",
    "type": "Pharmacy"
   },
@@ -9387,10 +9397,10 @@
   },
   "1os10i4": {
    "added": "2026-11-23",
-   "chars": 1918,
-   "hash": "62a73e225cd7",
+   "chars": 1930,
+   "hash": "eed59bf693d7",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "セブン-イレブン 横浜平沼橋駅前店",
    "type": "ConvenienceStore"
   },
@@ -9432,10 +9442,10 @@
   },
   "1pro1d7": {
    "added": "2026-11-29",
-   "chars": 2436,
-   "hash": "4f0748108b25",
+   "chars": 2448,
+   "hash": "b198ddf76035",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "かながわ県民センター（横浜駅西口）",
    "type": "Place"
   },
@@ -9540,10 +9550,10 @@
   },
   "1t2p0lb": {
    "added": "2026-11-23",
-   "chars": 1575,
-   "hash": "e70398625626",
+   "chars": 1587,
+   "hash": "6c271bb41d0a",
    "lastmod": "2026-11-30",
-   "links": 52,
+   "links": 53,
    "name": "横浜市西スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -9558,10 +9568,10 @@
   },
   "1t4cre0": {
    "added": "2026-11-23",
-   "chars": 1513,
-   "hash": "6e0f053f138c",
+   "chars": 1525,
+   "hash": "f3330d136a81",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "セブン-イレブン 横浜戸部店",
    "type": "ConvenienceStore"
   },
@@ -9621,10 +9631,10 @@
   },
   "1vsp8cm": {
    "added": "2026-11-23",
-   "chars": 2204,
-   "hash": "b4dba1353d1f",
+   "chars": 2216,
+   "hash": "57b2bdfc041f",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "デイリーヤマザキ 横浜駅前店",
    "type": "ConvenienceStore"
   },
@@ -9657,28 +9667,28 @@
   },
   "1wazjhw": {
    "added": "2026-11-19",
-   "chars": 2328,
-   "hash": "77d226e345ce",
+   "chars": 2340,
+   "hash": "8799afade158",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "横浜ポルタ（横浜駅東口の地下街）",
    "type": "ShoppingCenter"
   },
   "1wdfrx0": {
    "added": "2026-11-23",
-   "chars": 2084,
-   "hash": "478159332c9a",
+   "chars": 2096,
+   "hash": "e70f01584226",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "セブン-イレブン 横浜平沼中央店",
    "type": "ConvenienceStore"
   },
   "1womlqw": {
    "added": "2026-11-23",
-   "chars": 1390,
-   "hash": "e0db1ae92290",
+   "chars": 1402,
+   "hash": "49092d14bffc",
    "lastmod": "2026-11-30",
-   "links": 52,
+   "links": 53,
    "name": "セブン-イレブン 横浜浅間町店",
    "type": "ConvenienceStore"
   },
@@ -9738,10 +9748,10 @@
   },
   "1xuclsb": {
    "added": "2026-11-23",
-   "chars": 2124,
-   "hash": "8da2ee3bd5be",
+   "chars": 2136,
+   "hash": "483a27593054",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "セブン-イレブン 横浜STビル店",
    "type": "ConvenienceStore"
   },
@@ -9810,10 +9820,10 @@
   },
   "2xm8ap": {
    "added": "2026-11-12",
-   "chars": 1255,
-   "hash": "4b9ea5c0cbb4",
+   "chars": 1267,
+   "hash": "2dee4a3c31a8",
    "lastmod": "2026-11-30",
-   "links": 46,
+   "links": 47,
    "name": "ジョイナス（横浜駅西口）",
    "type": "ShoppingCenter"
   },
@@ -9846,10 +9856,10 @@
   },
   "3f9zdp": {
    "added": "2026-11-23",
-   "chars": 1379,
-   "hash": "12695c947508",
+   "chars": 1391,
+   "hash": "cacc74c2f5e4",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "セブン-イレブン 横浜西戸部店",
    "type": "ConvenienceStore"
   },
@@ -9927,10 +9937,10 @@
   },
   "5zkxx1": {
    "added": "2026-11-23",
-   "chars": 2063,
-   "hash": "553d536baad4",
+   "chars": 2075,
+   "hash": "dada82ed4ea5",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "西地区センター",
    "type": "CivicStructure"
   },
@@ -10017,10 +10027,10 @@
   },
   "8629sx": {
    "added": "2026-11-29",
-   "chars": 2273,
-   "hash": "8f86a359265a",
+   "chars": 2285,
+   "hash": "6ca1eff32240",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "京急 横浜駅（中央）",
    "type": "Place"
   },
@@ -10252,10 +10262,10 @@
   },
   "d2gbr1": {
    "added": "2026-11-29",
-   "chars": 2265,
-   "hash": "a55095ad0b3e",
+   "chars": 2277,
+   "hash": "866978477792",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "京急 横浜駅（北）",
    "type": "Place"
   },
@@ -10315,10 +10325,10 @@
   },
   "dp7jbe": {
    "added": "2026-11-23",
-   "chars": 2218,
-   "hash": "823010dd08a6",
+   "chars": 2230,
+   "hash": "17c2f4a7f5c6",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "ノエビア ビューティ・スタジオ 横浜",
    "type": "HealthAndBeautyBusiness"
   },
@@ -10342,10 +10352,10 @@
   },
   "erzqq": {
    "added": "2026-11-23",
-   "chars": 2115,
-   "hash": "4005762e2ef8",
+   "chars": 2127,
+   "hash": "0f0d662a6f3f",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "ローソン 横浜駅東口店",
    "type": "ConvenienceStore"
   },
@@ -10360,10 +10370,10 @@
   },
   "f8r5j5": {
    "added": "2026-11-23",
-   "chars": 1945,
-   "hash": "04f7736c9cf5",
+   "chars": 1957,
+   "hash": "bf374f6e765b",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "横浜こどもクリニック（サミット横浜岡野店2F）",
    "type": "MedicalClinic"
   },
@@ -10432,10 +10442,10 @@
   },
   "fviw25": {
    "added": "2026-11-19",
-   "chars": 2297,
-   "hash": "95f35be21bea",
+   "chars": 2309,
+   "hash": "14ff58f0d586",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "横浜スカイビル（横浜駅東口）",
    "type": "ShoppingCenter"
   },
@@ -10468,10 +10478,10 @@
   },
   "h94a2b": {
    "added": "2026-11-29",
-   "chars": 1935,
-   "hash": "d7f5e1cf8180",
+   "chars": 1947,
+   "hash": "da34ce6e53d5",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "サミットストア横浜岡野店（平沼橋駅から歩いて10分）",
    "type": "Place"
   },
@@ -10540,10 +10550,10 @@
   },
   "inrof": {
    "added": "2026-11-23",
-   "chars": 2110,
-   "hash": "6d20e1d3eb09",
+   "chars": 2122,
+   "hash": "bcb89e8c74e1",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "セブン-イレブン 横浜駅東口店",
    "type": "ConvenienceStore"
   },
@@ -10612,10 +10622,10 @@
   },
   "kr6z0u": {
    "added": "2026-11-29",
-   "chars": 1725,
-   "hash": "5e4d09357525",
+   "chars": 1737,
+   "hash": "7995c79f7693",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "京急 神奈川駅",
    "type": "Place"
   },
@@ -10639,10 +10649,10 @@
   },
   "lg4yuc": {
    "added": "2026-11-12",
-   "chars": 1869,
-   "hash": "9fececa095eb",
+   "chars": 1881,
+   "hash": "cf04170921d3",
    "lastmod": "2026-11-30",
-   "links": 46,
+   "links": 47,
    "name": "ニュウマン横浜",
    "type": "ShoppingCenter"
   },
@@ -10675,19 +10685,19 @@
   },
   "nabvus": {
    "added": "2026-11-23",
-   "chars": 2007,
-   "hash": "faef9a244373",
+   "chars": 2019,
+   "hash": "9c9af341b9cc",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "tvkハウジングプラザ横浜（住宅展示場）",
    "type": "Place"
   },
   "npxufp": {
    "added": "2026-11-12",
-   "chars": 2587,
-   "hash": "da7e14e47c61",
+   "chars": 2599,
+   "hash": "149368f1eb61",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "横浜ベイクォーター",
    "type": "ShoppingCenter"
   },
@@ -10702,10 +10712,10 @@
   },
   "o2bl1a": {
    "added": "2026-11-23",
-   "chars": 1464,
-   "hash": "f107f70936c8",
+   "chars": 1476,
+   "hash": "fdc27a8af595",
    "lastmod": "2026-11-30",
-   "links": 53,
+   "links": 54,
    "name": "セブン-イレブン 横浜浅間台店",
    "type": "ConvenienceStore"
   },
@@ -10900,10 +10910,10 @@
   },
   "t7377s": {
    "added": "2026-11-12",
-   "chars": 1158,
-   "hash": "39c41c60b326",
+   "chars": 1170,
+   "hash": "592aa3a5a6c4",
    "lastmod": "2026-11-30",
-   "links": 46,
+   "links": 47,
    "name": "ルミネ横浜",
    "type": "ShoppingCenter"
   },
@@ -10927,10 +10937,10 @@
   },
   "ttyij6": {
    "added": "2026-11-13",
-   "chars": 2878,
-   "hash": "22666b22df29",
+   "chars": 2890,
+   "hash": "c962f1d8f97a",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "アソビル（横浜駅みなみ東口直結）",
    "type": "ShoppingCenter"
   },
@@ -10981,19 +10991,19 @@
   },
   "uxzm6a": {
    "added": "2026-11-13",
-   "chars": 2467,
-   "hash": "acdb8a67b7db",
+   "chars": 2479,
+   "hash": "a3590873340e",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "原鉄道模型博物館",
    "type": "Museum"
   },
   "vbph9t": {
    "added": "2026-11-29",
-   "chars": 1648,
-   "hash": "7c01c7398e04",
+   "chars": 1660,
+   "hash": "22c99b4b59d4",
    "lastmod": "2026-11-30",
-   "links": 51,
+   "links": 52,
    "name": "京急 戸部駅",
    "type": "Place"
   },
@@ -11008,19 +11018,19 @@
   },
   "vtlvix": {
    "added": "2026-11-29",
-   "chars": 1436,
-   "hash": "8e2c9ecc659c",
+   "chars": 1448,
+   "hash": "80e09d660476",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "京急東神奈川駅",
    "type": "Place"
   },
   "w1ck99": {
    "added": "2026-11-23",
-   "chars": 2137,
-   "hash": "905a2c01eef3",
+   "chars": 2149,
+   "hash": "90c4e073219c",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "セブン-イレブン 横浜平沼1丁目店",
    "type": "ConvenienceStore"
   },
@@ -11099,10 +11109,10 @@
   },
   "y1wtbi": {
    "added": "2026-11-23",
-   "chars": 1621,
-   "hash": "6c15cad0d202",
+   "chars": 1633,
+   "hash": "6b7dcd542726",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "クリエイトエス・ディー 横浜東久保町店",
    "type": "Pharmacy"
   },
@@ -11162,10 +11172,10 @@
   },
   "zp2rar": {
    "added": "2026-11-23",
-   "chars": 2184,
-   "hash": "2d6313f96787",
+   "chars": 2196,
+   "hash": "c3eae2f19f54",
    "lastmod": "2026-11-30",
-   "links": 54,
+   "links": 55,
    "name": "デイリーヤマザキ 横浜天理ビル店",
    "type": "ConvenienceStore"
   },
