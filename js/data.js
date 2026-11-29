@@ -1503,7 +1503,7 @@ const SPOT_ADDR = {
   "京急 横浜駅（北）": { zip:"220-0011", ward:"西区", st:"高島2-16-1", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
   "京急 横浜駅（中央）": { zip:"220-0011", ward:"西区", st:"高島2-16-1", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
   "京急 戸部駅": { zip:"220-0041", ward:"西区", st:"戸部本町48-11", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
-  "京急 日ノ出町駅": { zip:"231-0066", ward:"中区", st:"日ノ出町1-3", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
+  "京急 日ノ出町駅": { zip:"231-0066", ward:"中区", st:"日ノ出町1-31", src:"https://www.keikyu.co.jp/ride/kakueki/KK39.html", via:"京急の駅のページの【所在地】（利用者が送った本文）。郵便番号は京急グループ会社要覧から", checked:"2026-11-29" },
   "京急 黄金町駅": { zip:"232-0005", ward:"南区", st:"白金町1-1", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
   "京急 南太田駅": { zip:"232-0006", ward:"南区", st:"南太田1-25-1", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
   "京急 井土ヶ谷駅": { zip:"232-0052", ward:"南区", st:"井土ヶ谷中町16", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
