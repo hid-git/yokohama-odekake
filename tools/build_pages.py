@@ -1350,7 +1350,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
 <article class="card"><h1>お問い合わせ</h1>
 <p>KidsTrip（キッズトリップ）へのお問い合わせは、下のお問い合わせフォーム（Googleフォーム）か、メール（<a href="mailto:info@kidstrip.jp">info@kidstrip.jp</a>）でお送りください。フォームはGoogleアカウントでのログインが必要なので、アカウントをお持ちでない方はメールをお使いください。</p>
 <h2>こんなときにどうぞ</h2>
-<ul class="links"><li>イベントの日にち・時間・料金などが公式と違っていた</li><li>授乳室・おむつ替え・お湯・電子レンジの場所や有無が違っていた、なくなっていた</li><li>主催者・施設の方で、掲載内容を直したい・掲載をやめてほしい</li><li>サイトの使い方で分かりにくいところがある</li></ul>
+<ul class="links"><li>イベントの日にち・時間・料金などが公式と違っていた</li><li>授乳室・おむつ替え・お湯・電子レンジの場所や有無が違っていた、なくなっていた</li><li>主催者・施設の方で、掲載内容を直したい・掲載をやめてほしい</li><li>サイトの使い方で分かりにくいところがある</li><li>広告の掲載・タイアップのご相談（企業・団体の方）</li></ul>
 <p>いただいた内容は、施設・主催者の公式ページで確かめてから直します。いただいた情報の扱いは<a href="/privacy/">プライバシーポリシー</a>のとおりです。</p>
 <div class="btns"><a class="btn main" href="{E(form_url)}" target="_blank" rel="noopener">お問い合わせフォームを開く</a><a class="btn" href="mailto:info@kidstrip.jp">メールで送る</a><a class="btn" href="/about/">このサイトについて</a></div></article>"""
     out.append(("contact/", page("お問い合わせ｜KidsTrip（キッズトリップ）", "KidsTrip（キッズトリップ）へのお問い合わせ。イベント・授乳室などの情報の間違い、掲載内容の修正・掲載の取りやめの依頼は、お問い合わせフォームからどうぞ。",
