@@ -1358,8 +1358,8 @@
   "1emv5ns": {
    "added": "2026-11-28",
    "chars": 1384,
-   "hash": "44ff262c3082",
-   "lastmod": "2026-11-28",
+   "hash": "c991e66a38ae",
+   "lastmod": "2026-11-30",
    "links": 12,
    "name": "横浜大世界 アートリックミュージアム（だまし絵・謎解き）",
    "type": "TouristAttraction"
@@ -1855,8 +1855,8 @@
   "1j6igk": {
    "added": "2026-11-28",
    "chars": 1361,
-   "hash": "8204a93e1424",
-   "lastmod": "2026-11-28",
+   "hash": "c2a908993a37",
+   "lastmod": "2026-11-30",
    "links": 12,
    "name": "横浜開運水族館 フォーチュンアクアリウム",
    "type": "TouristAttraction"
@@ -1882,8 +1882,8 @@
   "1jbkcam": {
    "added": "2026-11-28",
    "chars": 1375,
-   "hash": "de02586d6558",
-   "lastmod": "2026-11-28",
+   "hash": "3f189e3c3792",
+   "lastmod": "2026-11-30",
    "links": 12,
    "name": "横浜博覧館（ベビースターランド）",
    "type": "TouristAttraction"
@@ -2845,8 +2845,8 @@
   "1ssebqn": {
    "added": "2026-11-28",
    "chars": 1460,
-   "hash": "71f2162c146d",
-   "lastmod": "2026-11-28",
+   "hash": "c4d393425047",
+   "lastmod": "2026-11-30",
    "links": 12,
    "name": "NHK横浜放送局 ハートプラザ（放送体験コーナー）",
    "type": "TouristAttraction"
@@ -9612,10 +9612,10 @@
   },
   "1vhefma": {
    "added": "2026-11-23",
-   "chars": 2798,
-   "hash": "dbe0befb8511",
-   "lastmod": "2026-11-29",
-   "links": 96,
+   "chars": 3202,
+   "hash": "2cf3adb1ade1",
+   "lastmod": "2026-11-30",
+   "links": 97,
    "name": "ローズホテル横浜（中華街・重慶飯店 新館）",
    "type": "Hotel"
   },
