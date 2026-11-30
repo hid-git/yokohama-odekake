@@ -7581,10 +7581,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 6380,
-   "hash": "440b05131d3e",
+   "chars": 6392,
+   "hash": "fceb7774ec5b",
    "lastmod": "2026-11-30",
-   "links": 345,
+   "links": 346,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   }
@@ -8529,6 +8529,7 @@
   "81kr2w": "732f01f7425f",
   "8629sx": "fb58d23f523f",
   "86ef0f": "aa50bfe92f46",
+  "88zp82": "54ddb79cf39e",
   "8bz9f5": "c6ecd6639794",
   "8g415g": "fdbf1809793a",
   "8kk2m5": "455e4d06f997",
@@ -9060,10 +9061,10 @@
   },
   "18n0q3q": {
    "added": "2026-11-30",
-   "chars": 714,
-   "hash": "8ed21171ed9c",
+   "chars": 726,
+   "hash": "096af54760f8",
    "lastmod": "2026-11-30",
-   "links": 11,
+   "links": 12,
    "name": "相鉄線 新横浜駅",
    "type": "Place"
   },
@@ -9258,10 +9259,10 @@
   },
   "1d0x9al": {
    "added": "2026-11-13",
-   "chars": 924,
-   "hash": "aa5b653a4906",
+   "chars": 936,
+   "hash": "5612ac1126c0",
    "lastmod": "2026-11-30",
-   "links": 14,
+   "links": 15,
    "name": "横浜アリーナ",
    "type": "StadiumOrArena"
   },
@@ -9411,10 +9412,10 @@
   },
   "1geddu0": {
    "added": "2026-11-30",
-   "chars": 492,
-   "hash": "d6ac1932e14e",
+   "chars": 504,
+   "hash": "ae7f1412c1be",
    "lastmod": "2026-11-30",
-   "links": 11,
+   "links": 12,
    "name": "市営地下鉄 北新横浜駅",
    "type": "Place"
   },
@@ -9618,10 +9619,10 @@
   },
   "1kha96l": {
    "added": "2026-11-30",
-   "chars": 534,
-   "hash": "06571df8e246",
+   "chars": 546,
+   "hash": "e8a693137f5a",
    "lastmod": "2026-11-30",
-   "links": 11,
+   "links": 12,
    "name": "市営地下鉄 新横浜駅",
    "type": "Place"
   },
@@ -10284,10 +10285,10 @@
   },
   "3b9wwl": {
    "added": "2026-11-13",
-   "chars": 871,
-   "hash": "64aebca53ff5",
+   "chars": 883,
+   "hash": "33713c8a3357",
    "lastmod": "2026-11-30",
-   "links": 15,
+   "links": 16,
    "name": "日産スタジアム",
    "type": "StadiumOrArena"
   },
@@ -10302,10 +10303,10 @@
   },
   "3eqv9o": {
    "added": "2026-11-30",
-   "chars": 512,
-   "hash": "3b039a0329e0",
+   "chars": 524,
+   "hash": "49db5d2e034a",
    "lastmod": "2026-11-30",
-   "links": 11,
+   "links": 12,
    "name": "JR新横浜駅",
    "type": "Place"
   },
@@ -10320,10 +10321,10 @@
   },
   "3i908c": {
    "added": "2026-11-12",
-   "chars": 1010,
-   "hash": "caa52ee71f61",
+   "chars": 1022,
+   "hash": "25ad59a6d4e3",
    "lastmod": "2026-11-30",
-   "links": 14,
+   "links": 15,
    "name": "新横浜プリンスペペ",
    "type": "ShoppingCenter"
   },
@@ -10419,10 +10420,10 @@
   },
   "6ic4dy": {
    "added": "2026-11-29",
-   "chars": 733,
-   "hash": "b3f537f5c362",
+   "chars": 745,
+   "hash": "9a11be9e9899",
    "lastmod": "2026-11-30",
-   "links": 11,
+   "links": 12,
    "name": "JR東海 新横浜駅",
    "type": "Place"
   },
@@ -10515,6 +10516,15 @@
    "links": 5,
    "name": "トレッサ横浜",
    "type": "ShoppingCenter"
+  },
+  "88zp82": {
+   "added": "2026-11-30",
+   "chars": 497,
+   "hash": "002ad777f2f9",
+   "lastmod": "2026-11-30",
+   "links": 12,
+   "name": "市営地下鉄 新羽駅",
+   "type": "Place"
   },
   "8bz9f5": {
    "added": "2026-11-12",
@@ -11158,10 +11168,10 @@
   },
   "l5mpw3": {
    "added": "2026-11-13",
-   "chars": 1060,
-   "hash": "42a1c777b327",
+   "chars": 1072,
+   "hash": "25b514992512",
    "lastmod": "2026-11-30",
-   "links": 14,
+   "links": 15,
    "name": "新横浜ラーメン博物館",
    "type": "Museum"
   },
@@ -11320,10 +11330,10 @@
   },
   "q8papf": {
    "added": "2026-11-13",
-   "chars": 724,
-   "hash": "a4ffa1964a5c",
+   "chars": 736,
+   "hash": "772b414c294e",
    "lastmod": "2026-11-30",
-   "links": 15,
+   "links": 16,
    "name": "日産ウォーターパーク",
    "type": "TouristAttraction"
   },
@@ -11654,10 +11664,10 @@
   },
   "xumbkg": {
    "added": "2026-11-12",
-   "chars": 1363,
-   "hash": "fe684238db9f",
+   "chars": 1375,
+   "hash": "156f3e3ee54d",
    "lastmod": "2026-11-30",
-   "links": 14,
+   "links": 15,
    "name": "キュービックプラザ新横浜（新横浜駅直結）",
    "type": "ShoppingCenter"
   },
@@ -11690,10 +11700,10 @@
   },
   "yc7hps": {
    "added": "2026-11-30",
-   "chars": 572,
-   "hash": "d92d16c93815",
+   "chars": 584,
+   "hash": "53a7d3c5b5bb",
    "lastmod": "2026-11-30",
-   "links": 11,
+   "links": 12,
    "name": "東急 新横浜駅",
    "type": "Place"
   },
