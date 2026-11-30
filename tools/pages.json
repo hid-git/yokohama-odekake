@@ -170,8 +170,8 @@
   },
   "11szq4i": {
    "added": "2026-11-17",
-   "chars": 1052,
-   "hash": "c6ae084cddcf",
+   "chars": 1059,
+   "hash": "c94c224b7a24",
    "lastmod": "2026-11-30",
    "links": 14,
    "name": "吉良剛 生音ギターコンサート（杉田地区センターのロビーコンサート）",
@@ -424,6 +424,7 @@
   "141r37i": {
    "added": "2026-11-17",
    "chars": 840,
+   "ended": true,
    "hash": "e5dc43880eba",
    "lastmod": "2026-11-30",
    "links": 13,
@@ -450,8 +451,8 @@
   },
   "144xlrv": {
    "added": "2026-11-27",
-   "chars": 1018,
-   "hash": "81f8398de517",
+   "chars": 1030,
+   "hash": "8307612ff9f5",
    "lastmod": "2026-11-30",
    "links": 13,
    "name": "みんなのインクルーシブスポーツ（磯子区）",
@@ -459,9 +460,8 @@
   },
   "1450nm": {
    "added": "2026-11-12",
-   "chars": 838,
-   "ended": true,
-   "hash": "d1dd3bcc9378",
+   "chars": 1017,
+   "hash": "a853647d086b",
    "lastmod": "2026-11-30",
    "links": 13,
    "name": "サイエンス・ショウ「くるりん 宙がえり」（宇宙科学館）",
@@ -1300,8 +1300,8 @@
   },
   "1de5zg7": {
    "added": "2026-11-12",
-   "chars": 898,
-   "hash": "d85b68f1727c",
+   "chars": 905,
+   "hash": "d6b57a546071",
    "lastmod": "2026-11-30",
    "links": 13,
    "name": "読み聞かせ「クリスマスのふしぎなはこ」（宇宙科学館）",
@@ -1316,8 +1316,8 @@
   },
   "1dnqew5": {
    "added": "2026-11-17",
-   "chars": 895,
-   "hash": "f4512e1c8456",
+   "chars": 901,
+   "hash": "0ead252283b8",
    "lastmod": "2026-11-30",
    "links": 13,
    "name": "クリスマス＆お正月の食器作り（根岸地区センター）",
@@ -1769,8 +1769,8 @@
   },
   "1ieq83j": {
    "added": "2026-11-17",
-   "chars": 865,
-   "hash": "1f6f943fb9d6",
+   "chars": 861,
+   "hash": "b4715dbdcc23",
    "lastmod": "2026-11-30",
    "links": 13,
    "name": "ラインストーンで分子構造をデコろう！（宇宙科学館）",
@@ -1842,8 +1842,8 @@
   },
   "1ixax73": {
    "added": "2026-11-17",
-   "chars": 1079,
-   "hash": "6f867412dd88",
+   "chars": 1091,
+   "hash": "ec0860f520ed",
    "lastmod": "2026-11-30",
    "links": 14,
    "name": "ちーさな人形劇場 ふーちゃんがやってくるよ！（杉田地区センター）",
@@ -3906,8 +3906,8 @@
   },
   "67qvjl": {
    "added": "2026-11-12",
-   "chars": 844,
-   "hash": "68ef3277279d",
+   "chars": 852,
+   "hash": "3ce1e7c309f8",
    "lastmod": "2026-11-30",
    "links": 13,
    "name": "工作ひろば（宇宙科学館）",
@@ -3922,8 +3922,8 @@
   },
   "6hmcvt": {
    "added": "2026-11-12",
-   "chars": 842,
-   "hash": "ef7e28989095",
+   "chars": 838,
+   "hash": "da39e7ce8fb7",
    "lastmod": "2026-11-30",
    "links": 13,
    "name": "ふりこのカーテン（宇宙科学館）",
@@ -5293,6 +5293,15 @@
    "name": "消防おはなし会（金沢図書館）",
    "type": "Event"
   },
+  "ht124g": {
+   "added": "2026-11-30",
+   "chars": 1073,
+   "hash": "200b8284146d",
+   "lastmod": "2026-11-30",
+   "links": 13,
+   "name": "むにむにスライムスクイーズ（宇宙科学館の工作）",
+   "type": "Event"
+  },
   "huzcn": {
    "added": "2026-11-17",
    "chars": 785,
@@ -6450,8 +6459,8 @@
   },
   "seejmk": {
    "added": "2026-11-12",
-   "chars": 871,
-   "hash": "b236c72516f9",
+   "chars": 867,
+   "hash": "79f025bcb7d9",
    "lastmod": "2026-11-30",
    "links": 13,
    "name": "ミニ実験「酸とアルカリ いろみずマジック」（宇宙科学館）",
@@ -7197,7 +7206,7 @@
  "gakudo": {
   "area/": {
    "chars": 2569,
-   "hash": "395371d7d829",
+   "hash": "70466f0e1d42",
    "lastmod": "2026-11-30",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7228,10 +7237,10 @@
    "type": "CollectionPage"
   },
   "area/isogo/": {
-   "chars": 4746,
-   "hash": "08af925efbbf",
+   "chars": 4829,
+   "hash": "33c9bd897ac7",
    "lastmod": "2026-11-30",
-   "links": 30,
+   "links": 31,
    "name": "磯子区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -7356,10 +7365,10 @@
    "type": "ContactPage"
   },
   "event/": {
-   "chars": 12977,
-   "hash": "648d1ad33ef1",
+   "chars": 13064,
+   "hash": "0b7d3fc66a19",
    "lastmod": "2026-11-30",
-   "links": 288,
+   "links": 289,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -7517,7 +7526,7 @@
   },
   "matome/": {
    "chars": 871,
-   "hash": "559135ed5224",
+   "hash": "e7d547126294",
    "lastmod": "2026-11-30",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -7532,10 +7541,10 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 16110,
-   "hash": "dafdc5e86108",
+   "chars": 16013,
+   "hash": "2cc5639cd6dc",
    "lastmod": "2026-11-30",
-   "links": 99,
+   "links": 98,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
@@ -7548,26 +7557,26 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 16416,
-   "hash": "284931e0ed9d",
+   "chars": 16500,
+   "hash": "7689cbcbbdf5",
    "lastmod": "2026-11-30",
    "links": 241,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 25935,
-   "hash": "09f701ed023b",
+   "chars": 26162,
+   "hash": "ea672917d264",
    "lastmod": "2026-11-30",
-   "links": 202,
+   "links": 203,
    "name": "雨の日も行ける 横浜の屋内 子連れイベントまとめ",
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 16077,
-   "hash": "c2a7da25ffe1",
+   "chars": 16565,
+   "hash": "57d49fc2fcb2",
    "lastmod": "2026-11-30",
-   "links": 91,
+   "links": 93,
    "name": "今週末（12月5日(土)・6日(日)）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -7685,10 +7694,10 @@
   "13sz8j4": "8087dbbe425e",
   "13vtpsv": "72fe98fb951c",
   "13yopf6": "16d79182a74c",
-  "141r37i": "b567c7f028cc",
   "14395q9": "9c3bfc55f492",
   "14409go": "4b5e24f26fbe",
   "144xlrv": "036d26a02318",
+  "1450nm": "6ec9756780ca",
   "147tiu7": "3a4989edc00d",
   "148go4w": "61611ca25d3f",
   "14a80q2": "11981c732dcc",
@@ -8124,6 +8133,7 @@
   "haudxx": "dc3b2ea91158",
   "hb65ta": "273af8a795e2",
   "hppjhm": "c238b2eb099d",
+  "ht124g": "965a520c347f",
   "hyblin": "5c5b45f2a493",
   "hzpl4y": "5c91ae2f2cdf",
   "i11bfl": "d415ac32a170",
@@ -9607,8 +9617,8 @@
   },
   "1qwljlp": {
    "added": "2026-11-13",
-   "chars": 757,
-   "hash": "bfcb56d928c5",
+   "chars": 891,
+   "hash": "4030368e7a9d",
    "lastmod": "2026-11-30",
    "links": 9,
    "name": "はまぎん こども宇宙科学館（洋光台）",
