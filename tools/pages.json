@@ -2,9 +2,9 @@
  "event": {
   "1018ftk": {
    "added": "2026-11-18",
-   "chars": 1543,
-   "hash": "8c28f5c56385",
-   "lastmod": "2026-11-30",
+   "chars": 1582,
+   "hash": "b8e191218d7b",
+   "lastmod": "2026-12-01",
    "links": 17,
    "name": "ママハピEXPO（ららぽーと横浜）",
    "type": "Event"
@@ -98,9 +98,9 @@
   },
   "111mmkz": {
    "added": "2026-11-12",
-   "chars": 1051,
-   "hash": "caab41436f58",
-   "lastmod": "2026-11-30",
+   "chars": 1091,
+   "hash": "b6486d4c313c",
+   "lastmod": "2026-12-01",
    "links": 18,
    "name": "0歳からのクリスマスコンサート「星の音楽絵本」",
    "type": "Event"
@@ -281,9 +281,9 @@
   },
   "12er667": {
    "added": "2026-11-12",
-   "chars": 2308,
-   "hash": "e3a159b97119",
-   "lastmod": "2026-11-30",
+   "chars": 2339,
+   "hash": "0797a6293905",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "親子で楽しむコンサート「音と光の動物園」（コンサートのみの部）",
    "type": "Event"
@@ -488,9 +488,9 @@
   },
   "148go4w": {
    "added": "2026-11-23",
-   "chars": 720,
-   "hash": "6d4c3af8fe2b",
-   "lastmod": "2026-11-30",
+   "chars": 759,
+   "hash": "08c996cd5e9e",
+   "lastmod": "2026-12-01",
    "links": 14,
    "name": "ひよこのおはなし会（瀬谷図書館・0〜3歳）",
    "type": "Event"
@@ -815,9 +815,9 @@
   },
   "187q16l": {
    "added": "2026-11-15",
-   "chars": 817,
-   "hash": "c83247e00137",
-   "lastmod": "2026-11-30",
+   "chars": 858,
+   "hash": "87f99b8dff4b",
+   "lastmod": "2026-12-01",
    "links": 13,
    "name": "親子で楽しむおはなし会（磯子図書館）",
    "type": "Event"
@@ -924,9 +924,9 @@
   },
   "18vfdjg": {
    "added": "2026-11-29",
-   "chars": 1046,
-   "hash": "acae5ca85004",
-   "lastmod": "2026-11-30",
+   "chars": 1085,
+   "hash": "27cbc69809dc",
+   "lastmod": "2026-12-01",
    "links": 14,
    "name": "あーすぷらざ 親子向けイベント「パンくんシリーズ」（12月）",
    "type": "Event"
@@ -1108,9 +1108,9 @@
   },
   "1akcpig": {
    "added": "2026-11-17",
-   "chars": 2260,
-   "hash": "311ea710abd7",
-   "lastmod": "2026-11-30",
+   "chars": 2276,
+   "hash": "609f7d8b4f19",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "スライム・チョコボのアイロンビーズ体験（MARK IS）",
    "type": "Event"
@@ -1252,6 +1252,15 @@
    "links": 8,
    "name": "さくらザウルス中里ひろば（南区・親と子のつどいの広場）",
    "type": "TouristAttraction"
+  },
+  "1c7kgk5": {
+   "added": "2026-12-01",
+   "chars": 2661,
+   "hash": "f41ca5f85e06",
+   "lastmod": "2026-12-01",
+   "links": 22,
+   "name": "キドキド MARK IS みなとみらい店の12月のあそびイベント（宝探し・ミュージックパーティー・玉入れ・お誕生日会など）",
+   "type": "Event"
   },
   "1c9v7bp": {
    "added": "2026-11-17",
@@ -1471,9 +1480,9 @@
   },
   "1frng2q": {
    "added": "2026-11-18",
-   "chars": 1926,
-   "hash": "4bed3f04271d",
-   "lastmod": "2026-11-30",
+   "chars": 1942,
+   "hash": "d45cdf70e846",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "ステキなステッキをつくろう（横浜市民ギャラリー）",
    "type": "Event"
@@ -1805,10 +1814,10 @@
   },
   "1im7rdd": {
    "added": "2026-11-17",
-   "chars": 660,
-   "hash": "d7392a13a7fb",
-   "lastmod": "2026-11-30",
-   "links": 8,
+   "chars": 722,
+   "hash": "5ed3933caad5",
+   "lastmod": "2026-12-01",
+   "links": 9,
    "name": "親子あそびとリトミック〜X'masイベント〜（上中里地区センター）",
    "type": "Event"
   },
@@ -1887,10 +1896,10 @@
   },
   "1j0vdh5": {
    "added": "2026-11-16",
-   "chars": 798,
-   "hash": "1d08af479ece",
-   "lastmod": "2026-11-30",
-   "links": 12,
+   "chars": 860,
+   "hash": "dad6f5bf34ca",
+   "lastmod": "2026-12-01",
+   "links": 13,
    "name": "さくらザウルスの出張おはなし会（永田地区センター）",
    "type": "Event"
   },
@@ -1905,10 +1914,10 @@
   },
   "1j5st1u": {
    "added": "2026-11-17",
-   "chars": 757,
-   "hash": "fb2402d19668",
-   "lastmod": "2026-11-30",
-   "links": 12,
+   "chars": 819,
+   "hash": "962d57427d5a",
+   "lastmod": "2026-12-01",
+   "links": 13,
    "name": "出張！奈良保育園 あそびのひろば〜保育士さんとクリスマス飾りを作ろう〜",
    "type": "Event"
   },
@@ -2138,9 +2147,9 @@
   },
   "1lky5h": {
    "added": "2026-11-23",
-   "chars": 736,
-   "hash": "118defb05c46",
-   "lastmod": "2026-11-30",
+   "chars": 777,
+   "hash": "c5c60987be0c",
+   "lastmod": "2026-12-01",
    "links": 16,
    "name": "ひろばおはなし会（港北図書館・3〜6歳）",
    "type": "Event"
@@ -2210,9 +2219,9 @@
   },
   "1miolwg": {
    "added": "2026-11-17",
-   "chars": 888,
-   "hash": "fe9a6f006816",
-   "lastmod": "2026-11-30",
+   "chars": 929,
+   "hash": "5455a55da0a6",
+   "lastmod": "2026-12-01",
    "links": 13,
    "name": "洋光台駅前公園プレイパーク（磯子区）",
    "type": "Event"
@@ -2355,9 +2364,9 @@
   },
   "1nn53m0": {
    "added": "2026-11-17",
-   "chars": 1310,
-   "hash": "b05c6a3e699c",
-   "lastmod": "2026-11-30",
+   "chars": 1341,
+   "hash": "8c2504ce7a91",
+   "lastmod": "2026-12-01",
    "links": 20,
    "name": "浅間台みはらしプレイパーク（西区）",
    "type": "Event"
@@ -2912,9 +2921,9 @@
   },
   "1snx6ku": {
    "added": "2026-11-28",
-   "chars": 1760,
-   "hash": "06ed0541898c",
-   "lastmod": "2026-11-30",
+   "chars": 1801,
+   "hash": "0e19b54df57b",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "てあそびうた＆お誕生日会＆パネルシアター（ノースポート・モール 12月）",
    "type": "Event"
@@ -2973,9 +2982,9 @@
   },
   "1sv4qea": {
    "added": "2026-11-18",
-   "chars": 1911,
-   "hash": "98aa8ef07955",
-   "lastmod": "2026-11-30",
+   "chars": 1933,
+   "hash": "f225dc38005c",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "カンフーでなかよくなろう（横浜市民ギャラリー）",
    "type": "Event"
@@ -3118,9 +3127,9 @@
   },
   "1u5ocvz": {
    "added": "2026-11-17",
-   "chars": 1869,
-   "hash": "ad41ee5c8218",
-   "lastmod": "2026-11-30",
+   "chars": 1885,
+   "hash": "c944bab94bb5",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "インクルーシブなまちフェス in Yokohama 2026（補助犬のデモ・手話体験）",
    "type": "Event"
@@ -3362,10 +3371,10 @@
   },
   "1xchodz": {
    "added": "2026-11-17",
-   "chars": 670,
-   "hash": "17b8edd14436",
-   "lastmod": "2026-11-30",
-   "links": 13,
+   "chars": 732,
+   "hash": "179a4c4fb760",
+   "lastmod": "2026-12-01",
+   "links": 14,
    "name": "赤ちゃん教室（立場地区センターの子育て行事）",
    "type": "Event"
   },
@@ -3389,9 +3398,9 @@
   },
   "1xw94wt": {
    "added": "2026-11-18",
-   "chars": 756,
-   "hash": "8ef05d0c880b",
-   "lastmod": "2026-11-30",
+   "chars": 776,
+   "hash": "809665cdf423",
+   "lastmod": "2026-12-01",
    "links": 16,
    "name": "ひよこのおはなし会（港北図書館・0〜3歳）",
    "type": "Event"
@@ -3417,9 +3426,9 @@
   },
   "1y1uzh9": {
    "added": "2026-11-18",
-   "chars": 912,
-   "hash": "367ad32bb60f",
-   "lastmod": "2026-11-30",
+   "chars": 941,
+   "hash": "7ce16276b1bf",
+   "lastmod": "2026-12-01",
    "links": 16,
    "name": "こどもたちのクリスマスコンサート（平沼集会所）",
    "type": "Event"
@@ -3697,9 +3706,9 @@
   },
   "3oh5y4": {
    "added": "2026-11-12",
-   "chars": 2485,
-   "hash": "90827ab5c402",
-   "lastmod": "2026-11-30",
+   "chars": 2521,
+   "hash": "c71d4afd3ea5",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "トーマスと出会う、ウィンターホリデー（原鉄道模型博物館）",
    "type": "Event"
@@ -3742,10 +3751,10 @@
   },
   "3wvgou": {
    "added": "2026-11-16",
-   "chars": 857,
-   "hash": "fe7bcd73cd9a",
-   "lastmod": "2026-11-30",
-   "links": 10,
+   "chars": 919,
+   "hash": "b70e7c447703",
+   "lastmod": "2026-12-01",
+   "links": 11,
    "name": "キグちゃんの「親子であそぼ！」（本郷地区センター）",
    "type": "Event"
   },
@@ -3986,9 +3995,9 @@
   },
   "6k5zc9": {
    "added": "2026-11-23",
-   "chars": 1156,
-   "hash": "6b3c1861b075",
-   "lastmod": "2026-11-30",
+   "chars": 1197,
+   "hash": "586079894cd7",
+   "lastmod": "2026-12-01",
    "links": 20,
    "name": "おひざにだっこのおはなし会（中図書館・0〜2歳）",
    "type": "Event"
@@ -4004,9 +4013,9 @@
   },
   "6lh6zy": {
    "added": "2026-11-20",
-   "chars": 2187,
-   "hash": "d3bad78fda7b",
-   "lastmod": "2026-11-30",
+   "chars": 2203,
+   "hash": "d34c6adc83b7",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "スマイル・ポート「Sundayスマイル」（日曜の開館日）",
    "type": "Event"
@@ -4150,9 +4159,9 @@
   },
   "866l4c": {
    "added": "2026-11-16",
-   "chars": 1226,
-   "hash": "812016641f34",
-   "lastmod": "2026-11-30",
+   "chars": 1262,
+   "hash": "70c383444fd9",
+   "lastmod": "2026-12-01",
    "links": 17,
    "name": "あそびにきてね☆おはなしのへや（港南台地区センター）",
    "type": "Event"
@@ -4493,9 +4502,9 @@
   },
   "aznxs4": {
    "added": "2026-11-29",
-   "chars": 2525,
-   "hash": "ce8c1a65e011",
-   "lastmod": "2026-11-30",
+   "chars": 2566,
+   "hash": "75590f20a1f6",
+   "lastmod": "2026-12-01",
    "links": 20,
    "name": "FunFenFant（ファンファンファン）ママと赤ちゃんの体験イベント（MARINE & WALK YOKOHAMA）",
    "type": "Event"
@@ -4736,9 +4745,9 @@
   },
   "cr2l24": {
    "added": "2026-11-16",
-   "chars": 790,
-   "hash": "16d8cb5b8a32",
-   "lastmod": "2026-11-30",
+   "chars": 829,
+   "hash": "53aa0a70e55f",
+   "lastmod": "2026-12-01",
    "links": 14,
    "name": "すきっぷす♪のクリスマスのおはなし会（瀬谷地区センター）",
    "type": "Event"
@@ -5442,19 +5451,19 @@
   },
   "idfs1o": {
    "added": "2026-11-17",
-   "chars": 847,
-   "hash": "475cf159ccaa",
-   "lastmod": "2026-11-30",
+   "chars": 885,
+   "hash": "d11c77d29536",
+   "lastmod": "2026-12-01",
    "links": 16,
    "name": "絵本だいすき！読み聞かせ（立場地区センター）",
    "type": "Event"
   },
   "ido4bn": {
    "added": "2026-11-28",
-   "chars": 661,
-   "hash": "142eabd1fa1b",
-   "lastmod": "2026-11-30",
-   "links": 10,
+   "chars": 723,
+   "hash": "463779763229",
+   "lastmod": "2026-12-01",
+   "links": 11,
    "name": "親子のおはなし会（栄図書館）",
    "type": "Event"
   },
@@ -5854,9 +5863,9 @@
   },
   "m4bdug": {
    "added": "2026-11-30",
-   "chars": 2482,
-   "hash": "74cac9722585",
-   "lastmod": "2026-11-30",
+   "chars": 2511,
+   "hash": "adb9dbb53be0",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "H3ロケットのオーナメントを作って飾ろう（三菱みなとみらい技術館）",
    "type": "Event"
@@ -5936,10 +5945,10 @@
   },
   "nhvun1": {
    "added": "2026-11-27",
-   "chars": 689,
-   "hash": "e5576f338dbd",
-   "lastmod": "2026-11-30",
-   "links": 13,
+   "chars": 751,
+   "hash": "356860475da9",
+   "lastmod": "2026-12-01",
+   "links": 14,
    "name": "みんなのインクルーシブスポーツ（旭区）",
    "type": "Event"
   },
@@ -5970,9 +5979,9 @@
   },
   "no94l6": {
    "added": "2026-11-16",
-   "chars": 1076,
-   "hash": "f465daa876fe",
-   "lastmod": "2026-11-30",
+   "chars": 1115,
+   "hash": "210f662ec833",
+   "lastmod": "2026-12-01",
    "links": 18,
    "name": "おはなし おもちゃばこ（中山地区センター）",
    "type": "Event"
@@ -6127,9 +6136,9 @@
   },
   "p6vqs7": {
    "added": "2026-11-21",
-   "chars": 1176,
-   "hash": "346a01d35d0e",
-   "lastmod": "2026-11-30",
+   "chars": 1217,
+   "hash": "e390d5f40607",
+   "lastmod": "2026-12-01",
    "links": 18,
    "name": "親子のおはなし会（浅間コミュニティハウス）",
    "type": "Event"
@@ -6218,9 +6227,9 @@
   },
   "pxqj6b": {
    "added": "2026-11-16",
-   "chars": 1712,
-   "hash": "171bdb8424ee",
-   "lastmod": "2026-11-30",
+   "chars": 1753,
+   "hash": "716bb1a3e3e8",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "「ぽっぽっぽっ」のおはなし会（西地区センター）",
    "type": "Event"
@@ -6291,9 +6300,9 @@
   },
   "qhsrm8": {
    "added": "2026-11-17",
-   "chars": 2303,
-   "hash": "e6a9f2d4bb62",
-   "lastmod": "2026-11-30",
+   "chars": 2332,
+   "hash": "543b148eb11d",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "横浜美術館「みんなのフリーゾーン」（粘土・絵の具・紙で自由に作る）",
    "type": "Event"
@@ -6542,9 +6551,9 @@
   },
   "sozy7g": {
    "added": "2026-11-17",
-   "chars": 2265,
-   "hash": "2c81103562de",
-   "lastmod": "2026-11-30",
+   "chars": 2281,
+   "hash": "320d772105a4",
+   "lastmod": "2026-12-01",
    "links": 22,
    "name": "はじめての造形あそび 粘土コース（横浜美術館）",
    "type": "Event"
@@ -6759,9 +6768,9 @@
   },
   "v3ir2n": {
    "added": "2026-11-25",
-   "chars": 1184,
-   "hash": "3922e217b3a2",
-   "lastmod": "2026-11-30",
+   "chars": 1222,
+   "hash": "ad550883b973",
+   "lastmod": "2026-12-01",
    "links": 18,
    "name": "親子おはなし会（保土ケ谷図書館・0〜2歳）",
    "type": "Event"
@@ -7122,9 +7131,9 @@
   },
   "yax16u": {
    "added": "2026-11-17",
-   "chars": 887,
-   "hash": "5ee5d112117e",
-   "lastmod": "2026-11-30",
+   "chars": 926,
+   "hash": "c5b0dd4a28d2",
+   "lastmod": "2026-12-01",
    "links": 17,
    "name": "幼児向け歯科相談〜良い歯並びに育つ離乳食のあげかた〜（藤が丘地区センター）",
    "type": "Event"
@@ -7203,9 +7212,9 @@
   },
   "zduzpf": {
    "added": "2026-11-27",
-   "chars": 970,
-   "hash": "e3af69b089c8",
-   "lastmod": "2026-11-30",
+   "chars": 1007,
+   "hash": "3a1e84dbf92f",
+   "lastmod": "2026-12-01",
    "links": 18,
    "name": "親子のふれあい ベビー英語 クリスマス（港北公会堂）",
    "type": "Event"
@@ -7261,7 +7270,7 @@
  "gakudo": {
   "area/": {
    "chars": 2568,
-   "hash": "1a75277163b6",
+   "hash": "1c88506b3cb6",
    "lastmod": "2026-12-01",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7365,7 +7374,7 @@
   },
   "area/nishi/": {
    "chars": 11342,
-   "hash": "abd01f5cc468",
+   "hash": "64ff31b3e242",
    "lastmod": "2026-12-01",
    "links": 70,
    "name": "西区の子連れで行ける施設・遊び場",
@@ -7428,10 +7437,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 13265,
-   "hash": "cdca6b0abad8",
+   "chars": 13358,
+   "hash": "87625ded2cfb",
    "lastmod": "2026-12-01",
-   "links": 292,
+   "links": 293,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -7589,25 +7598,25 @@
   },
   "matome/": {
    "chars": 870,
-   "hash": "c70472383895",
+   "hash": "b08f4bc6a56f",
    "lastmod": "2026-12-01",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 5725,
-   "hash": "a50c38aee8f7",
+   "chars": 6113,
+   "hash": "ece1a302b1ed",
    "lastmod": "2026-12-01",
-   "links": 37,
+   "links": 38,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 17075,
-   "hash": "d19991cefdc4",
+   "chars": 17463,
+   "hash": "66534ef3a510",
    "lastmod": "2026-12-01",
-   "links": 102,
+   "links": 103,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
@@ -7628,18 +7637,18 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 26929,
-   "hash": "f8b77cf343b9",
+   "chars": 27317,
+   "hash": "8a11f244aa2f",
    "lastmod": "2026-12-01",
-   "links": 206,
+   "links": 207,
    "name": "雨の日も行ける 横浜の屋内 子連れイベントまとめ",
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 16816,
-   "hash": "13e61910b757",
+   "chars": 17164,
+   "hash": "fc072209a286",
    "lastmod": "2026-12-01",
-   "links": 94,
+   "links": 95,
    "name": "今週末（12月5日(土)・6日(日)）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -7871,6 +7880,7 @@
   "1bxocmz": "274bd167d23d",
   "1c17tok": "dd641bd1813e",
   "1c1xkor": "1d75e20e3a67",
+  "1c7kgk5": "530ce353550c",
   "1c9v7bp": "cd74f821cb71",
   "1cdc1lo": "1a92254752ee",
   "1cnd9ml": "7a18f8a30413",
