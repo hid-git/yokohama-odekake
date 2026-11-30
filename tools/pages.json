@@ -7581,10 +7581,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 6950,
-   "hash": "884d4c07d317",
+   "chars": 6959,
+   "hash": "3d1a988c2bd3",
    "lastmod": "2026-11-30",
-   "links": 394,
+   "links": 395,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   }
@@ -8520,6 +8520,7 @@
   "1xck4nh": "4db3298b8b43",
   "1xr99pd": "3cbc4bac70b1",
   "1xuclsb": "12d25c735cae",
+  "1yh6ds8": "c51410000e7a",
   "1yijbwh": "5b21816b1125",
   "1yp2vk1": "271c3f1311b9",
   "20jxu4": "d464a3ee4d5d",
@@ -9087,10 +9088,10 @@
   },
   "16rb2v4": {
    "added": "2026-11-29",
-   "chars": 962,
-   "hash": "12cc32199fa0",
+   "chars": 971,
+   "hash": "6a645f71d350",
    "lastmod": "2026-11-30",
-   "links": 16,
+   "links": 17,
    "name": "京急冨岡駅",
    "type": "Place"
   },
@@ -9375,10 +9376,10 @@
   },
   "1crbqs0": {
    "added": "2026-11-13",
-   "chars": 498,
-   "hash": "483784463094",
+   "chars": 507,
+   "hash": "3e8ce625a35a",
    "lastmod": "2026-11-30",
-   "links": 12,
+   "links": 13,
    "name": "神奈川県立 金沢文庫",
    "type": "Museum"
   },
@@ -9393,10 +9394,10 @@
   },
   "1cuzl1a": {
    "added": "2026-11-29",
-   "chars": 801,
-   "hash": "daf5fefa9421",
+   "chars": 810,
+   "hash": "f75239380819",
    "lastmod": "2026-11-30",
-   "links": 14,
+   "links": 15,
    "name": "京急 金沢文庫駅",
    "type": "Museum"
   },
@@ -9699,10 +9700,10 @@
   },
   "1imhoyj": {
    "added": "2026-11-29",
-   "chars": 572,
-   "hash": "a078e14504bd",
+   "chars": 581,
+   "hash": "ce541f5b5876",
    "lastmod": "2026-11-30",
-   "links": 12,
+   "links": 13,
    "name": "海の公園（金沢区・海水浴場と潮干狩り）",
    "type": "Park"
   },
@@ -9996,10 +9997,10 @@
   },
   "1nerc27": {
    "added": "2026-11-12",
-   "chars": 938,
-   "hash": "7b32b09ffd21",
+   "chars": 947,
+   "hash": "8840bb692c1e",
    "lastmod": "2026-11-30",
-   "links": 16,
+   "links": 17,
    "name": "ブランチ横浜南部市場",
    "type": "ShoppingCenter"
   },
@@ -10383,10 +10384,10 @@
   },
   "1wp5kht": {
    "added": "2026-11-29",
-   "chars": 662,
-   "hash": "b7cf676da731",
+   "chars": 671,
+   "hash": "7acb9df77f2c",
    "lastmod": "2026-11-30",
-   "links": 11,
+   "links": 12,
    "name": "金沢スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -10462,6 +10463,15 @@
    "name": "セブン-イレブン 横浜STビル店",
    "type": "ConvenienceStore"
   },
+  "1yh6ds8": {
+   "added": "2026-11-30",
+   "chars": 536,
+   "hash": "02d6d56eb73f",
+   "lastmod": "2026-11-30",
+   "links": 12,
+   "name": "京急 六浦駅",
+   "type": "Place"
+  },
   "1yijbwh": {
    "added": "2026-11-13",
    "chars": 2869,
@@ -10491,10 +10501,10 @@
   },
   "23eb8m": {
    "added": "2026-11-29",
-   "chars": 1413,
-   "hash": "8ccac4a127d6",
+   "chars": 1422,
+   "hash": "460f65dd3409",
    "lastmod": "2026-11-30",
-   "links": 17,
+   "links": 18,
    "name": "京急 金沢八景駅",
    "type": "Place"
   },
@@ -10842,10 +10852,10 @@
   },
   "8g415g": {
    "added": "2026-11-13",
-   "chars": 893,
-   "hash": "9ca38dd2154f",
+   "chars": 902,
+   "hash": "d0d027d2c021",
    "lastmod": "2026-11-30",
-   "links": 13,
+   "links": 14,
    "name": "横浜・八景島シーパラダイス",
    "type": "Aquarium"
   },
@@ -10896,10 +10906,10 @@
   },
   "9hcer5": {
    "added": "2026-11-13",
-   "chars": 938,
-   "hash": "6df6d282d52a",
+   "chars": 947,
+   "hash": "b1aa8d7d6c10",
    "lastmod": "2026-11-30",
-   "links": 16,
+   "links": 17,
    "name": "横浜市立 金沢動物園",
    "type": "Zoo"
   },
@@ -11364,10 +11374,10 @@
   },
   "hcpr7n": {
    "added": "2026-11-12",
-   "chars": 1275,
-   "hash": "d301e6f7e703",
+   "chars": 1284,
+   "hash": "79346758b24f",
    "lastmod": "2026-11-30",
-   "links": 12,
+   "links": 13,
    "name": "三井アウトレットパーク 横浜ベイサイド",
    "type": "ShoppingCenter"
   },
@@ -11464,10 +11474,10 @@
   },
   "ix0npx": {
    "added": "2026-11-29",
-   "chars": 991,
-   "hash": "d2aa134da1f7",
+   "chars": 1000,
+   "hash": "b3ff310bba30",
    "lastmod": "2026-11-30",
-   "links": 15,
+   "links": 16,
    "name": "京急 能見台駅",
    "type": "Place"
   },
@@ -12169,10 +12179,10 @@
   },
   "xsvsqj": {
    "added": "2026-11-13",
-   "chars": 443,
-   "hash": "35abb6a61cfc",
+   "chars": 452,
+   "hash": "6044f5a48cd9",
    "lastmod": "2026-11-30",
-   "links": 11,
+   "links": 12,
    "name": "野島公園",
    "type": "Park"
   },
