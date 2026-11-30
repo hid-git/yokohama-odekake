@@ -181,8 +181,8 @@ def add_finder(body, label, ph):
 
 
 def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=None, og_alt=None):
-    if path in ("event/", "spot/") or (path.startswith("area/") and path.count("/") == 2):
-        body = add_finder(body, *{"event/": ("イベント名・会場・区で絞り込む", "例：クリスマス、動物園、中区"), "spot/": ("施設の名前・駅で絞り込む", "例：ららぽーと、横浜駅、そごう")}.get(path, ("施設の名前・種類・町名で絞り込む", "例：プレイルーム、公園、町の名前")))
+    if path in ("event/", "spot/", "eki/") or (path.startswith("area/") and path.count("/") == 2):
+        body = add_finder(body, *{"event/": ("イベント名・会場・区で絞り込む", "例：クリスマス、動物園、中区"), "spot/": ("施設の名前・駅で絞り込む", "例：ららぽーと、横浜駅、そごう"), "eki/": ("駅の名前で絞り込む", "例：横浜、新横浜、戸塚")}.get(path, ("施設の名前・種類・町名で絞り込む", "例：プレイルーム、公園、町の名前")))
     url = SITE + path
     up = "../" * path.strip("/").count("/") + "../"
     robots = '<meta name="robots" content="noindex">\n' if noindex else ""
@@ -218,7 +218,7 @@ def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=
 {body}
 <footer><p>KidsTrip（キッズトリップ）横浜の子連れおでかけ・イベント一覧。施設・主催者の公式情報などをもとに要約しています。内容は変わることがあるので、出かける前に必ず公式ページで確認してください。</p>
 <p>サイトをよくするため、押されたボタン・リンクの回数を、名前などの個人情報なしで記録しています。</p>
-<p class="small"><a href="/event/">イベント一覧</a>　<a href="/area/">区ごとの施設・遊び場</a>　<a href="/spot/">授乳室・おむつ替えのある施設</a>　<a href="/matome/">特集・まとめ</a><br><a href="/about/">このサイトについて</a>　<a href="/contact/">お問い合わせ</a>　<a href="/privacy/">プライバシーポリシー</a></p></footer>
+<p class="small"><a href="/event/">イベント一覧</a>　<a href="/area/">区ごとの施設・遊び場</a>　<a href="/spot/">授乳室・おむつ替えのある施設</a>　<a href="/eki/">駅のおむつ替え</a>　<a href="/matome/">特集・まとめ</a><br><a href="/about/">このサイトについて</a>　<a href="/contact/">お問い合わせ</a>　<a href="/privacy/">プライバシーポリシー</a></p></footer>
 </div>
 <script>{SHARE_JS}{track_js(track_url, tpage)}</script>
 </body>
@@ -1307,6 +1307,89 @@ def matome_pages(d, track_url):
     return out
 
 
+EKI_LINES = [
+    ("JR東日本", ["JR"], [
+        ("京浜東北線・根岸線", "鶴見 新子安 東神奈川 横浜 桜木町 関内 石川町 山手 根岸 磯子 新杉田 洋光台 港南台 本郷台"),
+        ("横浜線", "大口 菊名 新横浜 小机 鴨居 中山 十日市場 長津田"),
+        ("横須賀線", "保土ケ谷 東戸塚 戸塚"),
+        ("鶴見線", "国道 鶴見小野 弁天橋 浅野 安善 新芝浦 海芝浦")]),
+    ("JR東海（新幹線）", ["JR東海 "], [("東海道新幹線", "新横浜")]),
+    ("京急", ["京急 ", ""], [("京急本線・逗子線", "生麦 京急鶴見 花月総持寺 鶴見市場 京急新子安 子安 神奈川新町 京急東神奈川 神奈川 横浜 戸部 日ノ出町 黄金町 南太田 井土ヶ谷 弘明寺 上大岡 屏風浦 杉田 京急富岡 能見台 金沢文庫 金沢八景 六浦")]),
+    ("相鉄", ["相鉄線 "], [
+        ("相鉄本線", "横浜 平沼橋 西横浜 天王町 星川 和田町 上星川 西谷 鶴ケ峰 二俣川 希望ケ丘 三ツ境 瀬谷"),
+        ("いずみ野線", "南万騎が原 緑園都市 弥生台 いずみ野 いずみ中央 ゆめが丘"),
+        ("新横浜線", "羽沢横浜国大 新横浜")]),
+    ("東急", ["東急 ", "東急東横線・みなとみらい線 "], [
+        ("東横線", "横浜 反町 東白楽 白楽 妙蓮寺 菊名 大倉山 綱島 日吉"),
+        ("新横浜線", "新横浜 新綱島"),
+        ("田園都市線", "たまプラーザ あざみ野 江田 市が尾 藤が丘 青葉台 田奈 長津田"),
+        ("こどもの国線", "恩田 こどもの国")]),
+    ("市営地下鉄", ["市営地下鉄 ", "市営地下鉄ブルーライン "], [
+        ("ブルーライン", "あざみ野 中川 センター北 センター南 仲町台 新羽 北新横浜 新横浜 岸根公園 片倉町 三ッ沢上町 三ッ沢下町 横浜 高島町 桜木町 関内 伊勢佐木長者町 阪東橋 吉野町 蒔田 弘明寺 上大岡 港南中央 上永谷 下永谷 舞岡 戸塚 踊場 中田 立場 下飯田"),
+        ("グリーンライン", "中山 川和町 都筑ふれあいの丘 センター南 センター北 北山田 東山田 高田 日吉本町 日吉")]),
+    ("みなとみらい線", ["みなとみらい線 ", "東急東横線・みなとみらい線 "], [("みなとみらい線", "横浜 新高島 みなとみらい 馬車道 日本大通り 元町・中華街")]),
+    ("シーサイドライン", ["シーサイドライン "], [("シーサイドライン", "新杉田 南部市場 鳥浜 並木北 並木中央 幸浦 産業振興センター 福浦 市大医学部 八景島 海の公園柴口 海の公園南口 野島公園 金沢八景")]),
+]
+
+
+def eki_page(d, spots, spot_ids, track_url):
+    """駅のおむつ替え一覧（/eki/）。BABY の駅の項目を、会社・路線ごとに駅の順に並べる"""
+    names = list(spots.keys())
+    def norm(x): return x.replace("冨", "富")
+    def find(prefixes, st):
+        hit = []
+        for n in names:
+            for pf in prefixes:
+                if not n.startswith(pf): continue
+                rest = norm(n[len(pf):])
+                if pf == "" and not rest.startswith("京急"): continue
+                if rest.startswith(norm(st) + "駅") and n not in hit:
+                    hit.append(n)
+        if not hit and st == "日吉本町":
+            hit = [n for n in names if "日吉本町駅" in n]
+        return hit
+    def cell(b):
+        dv = b.get("d"); w = b.get("where", "")
+        if "トイレなし" in w: return '<td class="n">×<br><span class="small">トイレなし</span></td>'
+        txt = "○" if dv is True else "×" if dv is False else "？"
+        cls = "y" if dv is True else "n" if dv is False else "u"
+        sub = "改札外" if "改札外だけ" in w or "改札外のトイレ" in w else "改札内・外" if "改札内・改札外" in w else ""
+        return f'<td class="{cls}">{txt}' + (f'<br><span class="small">{sub}</span>' if sub else "") + "</td>"
+    secs = []; seen = set(); total = 0; yes = 0
+    for co, pfs, lines in EKI_LINES:
+        rows = []
+        for ln, sts in lines:
+            r = []
+            for st in sts.split():
+                hs = find(pfs, st)
+                if not hs:
+                    r.append(f'<tr><th scope="row">{E(st)}</th><td class="u">？</td><td class="small">まだ調べていない</td></tr>'); continue
+                for n in hs:
+                    b, _ = spots[n]
+                    key = (co, ln, n)
+                    if key in seen: continue
+                    if not any(k[2] == n for k in seen): total += 1; yes += b.get("d") is True
+                    seen.add(key)
+                    suf = n.split("駅", 1)[1] if "駅" in n else ""
+                    suf = re.sub(r"^・[^駅]*駅", "", suf).strip().lstrip("の")
+                    label = st + ((suf if suf.startswith("（") else " " + suf) if suf else "")
+                    memo = re.sub(r"（くわしい場所は[^）]*）", "", b.get("where", ""))[:60]
+                    r.append(f'<tr><th scope="row"><a href="/spot/{spot_ids[n]}/">{E(label)}</a></th>{cell(b)}<td class="small">{E(memo)}</td></tr>')
+            if r: rows.append(f'<h3>{E(ln)}</h3><table class="bm"><thead><tr><th>駅</th><th>おむつ替え</th><th>場所・メモ</th></tr></thead><tbody>{"".join(r)}</tbody></table>')
+        secs.append(f'<h2>{E(co)}</h2>' + "".join(rows))
+    ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), ("駅のおむつ替え一覧", "")])
+    body = f"""{ch}
+<article class="card"><h1>横浜市内の駅のおむつ替え一覧（路線別）</h1>
+<p>横浜市内の駅のトイレに、おむつ替えの台（ベビーベッド・ベビーシート）があるかを、路線ごとに駅の順に並べました。○はおむつ替えができる駅、×はできない駅（駅にトイレがない駅も）、？は情報が分かれている・確かめられていない駅です。特に書いていなければ、おむつ替えの台は改札の中のトイレにあります。駅の名前を押すと、エレベーターの場所や、近くの授乳室・ごはんが見られます。</p>
+<p>出典は、交通エコロジー・モビリティ財団の「らくらくおでかけネット」と、各鉄道会社の公式ページ（京急の設備一覧・相鉄の駅のページ・JR東日本のベビー休憩室の一覧など）です。設備は工事などで変わることがあるので、出かける前に駅や各社のページでも確かめてください。</p>
+<div class="btns"><a class="btn main" href="/spot/">授乳室のある施設の一覧</a><a class="btn" href="/#foodall">近くのおむつ替えを地図で探す</a></div>
+{"".join(secs)}
+<p class="small">間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
+    title = f"横浜市内の駅のおむつ替え一覧（路線別・{total}駅）｜KidsTrip"
+    desc = f"横浜市内の駅{total}か所のトイレにおむつ替えの台があるかを、JR・京急・相鉄・東急・市営地下鉄・みなとみらい線・シーサイドラインの路線ごとに。トイレがない駅、改札の外にある駅も。"
+    return [("eki/", page(title, desc, "eki/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜市内の駅のおむつ替え一覧", "url": SITE + "eki/", "inLanguage": "ja"}, cld], track_url=track_url, tpage="eki/"))]
+
+
 def index_pages(d, spots, spot_ids, track_url, form_url):
     """一覧ページ：/event/（日にちのあるイベント）・/spot/（赤ちゃん設備のある施設）・/contact/（お問い合わせ）"""
     out = []
@@ -1342,7 +1425,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     body = f"""{ch}
 <article class="card"><h1>横浜の授乳室・おむつ替えのある施設一覧（エリア別）</h1>
 <p>横浜市内の、おむつ替え・授乳室・調乳のお湯・離乳食を温める電子レンジがある施設{len(spots)}か所を、エリアごとにまとめました（お湯が確かめられた施設は{nw}か所、電子レンジは{nmw}か所）。施設の名前を押すと、何階のどこにあるか、パパも使えるか、近くのごはん・子ども服のお店が見られます。○×は施設の公式ページなどで確かめたもので、「？」は調べた範囲で確認できなかったものです。</p>
-<div class="btns"><a class="btn main" href="/#foodall">近くのごはん・おむつを地図で探す</a></div>
+<div class="btns"><a class="btn main" href="/#foodall">近くのごはん・おむつを地図で探す</a><a class="btn" href="/eki/">駅のおむつ替え一覧（路線別）</a></div>
 {sec}
 <p class="small">設備は工事などで変わることがあります。間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[n]}/", "name": short(n)} for i, n in enumerate([n for n in spots if spot_ids[n] not in d.get("_thin", {}).get("spot", set())])]
@@ -1404,7 +1487,7 @@ def main():
     # 本文が薄くて noindex になるページ（sitemap から外すもの）。一覧ページの ItemList からも外して、sitemap と数を揃える
     d["_thin"] = {k: {pid for pid, (_, h, _) in built[k].items() if body_chars(h) < MIN_CHARS} for k in built}
     gk_man = {}
-    for gp, gh in gakudo_pages(track_url) + area_pages(d, track_url) + matome_pages(d, track_url) + index_pages(d, spots, spot_ids, track_url, fm.group(1) if fm else "/"):
+    for gp, gh in gakudo_pages(track_url) + area_pages(d, track_url) + matome_pages(d, track_url) + index_pages(d, spots, spot_ids, track_url, fm.group(1) if fm else "/") + eki_page(d, spots, spot_ids, track_url):
         os.makedirs(os.path.join(ROOT, gp), exist_ok=True)
         open(os.path.join(ROOT, gp, "index.html"), "w", encoding="utf-8").write(gh)
         hh = hashlib.sha1(gh.encode()).hexdigest()[:12]
