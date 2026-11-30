@@ -7581,10 +7581,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 5975,
-   "hash": "319dae63f931",
+   "chars": 5987,
+   "hash": "d20250038358",
    "lastmod": "2026-11-30",
-   "links": 314,
+   "links": 315,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   }
@@ -8443,6 +8443,7 @@
   "1t4cre0": "5d5ff3607795",
   "1taz5rj": "9863e3eacf98",
   "1tu0i12": "96c4d5df75a7",
+  "1u136pm": "dac257f82882",
   "1udotm9": "4758b97c32b1",
   "1uq4uv4": "f6d761fdb56f",
   "1vcco8d": "26518d4d02e1",
@@ -8639,10 +8640,10 @@
   },
   "10c089q": {
    "added": "2026-11-30",
-   "chars": 982,
-   "hash": "5234e35e4419",
+   "chars": 994,
+   "hash": "39f5d9ceb746",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄線 三ツ境駅",
    "type": "Place"
   },
@@ -8738,28 +8739,28 @@
   },
   "130avtn": {
    "added": "2026-11-29",
-   "chars": 1035,
-   "hash": "0a695e4319ed",
+   "chars": 1047,
+   "hash": "0c6d1f49b549",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "横浜市技能文化会館（関内）",
    "type": "Place"
   },
   "13484hp": {
    "added": "2026-11-12",
-   "chars": 1089,
-   "hash": "7b449f56ee17",
+   "chars": 1101,
+   "hash": "89e30a2ec494",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "市営地下鉄 あざみ野駅・日吉本町駅のベビーケアスペース",
    "type": "TrainStation"
   },
   "134927x": {
    "added": "2026-11-29",
-   "chars": 1393,
-   "hash": "1743c391c9b8",
+   "chars": 1405,
+   "hash": "e5bd4c248442",
    "lastmod": "2026-11-30",
-   "links": 52,
+   "links": 53,
    "name": "京急 弘明寺駅",
    "type": "Place"
   },
@@ -8855,10 +8856,10 @@
   },
   "156wdf4": {
    "added": "2026-11-29",
-   "chars": 1506,
-   "hash": "02a2fdd12d4f",
+   "chars": 1518,
+   "hash": "30e3f14dc5b3",
    "lastmod": "2026-11-30",
-   "links": 52,
+   "links": 53,
    "name": "京急 黄金町駅",
    "type": "Place"
   },
@@ -9035,10 +9036,10 @@
   },
   "1avghi2": {
    "added": "2026-11-30",
-   "chars": 991,
-   "hash": "53f657002732",
+   "chars": 1003,
+   "hash": "f90ea31a577d",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄線 希望ケ丘駅",
    "type": "Place"
   },
@@ -9089,19 +9090,19 @@
   },
   "1c1lf89": {
    "added": "2026-11-30",
-   "chars": 1137,
-   "hash": "f44a5fcb4c86",
+   "chars": 1149,
+   "hash": "d72932ba8f4b",
    "lastmod": "2026-11-30",
-   "links": 48,
+   "links": 49,
    "name": "相鉄線 瀬谷駅",
    "type": "Place"
   },
   "1co3r1b": {
    "added": "2026-11-29",
-   "chars": 1048,
-   "hash": "38c7e1449d82",
+   "chars": 1060,
+   "hash": "e53846336ffc",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄ライフ三ツ境",
    "type": "Place"
   },
@@ -9152,19 +9153,19 @@
   },
   "1dn2uo": {
    "added": "2026-11-29",
-   "chars": 1105,
-   "hash": "314472ff2b7c",
+   "chars": 1117,
+   "hash": "6f5eb4ba7693",
    "lastmod": "2026-11-30",
-   "links": 45,
+   "links": 46,
    "name": "京急 屏風浦駅",
    "type": "Place"
   },
   "1ds32d3": {
    "added": "2026-11-22",
-   "chars": 1359,
-   "hash": "e59d9950c618",
+   "chars": 1371,
+   "hash": "1f741c3a024d",
    "lastmod": "2026-11-30",
-   "links": 52,
+   "links": 53,
    "name": "シァルプラット東神奈川（JR東神奈川駅ビル）",
    "type": "ShoppingCenter"
   },
@@ -9233,19 +9234,19 @@
   },
   "1fi2psb": {
    "added": "2026-11-13",
-   "chars": 1237,
-   "hash": "9869acd4eeec",
+   "chars": 1249,
+   "hash": "79b1af309c4a",
    "lastmod": "2026-11-30",
-   "links": 48,
+   "links": 49,
    "name": "大本山總持寺",
    "type": "BuddhistTemple"
   },
   "1flqit5": {
    "added": "2026-11-29",
-   "chars": 1037,
-   "hash": "77cc3c9e86e7",
+   "chars": 1049,
+   "hash": "ba4322d3ad4a",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "清水ケ丘公園 体育館棟（南区）",
    "type": "Park"
   },
@@ -9278,10 +9279,10 @@
   },
   "1gcenob": {
    "added": "2026-11-30",
-   "chars": 976,
-   "hash": "146e58f6bde0",
+   "chars": 988,
+   "hash": "870ca49122ec",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄線 鶴ケ峰駅",
    "type": "Place"
   },
@@ -9368,10 +9369,10 @@
   },
   "1iqrmsn": {
    "added": "2026-11-13",
-   "chars": 1111,
-   "hash": "d58f10060860",
+   "chars": 1123,
+   "hash": "791b339ed001",
    "lastmod": "2026-11-30",
-   "links": 50,
+   "links": 51,
    "name": "横浜市電保存館",
    "type": "Museum"
   },
@@ -9395,19 +9396,19 @@
   },
   "1j4rerq": {
    "added": "2026-11-30",
-   "chars": 1053,
-   "hash": "e77249ccf885",
+   "chars": 1065,
+   "hash": "3ac2a0f7c437",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄線 天王町駅",
    "type": "Place"
   },
   "1ja0wse": {
    "added": "2026-11-13",
-   "chars": 861,
-   "hash": "01a198176f39",
+   "chars": 873,
+   "hash": "b1935c8a117b",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "キリンビール横浜工場",
    "type": "TouristAttraction"
   },
@@ -9422,10 +9423,10 @@
   },
   "1jkecaq": {
    "added": "2026-11-29",
-   "chars": 1021,
-   "hash": "2ad0ef74b6d6",
+   "chars": 1033,
+   "hash": "9b2f48e6ee70",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "栄区役所",
    "type": "GovernmentBuilding"
   },
@@ -9503,10 +9504,10 @@
   },
   "1l9s71o": {
    "added": "2026-11-29",
-   "chars": 1216,
-   "hash": "96cebdfc544a",
+   "chars": 1228,
+   "hash": "f3a70281add2",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄線 西谷駅",
    "type": "Place"
   },
@@ -9602,10 +9603,10 @@
   },
   "1op45z8": {
    "added": "2026-11-29",
-   "chars": 1112,
-   "hash": "bdb1b8933249",
+   "chars": 1124,
+   "hash": "162bbfabac5c",
    "lastmod": "2026-11-30",
-   "links": 45,
+   "links": 46,
    "name": "京急新子安駅",
    "type": "Place"
   },
@@ -9620,10 +9621,10 @@
   },
   "1p1iv3v": {
    "added": "2026-11-29",
-   "chars": 1025,
-   "hash": "d6ffe5a1b18d",
+   "chars": 1037,
+   "hash": "e1cc913ff825",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "星川杉山神社",
    "type": "Place"
   },
@@ -9728,10 +9729,10 @@
   },
   "1rmotcl": {
    "added": "2026-11-29",
-   "chars": 1199,
-   "hash": "d9a4fe5c202c",
+   "chars": 1211,
+   "hash": "83c30c89a869",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄ライフいずみ中央",
    "type": "Place"
   },
@@ -9806,6 +9807,15 @@
    "links": 29,
    "name": "セブン-イレブン 横浜山手駅前店",
    "type": "ConvenienceStore"
+  },
+  "1u136pm": {
+   "added": "2026-11-30",
+   "chars": 926,
+   "hash": "a3074bbf8f6d",
+   "lastmod": "2026-11-30",
+   "links": 45,
+   "name": "相鉄線 緑園都市駅",
+   "type": "Place"
   },
   "1udotm9": {
    "added": "2026-11-13",
@@ -9935,10 +9945,10 @@
   },
   "1wyi05m": {
    "added": "2026-11-30",
-   "chars": 1376,
-   "hash": "b200bde32414",
+   "chars": 1388,
+   "hash": "4656ab42de3e",
    "lastmod": "2026-11-30",
-   "links": 49,
+   "links": 50,
    "name": "相鉄線 上星川駅",
    "type": "Place"
   },
@@ -9962,10 +9972,10 @@
   },
   "1xck4nh": {
    "added": "2026-11-29",
-   "chars": 1031,
-   "hash": "253e228aaa28",
+   "chars": 1043,
+   "hash": "5b5c49f8cba9",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "YOXO BOX（関内）",
    "type": "Place"
   },
@@ -9998,10 +10008,10 @@
   },
   "20jxu4": {
    "added": "2026-11-13",
-   "chars": 818,
-   "hash": "48782472778c",
+   "chars": 830,
+   "hash": "323d0df2271d",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "ニッパツ三ツ沢球技場",
    "type": "StadiumOrArena"
   },
@@ -10106,10 +10116,10 @@
   },
   "3jp5ht": {
    "added": "2026-11-29",
-   "chars": 1023,
-   "hash": "3f706894036e",
+   "chars": 1035,
+   "hash": "9696e42728f0",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "磯子区役所",
    "type": "GovernmentBuilding"
   },
@@ -10349,10 +10359,10 @@
   },
   "9mohbc": {
    "added": "2026-11-13",
-   "chars": 1308,
-   "hash": "7c01419d8f03",
+   "chars": 1320,
+   "hash": "db2e7e26e08d",
    "lastmod": "2026-11-30",
-   "links": 52,
+   "links": 53,
    "name": "フォレストアドベンチャー・よこはま",
    "type": "TouristAttraction"
   },
@@ -10377,10 +10387,10 @@
   },
   "9xjq5n": {
    "added": "2026-11-30",
-   "chars": 988,
-   "hash": "b25646dd1b21",
+   "chars": 1000,
+   "hash": "ad8bda48d2a8",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄線 南万騎が原駅",
    "type": "Place"
   },
@@ -10512,10 +10522,10 @@
   },
   "d5poe": {
    "added": "2026-11-29",
-   "chars": 1404,
-   "hash": "12d343e35d89",
+   "chars": 1416,
+   "hash": "c184388f9c24",
    "lastmod": "2026-11-30",
-   "links": 50,
+   "links": 51,
    "name": "杉田劇場（磯子区民文化センター・らびすた新杉田4階）",
    "type": "Place"
   },
@@ -10584,10 +10594,10 @@
   },
   "eoiyli": {
    "added": "2026-11-13",
-   "chars": 1097,
-   "hash": "2514389ea34d",
+   "chars": 1109,
+   "hash": "6ba9f32b8005",
    "lastmod": "2026-11-30",
-   "links": 48,
+   "links": 49,
    "name": "あーすぷらざ（本郷台）",
    "type": "CivicStructure"
   },
@@ -10602,10 +10612,10 @@
   },
   "f2ilhw": {
    "added": "2026-11-29",
-   "chars": 1391,
-   "hash": "a940ea381a06",
+   "chars": 1403,
+   "hash": "6445b26ecd8c",
    "lastmod": "2026-11-30",
-   "links": 52,
+   "links": 53,
    "name": "京急 井土ヶ谷駅",
    "type": "Place"
   },
@@ -10629,10 +10639,10 @@
   },
   "fh0k42": {
    "added": "2026-11-30",
-   "chars": 1393,
-   "hash": "c01057bd7f07",
+   "chars": 1405,
+   "hash": "d0966b9d509c",
    "lastmod": "2026-11-30",
-   "links": 49,
+   "links": 50,
    "name": "相鉄線 星川駅",
    "type": "Place"
   },
@@ -10647,28 +10657,28 @@
   },
   "fkk0rk": {
    "added": "2026-11-29",
-   "chars": 1044,
-   "hash": "832b59f6cc0f",
+   "chars": 1056,
+   "hash": "2c48d42fc2fc",
    "lastmod": "2026-11-30",
-   "links": 45,
+   "links": 46,
    "name": "境川遊水地公園（泉区・戸塚区）",
    "type": "Park"
   },
   "flese0": {
    "added": "2026-11-13",
-   "chars": 854,
-   "hash": "efc9d52b20e7",
+   "chars": 866,
+   "hash": "181ce28033b8",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "横浜ストロベリーパーク",
    "type": "TouristAttraction"
   },
   "fm1cou": {
    "added": "2026-11-12",
-   "chars": 984,
-   "hash": "10ea7240bafa",
+   "chars": 996,
+   "hash": "89ee0ae9f637",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "市営地下鉄 仲町台駅のベビーケアスペース",
    "type": "TrainStation"
   },
@@ -10818,10 +10828,10 @@
   },
   "j5yh87": {
    "added": "2026-11-29",
-   "chars": 1021,
-   "hash": "fa0dda4f2e74",
+   "chars": 1033,
+   "hash": "b1c347868486",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "中区役所",
    "type": "GovernmentBuilding"
   },
@@ -10854,10 +10864,10 @@
   },
   "jttg3y": {
    "added": "2026-11-29",
-   "chars": 1493,
-   "hash": "dba8ef99bc09",
+   "chars": 1505,
+   "hash": "0459bdad1581",
    "lastmod": "2026-11-30",
-   "links": 50,
+   "links": 51,
    "name": "京急 杉田駅",
    "type": "Place"
   },
@@ -11007,10 +11017,10 @@
   },
   "oskd4z": {
    "added": "2026-11-13",
-   "chars": 1038,
-   "hash": "c86756c0504d",
+   "chars": 1050,
+   "hash": "65e9d3990d7e",
    "lastmod": "2026-11-30",
-   "links": 49,
+   "links": 50,
    "name": "横浜市大倉山記念館",
    "type": "LandmarksOrHistoricalBuildings"
   },
@@ -11088,10 +11098,10 @@
   },
   "qqyw96": {
    "added": "2026-11-29",
-   "chars": 1023,
-   "hash": "8e7f08880bf3",
+   "chars": 1035,
+   "hash": "7bfb11077bb6",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "港北区役所",
    "type": "GovernmentBuilding"
   },
@@ -11115,10 +11125,10 @@
   },
   "r9xh0x": {
    "added": "2026-11-19",
-   "chars": 948,
-   "hash": "ea591b670bc0",
+   "chars": 960,
+   "hash": "ef2f163f9e63",
    "lastmod": "2026-11-30",
-   "links": 45,
+   "links": 46,
    "name": "カエデウォーク長津田（緑区長津田みなみ台）",
    "type": "ShoppingCenter"
   },
@@ -11178,10 +11188,10 @@
   },
   "trxomz": {
    "added": "2026-11-29",
-   "chars": 1021,
-   "hash": "283e91a7b9f7",
+   "chars": 1033,
+   "hash": "423cd4729119",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "泉区役所",
    "type": "GovernmentBuilding"
   },
@@ -11241,10 +11251,10 @@
   },
   "umd5qs": {
    "added": "2026-11-29",
-   "chars": 1037,
-   "hash": "bba9b0b96e79",
+   "chars": 1049,
+   "hash": "8c8806119a79",
    "lastmod": "2026-11-30",
-   "links": 45,
+   "links": 46,
    "name": "京急 子安駅",
    "type": "Place"
   },
@@ -11295,10 +11305,10 @@
   },
   "w8w43c": {
    "added": "2026-11-29",
-   "chars": 1027,
-   "hash": "95d20f858a36",
+   "chars": 1039,
+   "hash": "cde5daa054fe",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "保土ケ谷区役所",
    "type": "GovernmentBuilding"
   },
@@ -11377,10 +11387,10 @@
   },
   "y88gdq": {
    "added": "2026-11-30",
-   "chars": 961,
-   "hash": "8e96abf293e4",
+   "chars": 973,
+   "hash": "f2a55b0a35de",
    "lastmod": "2026-11-30",
-   "links": 44,
+   "links": 45,
    "name": "相鉄線 和田町駅",
    "type": "Place"
   },
@@ -11404,19 +11414,19 @@
   },
   "yh2peo": {
    "added": "2026-11-29",
-   "chars": 1079,
-   "hash": "a3f06b826452",
+   "chars": 1091,
+   "hash": "36d134fc9ffd",
    "lastmod": "2026-11-30",
-   "links": 47,
+   "links": 48,
    "name": "京急 神奈川新町駅",
    "type": "Place"
   },
   "ymcx84": {
    "added": "2026-11-29",
-   "chars": 1162,
-   "hash": "449a9533d3c3",
+   "chars": 1174,
+   "hash": "fc96c67d261b",
    "lastmod": "2026-11-30",
-   "links": 47,
+   "links": 48,
    "name": "京急 南太田駅",
    "type": "Place"
   },
