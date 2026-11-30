@@ -55,7 +55,7 @@ const EVENTS = [
     price:"free", priceText:"入場無料（飲食・物販は有料）", place:"屋外", rain:"check", rainText:"雨の日は内容が変わる場合あり",
     resv:false, resvText:"予約不要", age:[0,99], ageText:"全年齢", kind:"ongoing", start:660,
     sum:"美術館前の広場にスープや温かい飲み物などの出店が並ぶクリスマスマーケット（2回目）。同じ時期の「Winter Holiday 2026」ではドラクエ・FFのキャラクターも登場。",
-    tip:"夕方からは混みやすいので、子連れは明るいうちが歩きやすい", url:"https://www.mmcm-wli.com/", src:"みなとみらいクリスマスマーケット公式サイト", asof:"2026年11月14日" },
+    tip:"夕方からは混みやすいので、子連れは明るいうちが歩きやすい。お店で買ったものは会場のテーブルスペースで食べられる（セルフサービスで、ごみは各店のごみ箱へ）。アレルギー食品の一覧・駐車場・子連れについては公式のFAQで", url:"https://www.mmcm-wli.com/", src:"みなとみらいクリスマスマーケット公式サイト（利用者が送った本文、2026年12月1日）", asof:"2026年12月1日" },
   { t:"2027春節燈花（中華街イルミネーション）", days:[], time:"16:00〜23:00", period:"11/1〜2027/2/20", ward:"中区", venue:"横浜中華街全域",
     price:"free", priceText:"観覧無料", place:"屋外", rain:"ok", rainText:"屋外だが雨の日も点灯",
     resv:false, resvText:"予約不要", age:[0,99], ageText:"全年齢", kind:"ongoing", start:960,
