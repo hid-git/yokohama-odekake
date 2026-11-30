@@ -2064,6 +2064,15 @@
    "name": "こどもの国 どんど焼き",
    "type": "Event"
   },
+  "1ljw3e": {
+   "added": "2026-11-30",
+   "chars": 977,
+   "hash": "d96d41d5964a",
+   "lastmod": "2026-11-30",
+   "links": 16,
+   "name": "鶴見区消防出初式（区制100周年の巨大バルーンが登場）",
+   "type": "Event"
+  },
   "1lky5h": {
    "added": "2026-11-23",
    "chars": 736,
@@ -3604,6 +3613,15 @@
    "name": "トーマスと出会う、ウィンターホリデー（原鉄道模型博物館）",
    "type": "Event"
   },
+  "3sph0n": {
+   "added": "2026-11-30",
+   "chars": 1617,
+   "hash": "6957d0111625",
+   "lastmod": "2026-11-30",
+   "links": 18,
+   "name": "つながる鶴見 はじまる100周年（鶴見区制100周年オープニングイベント・總持寺）",
+   "type": "Event"
+  },
   "3u5ltd": {
    "added": "2026-11-17",
    "chars": 722,
@@ -4904,8 +4922,8 @@
   },
   "f5n1ze": {
    "added": "2026-11-18",
-   "chars": 730,
-   "hash": "a67ef0baa2e4",
+   "chars": 747,
+   "hash": "a24a2bc7fe51",
    "lastmod": "2026-11-30",
    "links": 12,
    "name": "こども科学捜査・体験教室（磯子センター）",
@@ -7116,7 +7134,7 @@
  "gakudo": {
   "area/": {
    "chars": 2569,
-   "hash": "f406e8e72cfa",
+   "hash": "96de6e1e03bc",
    "lastmod": "2026-11-30",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7251,10 +7269,10 @@
    "type": "CollectionPage"
   },
   "area/tsurumi/": {
-   "chars": 5709,
-   "hash": "1548efb0c4a8",
+   "chars": 5794,
+   "hash": "a2b82a06a126",
    "lastmod": "2026-11-30",
-   "links": 20,
+   "links": 22,
    "name": "鶴見区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -7275,10 +7293,10 @@
    "type": "ContactPage"
   },
   "event/": {
-   "chars": 12703,
-   "hash": "6061da282f0e",
+   "chars": 12796,
+   "hash": "cb65683dd37f",
    "lastmod": "2026-11-30",
-   "links": 283,
+   "links": 285,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -7436,7 +7454,7 @@
   },
   "matome/": {
    "chars": 871,
-   "hash": "a6965258e33e",
+   "hash": "9b8a896e0d64",
    "lastmod": "2026-11-30",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -7459,10 +7477,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 18010,
-   "hash": "2f4edf55f1df",
+   "chars": 18334,
+   "hash": "06ba0858f4a1",
    "lastmod": "2026-11-30",
-   "links": 128,
+   "links": 130,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -7751,6 +7769,7 @@
   "1l480ml": "855035ccd8ae",
   "1l7hhlh": "1d9ae8f22f52",
   "1lamo7s": "bb8e396c2a53",
+  "1ljw3e": "67ba952cbafe",
   "1lky5h": "edfad03e07fb",
   "1lr6ok5": "4f64d1ce54cb",
   "1lvhwnw": "c21ce599d3c2",
@@ -7890,6 +7909,7 @@
   "3lrxx8": "6ec1382e4e02",
   "3o5gtz": "215e96000b89",
   "3oh5y4": "f65490dda45e",
+  "3sph0n": "f1e34d8e45eb",
   "3u5ltd": "c40915db310b",
   "3ut6tl": "1dc73cb7afc0",
   "3voq9c": "1eb4cd7144c4",
@@ -9067,10 +9087,10 @@
   },
   "1fi2psb": {
    "added": "2026-11-13",
-   "chars": 691,
-   "hash": "ac2d4a0ffe3c",
+   "chars": 1137,
+   "hash": "e00e4aa5ca30",
    "lastmod": "2026-11-30",
-   "links": 35,
+   "links": 39,
    "name": "大本山總持寺",
    "type": "BuddhistTemple"
   },
@@ -9139,10 +9159,10 @@
   },
   "1hr0yvi": {
    "added": "2026-11-16",
-   "chars": 891,
-   "hash": "005af0bbc267",
+   "chars": 940,
+   "hash": "b5356076efd1",
    "lastmod": "2026-11-30",
-   "links": 7,
+   "links": 8,
    "name": "CIAL鶴見（JR鶴見駅ビル）",
    "type": "ShoppingCenter"
   },
@@ -10012,10 +10032,10 @@
   },
   "7cauxe": {
    "added": "2026-11-29",
-   "chars": 985,
-   "hash": "ce7017c64ebc",
+   "chars": 1034,
+   "hash": "fec3f4e14857",
    "lastmod": "2026-11-30",
-   "links": 8,
+   "links": 9,
    "name": "京急鶴見駅",
    "type": "Place"
   },
@@ -11075,10 +11095,10 @@
   },
   "wj5rka": {
    "added": "2026-11-29",
-   "chars": 598,
-   "hash": "b77758008560",
+   "chars": 647,
+   "hash": "ae7ca21d6495",
    "lastmod": "2026-11-30",
-   "links": 8,
+   "links": 9,
    "name": "京急 花月総持寺駅",
    "type": "Place"
   },
