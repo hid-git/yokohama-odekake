@@ -6932,6 +6932,15 @@
    "name": "0歳からのわくわくコンサート「クリスマス★パーティ」",
    "type": "Event"
   },
+  "xkcchp": {
+   "added": "2026-11-30",
+   "chars": 2018,
+   "hash": "500f236a6c56",
+   "lastmod": "2026-11-30",
+   "links": 14,
+   "name": "PACIFICO YOKOHAMA LIGHTSCAPE（パシフィコ横浜周辺のライトアップ）",
+   "type": "TouristAttraction"
+  },
   "xkggpz": {
    "added": "2026-11-13",
    "chars": 1681,
@@ -7134,7 +7143,7 @@
  "gakudo": {
   "area/": {
    "chars": 2569,
-   "hash": "96de6e1e03bc",
+   "hash": "ca6e299c6f55",
    "lastmod": "2026-11-30",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7237,10 +7246,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 10790,
-   "hash": "99556d2f9967",
+   "chars": 10911,
+   "hash": "5b834625f8ed",
    "lastmod": "2026-11-30",
-   "links": 66,
+   "links": 67,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8206,6 +8215,7 @@
   "xe9w4v": "3855f51a6bf9",
   "xfgt96": "9067ec1ace5a",
   "xinpqm": "45df6cb38bf2",
+  "xkcchp": "2cfee0ba53a7",
   "xkggpz": "ef82222b14b5",
   "xolurh": "4903b9c9aa3b",
   "xqva58": "c3376e666ca6",
@@ -9996,8 +10006,8 @@
   },
   "68q4ac": {
    "added": "2026-11-13",
-   "chars": 3359,
-   "hash": "8368edd184ae",
+   "chars": 3385,
+   "hash": "65bf8bfc5522",
    "lastmod": "2026-11-30",
    "links": 64,
    "name": "パシフィコ横浜",
@@ -10807,8 +10817,8 @@
   },
   "phixwh": {
    "added": "2026-11-23",
-   "chars": 2810,
-   "hash": "fe8cdb3b98ed",
+   "chars": 2836,
+   "hash": "0f577718a8ab",
    "lastmod": "2026-11-30",
    "links": 64,
    "name": "デイリーヤマザキ パシフィコ横浜店",
@@ -11023,8 +11033,8 @@
   },
   "ubsrwe": {
    "added": "2026-11-22",
-   "chars": 2639,
-   "hash": "98b84b75c1eb",
+   "chars": 2668,
+   "hash": "16f60c751b00",
    "lastmod": "2026-11-30",
    "links": 64,
    "name": "横浜ティンバーワーフ（臨港パーク内）",
