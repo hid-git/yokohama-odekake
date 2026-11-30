@@ -68,7 +68,7 @@ a{color:var(--link)}
 <p class="sum">完全個室の授乳室があり、授乳・おむつ替え・離乳食に使える（10:00〜19:00）。2026年8月26日から設置型ベビーケアルーム「mamaro」も使える。どちらも、どの通りにあるかは公式ページに記載なし。mamaroは性別を問わず使える（Trimの発表、2026年9月18日）。お湯・電子レンジ・ベビーカー貸出は公式ページに記載なし。ショップ10:00〜21:00・レストラン11:00〜23:00。</p>
 <p class="small">出典：横浜ポルタ 公式（施設案内・お知らせ・2026年11月19日確認）</p>
 <div class="btns"><a class="btn main" data-act="official" href="https://www.yokohamaporta.jp/info/" target="_blank" rel="noopener">公式ページで確認</a>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%A8%AA%E6%B5%9C%E3%83%9D%E3%83%AB%E3%82%BF%20%E6%A8%AA%E6%B5%9C" target="_blank" rel="noopener">地図で見る</a>
+<a class="btn" data-act="route" href="https://www.google.com/maps/search/?api=1&amp;query=%E6%A8%AA%E6%B5%9C%E3%83%9D%E3%83%AB%E3%82%BF%20%E6%A8%AA%E6%B5%9C" target="_blank" rel="noopener">地図で見る</a>
 <button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button></div>
 </article>
 
@@ -89,6 +89,6 @@ try{await navigator.clipboard.writeText(url);b.textContent="コピーしまし�
 var ua=navigator.userAgent,dev=/iPhone|iPod/.test(ua)?"iPhone":/iPad/.test(ua)?"iPad":/Android/.test(ua)?(/Mobile/.test(ua)?"Androidスマホ":"Androidタブレット"):"PC",app=/\bLine\//i.test(ua)?"LINEアプリ内":/Instagram/.test(ua)?"Instagramアプリ内":/FBAN|FBAV/.test(ua)?"Facebookアプリ内":"ブラウザ",tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(_){}
 function t(type,value,target){var ref="";try{ref=document.referrer?new URL(document.referrer).hostname:""}catch(_){}var body=JSON.stringify({type:type,value:String(value||"").slice(0,200),target:String(target||"").slice(0,200),dev:dev,app:app,ref:ref.slice(0,100),vid:v,page:"spot/1wazjhw/",lang:(navigator.language||"").slice(0,10),tz:tz.slice(0,40),jp:tz?(tz==="Asia/Tokyo"?"日本":"海外"):"",ua:ua.slice(0,160),bot:navigator.webdriver?"1":""});try{navigator.sendBeacon?navigator.sendBeacon(U,new Blob([body],{type:"text/plain"})):fetch(U,{method:"POST",body:body,mode:"no-cors",keepalive:true})}catch(_){}}
 t("pageview",document.title);document.addEventListener("click",function(ev){var a=ev.target.closest("a,[data-share]");if(!a)return;var h=a.getAttribute("href")||"",n=document.querySelector("h1")?document.querySelector("h1").textContent:"";
-if(a.hasAttribute("data-share"))return t("copy_link","個別ページ",n);if(a.dataset.act)return t(a.dataset.act,a.href,n);if(/line\.me\/R\/share/.test(h))return t("line_share","個別ページ",n);if(/^matome\//.test("spot/1wazjhw/")&&/^\/(event|spot)\/[^\/]+\/$/.test(h))return t("matome_item",h,n);if(/^https?:/.test(h)&&h.indexOf(location.hostname)<0)return t("outlink",a.href,n)})})();</script>
+if(a.hasAttribute("data-share"))return t("copy_link","個別ページ",n);if(a.dataset.act==="route")return t("route","Googleマップ（出発：未入力・個別ページ）",n);if(a.dataset.act)return t(a.dataset.act,a.href,n);if(/line\.me\/R\/share/.test(h))return t("line_share","個別ページ",n);if(/^matome\//.test("spot/1wazjhw/")&&/^\/(event|spot)\/[^\/]+\/$/.test(h))return t("matome_item",h,n);if(/^https?:/.test(h)&&h.indexOf(location.hostname)<0)return t("outlink",a.href,n)})})();</script>
 </body>
 </html>

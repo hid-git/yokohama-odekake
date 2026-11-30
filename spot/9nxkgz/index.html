@@ -68,7 +68,7 @@ a{color:var(--link)}
 <p class="sum">京急線の駅（改札内1階）のトイレ。授乳室は一覧に印なし。お湯・電子レンジは公式ページに記載なし。</p>
 <p class="small">出典：京急電鉄 POKA POKA けいきゅう「授乳室・オムツ台などの設備一覧」（利用者が送った本文、2026年11月29日）</p>
 <div class="btns"><a class="btn main" data-act="official" href="https://www.keikyu.co.jp/" target="_blank" rel="noopener">公式ページで確認</a>
-<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E6%80%A5%20%E4%B8%8A%E5%A4%A7%E5%B2%A1%E9%A7%85%20%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8D%97%E5%8C%BA%E4%B8%8A%E5%A4%A7%E5%B2%A1%E8%A5%BF1-6-12" target="_blank" rel="noopener">地図で見る</a>
+<a class="btn" data-act="route" href="https://www.google.com/maps/search/?api=1&amp;query=%E4%BA%AC%E6%80%A5%20%E4%B8%8A%E5%A4%A7%E5%B2%A1%E9%A7%85%20%E6%A8%AA%E6%B5%9C%E5%B8%82%E6%B8%AF%E5%8D%97%E5%8C%BA%E4%B8%8A%E5%A4%A7%E5%B2%A1%E8%A5%BF1-6-12" target="_blank" rel="noopener">地図で見る</a>
 <button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button></div>
 </article>
 
@@ -89,6 +89,6 @@ try{await navigator.clipboard.writeText(url);b.textContent="コピーしまし�
 var ua=navigator.userAgent,dev=/iPhone|iPod/.test(ua)?"iPhone":/iPad/.test(ua)?"iPad":/Android/.test(ua)?(/Mobile/.test(ua)?"Androidスマホ":"Androidタブレット"):"PC",app=/\bLine\//i.test(ua)?"LINEアプリ内":/Instagram/.test(ua)?"Instagramアプリ内":/FBAN|FBAV/.test(ua)?"Facebookアプリ内":"ブラウザ",tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(_){}
 function t(type,value,target){var ref="";try{ref=document.referrer?new URL(document.referrer).hostname:""}catch(_){}var body=JSON.stringify({type:type,value:String(value||"").slice(0,200),target:String(target||"").slice(0,200),dev:dev,app:app,ref:ref.slice(0,100),vid:v,page:"spot/9nxkgz/",lang:(navigator.language||"").slice(0,10),tz:tz.slice(0,40),jp:tz?(tz==="Asia/Tokyo"?"日本":"海外"):"",ua:ua.slice(0,160),bot:navigator.webdriver?"1":""});try{navigator.sendBeacon?navigator.sendBeacon(U,new Blob([body],{type:"text/plain"})):fetch(U,{method:"POST",body:body,mode:"no-cors",keepalive:true})}catch(_){}}
 t("pageview",document.title);document.addEventListener("click",function(ev){var a=ev.target.closest("a,[data-share]");if(!a)return;var h=a.getAttribute("href")||"",n=document.querySelector("h1")?document.querySelector("h1").textContent:"";
-if(a.hasAttribute("data-share"))return t("copy_link","個別ページ",n);if(a.dataset.act)return t(a.dataset.act,a.href,n);if(/line\.me\/R\/share/.test(h))return t("line_share","個別ページ",n);if(/^matome\//.test("spot/9nxkgz/")&&/^\/(event|spot)\/[^\/]+\/$/.test(h))return t("matome_item",h,n);if(/^https?:/.test(h)&&h.indexOf(location.hostname)<0)return t("outlink",a.href,n)})})();</script>
+if(a.hasAttribute("data-share"))return t("copy_link","個別ページ",n);if(a.dataset.act==="route")return t("route","Googleマップ（出発：未入力・個別ページ）",n);if(a.dataset.act)return t(a.dataset.act,a.href,n);if(/line\.me\/R\/share/.test(h))return t("line_share","個別ページ",n);if(/^matome\//.test("spot/9nxkgz/")&&/^\/(event|spot)\/[^\/]+\/$/.test(h))return t("matome_item",h,n);if(/^https?:/.test(h)&&h.indexOf(location.hostname)<0)return t("outlink",a.href,n)})})();</script>
 </body>
 </html>

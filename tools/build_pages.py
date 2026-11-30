@@ -10,6 +10,7 @@
 - index.html の目印（<!--PAGES:START--> 〜 <!--PAGES:END-->、<!--LD:START--> 〜 <!--LD:END-->）の間を書き直す。
 """
 import datetime, hashlib, html, json, os, re, sys
+import urllib.parse
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -153,7 +154,7 @@ def track_js(track_url, page):
 var ua=navigator.userAgent,dev=/iPhone|iPod/.test(ua)?"iPhone":/iPad/.test(ua)?"iPad":/Android/.test(ua)?(/Mobile/.test(ua)?"Androidスマホ":"Androidタブレット"):"PC",app=/\\bLine\\//i.test(ua)?"LINEアプリ内":/Instagram/.test(ua)?"Instagramアプリ内":/FBAN|FBAV/.test(ua)?"Facebookアプリ内":"ブラウザ",tz="";try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||""}catch(_){}
 function t(type,value,target){var ref="";try{ref=document.referrer?new URL(document.referrer).hostname:""}catch(_){}var body=JSON.stringify({type:type,value:String(value||"").slice(0,200),target:String(target||"").slice(0,200),dev:dev,app:app,ref:ref.slice(0,100),vid:v,page:%s,lang:(navigator.language||"").slice(0,10),tz:tz.slice(0,40),jp:tz?(tz==="Asia/Tokyo"?"日本":"海外"):"",ua:ua.slice(0,160),bot:navigator.webdriver?"1":""});try{navigator.sendBeacon?navigator.sendBeacon(U,new Blob([body],{type:"text/plain"})):fetch(U,{method:"POST",body:body,mode:"no-cors",keepalive:true})}catch(_){}}
 t("pageview",document.title);document.addEventListener("click",function(ev){var a=ev.target.closest("a,[data-share]");if(!a)return;var h=a.getAttribute("href")||"",n=document.querySelector("h1")?document.querySelector("h1").textContent:"";
-if(a.hasAttribute("data-share"))return t("copy_link","個別ページ",n);if(a.dataset.act)return t(a.dataset.act,a.href,n);if(/line\\.me\\/R\\/share/.test(h))return t("line_share","個別ページ",n);if(/^matome\\//.test(%s)&&/^\\/(event|spot)\\/[^\\/]+\\/$/.test(h))return t("matome_item",h,n);if(/^https?:/.test(h)&&h.indexOf(location.hostname)<0)return t("outlink",a.href,n)})})();""" % (json.dumps(track_url), json.dumps(page), json.dumps(page))
+if(a.hasAttribute("data-share"))return t("copy_link","個別ページ",n);if(a.dataset.act==="route")return t("route","Googleマップ（出発：未入力・個別ページ）",n);if(a.dataset.act)return t(a.dataset.act,a.href,n);if(/line\\.me\\/R\\/share/.test(h))return t("line_share","個別ページ",n);if(/^matome\\//.test(%s)&&/^\\/(event|spot)\\/[^\\/]+\\/$/.test(h))return t("matome_item",h,n);if(/^https?:/.test(h)&&h.indexOf(location.hostname)<0)return t("outlink",a.href,n)})})();""" % (json.dumps(track_url), json.dumps(page), json.dumps(page))
 
 
 FINDER_JS = r"""(function(){var q=document.getElementById('kf');if(!q)return;var art=q.closest('article');var hs=[].slice.call(art.querySelectorAll('h2[id^="s"]'));
@@ -413,6 +414,10 @@ def event_page(e, d, spot_ids, track_url):
     ex = d["extra"]["ev"].get(e["id"], {})
     spot_rows = [b for nm in [x["n"] for x in ex.get("spots", [])] for b in [d["_spot_by_name"].get(nm)] if b]
     near_spots_html = ('<h2>歩いて10分以内のおむつ替え・授乳室・お湯</h2>' + matrix(spot_rows, spot_ids)) if spot_rows else ""
+    # 経路のボタン（Googleマップの乗換案内。会場が1か所に決まっているときだけ。js/app.js の routable と同じ決まり）
+    _v = re.sub(r"\s*(B?\d+|[０-９]+)\s*(F|Ｆ|階).*$", "", re.sub(r"（.*?）|「.*?」", "", e.get("venue") or "")).strip()
+    route_btn = "" if (e.get("officialOnly") or not _v or re.search(r"各区|各地|市内各|\d+会場|か所|区内の会場|日によって違う|集合：|／|ほか|など", e.get("venue") or "")) else (
+        '<a class="btn" data-act="route" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=' + urllib.parse.quote(_v + " 横浜") + '" target="_blank" rel="noopener">🚃 経路を調べる（Googleマップ）</a>')
     acc_html = ('<h2>行き方のめやす</h2><ul class="links">' + "".join(f"<li>{E(x)}</li>" for x in ex["acc"]) + "</ul>") if ex.get("acc") else ""
     food_html = food_list(ex.get("food", []), ex.get("courts", []))
     w1 = (e.get("ward") or "").split("・")[0]
@@ -447,7 +452,7 @@ def event_page(e, d, spot_ids, track_url):
 <p class="sum">{E(e['sum'])}</p>
 {f'<p class="tip">💡 {E(e["tip"])}</p>' if e.get('tip') else ''}
 <p class="small">{("情報の時点：" + E(e["asof"]) + "　") if e.get("asof") else ""}出典：{E(e['src'])}</p>
-<div class="btns"><a class="btn main" data-act="official" href="{E(e['url'])}" target="_blank" rel="noopener">公式ページで確認</a>{resv}
+<div class="btns"><a class="btn main" data-act="official" href="{E(e['url'])}" target="_blank" rel="noopener">公式ページで確認</a>{resv}{route_btn}
 <a class="btn" href="/?e={E(e['id'])}">一覧で見る（行き方・近くのごはん）</a>
 {'' if e.get('noShare') else '<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>\n<a class="btn line" href="' + E(line_url(share_text)) + '" target="_blank" rel="noopener">LINEで送る</a>'}</div>
 </article>
@@ -540,7 +545,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 <p class="sum">{E(b.get('note'))}</p>
 <p class="small">出典：{E(b.get('src'))}</p>
 <div class="btns"><a class="btn main" data-act="official" href="{E(b.get('url'))}" target="_blank" rel="noopener">公式ページで確認</a>
-<a class="btn" href="{E(map_url)}" target="_blank" rel="noopener">地図で見る</a>
+<a class="btn" data-act="route" href="{E(map_url)}" target="_blank" rel="noopener">地図で見る</a>
 <button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button></div>
 </article>
 {same_ev}

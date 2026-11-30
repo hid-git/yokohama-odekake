@@ -674,6 +674,10 @@ function accPoints(e, k, a){
   if (pb.length) out.push(pb.join("　"));
   return out.length ? `<div class="apts">${out.map(x => `<span>${esc(x)}</span>`).join("")}</div>` : "";
 }
+// 会場が1か所に決まっているときだけ経路のボタンを出す（「各区」「6会場」「区内の会場」などは出さない）
+function routable(e){ return !!e.venue && !/各区|各地|市内各|\d+会場|か所|区内の会場|日によって違う|集合：|／|ほか|など/.test(e.venue); }
+// 経路の行き先：かっこ書きと、階・フロアから後ろを外す（「MARK IS みなとみらい 5F屋上…」→「MARK IS みなとみらい」）
+function routeDest(e){ return e.venue.replace(/（.*?）|「.*?」/g, "").replace(/\s*(B?\d+|[０-９]+)\s*(F|Ｆ|階).*$/, "").trim(); }
 function mapsUrl(e){ return "https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=" + encodeURIComponent(e.venue.replace(/（.*?）/g,"") + " 横浜"); }
 function accessHtml(e){
   const k = accessKey(e);
@@ -788,7 +792,7 @@ function card(e, ctx){
     <details class="evmore"><summary>くわしく見る（公式・行き方・おむつ・ごはん）</summary><div class="evbody">
     <p class="tip" style="display:${e.tip ? "block" : "none"}">${telify(esc(e.tip || ""))}</p>
     <p class="asof">情報の時点：${esc(e.asof || "2026年11月9日")}</p>
-    <div class="cardfoot"><a class="more" data-act="official" href="${esc(e.url)}" target="_blank" rel="noopener">${e.officialOnly ? esc(e.officialLabel || "主催の公式ページを開く") : `詳細はこちら（${esc(e.src)}）`}</a>${e.resvUrl ? `<a class="more" data-act="resv" href="${esc(e.resvUrl)}" target="_blank" rel="noopener">予約ページへ</a>` : ""}
+    <div class="cardfoot"><a class="more" data-act="official" href="${esc(e.url)}" target="_blank" rel="noopener">${e.officialOnly ? esc(e.officialLabel || "主催の公式ページを開く") : `詳細はこちら（${esc(e.src)}）`}</a>${e.officialOnly || !routable(e) ? "" : `<a class="more" href="${esc("https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=" + encodeURIComponent(routeDest(e) + " 横浜"))}" target="_blank" rel="noopener">🚃 経路を調べる（Googleマップ）</a>`}${e.resvUrl ? `<a class="more" data-act="resv" href="${esc(e.resvUrl)}" target="_blank" rel="noopener">予約ページへ</a>` : ""}
 </div>
     ${routeHtml(e)}
     ${accessHtml(e)}
