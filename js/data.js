@@ -2292,11 +2292,11 @@ EVENTS.push(
     tip:"時間は公式に出ていないので、行く前に公式SNSか電話（045-374-5392）で確認を", url:"https://www.branch-sc.com/yokohama_nanbu/shop/pop-eventnews.jsp?id=5070", src:"ブランチ横浜南部市場 公式", asof:"2026年11月11日" }
 );
 EVENTS.push(
-  { t:"ヨルノヨ YOKOHAMA NIGHT FLOWERS 2026（夜景の光と音の演出）", days:["12/5","12/6","12/12","12/13","12/19","12/20","12/24","12/25","12/26","12/27"], time:"17:00〜21:05（12/4〜12/30 毎日）", ward:"中区・西区", venue:"大さん橋・山下公園・日本丸メモリアルパークなど 横浜都心臨海部",
+  { t:"ヨルノヨ YOKOHAMA NIGHT FLOWERS 2026（夜景の光と音の演出）", days:["12/5","12/6","12/12","12/13","12/19","12/20","12/24","12/25","12/26","12/27","12/28","12/29","12/30"], time:"17:00〜21:05（12/4〜12/30 毎日）", ward:"中区・西区", venue:"横浜港大さん橋国際客船ターミナル・山下公園ほか 横浜都心臨海部",
     price:"free", priceText:"無料", place:"屋外", rain:"check", rainText:"屋外。荒天のときは演出の中止・変更あり",
     resv:false, resvText:"予約不要", age:[0,99], ageText:"全年齢", kind:"limited", start:1020,
-    sum:"12月4日〜30日の毎晩、港の夜景を光と音で彩るイベント。会期中は毎日やっているので、土日やクリスマスに合わせて見に行ける。",
-    tip:"暗くなるのが早いので17時台なら小さい子も見やすい。海沿いは風が冷たいので防寒をしっかり", url:"https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/bunka/2026/1106yorunoyo2026.html", src:"横浜市 記者発表（2026年11月6日）", asof:"2026年11月11日" },
+    sum:"12月4日〜30日の毎晩、街全体が光と音楽で連動する国内最大級のイルミネーション。7回目の今年のテーマは「華やぐ水辺」。会期中は毎日やっているので、土日やクリスマス、年末の休みに合わせて見に行ける。",
+    tip:"暗くなるのが早いので17時台なら小さい子も見やすい。海沿いは風が冷たいので防寒をしっかり。会場ごとの演出は公式WEB（https://yorunoyo.yokohama/）で", url:"https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/bunka/2026/1106yorunoyo2026.html", src:"横浜市 記者発表（2026年11月6日。11月30日に利用者が送ったページの内容で確認）", asof:"2026年11月30日" },
   { t:"防災パーク2026（はしご車搭乗体験・消防車両展示）", days:["12/12"], time:"10:00〜15:00", ward:"神奈川区", venue:"横浜市民防災センター・沢渡中央公園（横浜駅西口から歩いて約10分）",
     price:"free", priceText:"無料", place:"屋内外", rain:"cancel", rainText:"荒天のときは中止",
     resv:false, resvText:"予約不要。はしご車搭乗は当日抽選（午前・午後 各10組。整理券 10:00〜10:30／13:00〜13:30）", age:[0,12], ageText:"親子向け", kind:"limited", start:600, ride:true,
