@@ -39,10 +39,10 @@
   },
   "10gwlgo": {
    "added": "2026-11-17",
-   "chars": 844,
-   "hash": "dea368081831",
-   "lastmod": "2026-11-30",
-   "links": 15,
+   "chars": 872,
+   "hash": "f2591cec2aee",
+   "lastmod": "2026-12-01",
+   "links": 16,
    "name": "横浜七福神4か所めぐり（中川西地区センター）",
    "type": "Event"
   },
@@ -980,9 +980,9 @@
   },
   "19ish9u": {
    "added": "2026-11-13",
-   "chars": 3825,
-   "hash": "989183d63eb6",
-   "lastmod": "2026-11-30",
+   "chars": 3891,
+   "hash": "e134a1da90ec",
+   "lastmod": "2026-12-01",
    "links": 111,
    "name": "横浜消防出初式2027（パウパトロールのステージ・消防車の展示）",
    "type": "Event"
@@ -2902,10 +2902,10 @@
   },
   "1shbm9m": {
    "added": "2026-11-18",
-   "chars": 939,
-   "hash": "78de3acdc725",
-   "lastmod": "2026-11-30",
-   "links": 21,
+   "chars": 967,
+   "hash": "b0dd21d91f23",
+   "lastmod": "2026-12-01",
+   "links": 22,
    "name": "南区消防出初式（消防の体験コーナーあり）",
    "type": "Event"
   },
@@ -7192,6 +7192,15 @@
    "name": "第15回 でんしゃであそぼう！in 大倉山記念館",
    "type": "Event"
   },
+  "z8b7og": {
+   "added": "2026-12-01",
+   "chars": 966,
+   "hash": "33f09363bea5",
+   "lastmod": "2026-12-01",
+   "links": 16,
+   "name": "金沢区消防出初式（一斉放水・消防音楽隊の演奏）",
+   "type": "Event"
+  },
   "z99p54": {
    "added": "2026-11-17",
    "chars": 1047,
@@ -7270,7 +7279,7 @@
  "gakudo": {
   "area/": {
    "chars": 2568,
-   "hash": "1c88506b3cb6",
+   "hash": "900a1d49acdc",
    "lastmod": "2026-12-01",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7325,10 +7334,10 @@
    "type": "CollectionPage"
   },
   "area/kanazawa/": {
-   "chars": 8871,
-   "hash": "123b748ee872",
-   "lastmod": "2026-11-30",
-   "links": 33,
+   "chars": 8903,
+   "hash": "1ba2558c0990",
+   "lastmod": "2026-12-01",
+   "links": 34,
    "name": "金沢区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -7437,10 +7446,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 13358,
-   "hash": "87625ded2cfb",
+   "chars": 13394,
+   "hash": "d554bddcdb85",
    "lastmod": "2026-12-01",
-   "links": 293,
+   "links": 294,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -7598,7 +7607,7 @@
   },
   "matome/": {
    "chars": 870,
-   "hash": "b08f4bc6a56f",
+   "hash": "a7e6e0ba95a4",
    "lastmod": "2026-12-01",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -7621,18 +7630,18 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 18493,
-   "hash": "54ee6c1531c0",
+   "chars": 18641,
+   "hash": "a551e7bd5697",
    "lastmod": "2026-12-01",
-   "links": 130,
+   "links": 131,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 16499,
-   "hash": "2a69722e0e57",
+   "chars": 16648,
+   "hash": "5cf5eb17a816",
    "lastmod": "2026-12-01",
-   "links": 241,
+   "links": 242,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -8413,6 +8422,7 @@
   "yjuoa9": "dd9522c29d01",
   "yq7c00": "f5cef1e27018",
   "yrn7wf": "414159bb9949",
+  "z8b7og": "afd3ada06d82",
   "z99p54": "11fa722ba32e",
   "zd9jj6": "9ae303945609",
   "zduzpf": "e2fccb8e844e",
