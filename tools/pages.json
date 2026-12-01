@@ -622,6 +622,15 @@
    "name": "YOKOHAMA AIR CABIN（ロープウェイ）",
    "type": "TouristAttraction"
   },
+  "15ui6hr": {
+   "added": "2026-12-02",
+   "chars": 1193,
+   "hash": "0fc8a780b76d",
+   "lastmod": "2026-12-02",
+   "links": 18,
+   "name": "子どもおはなし会（保土ケ谷図書館・水曜の夕方）",
+   "type": "Event"
+  },
   "15w4yl7": {
    "added": "2026-11-17",
    "chars": 748,
@@ -699,9 +708,9 @@
   },
   "16q0pec": {
    "added": "2026-12-01",
-   "chars": 928,
-   "hash": "d38cbb486b24",
-   "lastmod": "2026-12-01",
+   "chars": 937,
+   "hash": "afa8976dedc2",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "都筑区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
@@ -737,8 +746,8 @@
   "16wv6we": {
    "added": "2026-11-25",
    "chars": 1276,
-   "hash": "ae48e5f8b980",
-   "lastmod": "2026-12-01",
+   "hash": "3bb259c6480f",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "赤ちゃん教室（西区役所・0歳の赤ちゃんと保護者）",
    "type": "Event"
@@ -755,8 +764,8 @@
   "176lgn1": {
    "added": "2026-12-01",
    "chars": 1722,
-   "hash": "8cfc1cb7103b",
-   "lastmod": "2026-12-01",
+   "hash": "bd1eb15a01e8",
+   "lastmod": "2026-12-02",
    "links": 38,
    "name": "三溪園「夜奏 -夜間式 回遊庭園-」（夜の庭園の光と音の演出）",
    "type": "Event"
@@ -861,8 +870,8 @@
   "189htdg": {
    "added": "2026-11-17",
    "chars": 1152,
-   "hash": "f52f4907003a",
-   "lastmod": "2026-12-01",
+   "hash": "6d97870d79b0",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "片倉うさぎ山プレイパーク（神奈川区）",
    "type": "Event"
@@ -906,9 +915,9 @@
   },
   "18ol764": {
    "added": "2026-11-23",
-   "chars": 1120,
-   "hash": "8fd26d5ceeb4",
-   "lastmod": "2026-12-01",
+   "chars": 1127,
+   "hash": "978855811f95",
+   "lastmod": "2026-12-02",
    "links": 20,
    "name": "すいようびのおはなし会（中図書館）",
    "type": "Event"
@@ -1750,9 +1759,9 @@
   },
   "1hosr95": {
    "added": "2026-11-17",
-   "chars": 2144,
-   "hash": "3367f6691ce4",
-   "lastmod": "2026-12-01",
+   "chars": 2110,
+   "hash": "42907bdd7a44",
+   "lastmod": "2026-12-02",
    "links": 22,
    "name": "ちびぐるみツリー（ぬいぐるみのクリスマスツリー）",
    "type": "Event"
@@ -2139,9 +2148,9 @@
   },
   "1knszo3": {
    "added": "2026-12-01",
-   "chars": 917,
-   "hash": "33ca44d63c5d",
-   "lastmod": "2026-12-01",
+   "chars": 878,
+   "hash": "82c8e22420c5",
+   "lastmod": "2026-12-02",
    "links": 14,
    "name": "長屋門ライトアップ（手作り灯篭・長屋門公園）",
    "type": "Event"
@@ -2267,8 +2276,8 @@
   "1lw5qtx": {
    "added": "2026-11-16",
    "chars": 890,
-   "hash": "1d905734d9a2",
-   "lastmod": "2026-12-01",
+   "hash": "f5dc2711a57f",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "立体カード作り（今井地区センター・小学生向け）",
    "type": "Event"
@@ -2285,8 +2294,9 @@
   "1ma9mjw": {
    "added": "2026-11-16",
    "chars": 890,
+   "ended": true,
    "hash": "8e8c6628d02b",
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "おはなし会（川島町公園こどもログハウス）",
    "type": "Event"
@@ -2709,9 +2719,9 @@
   },
   "1pl3v1l": {
    "added": "2026-11-17",
-   "chars": 1040,
-   "hash": "910b4718aa90",
-   "lastmod": "2026-12-01",
+   "chars": 1047,
+   "hash": "78d7bb6cac28",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "三保ねんじゅ坂プレイパーク（緑区）",
    "type": "Event"
@@ -2911,9 +2921,9 @@
   },
   "1r4vuw7": {
    "added": "2026-12-01",
-   "chars": 1700,
-   "hash": "5856a8f898c4",
-   "lastmod": "2026-12-01",
+   "chars": 1668,
+   "hash": "226d0d0d0251",
+   "lastmod": "2026-12-02",
    "links": 39,
    "name": "三溪園の猿まわし（12月）",
    "type": "Event"
@@ -3021,9 +3031,9 @@
   },
   "1s7o8xm": {
    "added": "2026-11-28",
-   "chars": 1799,
-   "hash": "f4b510ec766a",
-   "lastmod": "2026-12-01",
+   "chars": 1832,
+   "hash": "875a28f31acb",
+   "lastmod": "2026-12-02",
    "links": 22,
    "name": "助産師さんに相談しよう！赤ちゃん保健室（ノースポート・モール）",
    "type": "Event"
@@ -3344,9 +3354,9 @@
   },
   "1vq87bs": {
    "added": "2026-11-28",
-   "chars": 960,
-   "hash": "59ff37476b07",
-   "lastmod": "2026-12-01",
+   "chars": 1174,
+   "hash": "24944af0e895",
+   "lastmod": "2026-12-02",
    "links": 9,
    "name": "こどもの国（ローラーすべり台・牧場・こども動物園）",
    "type": "TouristAttraction"
@@ -3684,9 +3694,9 @@
   },
   "1zlwk4": {
    "added": "2026-11-17",
-   "chars": 844,
-   "hash": "956f86ff37ea",
-   "lastmod": "2026-12-01",
+   "chars": 853,
+   "hash": "0d2bc11f94e8",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "かきぞめ講座（仲町台地区センター）",
    "type": "Event"
@@ -3873,9 +3883,9 @@
   },
   "3o5gtz": {
    "added": "2026-11-17",
-   "chars": 1670,
-   "hash": "ba8c95dcb580",
-   "lastmod": "2026-12-01",
+   "chars": 1631,
+   "hash": "f3bca1e942e5",
+   "lastmod": "2026-12-02",
    "links": 18,
    "name": "港南台生き生きプレイパーク（港南区）",
    "type": "Event"
@@ -4154,8 +4164,9 @@
   "6dwv8c": {
    "added": "2026-12-01",
    "chars": 2232,
+   "ended": true,
    "hash": "54e4cf106297",
-   "lastmod": "2026-12-01",
+   "lastmod": "2026-12-02",
    "links": 22,
    "name": "ボーネルンドあそび場デビュー（キドキド MARK IS みなとみらい店・6〜7か月の赤ちゃん）",
    "type": "Event"
@@ -5270,9 +5281,9 @@
   },
   "fdbl96": {
    "added": "2026-11-28",
-   "chars": 1878,
-   "hash": "02570f326f7f",
-   "lastmod": "2026-12-01",
+   "chars": 1885,
+   "hash": "f005a63e228e",
+   "lastmod": "2026-12-02",
    "links": 22,
    "name": "のすぽっと 読み聞かせ会（ノースポート・モール 12月）",
    "type": "Event"
@@ -6291,9 +6302,9 @@
   },
   "ohl6gn": {
    "added": "2026-11-26",
-   "chars": 1765,
-   "hash": "cab864c66e93",
-   "lastmod": "2026-12-01",
+   "chars": 1733,
+   "hash": "10e1d05ca1e4",
+   "lastmod": "2026-12-02",
    "links": 20,
    "name": "パウ・パトロール おもちゃ体験ルーム（BALLPARK Xmas・横浜公園）",
    "type": "Event"
@@ -6705,9 +6716,9 @@
   },
   "ruixa6": {
    "added": "2026-12-01",
-   "chars": 947,
-   "hash": "24c9f1e93cbb",
-   "lastmod": "2026-12-01",
+   "chars": 908,
+   "hash": "7b88d5376c51",
+   "lastmod": "2026-12-02",
    "links": 14,
    "name": "放課後児童・キッズクラブ 活動写真・作品展（瀬谷区）",
    "type": "Event"
@@ -6723,9 +6734,9 @@
   },
   "s2uckh": {
    "added": "2026-11-17",
-   "chars": 797,
-   "hash": "f0d6a919a858",
-   "lastmod": "2026-12-01",
+   "chars": 804,
+   "hash": "c09a47028b92",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "中田子育てサロン（立場地区センターの子育て行事）",
    "type": "Event"
@@ -7071,9 +7082,9 @@
   },
   "vjjm8g": {
    "added": "2026-11-17",
-   "chars": 1169,
-   "hash": "08903181bcd7",
-   "lastmod": "2026-12-01",
+   "chars": 1130,
+   "hash": "8f8c3d3e38bb",
+   "lastmod": "2026-12-02",
    "links": 16,
    "name": "鯛ヶ崎公園プレイパーク（港北区）",
    "type": "Event"
@@ -7416,9 +7427,9 @@
   },
   "yjuoa9": {
    "added": "2026-11-17",
-   "chars": 733,
-   "hash": "905e79a0a0ab",
-   "lastmod": "2026-12-01",
+   "chars": 766,
+   "hash": "86b94078f6fe",
+   "lastmod": "2026-12-02",
    "links": 12,
    "name": "子育て相談（磯子地区センター）",
    "type": "Event"
@@ -7563,8 +7574,8 @@
  },
  "gakudo": {
   "area/": {
-   "chars": 2568,
-   "hash": "deceb44ccafe",
+   "chars": 2569,
+   "hash": "37f264921def",
    "lastmod": "2026-12-02",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7587,17 +7598,17 @@
    "type": "CollectionPage"
   },
   "area/hodogaya/": {
-   "chars": 8113,
-   "hash": "116943b367a7",
-   "lastmod": "2026-12-01",
+   "chars": 8124,
+   "hash": "cb86687f7d3b",
+   "lastmod": "2026-12-02",
    "links": 24,
    "name": "保土ケ谷区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
   "area/isogo/": {
-   "chars": 4851,
-   "hash": "b6f51b88dac9",
-   "lastmod": "2026-12-01",
+   "chars": 4849,
+   "hash": "60c1ea7935a2",
+   "lastmod": "2026-12-02",
    "links": 31,
    "name": "磯子区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
@@ -7628,16 +7639,16 @@
   },
   "area/kohoku/": {
    "chars": 11265,
-   "hash": "84635c142808",
-   "lastmod": "2026-12-01",
+   "hash": "87aeb9454593",
+   "lastmod": "2026-12-02",
    "links": 42,
    "name": "港北区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
   "area/konan/": {
    "chars": 6742,
-   "hash": "774ce96a8674",
-   "lastmod": "2026-12-01",
+   "hash": "7dd478ada49c",
+   "lastmod": "2026-12-02",
    "links": 22,
    "name": "港南区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
@@ -7660,16 +7671,16 @@
   },
   "area/naka/": {
    "chars": 15805,
-   "hash": "2976ec036bc1",
-   "lastmod": "2026-12-01",
+   "hash": "4004616c09d0",
+   "lastmod": "2026-12-02",
    "links": 61,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 11338,
-   "hash": "1cf1f7d96d80",
-   "lastmod": "2026-12-01",
+   "chars": 11307,
+   "hash": "6eb1f934a9ce",
+   "lastmod": "2026-12-02",
    "links": 70,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
@@ -7684,8 +7695,8 @@
   },
   "area/seya/": {
    "chars": 6262,
-   "hash": "255ddbac3767",
-   "lastmod": "2026-12-01",
+   "hash": "5802953a5738",
+   "lastmod": "2026-12-02",
    "links": 27,
    "name": "瀬谷区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
@@ -7707,8 +7718,8 @@
    "type": "CollectionPage"
   },
   "area/tsuzuki/": {
-   "chars": 9542,
-   "hash": "8557e2d83b57",
+   "chars": 9540,
+   "hash": "e067358ed382",
    "lastmod": "2026-12-02",
    "links": 43,
    "name": "都筑区の子連れで行ける施設・遊び場",
@@ -7731,10 +7742,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 14573,
-   "hash": "5244bd844958",
+   "chars": 14514,
+   "hash": "270d2b4cf5f6",
    "lastmod": "2026-12-02",
-   "links": 324,
+   "links": 323,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -7892,7 +7903,7 @@
   },
   "matome/": {
    "chars": 870,
-   "hash": "827d0b9e967d",
+   "hash": "fe14e15a0585",
    "lastmod": "2026-12-02",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -7915,10 +7926,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 21587,
-   "hash": "ba9316994bff",
+   "chars": 21709,
+   "hash": "6064eac48487",
    "lastmod": "2026-12-02",
-   "links": 151,
+   "links": 152,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -7931,10 +7942,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 28272,
-   "hash": "878b5cf798ac",
+   "chars": 28394,
+   "hash": "581be8a23da1",
    "lastmod": "2026-12-02",
-   "links": 214,
+   "links": 215,
    "name": "雨の日も行ける 横浜の屋内 子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -8118,6 +8129,7 @@
   "156nmc3": "0f85d99816f7",
   "156tr1v": "42f439d9e0cf",
   "157kgpx": "12fe8cd0be7f",
+  "15ui6hr": "c6c24bb9ee79",
   "15w4yl7": "0a0afa08f3eb",
   "166laq": "65813beb195a",
   "16fqabv": "5585f7defd35",
@@ -8220,7 +8232,7 @@
   "1hgwiis": "6152243cb8b5",
   "1hjkgda": "c0caaf448f45",
   "1hopkjs": "4f9ac150a50e",
-  "1hosr95": "c3accef7e528",
+  "1hosr95": "22983537e9d3",
   "1hqsurz": "0c980b1ece65",
   "1hruhiv": "c0cfad50d8e4",
   "1hv2j4d": "8f8005efab9b",
@@ -8255,7 +8267,7 @@
   "1k8l80v": "1443d4cc7dfd",
   "1kizng3": "07cd68589905",
   "1kkk95g": "e4bcf0df873c",
-  "1knszo3": "fd719945bfe0",
+  "1knszo3": "e458e4a582df",
   "1kqgz5k": "8d4e3a1711bd",
   "1kqo35r": "3c86a57052f4",
   "1kyvg17": "8eb390c01c43",
@@ -8268,7 +8280,6 @@
   "1lvhwnw": "c21ce599d3c2",
   "1lw5qtx": "34f79e48d940",
   "1lxbmt8": "64fbd60c90f6",
-  "1ma9mjw": "899f006dd05a",
   "1mep537": "983e3185ff5c",
   "1mfpjxx": "cd0129c1e91e",
   "1mg2y6m": "294b86ae55cd",
@@ -8325,14 +8336,14 @@
   "1qxaqxl": "7dae16800f62",
   "1r1l7s0": "cb64a6b445e8",
   "1r378zd": "ebb7cd7179e1",
-  "1r4vuw7": "c6cdb453db09",
+  "1r4vuw7": "62caeac8b5bb",
   "1r5phb7": "bad598036636",
   "1r8qu0w": "0aeb0cfb50b4",
   "1ruom6l": "c6c7939a2521",
   "1rw3390": "9abc63197c8b",
   "1s2nms6": "9f9893aca4b2",
   "1s6rde2": "fc4399b754ea",
-  "1s7o8xm": "0ed9a297b3f3",
+  "1s7o8xm": "e87570f0075d",
   "1s8r75o": "565030a1800b",
   "1shbm9m": "b276207a5f51",
   "1snx6ku": "1a37f4208811",
@@ -8408,7 +8419,7 @@
   "3j9qny": "9d851b27f874",
   "3ljuqs": "7b3ae36a0636",
   "3lrxx8": "6ec1382e4e02",
-  "3o5gtz": "215e96000b89",
+  "3o5gtz": "f89b42f0bf0b",
   "3oh5y4": "f65490dda45e",
   "3sph0n": "f1e34d8e45eb",
   "3u5ltd": "c40915db310b",
@@ -8435,7 +8446,6 @@
   "63pqnc": "560e4f988d1d",
   "63tlzy": "38998bb84d14",
   "67qvjl": "864437e169ee",
-  "6dwv8c": "2a0a27796346",
   "6fvx38": "de715de56340",
   "6hmcvt": "8e08f8937430",
   "6k5zc9": "d362ac2d9100",
@@ -8629,7 +8639,7 @@
   "od9cm": "b68dfa598478",
   "odu70i": "4f017552087f",
   "ogy1u0": "4b8817b8ad63",
-  "ohl6gn": "e0d2fa25b905",
+  "ohl6gn": "af856d303714",
   "ojrnr1": "5f8b583f2f48",
   "om56p8": "c78bd4112832",
   "oob9np": "84751807fc55",
@@ -8665,7 +8675,7 @@
   "ri6s1t": "398335dd434f",
   "roypqu": "e75dac40e76a",
   "rp9cxz": "8511aec63bb2",
-  "ruixa6": "e6cf5fd385d9",
+  "ruixa6": "79011e1eac3d",
   "ruteih": "52e9357189ad",
   "s2uckh": "0352caf8c130",
   "sasoq8": "6a541877339a",
@@ -8696,7 +8706,7 @@
   "v3ir2n": "e8c91af89a37",
   "vfp5ha": "56056c1d68fd",
   "vfy871": "2788f3e2cb55",
-  "vjjm8g": "4c3ecfeef718",
+  "vjjm8g": "a9f53fae4c77",
   "vy2g65": "49e2997af788",
   "w62d5a": "007bf057501a",
   "wapqva": "a89485a279e6",
@@ -8728,7 +8738,7 @@
   "y2zk7u": "8ff08f1d984e",
   "y6e0qf": "58376ecc83b8",
   "yax16u": "46531820b6df",
-  "yjuoa9": "dd9522c29d01",
+  "yjuoa9": "910468f2c142",
   "yq7c00": "f5cef1e27018",
   "yrn7wf": "414159bb9949",
   "z8b7og": "afd3ada06d82",
@@ -9191,8 +9201,8 @@
   "10e4i64": {
    "added": "2026-11-12",
    "chars": 1163,
-   "hash": "6cb5e9474eaf",
-   "lastmod": "2026-12-01",
+   "hash": "2e3a2dc840df",
+   "lastmod": "2026-12-02",
    "links": 8,
    "name": "港南台バース",
    "type": "ShoppingCenter"
@@ -9227,8 +9237,8 @@
   "11hk0oh": {
    "added": "2026-11-23",
    "chars": 785,
-   "hash": "cf7ede484cda",
-   "lastmod": "2026-12-01",
+   "hash": "2c104bed1dc7",
+   "lastmod": "2026-12-02",
    "links": 25,
    "name": "セブン-イレブン 横浜根岸3丁目店",
    "type": "ConvenienceStore"
@@ -9254,8 +9264,8 @@
   "11zsskf": {
    "added": "2026-11-13",
    "chars": 2894,
-   "hash": "4918b695ef3e",
-   "lastmod": "2026-12-01",
+   "hash": "3731432d16af",
+   "lastmod": "2026-12-02",
    "links": 106,
    "name": "横浜開港資料館",
    "type": "Museum"
@@ -9290,8 +9300,8 @@
   "12lvdp1": {
    "added": "2026-11-29",
    "chars": 1004,
-   "hash": "03b0aa9d952a",
-   "lastmod": "2026-12-01",
+   "hash": "960972d37b8b",
+   "lastmod": "2026-12-02",
    "links": 25,
    "name": "根岸森林公園",
    "type": "Park"
@@ -9407,8 +9417,8 @@
   "14kb91d": {
    "added": "2026-11-23",
    "chars": 986,
-   "hash": "0e823c6ea5c5",
-   "lastmod": "2026-12-01",
+   "hash": "9a5bfd7c4f08",
+   "lastmod": "2026-12-02",
    "links": 26,
    "name": "セブン-イレブン 横浜本牧三渓園店",
    "type": "ConvenienceStore"
@@ -9669,8 +9679,8 @@
   "18oli3m": {
    "added": "2026-11-23",
    "chars": 1437,
-   "hash": "9a196e09eba9",
-   "lastmod": "2026-12-01",
+   "hash": "f0767df7fa1a",
+   "lastmod": "2026-12-02",
    "links": 31,
    "name": "イオン本牧店",
    "type": "ShoppingCenter"
@@ -9723,8 +9733,8 @@
   "1acjo35": {
    "added": "2026-11-23",
    "chars": 1322,
-   "hash": "70e1356cb5f3",
-   "lastmod": "2026-12-01",
+   "hash": "75aaa21338cd",
+   "lastmod": "2026-12-02",
    "links": 31,
    "name": "横浜市中スポーツセンター",
    "type": "SportsActivityLocation"
@@ -9732,8 +9742,8 @@
   "1as3aor": {
    "added": "2026-11-23",
    "chars": 2855,
-   "hash": "dd856bcd6992",
-   "lastmod": "2026-12-01",
+   "hash": "4ea4d4ed9ce0",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "コート・ダジュール 横浜関内店（カラオケ）",
    "type": "EntertainmentBusiness"
@@ -9831,8 +9841,8 @@
   "1c3a8nb": {
    "added": "2026-11-30",
    "chars": 2916,
-   "hash": "0875cd489385",
-   "lastmod": "2026-12-01",
+   "hash": "8d8dc08276c8",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "JR関内駅",
    "type": "Place"
@@ -9930,7 +9940,7 @@
   "1dsid6h": {
    "added": "2026-11-23",
    "chars": 2814,
-   "hash": "4d3b5f7b521e",
+   "hash": "03ec4ea6e955",
    "lastmod": "2026-12-02",
    "links": 106,
    "name": "Hair & Make Passo（伊勢佐木長者町の美容室）",
@@ -9939,7 +9949,7 @@
   "1e00jkn": {
    "added": "2026-11-23",
    "chars": 1268,
-   "hash": "6261fb319c99",
+   "hash": "fece980c4a42",
    "lastmod": "2026-12-02",
    "links": 31,
    "name": "本牧原地域ケアプラザ",
@@ -9975,7 +9985,7 @@
   "1eytbpp": {
    "added": "2026-11-23",
    "chars": 1165,
-   "hash": "213959069722",
+   "hash": "dd31015b5a0a",
    "lastmod": "2026-12-02",
    "links": 31,
    "name": "杉本家（山手駅前・着物のお手入れ）",
@@ -10029,8 +10039,8 @@
   "1foghqo": {
    "added": "2026-11-23",
    "chars": 1030,
-   "hash": "3677a44deed1",
-   "lastmod": "2026-12-01",
+   "hash": "ee89e09a5662",
+   "lastmod": "2026-12-02",
    "links": 30,
    "name": "セブン-イレブン 横浜本牧2丁目店",
    "type": "ConvenienceStore"
@@ -10047,7 +10057,7 @@
   "1g6k9vu": {
    "added": "2026-11-23",
    "chars": 1057,
-   "hash": "bcb68a7022ae",
+   "hash": "f9b3d60d5d2d",
    "lastmod": "2026-12-02",
    "links": 31,
    "name": "簑沢地域ケアプラザ",
@@ -10092,8 +10102,8 @@
   "1h96vr8": {
    "added": "2026-11-23",
    "chars": 2968,
-   "hash": "7a4744e6d4cd",
-   "lastmod": "2026-12-01",
+   "hash": "0be6dbb8744e",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "眼鏡市場 伊勢佐木モール店",
    "type": "ShoppingCenter"
@@ -10416,7 +10426,7 @@
   "1menr45": {
    "added": "2026-11-23",
    "chars": 1117,
-   "hash": "85b1b289db8b",
+   "hash": "1e0d41cf700b",
    "lastmod": "2026-12-02",
    "links": 28,
    "name": "ノジマ本牧店（家電）",
@@ -10443,8 +10453,8 @@
   "1mxkz1g": {
    "added": "2026-11-23",
    "chars": 2625,
-   "hash": "bf82acd9e3a7",
-   "lastmod": "2026-12-01",
+   "hash": "a60ec458de25",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "パセラリゾーツ 横浜関内店（カラオケ）",
    "type": "EntertainmentBusiness"
@@ -10469,9 +10479,9 @@
   },
   "1n4x9nx": {
    "added": "2026-11-12",
-   "chars": 3451,
-   "hash": "8a15317355e6",
-   "lastmod": "2026-12-01",
+   "chars": 3460,
+   "hash": "188cc6955095",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "MARK IS みなとみらい",
    "type": "ShoppingCenter"
@@ -10677,7 +10687,7 @@
   "1retrjv": {
    "added": "2026-11-23",
    "chars": 1417,
-   "hash": "4434b4b6d87f",
+   "hash": "fb389a0a2775",
    "lastmod": "2026-12-02",
    "links": 31,
    "name": "本牧プラウド（美容院）",
@@ -10686,8 +10696,8 @@
   "1rkdk6a": {
    "added": "2026-11-22",
    "chars": 3256,
-   "hash": "67ef0a26f2bc",
-   "lastmod": "2026-12-01",
+   "hash": "fdde566ba1a8",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "BASEGATE横浜関内（関内駅前）",
    "type": "ShoppingCenter"
@@ -10776,8 +10786,8 @@
   "1tu0i12": {
    "added": "2026-11-23",
    "chars": 1149,
-   "hash": "86359ded57ed",
-   "lastmod": "2026-12-01",
+   "hash": "af296df5059c",
+   "lastmod": "2026-12-02",
    "links": 31,
    "name": "セブン-イレブン 横浜山手駅前店",
    "type": "ConvenienceStore"
@@ -10812,8 +10822,8 @@
   "1udotm9": {
    "added": "2026-11-13",
    "chars": 2849,
-   "hash": "3a25e6883890",
-   "lastmod": "2026-12-01",
+   "hash": "b5af228efa84",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "ニュースパーク（日本新聞博物館）",
    "type": "Museum"
@@ -10830,7 +10840,7 @@
   "1v3hrg4": {
    "added": "2026-11-30",
    "chars": 1142,
-   "hash": "7671203bd23f",
+   "hash": "984700370efb",
    "lastmod": "2026-12-02",
    "links": 9,
    "name": "JR港南台駅",
@@ -10955,10 +10965,10 @@
   },
   "1wyi05m": {
    "added": "2026-11-30",
-   "chars": 1844,
-   "hash": "4fd813069d62",
-   "lastmod": "2026-11-30",
-   "links": 92,
+   "chars": 1885,
+   "hash": "3814db9086e0",
+   "lastmod": "2026-12-02",
+   "links": 93,
    "name": "相鉄線 上星川駅",
    "type": "Place"
   },
@@ -10974,8 +10984,8 @@
   "1x4hjij": {
    "added": "2026-11-23",
    "chars": 1403,
-   "hash": "50ba5a529151",
-   "lastmod": "2026-12-01",
+   "hash": "f895f352339b",
+   "lastmod": "2026-12-02",
    "links": 31,
    "name": "横浜市中図書館（本牧）",
    "type": "Library"
@@ -11037,8 +11047,8 @@
   "1yp2vk1": {
    "added": "2026-11-30",
    "chars": 2757,
-   "hash": "761a92761670",
-   "lastmod": "2026-12-01",
+   "hash": "b0969a3264d5",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "市営地下鉄 伊勢佐木長者町駅",
    "type": "Place"
@@ -11208,8 +11218,8 @@
   "4edchx": {
    "added": "2026-11-23",
    "chars": 2956,
-   "hash": "31dff5860b22",
-   "lastmod": "2026-12-01",
+   "hash": "0b4fcb4be351",
+   "lastmod": "2026-12-02",
    "links": 104,
    "name": "不老町地域ケアプラザ",
    "type": "CivicStructure"
@@ -11234,9 +11244,9 @@
   },
   "4tc2jy": {
    "added": "2026-11-13",
-   "chars": 3004,
-   "hash": "8fb4797a5e8d",
-   "lastmod": "2026-12-01",
+   "chars": 3013,
+   "hash": "e2fe58b5456b",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "横浜みなとみらいホール",
    "type": "PerformingArtsTheater"
@@ -11279,9 +11289,9 @@
   },
   "68q4ac": {
    "added": "2026-11-13",
-   "chars": 3465,
-   "hash": "24c16268c659",
-   "lastmod": "2026-12-01",
+   "chars": 3456,
+   "hash": "f905338ab3e3",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "パシフィコ横浜",
    "type": "EventVenue"
@@ -11352,7 +11362,7 @@
   "7qg9t0": {
    "added": "2026-11-23",
    "chars": 1182,
-   "hash": "dd7cee396793",
+   "hash": "14746eb1893f",
    "lastmod": "2026-12-02",
    "links": 29,
    "name": "中本牧コミュニティハウス",
@@ -11424,7 +11434,7 @@
   "8kk2m5": {
    "added": "2026-11-23",
    "chars": 1155,
-   "hash": "090f1ce80c2a",
+   "hash": "c90982ff6a72",
    "lastmod": "2026-12-02",
    "links": 31,
    "name": "さゆり堂（山手駅前・タオルと印刷）",
@@ -11541,8 +11551,8 @@
   "atkn95": {
    "added": "2026-11-13",
    "chars": 684,
-   "hash": "b5878ac0907f",
-   "lastmod": "2026-12-01",
+   "hash": "822709f14784",
+   "lastmod": "2026-12-02",
    "links": 25,
    "name": "本牧市民・臨海公園",
    "type": "Park"
@@ -11567,9 +11577,9 @@
   },
   "bbqq7x": {
    "added": "2026-11-13",
-   "chars": 3069,
-   "hash": "42f71b02e06b",
-   "lastmod": "2026-12-01",
+   "chars": 3060,
+   "hash": "45ccc8e5cc03",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "三菱みなとみらい技術館",
    "type": "Museum"
@@ -11622,8 +11632,8 @@
   "c6a7kv": {
    "added": "2026-11-23",
    "chars": 2974,
-   "hash": "7e35670703ed",
-   "lastmod": "2026-12-01",
+   "hash": "09d34bb6a805",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "ローソン ダイワロイネットホテル横浜公園店",
    "type": "ConvenienceStore"
@@ -11639,9 +11649,9 @@
   },
   "csr15z": {
    "added": "2026-11-12",
-   "chars": 3203,
-   "hash": "acf6cb390414",
-   "lastmod": "2026-12-01",
+   "chars": 3212,
+   "hash": "da5d93b7d5ce",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "クイーンズスクエア横浜（みなとみらい東急スクエア）",
    "type": "ShoppingCenter"
@@ -11658,8 +11668,8 @@
   "cwv5hg": {
    "added": "2026-11-23",
    "chars": 2909,
-   "hash": "6e9a60a38437",
-   "lastmod": "2026-12-01",
+   "hash": "9050eb651759",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "横浜武道館（関内）",
    "type": "SportsActivityLocation"
@@ -11694,8 +11704,8 @@
   "d5u06k": {
    "added": "2026-11-23",
    "chars": 1180,
-   "hash": "8d08e6e6dfec",
-   "lastmod": "2026-12-01",
+   "hash": "8d3de96e860b",
+   "lastmod": "2026-12-02",
    "links": 32,
    "name": "トップ パルケ 山手店（スーパー）",
    "type": "GroceryStore"
@@ -11703,8 +11713,8 @@
   "d63d8s": {
    "added": "2026-11-20",
    "chars": 3147,
-   "hash": "2b4b57630dfc",
-   "lastmod": "2026-12-01",
+   "hash": "60cfeef7dbe7",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "のんびりんこ（中区の地域子育て支援拠点・belle横浜3F）",
    "type": "CivicStructure"
@@ -11738,9 +11748,9 @@
   },
   "dlyuk8": {
    "added": "2026-11-12",
-   "chars": 3002,
-   "hash": "a136e0af12f4",
-   "lastmod": "2026-12-01",
+   "chars": 3011,
+   "hash": "6ff5bfcbac9d",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "みなとみらい東急スクエア",
    "type": "ShoppingCenter"
@@ -11855,10 +11865,10 @@
   },
   "fh0k42": {
    "added": "2026-11-30",
-   "chars": 1861,
-   "hash": "8477716c1751",
-   "lastmod": "2026-11-30",
-   "links": 92,
+   "chars": 1902,
+   "hash": "a9aea27362c5",
+   "lastmod": "2026-12-02",
+   "links": 93,
    "name": "相鉄線 星川駅",
    "type": "Place"
   },
@@ -11910,8 +11920,8 @@
   "ftuevt": {
    "added": "2026-11-23",
    "chars": 1215,
-   "hash": "ad8c710fccd6",
-   "lastmod": "2026-12-01",
+   "hash": "42e03ff305e1",
+   "lastmod": "2026-12-02",
    "links": 30,
    "name": "大鳥中学校コミュニティハウス（本牧原）",
    "type": "CivicStructure"
@@ -12036,8 +12046,8 @@
   "hn1ug1": {
    "added": "2026-11-23",
    "chars": 2428,
-   "hash": "b224f7680786",
-   "lastmod": "2026-12-01",
+   "hash": "e61da3aa23d5",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "セブン-イレブン 横浜羽衣町2丁目店",
    "type": "ConvenienceStore"
@@ -12135,9 +12145,9 @@
   },
   "javyeq": {
    "added": "2026-11-23",
-   "chars": 3006,
-   "hash": "b31785e9dca6",
-   "lastmod": "2026-12-01",
+   "chars": 3015,
+   "hash": "619c98628884",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "横浜ベイホテル東急",
    "type": "Hotel"
@@ -12199,7 +12209,7 @@
   "kxot6k": {
    "added": "2026-11-23",
    "chars": 921,
-   "hash": "b8f5b5b218eb",
+   "hash": "a438c365949c",
    "lastmod": "2026-12-02",
    "links": 28,
    "name": "POLA 本牧",
@@ -12290,8 +12300,8 @@
   "m8ab5h": {
    "added": "2026-11-23",
    "chars": 2935,
-   "hash": "d426b2a49eb5",
-   "lastmod": "2026-12-01",
+   "hash": "03c6cc50603a",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "Ash 関内店（美容室）",
    "type": "HairSalon"
@@ -12325,8 +12335,8 @@
   },
   "nh3y7p": {
    "added": "2026-11-30",
-   "chars": 1614,
-   "hash": "3e50bf84d241",
+   "chars": 1612,
+   "hash": "416a52fd250c",
    "lastmod": "2026-12-02",
    "links": 92,
    "name": "JR磯子駅",
@@ -12442,9 +12452,9 @@
   },
   "phixwh": {
    "added": "2026-11-23",
-   "chars": 2916,
-   "hash": "60ddc092154e",
-   "lastmod": "2026-12-01",
+   "chars": 2907,
+   "hash": "40d11f68ab4e",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "デイリーヤマザキ パシフィコ横浜店",
    "type": "ConvenienceStore"
@@ -12569,7 +12579,7 @@
   "r90frm": {
    "added": "2026-11-23",
    "chars": 2946,
-   "hash": "d5aac8414fe5",
+   "hash": "2f704dda9fff",
    "lastmod": "2026-12-02",
    "links": 105,
    "name": "NOB Hair Design 伊勢佐木町（美容室）",
@@ -12596,7 +12606,7 @@
   "ri7qax": {
    "added": "2026-11-23",
    "chars": 1200,
-   "hash": "2fa6bbd7188b",
+   "hash": "9ddb3b439a2a",
    "lastmod": "2026-12-02",
    "links": 30,
    "name": "タッチまいはぁと（伊勢佐木町のアロマのお店）",
@@ -12605,7 +12615,7 @@
   "rlczi9": {
    "added": "2026-11-23",
    "chars": 1441,
-   "hash": "725d1f19e41f",
+   "hash": "f999f71ecc3c",
    "lastmod": "2026-12-02",
    "links": 31,
    "name": "Ash 本牧店（美容室）",
@@ -12730,9 +12740,9 @@
   },
   "ubsrwe": {
    "added": "2026-11-22",
-   "chars": 2794,
-   "hash": "a02df715a296",
-   "lastmod": "2026-12-01",
+   "chars": 2785,
+   "hash": "9dd94950ce00",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "横浜ティンバーワーフ（臨港パーク内）",
    "type": "Place"
@@ -12858,8 +12868,8 @@
   "wr3okz": {
    "added": "2026-11-30",
    "chars": 3045,
-   "hash": "cf68eabbfa6b",
-   "lastmod": "2026-12-01",
+   "hash": "281a3641799b",
+   "lastmod": "2026-12-02",
    "links": 105,
    "name": "みなとみらい線 日本大通り駅",
    "type": "Place"
@@ -12876,7 +12886,7 @@
   "xdq4pb": {
    "added": "2026-11-23",
    "chars": 1224,
-   "hash": "ed126b6e77cf",
+   "hash": "eb202b07e649",
    "lastmod": "2026-12-02",
    "links": 31,
    "name": "ファーマライズ薬局 新山下店",
@@ -12949,8 +12959,8 @@
   "yabbyg": {
    "added": "2026-11-12",
    "chars": 1281,
-   "hash": "1de52c11b20e",
-   "lastmod": "2026-12-01",
+   "hash": "48079b81704a",
+   "lastmod": "2026-12-02",
    "links": 31,
    "name": "三溪園",
    "type": "Park"
@@ -12967,7 +12977,7 @@
   "yghspw": {
    "added": "2026-11-23",
    "chars": 1187,
-   "hash": "b72123548288",
+   "hash": "0f2c858d855a",
    "lastmod": "2026-12-02",
    "links": 30,
    "name": "本牧和田地域ケアプラザ",
@@ -13012,8 +13022,8 @@
   "zfl31k": {
    "added": "2026-11-30",
    "chars": 2610,
-   "hash": "80f0928f47ba",
-   "lastmod": "2026-12-01",
+   "hash": "d4be47ee6f30",
+   "lastmod": "2026-12-02",
    "links": 104,
    "name": "JR石川町駅",
    "type": "Place"
