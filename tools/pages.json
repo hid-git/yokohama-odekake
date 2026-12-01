@@ -1274,8 +1274,9 @@
   "1c17tok": {
    "added": "2026-11-29",
    "chars": 2163,
+   "ended": true,
    "hash": "6d6e765c540b",
-   "lastmod": "2026-11-30",
+   "lastmod": "2026-12-01",
    "links": 12,
    "name": "パンどろぼう展（横浜赤レンガ倉庫）",
    "type": "TouristAttraction"
@@ -5206,11 +5207,11 @@
   },
   "f559rq": {
    "added": "2026-11-17",
-   "chars": 2189,
-   "hash": "423a50d44849",
-   "lastmod": "2026-11-30",
+   "chars": 2163,
+   "hash": "932bf20b241a",
+   "lastmod": "2026-12-01",
    "links": 12,
-   "name": "パンどろぼう展（横浜赤レンガ倉庫1号館）",
+   "name": "パンどろぼう展（横浜赤レンガ倉庫）",
    "type": "TouristAttraction"
   },
   "f5n1ze": {
@@ -7527,7 +7528,7 @@
  "gakudo": {
   "area/": {
    "chars": 2568,
-   "hash": "f58966725a8d",
+   "hash": "998fbea03035",
    "lastmod": "2026-12-01",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7622,10 +7623,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 15898,
-   "hash": "e4cb3416d102",
+   "chars": 15805,
+   "hash": "2976ec036bc1",
    "lastmod": "2026-12-01",
-   "links": 62,
+   "links": 61,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -7855,7 +7856,7 @@
   },
   "matome/": {
    "chars": 870,
-   "hash": "0297f2fe3268",
+   "hash": "1f08b5fc4e47",
    "lastmod": "2026-12-01",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -7886,10 +7887,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 19275,
-   "hash": "56ec47107216",
+   "chars": 19213,
+   "hash": "d9002ea64000",
    "lastmod": "2026-12-01",
-   "links": 260,
+   "links": 259,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -7903,7 +7904,7 @@
   },
   "matome/weekend/": {
    "chars": 18300,
-   "hash": "2a39ff961d7b",
+   "hash": "19306140d973",
    "lastmod": "2026-12-01",
    "links": 100,
    "name": "今週末（12月5日(土)・6日(日)）の横浜 子連れおでかけ・イベントまとめ",
@@ -8139,7 +8140,6 @@
   "1btxqex": "4c4fa0edd6cd",
   "1bv7b42": "9b91b6445819",
   "1bxocmz": "274bd167d23d",
-  "1c17tok": "dd641bd1813e",
   "1c1xkor": "1d75e20e3a67",
   "1c7kgk5": "530ce353550c",
   "1c9v7bp": "cd74f821cb71",
@@ -8492,7 +8492,7 @@
   "epmi8j": "429245f36cba",
   "f1durf": "18c9abfd6b03",
   "f3rco8": "982570e7466c",
-  "f559rq": "d0af35b77c25",
+  "f559rq": "dd641bd1813e",
   "f5n1ze": "c2429b0ec9cb",
   "fbnnop": "56f053fc1ef6",
   "fbujnc": "4cb08f41bbc9",
@@ -10123,10 +10123,10 @@
   },
   "1ikiitx": {
    "added": "2026-11-13",
-   "chars": 3983,
-   "hash": "efbabbe32fbe",
+   "chars": 3932,
+   "hash": "a58b077749a7",
    "lastmod": "2026-12-01",
-   "links": 105,
+   "links": 104,
    "name": "MARINE & WALK YOKOHAMA",
    "type": "ShoppingCenter"
   },
@@ -10214,7 +10214,7 @@
   "1jpsbg5": {
    "added": "2026-11-12",
    "chars": 3405,
-   "hash": "e20bdb8d99bd",
+   "hash": "18b891e95fb6",
    "lastmod": "2026-12-01",
    "links": 105,
    "name": "象の鼻テラス",
@@ -11726,7 +11726,7 @@
   "eizyq4": {
    "added": "2026-11-12",
    "chars": 3798,
-   "hash": "fefd8807a59c",
+   "hash": "283f9f6407e8",
    "lastmod": "2026-12-01",
    "links": 106,
    "name": "横浜赤レンガ倉庫",
@@ -11978,7 +11978,7 @@
   "hilv0a": {
    "added": "2026-11-13",
    "chars": 3613,
-   "hash": "dbc94b505396",
+   "hash": "9003fe2c0756",
    "lastmod": "2026-12-01",
    "links": 105,
    "name": "横浜港 大さん橋国際客船ターミナル",
@@ -12600,8 +12600,8 @@
   },
   "su1u2h": {
    "added": "2026-11-12",
-   "chars": 3838,
-   "hash": "44f92aec3a03",
+   "chars": 3841,
+   "hash": "328177ac6a5b",
    "lastmod": "2026-12-01",
    "links": 106,
    "name": "横浜ハンマーヘッド",
