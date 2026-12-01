@@ -577,6 +577,13 @@ def spot_page(b, area, d, spot_ids, track_url):
 {near_ev_html}
 {('<h2>このあたりのイベント</h2><ul class="links">' + ''.join(f'<li><a href="/event/{x["id"]}/">{E(x["t"])}</a>（{E(when_text(x)[:30])}）</li>' for x in evs) + '</ul>') if evs else ''}
 """
+    # 説明が短いとき（「駅にトイレなし。」など）は、ページにある中身（設備の有無・近くの授乳室・ごはん・イベント）を足して60字以上にする
+    if len(desc) < 60:
+        nos = [n for n, v in (("おむつ替えの台", b.get("d")), ("授乳室", b.get("f")), ("調乳のお湯", b.get("w"))) if v is False]
+        if nos and not re.search(r"トイレなし|記載なし|未確認", b.get("where") or ""): desc += "・".join(nos) + "はなし。"
+        more = [x for x, ok in (("近くの授乳室・おむつ替え", near), ("子連れで入れるごはん", sx.get("food") or sx.get("courts")), ("イベント・遊び場", evs or geo_ev)) if ok]
+        if more: desc += f"{d['areas'].get(area, '') or 'このあたり'}の" + "・".join(more) + "も載せています。"
+        desc = desc[:150]
     feats = [{"@type": "LocationFeatureSpecification", "name": n, "value": v} for n, v in (("おむつ替え", b.get("d")), ("授乳室", b.get("f")), ("調乳のお湯", b.get("w")), ("離乳食用の電子レンジ", b.get("mw"))) if isinstance(v, bool)]
     og = f"og/spot-{sid}.jpg"
     place = {"@context": "https://schema.org", "@type": spot_type(b["n"]), "name": short(b["n"]), "description": desc, "url": SITE + path, "image": [SITE + og],
