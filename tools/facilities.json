@@ -1359,40 +1359,46 @@
   "ward": "神奈川区",
   "name": "六角橋中学校コミュニティハウス",
   "addr": "六角橋5-33-1（六角橋中学校内）",
-  "tel": "",
+  "tel": "045-482-1149（開館中のみ）",
   "hours": "",
   "closed": "",
   "kids": "",
   "src": "https://www.city.yokohama.lg.jp/kanagawa/madoguchi-shisetsu/riyoshisetsu/shisetsu.html",
   "asof": "2026年11月24日",
   "src2": "https://www.city.yokohama.lg.jp/kanagawa/kosodate_kyoiku/kyoiku/school.html",
-  "asof2": "2026年11月28日"
+  "asof2": "2026年11月28日",
+  "src3": "https://kana-sisetu.jp/cm-rkty/access/rkty-access.html",
+  "asof3": "2026年12月2日"
  },
  {
   "type": "community",
   "ward": "神奈川区",
   "name": "幸ケ谷公園コミュニティハウス",
   "addr": "幸ケ谷4（幸ケ谷公園内）",
-  "tel": "",
+  "tel": "045-441-3788",
   "hours": "",
   "closed": "",
   "kids": "",
   "src": "https://www.city.yokohama.lg.jp/kanagawa/madoguchi-shisetsu/riyoshisetsu/shisetsu.html",
-  "asof": "2026年11月24日"
+  "asof": "2026年11月24日",
+  "src3": "https://www.city.yokohama.lg.jp/kanagawa/kusei/shiteikanrisha/kuminriyoushisetsu/shiteikanrishisetsu/kougaya.html",
+  "asof3": "2026年12月2日"
  },
  {
   "type": "community",
   "ward": "神奈川区",
   "name": "神奈川中学校コミュニティハウス",
   "addr": "西大口141（神奈川中学校内）",
-  "tel": "",
+  "tel": "045-421-5993（開館中のみ）",
   "hours": "",
   "closed": "",
   "kids": "",
   "src": "https://www.city.yokohama.lg.jp/kanagawa/madoguchi-shisetsu/riyoshisetsu/shisetsu.html",
   "asof": "2026年11月24日",
   "src2": "https://www.city.yokohama.lg.jp/kanagawa/kosodate_kyoiku/kyoiku/school.html",
-  "asof2": "2026年11月28日"
+  "asof2": "2026年11月28日",
+  "src3": "https://kana-sisetu.jp/jnty-top.html",
+  "asof3": "2026年12月2日"
  },
  {
   "type": "careplaza",
