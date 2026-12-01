@@ -9,7 +9,7 @@
 - sitemap.xml を全ページぶん作り直す。lastmod は中身が変わった日だけ新しくする（記録は tools/pages.json）。
 - index.html の目印（<!--PAGES:START--> 〜 <!--PAGES:END-->、<!--LD:START--> 〜 <!--LD:END-->）の間を書き直す。
 """
-import datetime, hashlib, html, json, os, re, sys
+import glob, datetime, hashlib, html, json, os, re, sys
 import urllib.parse
 from playwright.sync_api import sync_playwright
 
@@ -383,6 +383,21 @@ def split_venue(venue):
     return name, m.group(2), m.group(3).strip()
 
 
+KANJI_NUM = {"一": 1, "二": 2, "三": 3, "四": 4, "五": 5, "六": 6, "七": 7, "八": 8, "九": 9, "十": 10}
+
+
+def norm_street(s):
+    """構造化データの streetAddress 用に、町名＋番地だけを算用数字とハイフンで返す（建物名・階・説明は落とす。/spot/ の SPOT_ADDR と同じ書き方）。
+    例：「藤が丘1-24-7 ファミリーコーポマルイ208」→「藤が丘1-24-7」、「本牧三丁目5番1号」→「本牧3-5-1」。番地が読めなければ空。"""
+    s = (s or "").translate(str.maketrans("０１２３４５６７８９－ー―", "0123456789---"))
+    s = re.sub(r"([一二三四五六七八九十]+)丁目", lambda m: str(sum(KANJI_NUM[c] for c in m.group(1)) if m.group(1) != "十" else 10) + "-", s)
+    s = re.sub(r"(\d+)丁目", r"\1-", s)
+    s = re.sub(r"(\d+)番地?の?", r"\1-", s)
+    s = re.sub(r"(\d+)号", r"\1", s)
+    m = re.match(r"\s*([^\d\s・。、,]+?)(\d+(?:-\d+)*)", s)
+    return (m.group(1) + m.group(2)).rstrip("-") if m else ""
+
+
 def event_page(e, d, spot_ids, track_url):
     path = f"event/{e['id']}/"
     ward1 = e["ward"].split("・")[0]
@@ -468,6 +483,7 @@ def event_page(e, d, spot_ids, track_url):
 """
     ld = [cld]
     vname, vward, vstreet = split_venue(e["venue"])
+    vstreet = norm_street(vstreet)
     addr = {"@type": "PostalAddress", **({"streetAddress": vstreet} if vstreet else {}), "addressLocality": "横浜市" + (vward or ward1), "addressRegion": "神奈川県", "addressCountry": "JP"}
     g = (ex or {}).get("geo")
     geo = {"@type": "GeoCoordinates", "latitude": g[0], "longitude": g[1]} if g else None
@@ -493,6 +509,9 @@ def event_page(e, d, spot_ids, track_url):
         pl = {"@context": "https://schema.org", "@type": typ, "name": e["t"], "description": e["sum"], "url": url, "image": [SITE + "img/ogp.jpg"],
               "address": addr, **({"geo": geo} if geo else {}),
               "isAccessibleForFree": e["price"] == "free", "publicAccess": True, "touristType": "子ども連れの家族", "inLanguage": "ja"}
+        # 地図リンク：/spot/ と同じく、施設名（＋会場に書いた住所）で探す。会場が1か所に決まらないものには付けない
+        if _v and not re.search(r"各区|各地|市内各|\d+会場|か所|区内の会場|日によって違う|集合：|／|ほか|など", e.get("venue") or ""):
+            pl["hasMap"] = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(re.sub(r"\s*(B?\d+|[０-９]+)\s*(F|Ｆ|階).*$", "", re.sub(r"[（(].*?[）)]", "", vname)).strip() + (f" 横浜市{vward}{vstreet}" if vstreet else f" 横浜市{vward or ward1}"))
         ld.append(pl)
     og = f"og/{e['id']}.jpg"
     for x in ld:
@@ -507,12 +526,14 @@ def spot_page(b, area, d, spot_ids, track_url):
     has = [n for n, v in (("おむつ替え", b.get("d")), ("授乳室", b.get("f")), ("調乳のお湯", b.get("w")), ("離乳食のレンジ", b.get("mw"))) if v is True]
     # 検索する人は「何階？」を知りたいので、場所（○F・○階）が分かる施設は題名でそれを伝える
     floor = re.search(r"\d\s*[FＦ階]", b.get("where") or "")
+    # 同じ駅・施設に場所違いの項目（「京急 横浜駅（北）」「（中央）」など）があるときは、かっこ書きを残して題名・説明が重ならないようにする
+    nm = b["n"] if sum(1 for k in spot_ids if short(k) == short(b["n"])) > 1 else short(b["n"])
     extra = "・電子レンジ" if b.get("mw") else ""
-    title = f"{short(b['n'])}の授乳室は何階？おむつ替え・お湯{extra}｜KidsTrip" if floor else f"{short(b['n'])}の授乳室・おむつ替え・お湯{extra}｜KidsTrip"
+    title = f"{nm}の授乳室は何階？おむつ替え・お湯{extra}｜KidsTrip" if floor else f"{nm}の授乳室・おむつ替え・お湯{extra}｜KidsTrip"
     ar = d['areas'].get(area, '')
-    ar = "" if not ar or ar == short(b['n']) else f"（{ar}）"
+    ar = "" if not ar or ar == short(b['n']) or ar in nm else f"（{ar}）"
     # 検索結果で答え（どこにあるか）が先に見えるように、場所を先に書く
-    desc = (f"{short(b['n'])}{ar}の授乳室・おむつ替えの場所：{b['where']}。" if b.get("where") else f"{short(b['n'])}{ar}の赤ちゃん設備。") + ("・".join(has) + "あり。" if has else "")
+    desc = (f"{nm}{ar}の授乳室・おむつ替えの場所：{b['where']}。" if b.get("where") else f"{nm}{ar}の赤ちゃん設備。") + ("・".join(has) + "あり。" if has else "")
     desc = desc[:150]
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), (short(b["n"]), "")])
     se = d.get("_ev_of_spot", {}).get(b["n"])
@@ -1355,7 +1376,7 @@ def eki_page(d, spots, spot_ids, track_url):
         cls = "y" if dv is True else "n" if dv is False else "u"
         sub = "改札外" if "改札外だけ" in w or "改札外のトイレ" in w else "改札内・外" if "改札内・改札外" in w else ""
         return f'<td class="{cls}">{txt}' + (f'<br><span class="small">{sub}</span>' if sub else "") + "</td>"
-    secs = []; seen = set(); total = 0; yes = 0
+    secs = []; seen = set(); total = 0; yes = 0; listed = []
     for co, pfs, lines in EKI_LINES:
         rows = []
         for ln, sts in lines:
@@ -1375,6 +1396,7 @@ def eki_page(d, spots, spot_ids, track_url):
                     label = st + ((suf if suf.startswith("（") else " " + suf) if suf else "")
                     memo = re.sub(r"（くわしい場所は[^）]*）", "", b.get("where", ""))[:60]
                     r.append(f'<tr><th scope="row"><a href="/spot/{spot_ids[n]}/">{E(label)}</a></th>{cell(b)}<td class="small">{E(memo)}</td></tr>')
+                    if n not in listed: listed.append(n)
             if r: rows.append(f'<h3>{E(ln)}</h3><table class="bm"><thead><tr><th>駅</th><th>おむつ替え</th><th>場所・メモ</th></tr></thead><tbody>{"".join(r)}</tbody></table>')
         secs.append(f'<h2>{E(co)}</h2>' + "".join(rows))
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), ("駅のおむつ替え一覧", "")])
@@ -1387,7 +1409,9 @@ def eki_page(d, spots, spot_ids, track_url):
 <p class="small">間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
     title = f"横浜市内の駅のおむつ替え一覧（路線別・{total}駅）｜KidsTrip"
     desc = f"横浜市内の駅{total}か所のトイレにおむつ替えの台があるかを、JR・京急・相鉄・東急・市営地下鉄・みなとみらい線・シーサイドラインの路線ごとに。トイレがない駅、改札の外にある駅も。"
-    return [("eki/", page(title, desc, "eki/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜市内の駅のおむつ替え一覧", "url": SITE + "eki/", "inLanguage": "ja"}, cld], track_url=track_url, tpage="eki/"))]
+    return [("eki/", page(title, desc, "eki/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜市内の駅のおむつ替え一覧", "url": SITE + "eki/", "inLanguage": "ja"}, cld,
+        {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜市内の駅のおむつ替え一覧", "numberOfItems": len(listed),
+         "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[n]}/", "name": n} for i, n in enumerate(listed)]}], track_url=track_url, tpage="eki/"))]
 
 
 def index_pages(d, spots, spot_ids, track_url, form_url):
@@ -1643,6 +1667,19 @@ def main():
     src = re.sub(r"<!--LD:START-->.*?<!--LD:END-->", lambda _: f"<!--LD:START-->{ld}<!--LD:END-->", src, flags=re.S)
     open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(src)
     print(f"住所 {sum(1 for n in spots if d['extra']['sp'].get(n, {}).get('addr'))}/{len(spots)}  同じ座標の組 {len(new_man['geo_dup'])}")
+    # 題名・説明が同じページ（検索で重複と見られる）が出たら知らせる。駅・施設を二重に登録したときや、名前のかっこ書きを落としたときに起きる
+    seen_t, seen_d = {}, {}
+    for top in ("event", "spot", "area", "eki", "matome", "gakudo"):
+        for f in sorted(glob.glob(os.path.join(ROOT, top, "**", "index.html"), recursive=True)):
+            h = open(f, encoding="utf-8").read(20000)
+            if 'content="noindex' in h: continue
+            rel = os.path.relpath(os.path.dirname(f), ROOT) + "/"
+            mt = re.search(r"<title>(.*?)</title>", h, re.S); md = re.search(r'<meta name="description" content="(.*?)"', h)
+            if mt: seen_t.setdefault(mt.group(1), []).append(rel)
+            if md: seen_d.setdefault(md.group(1), []).append(rel)
+    for kind, m in (("題名", seen_t), ("説明", seen_d)):
+        for k, v in m.items():
+            if len(v) > 1: print(f"注意：{kind}が同じページ →", " / ".join(v), "|", k[:50])
     print(f"og {og_made}  event {len(built['event'])}  spot {len(built['spot'])}  ended {sum(1 for k in ('event','spot') for v in new_man[k].values() if v.get('ended'))}  sitemap {len(urls)}")
 
 
