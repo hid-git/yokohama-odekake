@@ -35,5 +35,3 @@
 - 12/19／西区キャンドルアート2026（17:00〜19:00、雨天中止）／グランモール公園 美術の広場（西区）／ヨコハマ経済新聞「ヨコハマミライト2026 まるごとガイド」 https://www.hamakei.com/column/429 （12/1時点）／子ども向けの中身（キャンドルづくりなど）を西区の公式で確かめる（12/2）
 - 2027/1/31(日)午後／オセロ予選会（小学生）／川和小学校コミュニティハウス（都筑区）／コミュニティハウスだより11月号の「12月〜1月のイベント（予定）」（利用者が送った画面、12/2）／時間・申込を館のページで確かめる。勝田小コミハの「都筑の小学生オセロチャンピオン予選会」（1/17）と同じ大会の別会場かも
 
-## 区の赤ちゃん教室（日にちがPDFにあり、ここから開けない。2026年12月2日）
-- 緑区「赤ちゃん教室」：区内14会場・予約不要・10:00〜11:30。日程はPDF https://www.city.yokohama.lg.jp/midori/kosodate_kyoiku/kosodateshien/umareta/sa-5-akachan.files/R8midorikuakachan.pdf （ページ https://www.city.yokohama.lg.jp/midori/kosodate_kyoiku/kosodateshien/umareta/sa-5-akachan.html）
