@@ -3499,8 +3499,8 @@
   },
   "1uvv7su": {
    "added": "2026-12-03",
-   "chars": 1211,
-   "hash": "c4c6408efd77",
+   "chars": 1164,
+   "hash": "1e956755dbb1",
    "lastmod": "2026-12-03",
    "links": 9,
    "name": "シロイルカ水中パフォーマンス（八景島シーパラダイス・平日だけ）",
@@ -6402,6 +6402,15 @@
    "name": "金沢地区センターのプレイルーム（金沢区）",
    "type": "TouristAttraction"
   },
+  "mgsaw7": {
+   "added": "2026-12-03",
+   "chars": 1326,
+   "hash": "4b9897a7fe7c",
+   "lastmod": "2026-12-03",
+   "links": 9,
+   "name": "シロイルカごはん＆サイン出し体験（八景島シーパラダイス・土日祝）",
+   "type": "TouristAttraction"
+  },
   "mhcae3": {
    "added": "2026-11-13",
    "chars": 673,
@@ -7912,7 +7921,7 @@
  "gakudo": {
   "area/": {
    "chars": 2628,
-   "hash": "e1e276d1205e",
+   "hash": "afb2e71f57f0",
    "lastmod": "2026-12-03",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7967,10 +7976,10 @@
    "type": "CollectionPage"
   },
   "area/kanazawa/": {
-   "chars": 10610,
-   "hash": "0ffa771312dc",
+   "chars": 10698,
+   "hash": "2bb72236b0c3",
    "lastmod": "2026-12-03",
-   "links": 37,
+   "links": 38,
    "name": "金沢区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8240,7 +8249,7 @@
   },
   "matome/": {
    "chars": 881,
-   "hash": "3a507fe75f92",
+   "hash": "92b0c6036c75",
    "lastmod": "2026-12-03",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8279,10 +8288,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 56804,
-   "hash": "b612ba3f8501",
+   "chars": 57037,
+   "hash": "ebbccbe3444a",
    "lastmod": "2026-12-03",
-   "links": 367,
+   "links": 368,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -8987,6 +8996,7 @@
   "m4bdug": "8dded8c33305",
   "m5q357": "3e1a2f6be036",
   "ma2ecn": "ceb4567653d9",
+  "mgsaw7": "b7346351ad3a",
   "mhcae3": "db1abf275f2f",
   "mowi0u": "04aaa719ad45",
   "mr52nc": "c1546010ca6b",
@@ -11794,10 +11804,10 @@
   },
   "8g415g": {
    "added": "2026-11-13",
-   "chars": 1309,
-   "hash": "d3c9211f96cc",
+   "chars": 1372,
+   "hash": "16966cb4ad70",
    "lastmod": "2026-12-03",
-   "links": 28,
+   "links": 29,
    "name": "横浜・八景島シーパラダイス",
    "type": "Aquarium"
   },
