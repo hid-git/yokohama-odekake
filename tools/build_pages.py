@@ -401,33 +401,39 @@ def norm_street(s):
 WARD_NEAR = {"鶴見区":["神奈川区","港北区"],"神奈川区":["鶴見区","港北区","西区","保土ケ谷区"],"西区":["神奈川区","中区","南区","保土ケ谷区"],"中区":["西区","南区","磯子区"],"南区":["西区","中区","磯子区","港南区","保土ケ谷区"],"港南区":["南区","磯子区","金沢区","栄区","戸塚区","保土ケ谷区"],"保土ケ谷区":["神奈川区","西区","南区","港南区","戸塚区","旭区","緑区"],"旭区":["保土ケ谷区","緑区","瀬谷区","泉区","戸塚区"],"磯子区":["中区","南区","港南区","金沢区"],"金沢区":["磯子区","港南区","栄区"],"港北区":["鶴見区","神奈川区","都筑区","緑区"],"緑区":["港北区","都筑区","青葉区","旭区","保土ケ谷区"],"青葉区":["都筑区","緑区"],"都筑区":["港北区","緑区","青葉区"],"戸塚区":["保土ケ谷区","港南区","栄区","泉区","旭区"],"栄区":["港南区","金沢区","戸塚区"],"泉区":["戸塚区","旭区","瀬谷区"],"瀬谷区":["旭区","泉区"]}
 
 
-def related_html(e, d, skip=()):
-    """個別ページの上のほうに出す「同じ区・となりの区のこれからのイベント」（1ページで帰る人を減らすため。2026年12月2日）"""
+def related_ids(e, d):
+    """同じ日に、同じ区・となりの区で開かれるイベント（別の日のものは出さない。利用者の希望、2026年12月2日）"""
     w1 = (e.get("ward") or "").split("・")[0]
-    if w1 not in WARD_NEAR:
-        return ""
+    if w1 not in WARD_NEAR or e["kind"] != "limited":
+        return []
     near = set(WARD_NEAR[w1])
+    est = e.get("stop") or {}
+    mine = [k for k in e.get("days") or [] if iso(k) >= TODAY and k not in est]
     rows = []
     for x in d["events"]:
-        if x["id"] == e["id"] or x["id"] in skip or x["kind"] != "limited" or x["t"] == e["t"]:
+        if x["id"] == e["id"] or x["kind"] != "limited" or x["t"] == e["t"]:
             continue
         xw = (x.get("ward") or "").split("・")[0]
         if xw != w1 and xw not in near:
             continue
         st = x.get("stop") or {}
-        fut = [k for k in x.get("days") or [] if iso(k) >= TODAY and k not in st]
-        if not fut:
-            continue
-        rows.append((xw != w1, iso(fut[0]), x, fut))
-    rows.sort(key=lambda r: (r[0], r[1]))
+        both = [k for k in mine if k in (x.get("days") or []) and k not in st]
+        if both:
+            rows.append((xw != w1, iso(both[0]), x, both))
+    rows.sort(key=lambda r: (r[0], r[1], r[2]["t"]))
     same = [r for r in rows if not r[0]][:6]
     rows = same + [r for r in rows if r[0]][:8 - len(same)]
-    rows.sort(key=lambda r: r[1])
+    rows.sort(key=lambda r: (r[1], r[0]))
+    return rows
+
+
+def related_html(e, d, rows):
     if not rows:
         return ""
-    li = "".join(f'<li><a href="/event/{x["id"]}/" data-act="related">{E(x["t"])}</a>（{E(jp_date(fut[0]))}{"〜" if len(fut) > 1 else ""}・{E(x["ward"].split("・")[0])}）</li>' for _, _, x, fut in rows)
+    w1 = (e.get("ward") or "").split("・")[0]
+    li = "".join(f'<li><a href="/event/{x["id"]}/" data-act="related">{E(x["t"])}</a>（{E("・".join(jp_date(k) for k in both[:3]))}{"ほか" if len(both) > 3 else ""}・{E(x["ward"].split("・")[0])}）</li>' for _, _, x, both in rows)
     more = (f'<a class="btn" href="/area/{WARD_SLUG[w1]}/" data-act="related">{E(w1)}の施設・遊び場とイベント</a>' if w1 in WARD_SLUG else "") + '<a class="btn" href="/matome/weekend/" data-act="related">今週末のイベントをまとめて見る</a>'
-    return f'<h2>{E(w1)}・となりの区のこれからの親子イベント</h2><ul class="links">{li}</ul><div class="btns">{more}</div>'
+    return f'<h2>同じ日に{E(w1)}・となりの区で開かれる親子イベント</h2><ul class="links">{li}</ul><div class="btns">{more}</div>'
 
 
 def event_page(e, d, spot_ids, track_url):
@@ -474,10 +480,12 @@ def event_page(e, d, spot_ids, track_url):
         f'<li><a href="/event/{x["id"]}/">{E(x["t"])}</a>（{E(str(x.get("place", "")).replace("（", "・").split("・")[0])}）</li>' for x in plays[:8]) + "</ul>") if plays else ""
     sn = d.get("_spot_of_ev", {}).get(e["id"])
     same_spot = (f'<p class="tip">👶 {E(short(sn))}の授乳室・おむつ替え・お湯の場所（何階のどこか・パパも使えるか）は、<a href="/spot/{spot_ids[sn]}/">{E(short(sn))}の授乳室・おむつ替えのページ</a>にまとめています。</p>') if sn else ""
+    rel = related_ids(e, d)
+    rel_ids = {r[2]["id"] for r in rel}
     sameday_html = ""
     if e["kind"] == "limited" and e.get("days"):
         d0 = e["days"][0]
-        same = [x for x in d["events"] if x["id"] != e["id"] and x["kind"] == "limited" and d0 in (x.get("days") or [])]
+        same = [x for x in d["events"] if x["id"] != e["id"] and x["id"] not in rel_ids and x["kind"] == "limited" and d0 in (x.get("days") or [])]
         same.sort(key=lambda x: (w1 not in (x.get("ward") or ""), x["t"]))
         if same:
             sameday_html = (f'<h2>{E(jp_date(d0))}に開かれるほかの親子イベント</h2><ul class="links">' + "".join(
@@ -503,7 +511,7 @@ def event_page(e, d, spot_ids, track_url):
 <a class="btn" href="/?e={E(e['id'])}">一覧で見る（行き方・近くのごはん）</a>
 {'' if e.get('noShare') else '<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>\n<a class="btn line" href="' + E(line_url(share_text)) + '" target="_blank" rel="noopener">LINEで送る</a>'}</div>
 </article>
-{related_html(e, d)}
+{related_html(e, d, rel)}
 {same_spot}
 {f'<h2>近くのおむつ替え・授乳室・お湯（{E(d["areas"].get(area, ""))}）</h2>' + matrix(babies, spot_ids) if babies else near_spots_html}
 {acc_html}
