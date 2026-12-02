@@ -1259,15 +1259,48 @@ def matome_pages(d, track_url):
     emit("christmas", "横浜のクリスマスイベントまとめ【子連れ・親子向け】", f"横浜のクリスマスイベント 子連れ・親子向けまとめ（{len(xm)}件）｜KidsTrip",
          f"横浜市内の子ども・親子向けクリスマスイベント{len(xm)}件。サンタのグリーティング、リース・ツリーの工作、おはなし会、イルミネーションなど。", lead, _by_first(xm), xm + xs_on, extra, count=len(xm))
 
-    # 3) 雨の日
+    # 3) 雨の日（2026年12月2日：いつでも行ける屋内の遊び場・施設を、種類と区ごとに先に並べる。利用者の希望）
     rn = [e for e in lim if e.get("rain") == "ok" and re.search(r"屋内|館内|室内", str(e.get("place", "")))]
     rp = [e for e in ong if e.get("price") == "free" and play_ok(e) and re.search(r"屋内|館内|室内", str(e.get("place", "")))]
-    extra = (f'<h2 id="splay">雨の日の無料の室内遊び場</h2><p>地区センターのプレイルームや子育て支援拠点など、無料の室内遊び場を{len(rp)}か所載せています。区ごとの一覧から探せます：' +
+    def _indoor(e):
+        return e.get("rain") == "ok" or re.search(r"屋内|館内|室内", str(e.get("place", "")))
+    def _seasonal(e):
+        return bool(re.search(r"\d+/\d+〜", str(e.get("period", ""))))
+    rin = [e for e in ong if _indoor(e) and not e.get("freeplay") and "休館中" not in str(e.get("period", ""))]
+    paid = [e for e in rin if e.get("paidplay") and not _seasonal(e)]
+    facil = [e for e in rin if not e.get("paidplay") and not _seasonal(e)]
+    seas = [e for e in rin if _seasonal(e)]
+    def _by_ward(xs):
+        wards = list(WARD_SLUG.keys())
+        key = lambda e: (wards.index(e["ward"].split("・")[0]) if e.get("ward", "").split("・")[0] in wards else 99, e["t"])
+        h, cur = "", None
+        for e in sorted(xs, key=key):
+            w = e.get("ward", "").split("・")[0] or "そのほか"
+            if w != cur:
+                h += ("</ul>" if cur is not None else "") + f'<h3>{E(w)}</h3><ul class="links">'
+                cur = w
+            h += matome_item(e)
+        return h + ("</ul>" if cur is not None else "")
+    places = ""
+    if paid:
+        places += f'<h2 id="spaid">有料の屋内遊び場・キッズパーク（{len(paid)}か所）</h2><p>ボールプール・トランポリン・砂場などのある、時間制の屋内遊び場です。料金・対象年齢は名前を押して確かめてください。</p>' + _by_ward(paid)
+    if facil:
+        places += f'<h2 id="sfacil">博物館・科学館・水族館など 屋内で楽しめる施設（{len(facil)}か所）</h2><p>見学や体験ができる施設です。入館無料のところもあります。休館日は施設ごとに違います。</p>' + _by_ward(facil)
+    if seas:
+        places += f'<h2 id="sseason">いま開いている期間限定の屋内の展示・催し（{len(seas)}件）</h2>' + _by_ward(seas)
+    extra = (f'<h2 id="splay">雨の日の無料の室内遊び場（{len(rp)}か所）</h2><p>地区センターのプレイルーム、子育て支援拠点、親と子のつどいの広場など、無料の室内遊び場です。区ごとの一覧から探せます：' +
              " ".join(f'<a href="/area/{sl}/">{w}</a>' for w, sl in WARD_SLUG.items() if os.path.exists(os.path.join(ROOT, "area", sl))) + "</p>") if rp else ""
-    lead = (f"<p>雨の日でも開かれる、屋内の親子向けイベントを{len(rn)}件まとめました（会場が屋内で、公式に雨でも開くと書いてあるもの）。モールの工作・体験や、地区センター・図書館のおはなし会など。{count_line(rn)}</p>"
-            "<p>いつでも行ける無料の室内遊び場（地区センターのプレイルーム・子育て支援拠点）は、下の区ごとの一覧からどうぞ。</p>")
-    emit("rainy", "雨の日も行ける 横浜の屋内 子連れイベントまとめ", f"雨の日も行ける 横浜の屋内 子連れイベント（{len(rn)}件）｜KidsTrip",
-         f"雨でも開かれる横浜市内の屋内の親子向けイベント{len(rn)}件と、無料の室内遊び場{len(rp)}か所。モールの工作、おはなし会など。", lead, _by_first(rn), rn, extra)
+    toc = ('<p class="small">もくじ：' + " ／ ".join(x for x in [
+        f'<a href="#spaid">有料の屋内遊び場</a>' if paid else "", f'<a href="#sfacil">博物館・科学館など</a>' if facil else "",
+        f'<a href="#sseason">期間限定の展示</a>' if seas else "", '<a href="#sevents">雨でも開かれるイベント</a>' if rn else "",
+        '<a href="#splay">無料の室内遊び場</a>' if rp else ""] if x) + "</p>")
+    lead = (f"<p>雨の日でも子どもと行ける、横浜市内の屋内の遊び場・施設とイベントをまとめました。いつでも行ける有料の屋内遊び場が{len(paid)}か所、博物館・科学館などの施設が{len(facil)}か所、"
+            f"いま開いている期間限定の屋内の展示が{len(seas)}件、雨でも開かれる日にちの決まったイベントが{len(rn)}件、無料の室内遊び場が{len(rp)}か所です。</p>"
+            "<p>施設は区ごとに並べています。休館日・料金・対象年齢は施設ごとに違うので、名前を押して公式ページで確かめてください。</p>")
+    sec = toc + places + (f'<h2 id="sevents">雨でも開かれる屋内の親子イベント（{len(rn)}件）</h2>' + _by_first(rn) if rn else "")
+    emit("rainy", "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ", f"雨の日も行ける 横浜の屋内の遊び場・子連れイベント（{len(paid) + len(facil)}か所・{len(rn)}件）｜KidsTrip",
+         f"雨の日に子どもと行ける横浜の屋内の遊び場{len(paid)}か所、博物館・科学館など{len(facil)}か所、屋内イベント{len(rn)}件、無料の室内遊び場{len(rp)}か所。", lead, sec, paid + facil + seas + rn, extra,
+         count=len(paid) + len(facil) + len(seas) + len(rn))
 
     # 4) 無料
     fr = [e for e in lim if e.get("price") == "free"]
