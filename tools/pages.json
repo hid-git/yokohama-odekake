@@ -48,10 +48,10 @@
   },
   "10h18dd": {
    "added": "2026-11-16",
-   "chars": 1148,
-   "hash": "cb4ea0f67a13",
+   "chars": 1175,
+   "hash": "47415eb4635c",
    "lastmod": "2026-12-02",
-   "links": 19,
+   "links": 20,
    "name": "赤ちゃんとママのアットホームコンサート（中村地区センター）",
    "type": "Event"
   },
@@ -335,10 +335,10 @@
   },
   "12siovg": {
    "added": "2026-11-12",
-   "chars": 1341,
-   "hash": "14402c844f31",
+   "chars": 1368,
+   "hash": "481930bf6caa",
    "lastmod": "2026-12-02",
-   "links": 24,
+   "links": 25,
    "name": "緑区役所 クリスマス ハンドベル ロビーコンサート",
    "type": "Event"
   },
@@ -506,19 +506,19 @@
   },
   "148go4w": {
    "added": "2026-11-23",
-   "chars": 923,
-   "hash": "33fcfb41bc7a",
+   "chars": 970,
+   "hash": "e944b02e1714",
    "lastmod": "2026-12-02",
-   "links": 17,
+   "links": 18,
    "name": "ひよこのおはなし会（瀬谷図書館・0〜3歳）",
    "type": "Event"
   },
   "14a80q2": {
    "added": "2026-11-17",
-   "chars": 1146,
-   "hash": "a49fe4f4628c",
+   "chars": 1183,
+   "hash": "5bbaf98c916a",
    "lastmod": "2026-12-02",
-   "links": 17,
+   "links": 18,
    "name": "瀬谷南台こどものもりプレイパーク（瀬谷区）",
    "type": "Event"
   },
@@ -4974,6 +4974,15 @@
    "name": "子育てのいえわっ！ふる（港南区・親と子のつどいの広場）",
    "type": "TouristAttraction"
   },
+  "br010v": {
+   "added": "2026-12-02",
+   "chars": 956,
+   "hash": "08338b2c868f",
+   "lastmod": "2026-12-02",
+   "links": 8,
+   "name": "ぺんぎんおやこ広場（泉区の子育て支援者会場・毎週）",
+   "type": "TouristAttraction"
+  },
   "bt5cf2": {
    "added": "2026-11-12",
    "chars": 3390,
@@ -5094,10 +5103,10 @@
   },
   "cr2l24": {
    "added": "2026-11-16",
-   "chars": 895,
-   "hash": "874d994bc668",
+   "chars": 932,
+   "hash": "2f1998a7e287",
    "lastmod": "2026-12-02",
-   "links": 15,
+   "links": 16,
    "name": "すきっぷす♪のクリスマスのおはなし会（瀬谷地区センター）",
    "type": "Event"
   },
@@ -6538,10 +6547,10 @@
   },
   "oob9np": {
    "added": "2026-11-16",
-   "chars": 1205,
-   "hash": "bb5309f1eceb",
+   "chars": 1232,
+   "hash": "b5afe8171d17",
    "lastmod": "2026-12-02",
-   "links": 23,
+   "links": 24,
    "name": "プレイルームでお話会（藤棚地区センター）",
    "type": "Event"
   },
@@ -7269,6 +7278,15 @@
    "name": "親子おはなし会（保土ケ谷図書館・0〜2歳）",
    "type": "Event"
   },
+  "v9ayoj": {
+   "added": "2026-12-02",
+   "chars": 1469,
+   "hash": "8176cb7a1c81",
+   "lastmod": "2026-12-02",
+   "links": 20,
+   "name": "赤ちゃん教室（瀬谷区・0歳の第1子と保護者）",
+   "type": "Event"
+  },
   "vfp5ha": {
    "added": "2026-11-12",
    "chars": 3481,
@@ -7668,10 +7686,10 @@
   },
   "yrn7wf": {
    "added": "2026-11-17",
-   "chars": 2079,
-   "hash": "ab1c8e9a15a0",
+   "chars": 2106,
+   "hash": "c40651be4556",
    "lastmod": "2026-12-02",
-   "links": 23,
+   "links": 24,
    "name": "「ぽっぽっぽっ」とあそぼう！（野毛地区センター）",
    "type": "Event"
   },
@@ -7791,7 +7809,7 @@
  "gakudo": {
   "area/": {
    "chars": 2616,
-   "hash": "68ff1990df37",
+   "hash": "211dcda9ab31",
    "lastmod": "2026-12-02",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7830,10 +7848,10 @@
    "type": "CollectionPage"
   },
   "area/izumi/": {
-   "chars": 8281,
-   "hash": "72cc3b504f56",
+   "chars": 8367,
+   "hash": "3ace23ff8ebf",
    "lastmod": "2026-12-02",
-   "links": 24,
+   "links": 25,
    "name": "泉区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -7910,10 +7928,10 @@
    "type": "CollectionPage"
   },
   "area/seya/": {
-   "chars": 7304,
-   "hash": "0f413e267ab0",
+   "chars": 7358,
+   "hash": "ac9c5ea294d1",
    "lastmod": "2026-12-02",
-   "links": 27,
+   "links": 28,
    "name": "瀬谷区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -7958,10 +7976,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 15654,
-   "hash": "57bbde777562",
+   "chars": 15712,
+   "hash": "501acdf6b8c2",
    "lastmod": "2026-12-02",
-   "links": 344,
+   "links": 345,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -8119,17 +8137,17 @@
   },
   "matome/": {
    "chars": 870,
-   "hash": "d4f0882e3af2",
+   "hash": "edcceb8864ce",
    "lastmod": "2026-12-02",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 9142,
-   "hash": "90bf957c9da0",
+   "chars": 9316,
+   "hash": "5801672f1562",
    "lastmod": "2026-12-02",
-   "links": 53,
+   "links": 54,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
@@ -8150,10 +8168,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 19511,
-   "hash": "745581503a50",
+   "chars": 19573,
+   "hash": "0bd0f7999c11",
    "lastmod": "2026-12-02",
-   "links": 262,
+   "links": 263,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -8735,6 +8753,7 @@
   "bh95d9": "dcf1a1ca48e3",
   "borwmh": "a1a03f191dfb",
   "bpd866": "b9682dbc7fcc",
+  "br010v": "df1ccf62089e",
   "bt5cf2": "a9866634e4d9",
   "buqggh": "dc91488be9d6",
   "c21njq": "5c51a79eef5b",
@@ -8943,6 +8962,7 @@
   "v06ofb": "e4419c2c5f4f",
   "v2jmwb": "033a8fb18755",
   "v3ir2n": "e8c91af89a37",
+  "v9ayoj": "153137c60f9e",
   "vfp5ha": "56056c1d68fd",
   "vfy871": "2788f3e2cb55",
   "vjjm8g": "a9f53fae4c77",
