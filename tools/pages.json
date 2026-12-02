@@ -4497,6 +4497,15 @@
    "name": "あそびにきてね☆おはなしのへや（港南台地区センター）",
    "type": "Event"
   },
+  "895ntd": {
+   "added": "2026-12-02",
+   "chars": 2460,
+   "hash": "54389362514d",
+   "lastmod": "2026-12-02",
+   "links": 14,
+   "name": "ボーネルンド キドキド マークイズみなとみらい店（屋内あそび場）",
+   "type": "TouristAttraction"
+  },
   "8b24hd": {
    "added": "2026-11-17",
    "chars": 1072,
@@ -7836,7 +7845,7 @@
  "gakudo": {
   "area/": {
    "chars": 2621,
-   "hash": "5b67eb98ae32",
+   "hash": "2f3f73c3afb2",
    "lastmod": "2026-12-02",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7939,10 +7948,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 12091,
-   "hash": "79f9cf8ffd1f",
+   "chars": 12198,
+   "hash": "1aec1ec19993",
    "lastmod": "2026-12-02",
-   "links": 71,
+   "links": 72,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8164,7 +8173,7 @@
   },
   "matome/": {
    "chars": 881,
-   "hash": "9f8a4b286dc9",
+   "hash": "e74523a2771e",
    "lastmod": "2026-12-02",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8203,10 +8212,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 56703,
-   "hash": "3baeb99af1f9",
+   "chars": 56994,
+   "hash": "2ae5ec54bfd6",
    "lastmod": "2026-12-02",
-   "links": 367,
+   "links": 368,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -8738,6 +8747,7 @@
   "7rmv89": "eebe25b77328",
   "84f4xs": "b52031d9e031",
   "866l4c": "9565d5bf7072",
+  "895ntd": "0fdfad306116",
   "8b24hd": "17ffb92d1d60",
   "8bmrhi": "2e75cf7ed340",
   "8pj1g7": "7918aff6bf50",
