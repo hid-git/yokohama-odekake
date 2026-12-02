@@ -36,5 +36,4 @@
 - 2027/1/31(日)午後／オセロ予選会（小学生）／川和小学校コミュニティハウス（都筑区）／コミュニティハウスだより11月号の「12月〜1月のイベント（予定）」（利用者が送った画面、12/2）／時間・申込を館のページで確かめる。勝田小コミハの「都筑の小学生オセロチャンピオン予選会」（1/17）と同じ大会の別会場かも
 
 ## 区の赤ちゃん教室（日にちがPDFにあり、ここから開けない。2026年12月2日）
-- 都筑区「0歳児地域育児教室（赤ちゃん会）」：区内18会場・予約不要・10:00〜11:00。日程はPDF https://www.city.yokohama.lg.jp/tsuzuki/kosodate_kyoiku/kosodateshien/akachankai.files/0025_20260602.pdf （ページ https://www.city.yokohama.lg.jp/tsuzuki/kosodate_kyoiku/kosodateshien/akachankai.html）
 - 緑区「赤ちゃん教室」：区内14会場・予約不要・10:00〜11:30。日程はPDF https://www.city.yokohama.lg.jp/midori/kosodate_kyoiku/kosodateshien/umareta/sa-5-akachan.files/R8midorikuakachan.pdf （ページ https://www.city.yokohama.lg.jp/midori/kosodate_kyoiku/kosodateshien/umareta/sa-5-akachan.html）
