@@ -398,6 +398,38 @@ def norm_street(s):
     return (m.group(1) + m.group(2)).rstrip("-") if m else ""
 
 
+WARD_NEAR = {"鶴見区":["神奈川区","港北区"],"神奈川区":["鶴見区","港北区","西区","保土ケ谷区"],"西区":["神奈川区","中区","南区","保土ケ谷区"],"中区":["西区","南区","磯子区"],"南区":["西区","中区","磯子区","港南区","保土ケ谷区"],"港南区":["南区","磯子区","金沢区","栄区","戸塚区","保土ケ谷区"],"保土ケ谷区":["神奈川区","西区","南区","港南区","戸塚区","旭区","緑区"],"旭区":["保土ケ谷区","緑区","瀬谷区","泉区","戸塚区"],"磯子区":["中区","南区","港南区","金沢区"],"金沢区":["磯子区","港南区","栄区"],"港北区":["鶴見区","神奈川区","都筑区","緑区"],"緑区":["港北区","都筑区","青葉区","旭区","保土ケ谷区"],"青葉区":["都筑区","緑区"],"都筑区":["港北区","緑区","青葉区"],"戸塚区":["保土ケ谷区","港南区","栄区","泉区","旭区"],"栄区":["港南区","金沢区","戸塚区"],"泉区":["戸塚区","旭区","瀬谷区"],"瀬谷区":["旭区","泉区"]}
+
+
+def related_html(e, d, skip=()):
+    """個別ページの上のほうに出す「同じ区・となりの区のこれからのイベント」（1ページで帰る人を減らすため。2026年12月2日）"""
+    w1 = (e.get("ward") or "").split("・")[0]
+    if w1 not in WARD_NEAR:
+        return ""
+    near = set(WARD_NEAR[w1])
+    rows = []
+    for x in d["events"]:
+        if x["id"] == e["id"] or x["id"] in skip or x["kind"] != "limited" or x["t"] == e["t"]:
+            continue
+        xw = (x.get("ward") or "").split("・")[0]
+        if xw != w1 and xw not in near:
+            continue
+        st = x.get("stop") or {}
+        fut = [k for k in x.get("days") or [] if iso(k) >= TODAY and k not in st]
+        if not fut:
+            continue
+        rows.append((xw != w1, iso(fut[0]), x, fut))
+    rows.sort(key=lambda r: (r[0], r[1]))
+    same = [r for r in rows if not r[0]][:6]
+    rows = same + [r for r in rows if r[0]][:8 - len(same)]
+    rows.sort(key=lambda r: r[1])
+    if not rows:
+        return ""
+    li = "".join(f'<li><a href="/event/{x["id"]}/" data-act="related">{E(x["t"])}</a>（{E(jp_date(fut[0]))}{"〜" if len(fut) > 1 else ""}・{E(x["ward"].split("・")[0])}）</li>' for _, _, x, fut in rows)
+    more = (f'<a class="btn" href="/area/{WARD_SLUG[w1]}/" data-act="related">{E(w1)}の施設・遊び場とイベント</a>' if w1 in WARD_SLUG else "") + '<a class="btn" href="/matome/weekend/" data-act="related">今週末のイベントをまとめて見る</a>'
+    return f'<h2>{E(w1)}・となりの区のこれからの親子イベント</h2><ul class="links">{li}</ul><div class="btns">{more}</div>'
+
+
 def event_page(e, d, spot_ids, track_url):
     path = f"event/{e['id']}/"
     ward1 = e["ward"].split("・")[0]
@@ -471,6 +503,7 @@ def event_page(e, d, spot_ids, track_url):
 <a class="btn" href="/?e={E(e['id'])}">一覧で見る（行き方・近くのごはん）</a>
 {'' if e.get('noShare') else '<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>\n<a class="btn line" href="' + E(line_url(share_text)) + '" target="_blank" rel="noopener">LINEで送る</a>'}</div>
 </article>
+{related_html(e, d)}
 {same_spot}
 {f'<h2>近くのおむつ替え・授乳室・お湯（{E(d["areas"].get(area, ""))}）</h2>' + matrix(babies, spot_ids) if babies else near_spots_html}
 {acc_html}
