@@ -869,8 +869,8 @@
   },
   "187ew92": {
    "added": "2026-11-12",
-   "chars": 1807,
-   "hash": "319a0bbc7f92",
+   "chars": 2452,
+   "hash": "d9448432d4e6",
    "lastmod": "2026-12-02",
    "links": 14,
    "name": "ボーネルンド あそびのせかい MARK IS みなとみらい店",
@@ -4500,6 +4500,7 @@
   "895ntd": {
    "added": "2026-12-02",
    "chars": 2460,
+   "ended": true,
    "hash": "54389362514d",
    "lastmod": "2026-12-02",
    "links": 14,
@@ -4582,6 +4583,7 @@
   "95z95j": {
    "added": "2026-11-12",
    "chars": 2686,
+   "ended": true,
    "hash": "0290700fa5ec",
    "lastmod": "2026-12-02",
    "links": 14,
@@ -7845,7 +7847,7 @@
  "gakudo": {
   "area/": {
    "chars": 2621,
-   "hash": "2f3f73c3afb2",
+   "hash": "e06c44efdc5a",
    "lastmod": "2026-12-02",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -7948,10 +7950,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 12198,
-   "hash": "1aec1ec19993",
+   "chars": 12013,
+   "hash": "5e0260953d23",
    "lastmod": "2026-12-02",
-   "links": 72,
+   "links": 70,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8173,7 +8175,7 @@
   },
   "matome/": {
    "chars": 881,
-   "hash": "e74523a2771e",
+   "hash": "b870913d6216",
    "lastmod": "2026-12-02",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8204,18 +8206,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 19676,
-   "hash": "a55a6a004f84",
+   "chars": 19587,
+   "hash": "e6d5b4bb2216",
    "lastmod": "2026-12-02",
-   "links": 264,
+   "links": 263,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 56994,
-   "hash": "2ae5ec54bfd6",
+   "chars": 56552,
+   "hash": "f1b74362bed5",
    "lastmod": "2026-12-02",
-   "links": 368,
+   "links": 366,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -8421,7 +8423,7 @@
   "17ip9ii": "ee5cd3b2d74d",
   "17t37rl": "abe3ddebcb39",
   "17xelgt": "cd5777c7a4db",
-  "187ew92": "3c6f4e0f0bc9",
+  "187ew92": "1e24ff20657a",
   "187q16l": "d5e4a84dce80",
   "189htdg": "54a46d44f23c",
   "18agcb5": "8aa5b6b6b711",
@@ -8747,13 +8749,11 @@
   "7rmv89": "eebe25b77328",
   "84f4xs": "b52031d9e031",
   "866l4c": "9565d5bf7072",
-  "895ntd": "0fdfad306116",
   "8b24hd": "17ffb92d1d60",
   "8bmrhi": "2e75cf7ed340",
   "8pj1g7": "7918aff6bf50",
   "8ruore": "dbcc75ef4ac3",
   "95o4z": "d6d5c19ab52d",
-  "95z95j": "997c63fdff68",
   "961k3c": "c03816baee16",
   "9alpdz": "850dbca15dec",
   "9ib420": "efce318ce615",
@@ -9933,9 +9933,9 @@
   },
   "18ge06x": {
    "added": "2026-11-12",
-   "chars": 3148,
-   "hash": "d0bc838e8c3e",
-   "lastmod": "2026-11-30",
+   "chars": 3152,
+   "hash": "32a5fc47ca2c",
+   "lastmod": "2026-12-02",
    "links": 65,
    "name": "横浜ランドマークプラザ",
    "type": "ShoppingCenter"
@@ -10077,9 +10077,9 @@
   },
   "1bglcli": {
    "added": "2026-11-30",
-   "chars": 2856,
-   "hash": "59c0c524fa0f",
-   "lastmod": "2026-11-30",
+   "chars": 2860,
+   "hash": "dda68f18c2c0",
+   "lastmod": "2026-12-02",
    "links": 65,
    "name": "みなとみらい線 みなとみらい駅",
    "type": "Place"
@@ -10779,8 +10779,8 @@
   },
   "1n4x9nx": {
    "added": "2026-11-12",
-   "chars": 3460,
-   "hash": "188cc6955095",
+   "chars": 3518,
+   "hash": "e73b985010b1",
    "lastmod": "2026-12-02",
    "links": 68,
    "name": "MARK IS みなとみらい",
@@ -11544,8 +11544,8 @@
   },
   "4tc2jy": {
    "added": "2026-11-13",
-   "chars": 3013,
-   "hash": "e2fe58b5456b",
+   "chars": 3071,
+   "hash": "f73c861a5447",
    "lastmod": "2026-12-02",
    "links": 68,
    "name": "横浜みなとみらいホール",
@@ -11571,9 +11571,9 @@
   },
   "5ja5s4": {
    "added": "2026-11-13",
-   "chars": 3090,
-   "hash": "9a03a35cc949",
-   "lastmod": "2026-11-30",
+   "chars": 3115,
+   "hash": "477e695ac5bf",
+   "lastmod": "2026-12-02",
    "links": 68,
    "name": "横浜みなと博物館（帆船日本丸）",
    "type": "Museum"
@@ -11949,8 +11949,8 @@
   },
   "csr15z": {
    "added": "2026-11-12",
-   "chars": 3212,
-   "hash": "da5d93b7d5ce",
+   "chars": 3270,
+   "hash": "b8b7253d981a",
    "lastmod": "2026-12-02",
    "links": 68,
    "name": "クイーンズスクエア横浜（みなとみらい東急スクエア）",
@@ -12048,8 +12048,8 @@
   },
   "dlyuk8": {
    "added": "2026-11-12",
-   "chars": 3011,
-   "hash": "6ff5bfcbac9d",
+   "chars": 3069,
+   "hash": "af969798978a",
    "lastmod": "2026-12-02",
    "links": 68,
    "name": "みなとみらい東急スクエア",
@@ -12445,8 +12445,8 @@
   },
   "javyeq": {
    "added": "2026-11-23",
-   "chars": 3015,
-   "hash": "619c98628884",
+   "chars": 3073,
+   "hash": "e6f812871b87",
    "lastmod": "2026-12-02",
    "links": 68,
    "name": "横浜ベイホテル東急",
@@ -13330,9 +13330,9 @@
   },
   "zgi032": {
    "added": "2026-11-23",
-   "chars": 2665,
-   "hash": "ca5558d210bc",
-   "lastmod": "2026-11-30",
+   "chars": 2669,
+   "hash": "916bbae2743f",
+   "lastmod": "2026-12-02",
    "links": 65,
    "name": "セブン-イレブン 横浜ランドマークプラザ店",
    "type": "ConvenienceStore"
