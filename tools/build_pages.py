@@ -978,8 +978,8 @@ def play_kind(x):
 
 
 FAC_JSON = os.path.join(ROOT, "tools", "facilities.json")
-FAC_TYPE = {"park": "公園", "library": "図書館", "community": "コミュニティハウス", "sports": "スポーツセンター", "pool": "屋内プール", "outdoor": "野外活動センター", "careplaza": "地域ケアプラザ", "pool_summer": "屋外プール（夏だけ）"}
-FAC_ORDER = ["park", "library", "community", "sports", "pool", "outdoor", "careplaza", "pool_summer"]
+FAC_TYPE = {"hiroba": "子育てひろば（保育園・こども園の園庭開放・育児講座）", "park": "公園", "library": "図書館", "community": "コミュニティハウス", "sports": "スポーツセンター", "pool": "屋内プール", "outdoor": "野外活動センター", "careplaza": "地域ケアプラザ", "pool_summer": "屋外プール（夏だけ）"}
+FAC_ORDER = ["hiroba", "park", "library", "community", "sports", "pool", "outdoor", "careplaza", "pool_summer"]
 
 
 def fac_rows():
@@ -1015,10 +1015,11 @@ def fac_sections(w, ong):
         n += len(xs)
         lis = "".join(fac_li(r, next((e for e in ong if r["name"] in e["t"]), None)) for r in xs)
         note = {"park": "市の公園一覧表（令和8年3月31日現在）の大きな公園と、区役所の公園紹介ページに載っている公園。トイレ・遊具は区のページに書いてあるものだけ載せています（書いていない公園は空欄）。",
+                "hiroba": "保育園・認定こども園が、園に通っていない就学前の子と保護者に向けて、園庭・園舎の開放、育児相談、育児講座、園児との交流保育をしています（横浜市の「子育てひろば」）。日時は園ごとに違うので、園か区のこども家庭支援課に確かめてください。",
                 "careplaza": "高齢の方の相談が中心の施設ですが、子育てサロンや親子の集まりを開いている館もあります。各館に確かめてください。",
                 "community": "小・中学校の中などにある、図書コーナーや研修室のある施設。だれでも無料で使えます（開館日は館ごと）。"}.get(t, "")
         out.append(f'<h2>{FAC_TYPE[t]}（{len(xs)}）</h2>' + (f'<p class="small">{note}</p>' if note else "") + f'<ul class="gk fac">{lis}</ul>')
-    src = '<p class="small">出典：横浜市の公園一覧表・図書館一覧・地域ケアプラザ紹介、各区役所の公園紹介・コミュニティハウスの案内、はまスポ（横浜市スポーツ施設案内）、横浜市の屋内プールの案内。2026年11月時点。住所・電話・時間が空いているものは、各施設のページで確かめてください。</p>'
+    src = '<p class="small">出典：横浜市の公園一覧表・図書館一覧・地域ケアプラザ紹介・子育てひろばの実施施設一覧、各区役所の公園紹介・コミュニティハウスの案内、はまスポ（横浜市スポーツ施設案内）、横浜市の屋内プールの案内。2026年11月時点。住所・電話・時間が空いているものは、各施設のページで確かめてください。</p>'
     return "".join(out) + src, n
 
 

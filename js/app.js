@@ -1465,7 +1465,7 @@ function renderGkQuiz(){
 
 // ---- 施設をさがす（タブ「🏛 施設をさがす」）。tools/facilities.json（市の公園・図書館など）と、EVENTS の通年施設（地区センター・子育て支援拠点など）をまとめて探す ----
 var FC = { rows: null, q: "", ward: "", type: "", toilet: false };
-const FC_TYPE = { park: "公園", chiku: "地区センター", kyoten: "子育て支援拠点・親子の広場", log: "こどもログハウス", library: "図書館", community: "コミュニティハウス", sports: "スポーツセンター", pool: "屋内プール", outdoor: "野外活動センター", careplaza: "地域ケアプラザ", spot: "博物館・動物園など", baby: "授乳室・おむつ替えのある施設・お店", pool_summer: "屋外プール（夏）" };
+const FC_TYPE = { park: "公園", chiku: "地区センター", kyoten: "子育て支援拠点・親子の広場", hiroba: "子育てひろば（保育園の園庭開放）", log: "こどもログハウス", library: "図書館", community: "コミュニティハウス", sports: "スポーツセンター", pool: "屋内プール", outdoor: "野外活動センター", careplaza: "地域ケアプラザ", spot: "博物館・動物園など", baby: "授乳室・おむつ替えのある施設・お店", pool_summer: "屋外プール（夏）" };
 function fcEvType(e){ const t = e.t; if (/地区センター/.test(t)) return "chiku"; if (/子育て支援拠点|つどいの広場|親子の広場|おやこの広場|子育てひろば/.test(t)) return "kyoten"; if (/ログハウス/.test(t)) return "log"; if (/公園|プレイパーク/.test(t)) return "park"; return "spot"; }
 function fcLoad(){
   const sec = document.getElementById("shisetsu"); if (!sec || !FC || FC.rows || FC.loading) return;
