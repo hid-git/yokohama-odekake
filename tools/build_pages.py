@@ -1735,15 +1735,15 @@ def main():
 
     # index.html：ページへのリンク一覧と、構造化データ（ItemList・Organization）
     ev_live = [e for e in d["events"]]
-    links = ('<details class="fold pagelinks"><summary>イベント・施設のページ一覧</summary><div class="fbody">'
-             '<p><a href="/event/">イベント一覧（日にち順）</a>　<a href="/area/">区ごとの施設・遊び場</a>　<a href="/spot/">授乳室・おむつ替えのある施設</a>　<a href="/matome/">特集・まとめ</a></p>'
+    # トップの「ページ一覧」は入口（一覧・特集・区・ホテル・駅・学童）だけにする。個別のページへは各一覧ページとサイトマップからたどれる
+    # （トップの文字を減らすため。2026年12月4日、利用者と決めた）
+    HUBS = [("/event/", "イベント一覧（日にち順）"), ("/matome/", "特集・まとめ"), ("/area/", "区ごとの施設・遊び場"), ("/spot/", "授乳室・おむつ替えのある施設"),
+            ("/eki/", "駅のおむつ替え一覧（路線別）"), ("/stay/", "子連れで泊まるホテル"), ("/gakudo/", "学童・放課後キッズクラブ")]
+    hubs = [(u, t) for u, t in HUBS if os.path.exists(os.path.join(ROOT, u.strip("/"), "index.html"))]
+    links = ('<details class="fold pagelinks"><summary>ページ一覧</summary><div class="fbody"><ul class="plinks">'
+             + "".join(f'<li><a href="{u}">{E(t)}</a></li>' for u, t in hubs) + "</ul>"
              '<h3 class="fsum-static">特集・まとめ</h3><ul class="plinks">' + "".join(f'<li><a href="/{mp}">{E(mt)}</a></li>' for mp, mt in MATOME_LINKS) + "</ul>"
-             '<h3 class="fsum-static">イベント</h3><ul class="plinks">' + "".join(f'<li><a href="/event/{e["id"]}/">{E(e["t"])}</a></li>' for e in ev_live if e.get("kind") != "ongoing") + "</ul>"
-             '<h3 class="fsum-static">区ごとの施設・遊び場</h3><ul class="plinks">' + "".join(f'<li><a href="/area/{sl}/">{w}</a></li>' for w, sl in WARD_SLUG.items() if os.path.exists(os.path.join(ROOT, "area", sl))) + "</ul>"
-             '<h3 class="fsum-static">赤ちゃん設備のある施設</h3><ul class="plinks">' + "".join(f'<li><a href="/spot/{spot_ids[n]}/">{E(short(n))}</a></li>' for n in spots) + "</ul></div></details>")
-    ev_lim = [e for e in ev_live if e.get("kind") != "ongoing"]  # ページ一覧の「イベント」と同じもの
-    item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れイベント一覧", "numberOfItems": len(ev_lim),
-                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}event/{e['id']}/", "name": e["t"]} for i, e in enumerate(ev_lim)]}
+             '<h3 class="fsum-static">区ごとの施設・遊び場</h3><ul class="plinks">' + "".join(f'<li><a href="/area/{sl}/">{w}</a></li>' for w, sl in WARD_SLUG.items() if os.path.exists(os.path.join(ROOT, "area", sl))) + "</ul></div></details>")
     org = {"@context": "https://schema.org", "@type": "Organization", "name": "KidsTrip", "alternateName": "キッズトリップ", "url": SITE, "logo": SITE + "img/logo.webp", "sameAs": ["https://www.instagram.com/kidstrip_yokohama/"]}
     # 新着イベント（載せた日が新しい順に20件）：トップから個別ページへの静的リンク
     def dlabel(e):
@@ -1790,6 +1790,9 @@ def main():
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
         f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in MATOME_LINKS) + "</ul></section>")
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
+    # トップの構造化データの ItemList は、画面に出ている新着イベント（20件）と同じものにする
+    item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れイベント（新しく載せたもの）", "numberOfItems": len(newest),
+                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}event/{e['id']}/", "name": e["t"]} for i, e in enumerate(newest)]}
     src = re.sub(r"<!--NEW:START-->.*?<!--NEW:END-->", lambda _: f"<!--NEW:START-->{newhtml}<!--NEW:END-->", src, flags=re.S)
     ld = "".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in (org, item_list))
     src = re.sub(r"<!--PAGES:START-->.*?<!--PAGES:END-->", lambda _: f"<!--PAGES:START-->{links}<!--PAGES:END-->", src, flags=re.S)
