@@ -37,7 +37,7 @@ function kindOf_(vid, ua, bot) {
   if (bot === "1" || BOT_RE.test(String(ua || ""))) return "ボット";
   return "人";
 }
-const TYPES = { pageview:"ページ表示", search:"検索", filter:"絞り込み", tab:"タブ", official:"公式サイト", route:"経路検索", tel:"電話", resv:"予約ページ", line_share:"LINEで送る", outlink:"ほかのリンク", origin:"出発駅", near:"近くで探す", detail:"くわしくを開いた", more:"残りを見る", fav:"お気に入り", copy_link:"リンクを送る・コピー", open_link:"送られたリンクから来た", play:"遊び場で探す", play_open:"遊び場のリンク", gakudo:"学童で探す", gakudo_open:"学童のリンク", gakudo_quiz:"学童の区分の目安", restore:"前回の続き", shisetsu:"施設で探す", shisetsu_open:"施設のリンク", matome:"特集を開いた（トップから）", matome_item:"特集から個別ページへ" };
+const TYPES = { line_add:"LINE友だち追加ボタン", sns:"SNSへのリンク", pageview:"ページ表示", search:"検索", filter:"絞り込み", tab:"タブ", official:"公式サイト", route:"経路検索", tel:"電話", resv:"予約ページ", line_share:"LINEで送る", outlink:"ほかのリンク", origin:"出発駅", near:"近くで探す", detail:"くわしくを開いた", more:"残りを見る", fav:"お気に入り", copy_link:"リンクを送る・コピー", open_link:"送られたリンクから来た", play:"遊び場で探す", play_open:"遊び場のリンク", gakudo:"学童で探す", gakudo_open:"学童のリンク", gakudo_quiz:"学童の区分の目安", restore:"前回の続き", shisetsu:"施設で探す", shisetsu_open:"施設のリンク", matome:"特集を開いた（トップから）", matome_item:"特集から個別ページへ" };
 
 function doPost(e) {
   try {

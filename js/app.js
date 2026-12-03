@@ -1276,7 +1276,8 @@ function coarseArea(c){
 function track(type, value, target){
   if (!TRACK_ON) return;
   const qs = new URLSearchParams(location.search);
-  let ref = qs.get("utm_source") || qs.get("ref") || ""; if (!ref) { try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch (_) {} }
+  // 来た場所：utm_source（または ref）に utm_campaign・utm_content を「/」でつなげて記録（例：line/richmenu/weekend。2026年12月3日）
+  let ref = [qs.get("utm_source") || qs.get("ref") || "", qs.get("utm_campaign") || "", qs.get("utm_content") || ""].filter(Boolean).join("/"); if (!ref) { try { ref = document.referrer ? new URL(document.referrer).hostname : ""; } catch (_) {} }
   const body = JSON.stringify({ type, value: String(value || "").slice(0, 200), target: String(target || "").slice(0, 200), dev: TRACK_DEV, app: TRACK_APP, ref: ref.slice(0, 100), vid: TRACK_VID, page: (location.hash || "#events").slice(0, 40), lang: TRACK_LANG, tz: TRACK_TZ.slice(0, 40), jp: TRACK_JP, ua: navigator.userAgent.slice(0, 160), bot: navigator.webdriver ? "1" : "" });
   try { if (navigator.sendBeacon) navigator.sendBeacon(TRACK_URL, new Blob([body], { type: "text/plain" })); else fetch(TRACK_URL, { method: "POST", body, mode: "no-cors", keepalive: true }); } catch (_) {}
 }
@@ -1292,6 +1293,8 @@ document.addEventListener("click", ev => {
   if (a.dataset.act === "official") return track("official", a.href, name);
   if (a.dataset.act === "resv") return track("resv", a.href, name);
   if (a.dataset.act === "matome") return track("matome", href);
+  if (a.dataset.act === "line") return track("line_add", a.dataset.lab || "", location.pathname);
+  if (a.dataset.act === "sns") return track("sns", a.dataset.lab || "", location.pathname);
   if (/^tel:/.test(href)) return track("tel", href.slice(4), name);
   if (/google\.[^/]+\/maps|transit\.yahoo/.test(href)) {
     const kind = /transit\.yahoo/.test(href) ? "Yahoo!乗換案内" : /travelmode=walking/.test(href) ? "徒歩ルート" : "Googleマップ";
