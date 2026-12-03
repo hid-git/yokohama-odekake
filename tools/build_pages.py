@@ -218,7 +218,7 @@ def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=
 {body}
 <footer><p>KidsTrip（キッズトリップ）横浜の子連れおでかけ・イベント一覧。施設・主催者の公式情報などをもとに要約しています。内容は変わることがあるので、出かける前に必ず公式ページで確認してください。</p>
 <p>サイトをよくするため、押されたボタン・リンクの回数を、名前などの個人情報なしで記録しています。</p>
-<p class="small"><a href="/event/">イベント一覧</a>　<a href="/area/">区ごとの施設・遊び場</a>　<a href="/spot/">授乳室・おむつ替えのある施設</a>　<a href="/eki/">駅のおむつ替え</a>　<a href="/matome/">特集・まとめ</a><br><a href="/about/">このサイトについて</a>　<a href="/contact/">お問い合わせ</a>　<a href="/privacy/">プライバシーポリシー</a></p></footer>
+<p class="small"><a href="/event/">イベント一覧</a>　<a href="/area/">区ごとの施設・遊び場</a>　<a href="/spot/">授乳室・おむつ替えのある施設</a>　<a href="/eki/">駅のおむつ替え</a>　<a href="/matome/">特集・まとめ</a><br><a href="/about/">このサイトについて</a>　<a href="/contact/">お問い合わせ</a>　<a href="/privacy/">プライバシーポリシー</a>　<a href="https://www.instagram.com/kidstrip_yokohama/" target="_blank" rel="noopener" data-act="sns" data-lab="instagram">Instagram</a></p></footer>
 </div>
 <script>{SHARE_JS}{track_js(track_url, tpage)}</script>
 </body>
@@ -1697,7 +1697,7 @@ def main():
     ev_lim = [e for e in ev_live if e.get("kind") != "ongoing"]  # ページ一覧の「イベント」と同じもの
     item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れイベント一覧", "numberOfItems": len(ev_lim),
                  "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}event/{e['id']}/", "name": e["t"]} for i, e in enumerate(ev_lim)]}
-    org = {"@context": "https://schema.org", "@type": "Organization", "name": "KidsTrip", "alternateName": "キッズトリップ", "url": SITE, "logo": SITE + "img/logo.webp"}
+    org = {"@context": "https://schema.org", "@type": "Organization", "name": "KidsTrip", "alternateName": "キッズトリップ", "url": SITE, "logo": SITE + "img/logo.webp", "sameAs": ["https://www.instagram.com/kidstrip_yokohama/"]}
     # 新着イベント（載せた日が新しい順に20件）：トップから個別ページへの静的リンク
     def dlabel(e):
         ds = e.get("days") or []
