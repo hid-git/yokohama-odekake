@@ -498,7 +498,7 @@ function openFromLink(){
 function lineUrl(text){ return "https://line.me/R/share?text=" + encodeURIComponent(text); }
 function eventText(e){
   const when = e.kind === "ongoing" ? (/確認|いつでも/.test(e.period) ? e.period : `会期 ${e.period}`) : e.days.map(k => { const d = DATES[DATE_IDX[k]]; if (!d) return dlabel(k); return `${d.k}(${d.w})`; }).join("・");
-  return `【${e.t}】\n${when}　${e.time}\n場所：${e.ward}・${e.venue}\n料金：${e.priceText}\n雨の日：${RAIN_LABEL[e.rain]}（${e.rainText}）\nKidsTripで見る：${evLink(e)}\n公式：${e.url}`;
+  return `【${e.t}】\n${when}　${e.time}\n場所：${e.ward}・${e.venue}\n対象：${e.ageText}\n料金：${e.priceText}\n雨の日：${RAIN_LABEL[e.rain]}（${e.rainText}）\nKidsTripで見る：${evLink(e)}\n公式：${e.url}`;
 }
 
 // ===== 持ち物チェック =====
@@ -929,8 +929,18 @@ function render(){
   html += secs.sort((x, y) => x[0] - y[0]).map(x => x[1]).join("");
   const on = hit.filter(e => e.kind === "ongoing").sort((a,b) => sortKey(a) - sortKey(b));
   if (on.length) html += `<section class="group"><h2>会期中ずっとやっているもの<small>${on.length}件・選んだ日も開催中</small></h2><div class="list">${on.map(card).join("")}</div></section>`;
+  // お気に入りのうち次の週末に開かれるもの（保存したあと週末に見返してもらうため）
+  if (FAVS.size && !state.flags.has("fav")) {
+    const t = new Date(); const tk = t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate();
+    const nw = WEEKENDS.find(w => w.ds.some(d => dnum(d) >= tk));
+    if (nw) {
+      const fl = EVENTS.filter(e => FAVS.has(e.id) && e.kind === "limited" && e.days.some(d => nw.ds.includes(d) && dnum(d) >= tk && !(e.stop || {})[d]));
+      if (fl.length) html = `<div class="favwk"><p>★ お気に入りのうち <b>${esc(nw.h)}</b> に開かれるもの：<b>${fl.length}件</b>（${fl.slice(0, 3).map(e => esc(e.t.replace(/（.*$/, ""))).join("・")}${fl.length > 3 ? " ほか" : ""}）</p><button type="button" class="favwkbtn">お気に入りだけ表示する</button></div>` + html;
+    }
+  }
   document.getElementById("results").innerHTML = html || `<div class="empty">条件に合うイベントがありません。条件を減らしてみてください。</div>`;
   // 「すべて」のとき：各日4件まで出して残りはたたむ。1週間より先の日は件数だけ出して全部たたむ（日にちボタンで選んでもらう）
+  { const fb = document.querySelector("#results .favwkbtn"); if (fb) fb.addEventListener("click", () => { const o = document.getElementById("f-fav"); if (o) o.click(); track("fav", "今週末のお気に入りを見る"); }); }
   const ALL = state.day === "all";
   const SHOW = ALL ? 4 : 6;
   const t0 = new Date(); t0.setDate(t0.getDate() + 7);
@@ -1274,7 +1284,7 @@ document.addEventListener("click", ev => {
   const a = ev.target.closest("a"), opt = ev.target.closest(".opts[data-key] .opt, #evarea .achip"), tab = ev.target.closest("#tabs a[data-tab]");
   const where = ev.target.closest("[data-ev]"), name = where ? where.dataset.ev : "";
   if (tab) return track("tab", tab.textContent.trim());
-  if (opt) { const box = opt.closest(".opts"); return track("filter", (box ? box.dataset.key + ":" : "area:") + opt.textContent.trim()); }
+  if (opt) { const box = opt.closest(".opts"), label = (box ? box.dataset.key + ":" : "area:") + opt.textContent.trim(); return setTimeout(() => { const n = document.getElementById("n"); track("filter", label, `${n ? n.textContent : "?"}件｜${typeof stateLabel === "function" ? stateLabel() || "条件なし" : ""}`); }, 0); }
   if (!a) return;
   const href = a.getAttribute("href") || "";
   if (a.dataset.act === "official") return track("official", a.href, name);
