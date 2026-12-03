@@ -569,12 +569,22 @@ def spot_page(b, area, d, spot_ids, track_url):
     floor = re.search(r"\d\s*[FＦ階]", b.get("where") or "")
     # 同じ駅・施設に場所違いの項目（「京急 横浜駅（北）」「（中央）」など）があるときは、かっこ書きを残して題名・説明が重ならないようにする
     nm = b["n"] if sum(1 for k in spot_ids if short(k) == short(b["n"])) > 1 else short(b["n"])
-    extra = "・電子レンジ" if b.get("mw") else ""
-    title = f"{nm}の授乳室は何階？おむつ替え・お湯{extra}｜KidsTrip" if floor else f"{nm}の授乳室・おむつ替え・お湯{extra}｜KidsTrip"
-    ar = d['areas'].get(area, '')
-    ar = "" if not ar or ar == short(b['n']) or ar in nm else f"（{ar}）"
-    # 検索結果で答え（どこにあるか）が先に見えるように、場所を先に書く
-    desc = (f"{nm}{ar}の授乳室・おむつ替えの場所：{b['where']}。" if b.get("where") else f"{nm}{ar}の赤ちゃん設備。") + ("・".join(has) + "あり。" if has else "")
+    # 検索する人は「何階？」を知りたいので、題名に答え（階）を入れる（2026年12月3日、Search Consoleで「○○ 授乳室」が6〜9位なのにクリック率1%前後だったため）
+    fl = []
+    for m in re.finditer(r"(\d+号館)?\s*(B?\d+)\s*[FＦ階]", b.get("where") or ""):
+        tok = (m.group(1) or "") + m.group(2) + "F"
+        if tok not in fl:
+            fl.append(tok)
+    amen = "・".join(n for n, v in (("お湯", b.get("w")), ("レンジ", b.get("mw"))) if v is True)
+    tail = f"｜{amen}あり｜KidsTrip" if amen else "｜KidsTrip"
+    if fl:
+        title = f"{nm}の授乳室・おむつ替えは{'・'.join(fl[:3])}{'ほか' if len(fl) > 3 else ''}{tail}"
+    else:
+        title = f"{nm}の授乳室・おむつ替え・お湯{'・電子レンジ' if b.get('mw') else ''}｜KidsTrip"
+    # 検索結果で答え（どこにあるか）が先に見えるように、場所から書く（エリア名のかっこは入れない）
+    sx0 = d["extra"]["sp"].get(b["n"], {})
+    pp0 = sx0.get("papa") or {}
+    desc = (f"【{nm}の授乳室・おむつ替え】{b['where']}。" if b.get("where") else f"{nm}の赤ちゃん設備。") + ("・".join(has) + "あり。" if has else "") + (f"パパ：{re.sub(r'^[^ぁ-んァ-ン一-龥A-Za-z]+', '', pp0['label']).strip()}。" if pp0.get("label") and "未確認" not in pp0["label"] else "")
     desc = desc[:150]
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), (short(b["n"]), "")])
     se = d.get("_ev_of_spot", {}).get(b["n"])
