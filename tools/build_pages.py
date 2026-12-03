@@ -446,7 +446,7 @@ def event_page(e, d, spot_ids, track_url):
     else:
         title = f"{e['t']}{wsuf}｜横浜の子連れイベント｜KidsTrip"
         desc = f"{when_text(e)[:60]}　{e['venue']}。{e['sum']}"[:120]
-    if len(title) > 60:  # 長い名前は、検索結果で切れないよう真ん中の「横浜の子連れ…」を省く
+    if len(title) > 32:  # 長い名前は、スマホの検索結果（30字くらいで切れる）で名前が切れないよう、真ん中の「横浜の子連れ…」を省く（2026年12月3日に60字から32字に。Search Consoleで長い題名のクリック率が低かったため）
         title = f"{e['t']}{wsuf}｜KidsTrip"
     if len(desc) < 60:  # 短い説明は、データにある料金・対象・雨の日を足して2行ぶんにする（データにないことは書かない）
         extra = "・".join(x for x in [re.sub(r"（.*?）", "", e.get("priceText") or "")[:30], "対象：" + e["ageText"] if e.get("ageText") else "", (e.get("rainText") or "")[:25]] if x)
