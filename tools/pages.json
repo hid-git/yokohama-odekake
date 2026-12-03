@@ -4451,6 +4451,15 @@
    "name": "金沢自然公園 こども広場（ローラーすべり台 約100m）",
    "type": "Park"
   },
+  "6kwfgs": {
+   "added": "2026-12-03",
+   "chars": 1634,
+   "hash": "c769f92f1272",
+   "lastmod": "2026-12-03",
+   "links": 14,
+   "name": "三溪園（日本庭園と古建築・本牧）",
+   "type": "TouristAttraction"
+  },
   "6kylml": {
    "added": "2026-12-03",
    "chars": 1331,
@@ -8029,7 +8038,7 @@
  "gakudo": {
   "area/": {
    "chars": 2629,
-   "hash": "8ef5601e476f",
+   "hash": "57bfea5b3bc7",
    "lastmod": "2026-12-03",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8124,10 +8133,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 17485,
-   "hash": "c73b47f142e3",
+   "chars": 17581,
+   "hash": "f3af1905f8c2",
    "lastmod": "2026-12-03",
-   "links": 67,
+   "links": 68,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8388,8 +8397,8 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 20256,
-   "hash": "f097ac27658e",
+   "chars": 20250,
+   "hash": "5ad99e57b958",
    "lastmod": "2026-12-03",
    "links": 269,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
@@ -8934,6 +8943,7 @@
   "6hmcvt": "8e08f8937430",
   "6k5zc9": "d362ac2d9100",
   "6kifus": "80a1a37dfa3c",
+  "6kwfgs": "d64131e080e6",
   "6kylml": "7da469c57161",
   "6lh6zy": "1ce040f5b86e",
   "6sjo3c": "01ced135631e",
@@ -9921,10 +9931,10 @@
   },
   "14kb91d": {
    "added": "2026-11-23",
-   "chars": 986,
-   "hash": "4c951b1b6ca5",
+   "chars": 1020,
+   "hash": "5c33ba9c86a1",
    "lastmod": "2026-12-03",
-   "links": 26,
+   "links": 27,
    "name": "セブン-イレブン 横浜本牧三渓園店",
    "type": "ConvenienceStore"
   },
@@ -10183,10 +10193,10 @@
   },
   "18oli3m": {
    "added": "2026-11-23",
-   "chars": 1433,
-   "hash": "5b1d2b24fa2a",
+   "chars": 1467,
+   "hash": "ba73e4a0e292",
    "lastmod": "2026-12-03",
-   "links": 31,
+   "links": 32,
    "name": "イオン本牧店",
    "type": "ShoppingCenter"
   },
@@ -10453,10 +10463,10 @@
   },
   "1e00jkn": {
    "added": "2026-11-23",
-   "chars": 1264,
-   "hash": "652d5201d7da",
+   "chars": 1298,
+   "hash": "18b76752f8e5",
    "lastmod": "2026-12-03",
-   "links": 31,
+   "links": 32,
    "name": "本牧原地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -11191,10 +11201,10 @@
   },
   "1retrjv": {
    "added": "2026-11-23",
-   "chars": 1413,
-   "hash": "c65f3286db24",
+   "chars": 1447,
+   "hash": "a02e227859c1",
    "lastmod": "2026-12-03",
-   "links": 31,
+   "links": 32,
    "name": "本牧プラウド（美容院）",
    "type": "HairSalon"
   },
@@ -11488,10 +11498,10 @@
   },
   "1x4hjij": {
    "added": "2026-11-23",
-   "chars": 1399,
-   "hash": "c00d9a2764c8",
+   "chars": 1433,
+   "hash": "94b849bfc77c",
    "lastmod": "2026-12-03",
-   "links": 31,
+   "links": 32,
    "name": "横浜市中図書館（本牧）",
    "type": "Library"
   },
@@ -12424,10 +12434,10 @@
   },
   "ftuevt": {
    "added": "2026-11-23",
-   "chars": 1211,
-   "hash": "cbbb85ec79f0",
+   "chars": 1245,
+   "hash": "e2f1f45a941a",
    "lastmod": "2026-12-03",
-   "links": 30,
+   "links": 31,
    "name": "大鳥中学校コミュニティハウス（本牧原）",
    "type": "CivicStructure"
   },
@@ -13119,10 +13129,10 @@
   },
   "rlczi9": {
    "added": "2026-11-23",
-   "chars": 1437,
-   "hash": "84f4b6f9475b",
+   "chars": 1471,
+   "hash": "a51d779323f6",
    "lastmod": "2026-12-03",
-   "links": 31,
+   "links": 32,
    "name": "Ash 本牧店（美容室）",
    "type": "HairSalon"
   },
@@ -13472,10 +13482,10 @@
   },
   "yabbyg": {
    "added": "2026-11-12",
-   "chars": 1277,
-   "hash": "f11a42e22721",
+   "chars": 1430,
+   "hash": "ace768315a32",
    "lastmod": "2026-12-03",
-   "links": 31,
+   "links": 32,
    "name": "三溪園",
    "type": "Park"
   },
@@ -13490,10 +13500,10 @@
   },
   "yghspw": {
    "added": "2026-11-23",
-   "chars": 1183,
-   "hash": "10f2b950955c",
+   "chars": 1217,
+   "hash": "65d0050d09a7",
    "lastmod": "2026-12-03",
-   "links": 30,
+   "links": 31,
    "name": "本牧和田地域ケアプラザ",
    "type": "CivicStructure"
   },
