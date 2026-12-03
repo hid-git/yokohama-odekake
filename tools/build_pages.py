@@ -142,7 +142,7 @@ a{color:var(--link)}
 :root[data-theme="dark"] .ended{background:#382c14;color:#ffd9a8}:root[data-theme="dark"] ul.food .tag{background:#243140;color:#c5d3e0}:root[data-theme="dark"] .gk li{border-color:var(--line)}:root[data-theme="dark"] .finder input{background:var(--card);color:var(--ink);border-color:var(--line)}:root[data-theme="dark"] .btn.main{color:#0c1a22}
 """
 
-SHARE_JS = """document.addEventListener("click",async ev=>{const b=ev.target.closest("[data-share]");if(!b)return;const url=location.href.split("?")[0],title=document.title;
+SHARE_JS = """document.addEventListener("click",async ev=>{const b=ev.target.closest("[data-share]");if(!b)return;const url=location.href.split("?")[0]+"?ref=share",title=document.title;
 if(navigator.share){try{await navigator.share({title,url})}catch(_){}return}
 try{await navigator.clipboard.writeText(url);b.textContent="コピーしました"}catch(_){b.textContent=url}});"""
 
@@ -462,7 +462,7 @@ def event_page(e, d, spot_ids, track_url):
         {"free": "無料", "admission": "入園料のみ", "paid": "有料"}.get(e["price"], "料金要確認"), e["ageText"], e["place"], d["rain"].get(e["rain"], "")] if x)
     resv = f'<a class="btn" data-act="resv" href="{E(e["resvUrl"])}" target="_blank" rel="noopener">予約ページへ</a>' if e.get("resvUrl") else ""
     url = SITE + path
-    share_text = f"【{e['t']}】\n{when_text(e)}　{e['time']}\n場所：{e['ward']}・{e['venue']}" + (f"\n対象：{e['ageText']}" if e.get('ageText') else "") + (f"\n料金：{e['priceText']}" if e.get('priceText') else "") + f"\n{url}"
+    share_text = f"【{e['t']}】\n{when_text(e)}　{e['time']}\n場所：{e['ward']}・{e['venue']}" + (f"\n対象：{e['ageText']}" if e.get('ageText') else "") + (f"\n料金：{e['priceText']}" if e.get('priceText') else "") + f"\n{url}?ref=share"
     others = [x for x in d["events"] if x.get("area") == area and area and x["id"] != e["id"]][:8]
     ex = d["extra"]["ev"].get(e["id"], {})
     spot_rows = [b for nm in [x["n"] for x in ex.get("spots", [])] for b in [d["_spot_by_name"].get(nm)] if b]

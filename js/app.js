@@ -450,6 +450,8 @@ function hashId(t){ let h = 0x811c9dc5; for (const ch of t) { h ^= ch.codePointA
 const EV_BY_ID = Object.fromEntries(EVENTS.map(e => [e.id, e]));
 // 送るリンクはイベントごとのページ（tools/build_pages.py が作る）。そのページの「一覧で見る」から ?e=ID で戻ってくる
 function evLink(e){ return SITE_URL + "event/" + encodeURIComponent(e.id) + "/"; }
+// 人に送るリンクには ?ref=share を付ける（記録の「来た場所」で「送られたリンク」と分かるように。2026年12月3日）
+function shareLink(e){ return evLink(e) + "?ref=share"; }
 let FAVS = new Set(); try { FAVS = new Set(JSON.parse(localStorage.getItem("favs") || "[]")); } catch (_) {}
 function saveFavs(){ try { localStorage.setItem("favs", JSON.stringify([...FAVS])); } catch (_) {} }
 function favBtn(e){ const on = FAVS.has(e.id); return `<button type="button" class="favbtn" data-fav="${esc(e.id)}" aria-pressed="${on}" aria-label="${on ? "お気に入りから外す" : "お気に入りに入れる"}">${on ? "★" : "☆"}<span>${on ? "お気に入り" : "お気に入り"}</span></button>`; }
@@ -465,7 +467,7 @@ document.addEventListener("click", async ev => {
   }
   const sh = ev.target.closest(".sharebtn"); if (!sh) return;
   const e = EV_BY_ID[sh.dataset.share]; if (!e) return;
-  const url = evLink(e), title = e.t;
+  const url = shareLink(e), title = e.t;
   if (navigator.share) {
     try { await navigator.share({ title, text: `${title}（KidsTrip）`, url }); if (typeof track === "function") track("copy_link", "共有メニュー", title); } catch (_) {}
     return;
@@ -498,7 +500,7 @@ function openFromLink(){
 function lineUrl(text){ return "https://line.me/R/share?text=" + encodeURIComponent(text); }
 function eventText(e){
   const when = e.kind === "ongoing" ? (/確認|いつでも/.test(e.period) ? e.period : `会期 ${e.period}`) : e.days.map(k => { const d = DATES[DATE_IDX[k]]; if (!d) return dlabel(k); return `${d.k}(${d.w})`; }).join("・");
-  return `【${e.t}】\n${when}　${e.time}\n場所：${e.ward}・${e.venue}\n対象：${e.ageText}\n料金：${e.priceText}\n雨の日：${RAIN_LABEL[e.rain]}（${e.rainText}）\nKidsTripで見る：${evLink(e)}\n公式：${e.url}`;
+  return `【${e.t}】\n${when}　${e.time}\n場所：${e.ward}・${e.venue}\n対象：${e.ageText}\n料金：${e.priceText}\n雨の日：${RAIN_LABEL[e.rain]}（${e.rainText}）\nKidsTripで見る：${shareLink(e)}\n公式：${e.url}`;
 }
 
 // ===== 持ち物チェック =====
