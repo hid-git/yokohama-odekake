@@ -1533,9 +1533,9 @@
   },
   "1dnqew5": {
    "added": "2026-11-17",
-   "chars": 1340,
-   "hash": "5f9f2c182036",
-   "lastmod": "2026-12-03",
+   "chars": 1351,
+   "hash": "4518edec203b",
+   "lastmod": "2026-12-04",
    "links": 21,
    "name": "クリスマス＆お正月の食器作り（根岸地区センター）",
    "type": "Event"
@@ -1569,9 +1569,9 @@
   },
   "1eefcmb": {
    "added": "2026-11-17",
-   "chars": 1427,
-   "hash": "33b10b861c7e",
-   "lastmod": "2026-12-03",
+   "chars": 1448,
+   "hash": "48839b60b7e0",
+   "lastmod": "2026-12-04",
    "links": 24,
    "name": "金沢はれはれプレイパーク（金沢区）",
    "type": "Event"
@@ -1686,6 +1686,15 @@
    "name": "サンタクロースがやってくる（横浜ベイクォーター）",
    "type": "Event"
   },
+  "1flpyci": {
+   "added": "2026-12-04",
+   "chars": 2028,
+   "hash": "81c6b5ce2187",
+   "lastmod": "2026-12-04",
+   "links": 25,
+   "name": "ハッピーマリーナマルシェ クリスマスマーケット2026（三井アウトレットパーク 横浜ベイサイド）",
+   "type": "Event"
+  },
   "1frng2q": {
    "added": "2026-11-18",
    "chars": 2458,
@@ -1742,10 +1751,10 @@
   },
   "1gl0zul": {
    "added": "2026-11-13",
-   "chars": 1420,
-   "hash": "27fd1d90be9e",
-   "lastmod": "2026-12-03",
-   "links": 19,
+   "chars": 1480,
+   "hash": "498a0b70873d",
+   "lastmod": "2026-12-04",
+   "links": 20,
    "name": "GRANDSHIPちびっこ鉄道まつり（大船駅前）",
    "type": "Event"
   },
@@ -2031,9 +2040,9 @@
   },
   "1ieq83j": {
    "added": "2026-11-17",
-   "chars": 1314,
-   "hash": "0f567d301661",
-   "lastmod": "2026-12-03",
+   "chars": 1325,
+   "hash": "2dc891abede0",
+   "lastmod": "2026-12-04",
    "links": 21,
    "name": "ラインストーンで分子構造をデコろう！（宇宙科学館）",
    "type": "Event"
@@ -5156,9 +5165,9 @@
   },
   "bdoype": {
    "added": "2026-11-24",
-   "chars": 1680,
-   "hash": "e3fe9c7e30ee",
-   "lastmod": "2026-12-03",
+   "chars": 1710,
+   "hash": "9861a48c8dbf",
+   "lastmod": "2026-12-04",
    "links": 25,
    "name": "金沢動物園 2027年ポスターカレンダープレゼント",
    "type": "Event"
@@ -6700,9 +6709,9 @@
   },
   "no83gs": {
    "added": "2026-11-19",
-   "chars": 1417,
-   "hash": "fed227a1f619",
-   "lastmod": "2026-12-03",
+   "chars": 1436,
+   "hash": "13af1d5929b3",
+   "lastmod": "2026-12-04",
    "links": 25,
    "name": "クリスマス ハンドベルコンサート（港南地区センター）",
    "type": "Event"
@@ -7345,9 +7354,9 @@
   },
   "t32krz": {
    "added": "2026-11-12",
-   "chars": 1456,
-   "hash": "146f6bec5376",
-   "lastmod": "2026-12-03",
+   "chars": 1591,
+   "hash": "0ab89a4c704c",
+   "lastmod": "2026-12-04",
    "links": 9,
    "name": "三井アウトレットパーク 横浜ベイサイド（ベビーラウンジ・中庭・くじらの広場）",
    "type": "TouristAttraction"
@@ -7837,10 +7846,10 @@
   },
   "xb99uu": {
    "added": "2026-11-26",
-   "chars": 1438,
-   "hash": "e42a27995948",
-   "lastmod": "2026-12-03",
-   "links": 21,
+   "chars": 1507,
+   "hash": "49f996a98a84",
+   "lastmod": "2026-12-04",
+   "links": 22,
    "name": "あーすぷらざでスタンプぽんっぽんっクリスマス",
    "type": "Event"
   },
@@ -8137,7 +8146,7 @@
  "gakudo": {
   "area/": {
    "chars": 2684,
-   "hash": "ff5846871647",
+   "hash": "4c5f2eabc484",
    "lastmod": "2026-12-04",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8192,10 +8201,10 @@
    "type": "CollectionPage"
   },
   "area/kanazawa/": {
-   "chars": 10753,
-   "hash": "05310ff1b003",
-   "lastmod": "2026-12-03",
-   "links": 38,
+   "chars": 10818,
+   "hash": "9ea04f23dd56",
+   "lastmod": "2026-12-04",
+   "links": 39,
    "name": "金沢区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8304,10 +8313,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 16643,
-   "hash": "c6420e7486e9",
+   "chars": 16712,
+   "hash": "ff40cc1b26be",
    "lastmod": "2026-12-04",
-   "links": 361,
+   "links": 362,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -8465,7 +8474,7 @@
   },
   "matome/": {
    "chars": 936,
-   "hash": "8ee706758a5a",
+   "hash": "09ac8384e879",
    "lastmod": "2026-12-04",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8480,10 +8489,10 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 20001,
-   "hash": "67eecef611e0",
+   "chars": 20210,
+   "hash": "d62cdd9118d3",
    "lastmod": "2026-12-04",
-   "links": 118,
+   "links": 119,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
@@ -8512,10 +8521,10 @@
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 19921,
-   "hash": "dfcd6758885b",
+   "chars": 20303,
+   "hash": "9fe9295ae7c4",
    "lastmod": "2026-12-04",
-   "links": 107,
+   "links": 108,
    "name": "今週末（12月5日(土)・6日(日)）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -8824,6 +8833,7 @@
   "1f73eqn": "2825ec36af45",
   "1f8g2ou": "acbff147698a",
   "1fiacin": "ba860a8c696b",
+  "1flpyci": "d0b916800177",
   "1frng2q": "556a8f9f4edf",
   "1fvr5lv": "7e61bb6c9402",
   "1g1kko4": "53d1358abe45",
@@ -12846,10 +12856,10 @@
   },
   "hcpr7n": {
    "added": "2026-11-12",
-   "chars": 1561,
-   "hash": "d942c01f6875",
-   "lastmod": "2026-12-03",
-   "links": 26,
+   "chars": 1626,
+   "hash": "76872097dfaf",
+   "lastmod": "2026-12-04",
+   "links": 27,
    "name": "三井アウトレットパーク 横浜ベイサイド",
    "type": "ShoppingCenter"
   },
