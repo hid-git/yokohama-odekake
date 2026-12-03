@@ -562,6 +562,17 @@ def event_page(e, d, spot_ids, track_url):
                       og_alt=f"{e['t']}（{og_when(e)}・{ward1 or '横浜市'}）"), e["t"]
 
 
+STAY_ROWS = (("bed", "ベビーベッド"), ("guard", "ベッドガード"), ("soine", "添い寝・子どもの料金"), ("amen", "子ども用アメニティ・貸し出し"), ("food", "子どもの食事"), ("mw", "電子レンジ・ポット"), ("park", "駐車場"))
+
+
+def stay_html(st, h="h2", head=True):
+    """ホテルの「泊まるとき」（ベビーベッド・ベッドガード・添い寝など）。書いていないものは「公式ページに記載なし」"""
+    if not st: return ""
+    rows = "".join(f'<tr><th>{lab}</th><td>{E(st.get(k) or "公式ページに記載なし")}</td></tr>' for k, lab in STAY_ROWS if k != "park" or st.get(k))
+    return ((f'<{h} id="stay">🛏 泊まるとき（ベビーベッド・ベッドガード・添い寝）</{h}>' if head else "") + f'<table class="info">{rows}</table>'
+            f'<p class="small">出典：{E(st.get("src", ""))}（{E(st.get("checked", ""))}確認）。台数に限りがあるものは、予約のときにホテルへ頼んでおくと安心です。</p>')
+
+
 def spot_page(b, area, d, spot_ids, track_url):
     sid = spot_ids[b["n"]]
     path = f"spot/{sid}/"
@@ -621,6 +632,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 <a class="btn" data-act="route" href="{E(map_url)}" target="_blank" rel="noopener">地図で見る</a>
 <button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button></div>
 </article>
+{stay_html(b.get("stay"))}
 {same_ev}
 {papa_html}
 {food_list(sx.get("food", []), sx.get("courts", []))}
@@ -1542,7 +1554,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     body = f"""{ch}
 <article class="card"><h1>横浜の授乳室・おむつ替えのある施設一覧（エリア別）</h1>
 <p>横浜市内の、おむつ替え・授乳室・調乳のお湯・離乳食を温める電子レンジがある施設{len(spots)}か所を、エリアごとにまとめました（お湯が確かめられた施設は{nw}か所、電子レンジは{nmw}か所）。施設の名前を押すと、何階のどこにあるか、パパも使えるか、近くのごはん・子ども服のお店が見られます。○×は施設の公式ページなどで確かめたもので、「？」は調べた範囲で確認できなかったものです。</p>
-<div class="btns"><a class="btn main" href="/#foodall">近くのごはん・おむつを地図で探す</a><a class="btn" href="/eki/">駅のおむつ替え一覧（路線別）</a></div>
+<div class="btns"><a class="btn main" href="/#foodall">近くのごはん・おむつを地図で探す</a><a class="btn" href="/eki/">駅のおむつ替え一覧（路線別）</a><a class="btn" href="/stay/">子連れで泊まるホテル</a></div>
 {sec}
 <p class="small">設備は工事などで変わることがあります。間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[n]}/", "name": short(n)} for i, n in enumerate([n for n in spots if spot_ids[n] not in d.get("_thin", {}).get("spot", set())])]
@@ -1550,6 +1562,30 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
                               "spot/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜の授乳室・おむつ替えのある施設一覧", "url": SITE + "spot/", "inLanguage": "ja"}, cld,
                                               {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の授乳室・おむつ替えのある施設", "numberOfItems": len(items), "itemListElement": items}],
                               track_url=track_url, tpage="spot/")))
+    # 子連れで泊まれるホテル（BABY の stay があるもの）
+    stays = [(n, b) for n, (b, _) in spots.items() if b.get("stay")]
+    if stays:
+        ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), ("子連れで泊まるホテル", "")])
+        def cellv(v):
+            if not v: return '<td class="u">？</td>'
+            if v.startswith("公式ページに記載なし"): return '<td class="u">？</td>'
+            if v.startswith("客室になし"): return '<td class="u">△</td>'
+            return '<td class="y">○</td>'
+        trs = "".join(f'<tr><th style="min-width:7.5em"><a href="/spot/{spot_ids[n]}/#stay">{E(short(n))}</a></th>{cellv(b["stay"].get("bed"))}{cellv(b["stay"].get("guard"))}{cellv(b["stay"].get("soine"))}{cellv(b["stay"].get("mw"))}</tr>' for n, b in stays)
+        body = f"""{ch}
+<article class="card"><h1>横浜の子連れで泊まるホテル（ベビーベッド・ベッドガード・添い寝）</h1>
+<p>横浜市内のホテルの、赤ちゃん・子ども向けの用意（ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジ）を、ホテルの公式ページで確かめてまとめました（{len(stays)}か所）。ホテルの名前を押すと、くわしい内容と、近くの授乳室・ごはん・イベントが出ます。？は公式ページに記載がないものです。ベビーベッドなどは数に限りがあるので、予約のときに頼んでおいてください。</p>
+<div class="btns"><a class="btn main" href="/spot/">授乳室・おむつ替えのある施設</a><a class="btn" href="/matome/weekend/">今週末のおでかけ</a></div>
+<table class="bm"><thead><tr><th>ホテル</th><th>ベビーベッド</th><th>ベッドガード</th><th>添い寝</th><th>電子レンジ</th></tr></thead><tbody>{trs}</tbody></table>
+<p class="legend">○ あり　△ 条件つき（客室にはなく、頼むと温めてくれるなど）　？ 公式ページに記載なし</p>
+{"".join(f'<h2>{E(short(n))}</h2>' + stay_html(b["stay"], head=False) + f'<p><a href="/spot/{spot_ids[n]}/">{E(short(n))}のページへ</a></p>' for n, b in stays)}
+<p class="small">間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
+        out.append(("stay/", page(f"横浜の子連れで泊まるホテル（ベビーベッド・ベッドガード・添い寝）｜KidsTrip",
+                                  f"横浜市内のホテル{len(stays)}か所の、ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジを、公式ページで確かめて一覧に。みなとみらい・桜木町・中華街の子連れの宿選びに。",
+                                  "stay/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜の子連れで泊まるホテル", "url": SITE + "stay/", "inLanguage": "ja"}, cld,
+                                                  {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れで泊まるホテル", "numberOfItems": len(stays),
+                                                   "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[n]}/", "name": short(n)} for i, (n, _) in enumerate(stays)]}],
+                                  track_url=track_url, tpage="stay/")))
     ch, cld = crumbs([("トップ", "/"), ("お問い合わせ", "")])
     body = f"""{ch}
 <article class="card"><h1>お問い合わせ</h1>
