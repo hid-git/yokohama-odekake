@@ -62,7 +62,7 @@ const EVENTS = [
     price:"free", priceText:"観覧無料", place:"屋外", rain:"ok", rainText:"屋外だが雨の日も点灯",
     resv:false, resvText:"予約不要", age:[0,99], ageText:"全年齢", kind:"ongoing", start:960,
     sum:"中華街をたくさんのランタンが彩る夜のイルミネーション。中華街大通りには国内最大級の龍のランタン、上海路には小さな龍。山下公園の中央口から朝陽門までの約200mは「光りのプロムナード」、元町側の市場通り橋は「光りのブリッジ」に。",
-    tip:"夕食がてらに。龍のランタンは中華街大通り", url:"https://www.chinatown.or.jp/event/event/shunsetsutouka2027/", src:"横浜中華街公式・横浜市観光情報公式サイト", asof:"2026年11月28日" },
+    tip:"夕食がてらに。龍のランタンは中華街大通り。いちご飴などの串の食べ物は、歩きながら食べず安全な所で（転ぶと口やのどをけがする。人の多い所で人にぶつかることも）。ゆっくり食べるなら中華街の中の山下町公園へ。お店の前に座ったり立ち止まったりしない（横浜中華街公式「食べ歩きについてのお願いとご案内」）", url:"https://www.chinatown.or.jp/event/event/shunsetsutouka2027/", src:"横浜中華街公式・横浜市観光情報公式サイト", asof:"2026年12月3日" },
   { t:"かえるのピクルス スタンプラリーin横浜 2026", days:[], time:"各スポットの営業時間", period:"11/1〜12/25", ward:"中区", venue:"横浜ワールドポーターズ・横浜人形の家・みなとみらい駅ほか10か所",
     price:"paid", priceText:"スタンプは無料。台紙は多くの店で1,100円以上の買い物・注文でもらえる（店により条件が違う）", place:"屋内", rain:"ok", rainText:"屋内のスポットが中心",
     resv:false, resvText:"予約不要", age:[0,12], ageText:"乳幼児〜小学生", kind:"ongoing", start:600,
