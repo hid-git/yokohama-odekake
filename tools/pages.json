@@ -8489,7 +8489,7 @@
   },
   "matome/": {
    "chars": 936,
-   "hash": "54f0c844fe41",
+   "hash": "635a6c09df20",
    "lastmod": "2026-12-04",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8520,10 +8520,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 20818,
-   "hash": "8b855b48b182",
+   "chars": 20866,
+   "hash": "d557290cfb97",
    "lastmod": "2026-12-04",
-   "links": 273,
+   "links": 274,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -8544,10 +8544,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 7956,
-   "hash": "5091ad185cb0",
+   "chars": 7968,
+   "hash": "f75b9545ee8f",
    "lastmod": "2026-12-04",
-   "links": 459,
+   "links": 460,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -9640,6 +9640,7 @@
   "1wa9gix": "667d3f12bbbc",
   "1wazjhw": "74cb824735f0",
   "1wdfrx0": "0d427c630459",
+  "1wjkrsd": "afdda85ab00c",
   "1wk3uoo": "04aefbfe2cbf",
   "1womlqw": "fe468cb117bb",
   "1wp5kht": "c433cdf14a56",
@@ -10738,10 +10739,10 @@
   },
   "1ecb3d7": {
    "added": "2026-11-16",
-   "chars": 777,
-   "hash": "95feb6470bb2",
+   "chars": 787,
+   "hash": "455cfbc26afa",
    "lastmod": "2026-12-04",
-   "links": 9,
+   "links": 10,
    "name": "LICOPA鶴見（鶴見駅から歩いて14分）",
    "type": "ShoppingCenter"
   },
@@ -10846,10 +10847,10 @@
   },
   "1fs7jc1": {
    "added": "2026-12-04",
-   "chars": 850,
-   "hash": "c7124dec2dc3",
+   "chars": 860,
+   "hash": "c56badbdb053",
    "lastmod": "2026-12-04",
-   "links": 9,
+   "links": 10,
    "name": "島忠ホームズ 新川崎店（鶴見区江ヶ崎町）",
    "type": "Place"
   },
@@ -10954,10 +10955,10 @@
   },
   "1hr0yvi": {
    "added": "2026-11-16",
-   "chars": 1102,
-   "hash": "940d42441cd8",
+   "chars": 1112,
+   "hash": "55fbe6eb67cf",
    "lastmod": "2026-12-04",
-   "links": 10,
+   "links": 11,
    "name": "CIAL鶴見（JR鶴見駅ビル）",
    "type": "ShoppingCenter"
   },
@@ -11458,10 +11459,10 @@
   },
   "1q9t0v5": {
    "added": "2026-12-04",
-   "chars": 935,
-   "hash": "ba274923cb23",
+   "chars": 945,
+   "hash": "277e76817aaa",
    "lastmod": "2026-12-04",
-   "links": 13,
+   "links": 14,
    "name": "島忠ホームズ 横浜鶴見店（鶴見区岸谷）",
    "type": "Place"
   },
@@ -11476,10 +11477,10 @@
   },
   "1qfdkc7": {
    "added": "2026-11-29",
-   "chars": 637,
-   "hash": "dbbe99d902ca",
+   "chars": 647,
+   "hash": "54740f839335",
    "lastmod": "2026-12-04",
-   "links": 8,
+   "links": 9,
    "name": "鶴見区役所",
    "type": "GovernmentBuilding"
   },
@@ -11806,6 +11807,15 @@
    "links": 63,
    "name": "セブン-イレブン 横浜平沼中央店",
    "type": "ConvenienceStore"
+  },
+  "1wjkrsd": {
+   "added": "2026-12-04",
+   "chars": 802,
+   "hash": "de72ce38051b",
+   "lastmod": "2026-12-04",
+   "links": 11,
+   "name": "イオン駒岡店（鶴見区駒岡）",
+   "type": "ShoppingCenter"
   },
   "1wk3uoo": {
    "added": "2026-11-30",
@@ -12232,10 +12242,10 @@
   },
   "7cauxe": {
    "added": "2026-11-29",
-   "chars": 1236,
-   "hash": "af94d57da327",
+   "chars": 1246,
+   "hash": "96eeb0fe4e1c",
    "lastmod": "2026-12-04",
-   "links": 11,
+   "links": 12,
    "name": "京急鶴見駅",
    "type": "Place"
   },
@@ -13016,10 +13026,10 @@
   },
   "ics7jy": {
    "added": "2026-11-29",
-   "chars": 797,
-   "hash": "cc71fd0ac934",
+   "chars": 807,
+   "hash": "0e8ec3d70f16",
    "lastmod": "2026-12-04",
-   "links": 12,
+   "links": 13,
    "name": "京急 生麦駅",
    "type": "Place"
   },
@@ -13350,10 +13360,10 @@
   },
   "oepuxg": {
    "added": "2026-11-29",
-   "chars": 648,
-   "hash": "a3cbe9731fa3",
+   "chars": 658,
+   "hash": "4f18f237d7e0",
    "lastmod": "2026-12-04",
-   "links": 8,
+   "links": 9,
    "name": "京急 鶴見市場駅",
    "type": "Place"
   },
@@ -13818,10 +13828,10 @@
   },
   "wj5rka": {
    "added": "2026-11-29",
-   "chars": 731,
-   "hash": "9308db1d52e7",
+   "chars": 741,
+   "hash": "43d9f08744b6",
    "lastmod": "2026-12-04",
-   "links": 11,
+   "links": 12,
    "name": "京急 花月総持寺駅",
    "type": "Place"
   },
