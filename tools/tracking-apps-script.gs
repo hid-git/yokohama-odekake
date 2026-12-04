@@ -30,11 +30,22 @@ const TZ = "Asia/Tokyo";
 const HEADER = ["日時", "種類", "内容", "イベント・お店", "端末", "アプリ", "来た場所", "訪問者ID", "タブ", "地域", "地域の区分", "言語", "時間帯の設定", "日本・海外", "ブラウザ情報", "区分"];
 // 自分の端末の訪問者ID（「自分_」の印を付ける前の記録も、自分として除くため）
 const OWN_VIDS = ["1wj62hoy", "rmxuelmd"];
-const BOT_RE = /bot|crawl|spider|slurp|mediapartners|adsbot|headless|lighthouse|pagespeed|facebookexternalhit|python|curl|wget|preview|inspectiontool|googleother|google-read-aloud|bytespider|phantom|puppeteer|playwright|selenium/i;
-function kindOf_(vid, ua, bot) {
+const BOT_RE = /bot|crawl|spider|slurp|mediapartners|adsbot|headless|lighthouse|pagespeed|facebookexternalhit|python|curl|wget|preview|inspectiontool|googleother|google-read-aloud|bytespider|phantom|puppeteer|playwright|selenium|indexer|meta-externalagent/i;
+// ブラウザ情報だけでは人に見えるが、自動の読み取りと思われるもの（2026年12月4日、12/1〜12/4の記録から）：
+//  ・時間帯の設定が Etc/Unknown（ふつうの端末では出ない）
+//  ・時間帯が UTC で、言語が日本語でなく、来た場所がない
+//  ・時間帯が America/Los_Angeles で、Facebook・Instagram から来た（Metaのリンク確認。日本の人は Asia/Tokyo になる）
+function autoLike_(tz, ref, lang) {
+  tz = String(tz || ""); ref = String(ref || ""); lang = String(lang || "");
+  if (tz === "Etc/Unknown") return true;
+  if (tz === "UTC" && !/^ja/i.test(lang) && !ref) return true;
+  if (tz === "America/Los_Angeles" && /facebook|instagram/i.test(ref)) return true;
+  return false;
+}
+function kindOf_(vid, ua, bot, tz, ref, lang) {
   vid = String(vid || "");
   if (/^自分_/.test(vid) || OWN_VIDS.indexOf(vid) >= 0) return "自分";
-  if (bot === "1" || BOT_RE.test(String(ua || ""))) return "ボット";
+  if (bot === "1" || BOT_RE.test(String(ua || "")) || autoLike_(tz, ref, lang)) return "ボット";
   return "人";
 }
 const TYPES = { line_add:"LINE友だち追加ボタン", sns:"SNSへのリンク", pageview:"ページ表示", search:"検索", filter:"絞り込み", tab:"タブ", official:"公式サイト", route:"経路検索", tel:"電話", resv:"予約ページ", line_share:"LINEで送る", outlink:"ほかのリンク", origin:"出発駅", near:"近くで探す", detail:"くわしくを開いた", more:"残りを見る", fav:"お気に入り", copy_link:"リンクを送る・コピー", open_link:"送られたリンクから来た", play:"遊び場で探す", play_open:"遊び場のリンク", gakudo:"学童で探す", gakudo_open:"学童のリンク", gakudo_quiz:"学童の区分の目安", restore:"前回の続き", shisetsu:"施設で探す", shisetsu_open:"施設のリンク", matome:"特集を開いた（トップから）", matome_item:"特集から個別ページへ" };
@@ -48,7 +59,7 @@ function doPost(e) {
     const now = new Date();
     const sh = monthSheet_(Utilities.formatDate(now, TZ, "yyyy-MM"));
     const area = areaOf_(d.type, cut(d.value, 200));
-    sh.appendRow([Utilities.formatDate(now, TZ, "yyyy/MM/dd HH:mm:ss"), TYPES[d.type], cut(d.value, 200), cut(d.target, 200), cut(d.dev, 20), cut(d.app, 20), cut(d.ref, 100), cut(d.vid, 12), cut(d.page, 40), area[0], area[1], cut(d.lang, 10), cut(d.tz, 40), cut(d.jp, 4), cut(d.ua, 160), kindOf_(d.vid, d.ua, d.bot)]);
+    sh.appendRow([Utilities.formatDate(now, TZ, "yyyy/MM/dd HH:mm:ss"), TYPES[d.type], cut(d.value, 200), cut(d.target, 200), cut(d.dev, 20), cut(d.app, 20), cut(d.ref, 100), cut(d.vid, 12), cut(d.page, 40), area[0], area[1], cut(d.lang, 10), cut(d.tz, 40), cut(d.jp, 4), cut(d.ua, 160), kindOf_(d.vid, d.ua, d.bot, d.tz, d.ref, d.lang)]);
     return out_("ok");
   } catch (err) {
     return out_("error");
@@ -109,7 +120,10 @@ function monthSheet_(name) {
 function rowKind_(r) {
   const vid = String(r[7] || "");
   if (/^自分_/.test(vid) || OWN_VIDS.indexOf(vid) >= 0) return "自分";
-  return r[15] || kindOf_(r[7], r[14], "");
+  // 前に「人」と記録した行も、いまの決まりでボットに当たればボットとして数える（決まりを足したときに過去の分も直るように）
+  const k = kindOf_(r[7], r[14], "", r[12], r[6], r[11]);
+  if (r[15] === "ボット" || k === "ボット") return "ボット";
+  return r[15] || k;
 }
 // 同じ人が同じものを10秒以内にもう一度送った行（二重の記録・読み直し）は1回にする
 function dedupe_(rows) {
