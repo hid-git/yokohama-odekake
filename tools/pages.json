@@ -3666,10 +3666,10 @@
   },
   "1w1stvm": {
    "added": "2026-11-17",
-   "chars": 1733,
-   "hash": "c568c3803c3b",
-   "lastmod": "2026-12-03",
-   "links": 26,
+   "chars": 1745,
+   "hash": "ce79ae7efb0a",
+   "lastmod": "2026-12-04",
+   "links": 27,
    "name": "英語でエンジョイ！クリスマス（金沢地区センター）",
    "type": "Event"
   },
@@ -6004,10 +6004,10 @@
   },
   "hppjhm": {
    "added": "2026-11-17",
-   "chars": 1374,
-   "hash": "98077ee43c68",
+   "chars": 1386,
+   "hash": "8f481c17626d",
    "lastmod": "2026-12-04",
-   "links": 19,
+   "links": 20,
    "name": "消防おはなし会（金沢図書館）",
    "type": "Event"
   },
@@ -6607,10 +6607,10 @@
   },
   "ma2ecn": {
    "added": "2026-11-13",
-   "chars": 1460,
-   "hash": "c8b577db9b4a",
-   "lastmod": "2026-12-03",
-   "links": 10,
+   "chars": 1472,
+   "hash": "06255b410c57",
+   "lastmod": "2026-12-04",
+   "links": 11,
    "name": "金沢地区センターのプレイルーム（金沢区）",
    "type": "TouristAttraction"
   },
@@ -6751,10 +6751,10 @@
   },
   "nti3ce": {
    "added": "2026-11-12",
-   "chars": 1056,
-   "hash": "9e4a6d7ecc3e",
+   "chars": 1068,
+   "hash": "935c7b03b0fc",
    "lastmod": "2026-12-04",
-   "links": 9,
+   "links": 10,
    "name": "金沢図書館 こどもフロア・戸塚図書館 こどもとしょしつ",
    "type": "TouristAttraction"
   },
@@ -7852,10 +7852,10 @@
   },
   "xafpzy": {
    "added": "2026-11-17",
-   "chars": 1119,
-   "hash": "2822c81f79a2",
-   "lastmod": "2026-12-03",
-   "links": 8,
+   "chars": 1185,
+   "hash": "31f08274a8ff",
+   "lastmod": "2026-12-04",
+   "links": 9,
    "name": "親と子のつどいの広場「ふきのとう」（金沢区）",
    "type": "TouristAttraction"
   },
@@ -8544,10 +8544,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 7944,
-   "hash": "274c2259fd66",
+   "chars": 7956,
+   "hash": "5091ad185cb0",
    "lastmod": "2026-12-04",
-   "links": 458,
+   "links": 459,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -9467,6 +9467,7 @@
   "15iovgl": "3f66286c15ee",
   "15pdses": "fc6be7f9de9c",
   "15qjwmu": "f7c6ebdce019",
+  "15r87ps": "2b201fd50bad",
   "1636vfl": "cfb4b0d2eb9b",
   "164e2xv": "7785b611c811",
   "16gskoe": "6a9f771261f6",
@@ -10249,6 +10250,15 @@
    "name": "Baby Kids Smile 関内園（一時預かり保育）",
    "type": "ChildCare"
   },
+  "15r87ps": {
+   "added": "2026-12-04",
+   "chars": 1715,
+   "hash": "d910a83ec78d",
+   "lastmod": "2026-12-04",
+   "links": 33,
+   "name": "イオン金沢八景店（金沢八景駅・金沢文庫駅）",
+   "type": "Museum"
+  },
   "1636vfl": {
    "added": "2026-12-04",
    "chars": 2700,
@@ -10287,10 +10297,10 @@
   },
   "16rb2v4": {
    "added": "2026-11-29",
-   "chars": 1275,
-   "hash": "6e6de1f27ac9",
+   "chars": 1287,
+   "hash": "6215f142d667",
    "lastmod": "2026-12-04",
-   "links": 32,
+   "links": 33,
    "name": "京急冨岡駅",
    "type": "Place"
   },
@@ -10377,10 +10387,10 @@
   },
   "18dl6fy": {
    "added": "2026-11-30",
-   "chars": 810,
-   "hash": "db8d06c8a394",
+   "chars": 822,
+   "hash": "38660e7514e2",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "シーサイドライン 並木北駅",
    "type": "Place"
   },
@@ -10629,10 +10639,10 @@
   },
   "1crbqs0": {
    "added": "2026-11-13",
-   "chars": 811,
-   "hash": "ae5e6cae68c8",
+   "chars": 823,
+   "hash": "6a0b7d47e0e8",
    "lastmod": "2026-12-04",
-   "links": 28,
+   "links": 29,
    "name": "神奈川県立 金沢文庫",
    "type": "Museum"
   },
@@ -10647,10 +10657,10 @@
   },
   "1cuzl1a": {
    "added": "2026-11-29",
-   "chars": 1114,
-   "hash": "5e9224bb494f",
+   "chars": 1126,
+   "hash": "0e8f90b99d99",
    "lastmod": "2026-12-04",
-   "links": 30,
+   "links": 31,
    "name": "京急 金沢文庫駅",
    "type": "Museum"
   },
@@ -10989,10 +10999,10 @@
   },
   "1imhoyj": {
    "added": "2026-11-29",
-   "chars": 992,
-   "hash": "9901baa1d605",
+   "chars": 1004,
+   "hash": "123e5ccd4b65",
    "lastmod": "2026-12-04",
-   "links": 28,
+   "links": 29,
    "name": "海の公園（金沢区・海水浴場と潮干狩り）",
    "type": "Park"
   },
@@ -11106,10 +11116,10 @@
   },
   "1kag5t2": {
    "added": "2026-12-04",
-   "chars": 1432,
-   "hash": "ff61daa8feaa",
+   "chars": 1444,
+   "hash": "37e113ae79fd",
    "lastmod": "2026-12-04",
-   "links": 35,
+   "links": 36,
    "name": "アピタ金沢文庫店（デコホーム 2F）",
    "type": "Museum"
   },
@@ -11205,10 +11215,10 @@
   },
   "1ltaodx": {
    "added": "2026-11-30",
-   "chars": 828,
-   "hash": "13755c51f004",
+   "chars": 840,
+   "hash": "ede2b5490f99",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "シーサイドライン 野島公園駅",
    "type": "Park"
   },
@@ -11250,10 +11260,10 @@
   },
   "1mj7t0k": {
    "added": "2026-11-30",
-   "chars": 860,
-   "hash": "54184a9f8469",
+   "chars": 872,
+   "hash": "3d0b568da8f9",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "シーサイドライン 並木中央駅",
    "type": "Place"
   },
@@ -11340,28 +11350,28 @@
   },
   "1nerc27": {
    "added": "2026-11-12",
-   "chars": 1251,
-   "hash": "6c876e6a5cd0",
+   "chars": 1263,
+   "hash": "423d13b5e2c9",
    "lastmod": "2026-12-04",
-   "links": 32,
+   "links": 33,
    "name": "ブランチ横浜南部市場",
    "type": "ShoppingCenter"
   },
   "1o1p314": {
    "added": "2026-11-30",
-   "chars": 887,
-   "hash": "63bfcf42e83c",
+   "chars": 899,
+   "hash": "e0729d8986ba",
    "lastmod": "2026-12-04",
-   "links": 28,
+   "links": 29,
    "name": "シーサイドライン 海の公園南口駅",
    "type": "Park"
   },
   "1o9sdyw": {
    "added": "2026-11-30",
-   "chars": 806,
-   "hash": "94fd0ace37da",
+   "chars": 818,
+   "hash": "053f707230a4",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "シーサイドライン 福浦駅",
    "type": "Place"
   },
@@ -11385,10 +11395,10 @@
   },
   "1otyhp": {
    "added": "2026-11-30",
-   "chars": 812,
-   "hash": "7b4bbc5d622f",
+   "chars": 824,
+   "hash": "f323860d1182",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "シーサイドライン 市大医学部駅",
    "type": "Place"
   },
@@ -11493,10 +11503,10 @@
   },
   "1qkp968": {
    "added": "2026-11-30",
-   "chars": 860,
-   "hash": "d339201a27ba",
+   "chars": 872,
+   "hash": "75951c7ee7f3",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "シーサイドライン 鳥浜駅",
    "type": "Place"
   },
@@ -11817,10 +11827,10 @@
   },
   "1wp5kht": {
    "added": "2026-11-29",
-   "chars": 975,
-   "hash": "e49ce6860c07",
+   "chars": 987,
+   "hash": "8e8f92e86980",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "金沢スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -11898,10 +11908,10 @@
   },
   "1yh6ds8": {
    "added": "2026-11-30",
-   "chars": 912,
-   "hash": "97b3043cd61b",
+   "chars": 924,
+   "hash": "c97c4c3e340e",
    "lastmod": "2026-12-04",
-   "links": 28,
+   "links": 29,
    "name": "京急 六浦駅",
    "type": "Place"
   },
@@ -11934,10 +11944,10 @@
   },
   "23eb8m": {
    "added": "2026-11-29",
-   "chars": 1803,
-   "hash": "57f50ae70e64",
+   "chars": 1815,
+   "hash": "43153906ad39",
    "lastmod": "2026-12-04",
-   "links": 33,
+   "links": 34,
    "name": "京急 金沢八景駅",
    "type": "Place"
   },
@@ -12321,10 +12331,10 @@
   },
   "8g415g": {
    "added": "2026-11-13",
-   "chars": 1884,
-   "hash": "5a8d35e13374",
+   "chars": 1896,
+   "hash": "88c0849aa92a",
    "lastmod": "2026-12-04",
-   "links": 31,
+   "links": 32,
    "name": "横浜・八景島シーパラダイス",
    "type": "Aquarium"
   },
@@ -12375,10 +12385,10 @@
   },
   "9hcer5": {
    "added": "2026-11-13",
-   "chars": 1251,
-   "hash": "cefd32c47192",
+   "chars": 1263,
+   "hash": "b2364d16e12b",
    "lastmod": "2026-12-04",
-   "links": 32,
+   "links": 33,
    "name": "横浜市立 金沢動物園",
    "type": "Zoo"
   },
@@ -12870,10 +12880,10 @@
   },
   "gfprug": {
    "added": "2026-11-30",
-   "chars": 1239,
-   "hash": "1bfdd8dbeb6b",
+   "chars": 1251,
+   "hash": "0d13ecc43587",
    "lastmod": "2026-12-04",
-   "links": 32,
+   "links": 33,
    "name": "シーサイドライン 南部市場駅",
    "type": "Place"
   },
@@ -12942,10 +12952,10 @@
   },
   "hcpr7n": {
    "added": "2026-11-12",
-   "chars": 1653,
-   "hash": "59356fd8eae5",
+   "chars": 1665,
+   "hash": "6b88478ef418",
    "lastmod": "2026-12-04",
-   "links": 29,
+   "links": 30,
    "name": "三井アウトレットパーク 横浜ベイサイド",
    "type": "ShoppingCenter"
   },
@@ -13042,10 +13052,10 @@
   },
   "ipepj5": {
    "added": "2026-11-30",
-   "chars": 818,
-   "hash": "46591175de94",
+   "chars": 830,
+   "hash": "c52d960b263d",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "シーサイドライン 産業振興センター駅",
    "type": "Place"
   },
@@ -13060,10 +13070,10 @@
   },
   "ix0npx": {
    "added": "2026-11-29",
-   "chars": 1421,
-   "hash": "4b0e70ed2848",
+   "chars": 1433,
+   "hash": "8119b95b9e81",
    "lastmod": "2026-12-04",
-   "links": 31,
+   "links": 32,
    "name": "京急 能見台駅",
    "type": "Place"
   },
@@ -13259,10 +13269,10 @@
   },
   "ml3y4n": {
    "added": "2026-11-30",
-   "chars": 953,
-   "hash": "7286dd1e913d",
+   "chars": 965,
+   "hash": "22824c7d08d1",
    "lastmod": "2026-12-04",
-   "links": 28,
+   "links": 29,
    "name": "シーサイドライン 八景島駅",
    "type": "Place"
   },
@@ -13376,10 +13386,10 @@
   },
   "omuka9": {
    "added": "2026-11-30",
-   "chars": 808,
-   "hash": "bfe6b0daab5c",
+   "chars": 820,
+   "hash": "c72de437bb9e",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "シーサイドライン 幸浦駅",
    "type": "Place"
   },
@@ -13556,10 +13566,10 @@
   },
   "rdiu4l": {
    "added": "2026-11-30",
-   "chars": 887,
-   "hash": "d97ad700f41a",
+   "chars": 899,
+   "hash": "755b648e94ce",
    "lastmod": "2026-12-04",
-   "links": 28,
+   "links": 29,
    "name": "シーサイドライン 海の公園柴口駅",
    "type": "Park"
   },
@@ -13844,10 +13854,10 @@
   },
   "x13clg": {
    "added": "2026-11-30",
-   "chars": 1441,
-   "hash": "203d2b821d20",
+   "chars": 1453,
+   "hash": "90da9c354f62",
    "lastmod": "2026-12-04",
-   "links": 33,
+   "links": 34,
    "name": "シーサイドライン 金沢八景駅",
    "type": "Place"
   },
@@ -13890,19 +13900,19 @@
   },
   "xsd8hc": {
    "added": "2026-12-04",
-   "chars": 1938,
-   "hash": "d89b7bafe3ca",
+   "chars": 1950,
+   "hash": "db5a04311abd",
    "lastmod": "2026-12-04",
-   "links": 34,
+   "links": 35,
    "name": "イオン金沢シーサイド店（並木中央・幸浦）",
    "type": "ShoppingCenter"
   },
   "xsvsqj": {
    "added": "2026-11-13",
-   "chars": 756,
-   "hash": "ecee63ce3465",
+   "chars": 768,
+   "hash": "178a9a0dae36",
    "lastmod": "2026-12-04",
-   "links": 27,
+   "links": 28,
    "name": "野島公園",
    "type": "Park"
   },
