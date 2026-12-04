@@ -9695,7 +9695,7 @@
   "8629sx": "fb58d23f523f",
   "86ef0f": "aa50bfe92f46",
   "88zp82": "54ddb79cf39e",
-  "8bz9f5": "c6ecd6639794",
+  "8bz9f5": "123c6de954e7",
   "8eguna": "94eaaaf507cd",
   "8g415g": "4f7764cb1193",
   "8kk2m5": "455e4d06f997",
@@ -10593,9 +10593,9 @@
   },
   "1c0pdqx": {
    "added": "2026-11-30",
-   "chars": 569,
-   "hash": "54d17ca3a9d6",
-   "lastmod": "2026-12-03",
+   "chars": 661,
+   "hash": "526214b71471",
+   "lastmod": "2026-12-04",
    "links": 2,
    "name": "相鉄線 ゆめが丘駅",
    "type": "Place"
@@ -12303,9 +12303,9 @@
   },
   "8bz9f5": {
    "added": "2026-11-12",
-   "chars": 2131,
-   "hash": "2c0efdaeef3b",
-   "lastmod": "2026-12-03",
+   "chars": 2168,
+   "hash": "5924b6eee3ea",
+   "lastmod": "2026-12-04",
    "links": 9,
    "name": "京急百貨店（上大岡駅直結）",
    "type": "DepartmentStore"
