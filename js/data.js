@@ -1603,7 +1603,7 @@ const BABY = {
     { n:"瀬谷区役所", where:"5F 授乳室／多機能トイレは1〜5Fの各階", d:null, f:true, w:null, ex:["おむつ交換台の場所・使える時間は記載なし"],
       note:"相鉄 三ツ境駅・瀬谷駅からバス。お湯・電子レンジは記載なし。駐車場は乳幼児健診の人は当日の料金が減免になる。", url:"https://www.city.yokohama.lg.jp/seya/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", src:"瀬谷区 公式「瀬谷区役所 アクセス・駐車場」の庁舎設備（2026年12月4日確認）" },
     { n:"南区役所", where:"1F 女性トイレの横に授乳室／各階の男女トイレにベビーシート（おむつ交換台）", d:true, f:true, w:null, ex:["南区総合庁舎の中"],
-      note:"市営地下鉄 阪東橋駅の近く。お湯・電子レンジ・使える時間は記載なし。駐車場は有料で、乳幼児健診・集団予防接種の人と保護者は使った時間ぶん無料（授乳室だけの利用は対象外）。", url:"https://www.city.yokohama.lg.jp/minami/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", src:"南区 公式「南区役所 アクセス・駐車場」の庁舎設備（2026年12月4日確認）" },
+      note:"市営地下鉄 阪東橋駅（1B出口）から歩いて約8分、京急 黄金町駅から約14分、バス「南区総合庁舎前」すぐ。駐車場132台。お湯・電子レンジ・使える時間は記載なし。駐車場は有料で、乳幼児健診・集団予防接種の人と保護者は使った時間ぶん無料（授乳室だけの利用は対象外）。", url:"https://www.city.yokohama.lg.jp/minami/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", src:"南区 公式「南区役所 アクセス・駐車場」の庁舎設備（2026年12月4日確認）" },
     { n:"港南区役所", where:"1F・3F・4Fに授乳室（第2・第4土曜は1Fだけ）／おむつ交換台は各階の男女トイレ（1Fは多機能トイレの中だけ）", d:true, f:true, w:null, ex:["使える時間：月〜金 8:45〜17:00、第2・第4土曜（祝日も）9:00〜12:00（土曜は1Fだけ）","写真の説明に「授乳室・調乳用温水器」とあるが、場所・使い方は記載なし"],
       note:"港南中央駅の近く。電子レンジは記載なし。駐車場は有料で、乳幼児健診・集団予防接種の人と保護者は使った時間ぶん無料（授乳室だけの利用は対象外）。", url:"https://www.city.yokohama.lg.jp/konan/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", src:"港南区 公式「港南区役所 アクセス・駐車場」の庁舎設備（2026年12月4日確認）" },
     { n:"青葉区役所", where:"1F 福祉保健センター内 授乳室（女性専用）・調乳用温水器／各階の男女トイレにベビーシート（おむつ交換台）", d:true, f:true, w:true, ex:["使える時間：月〜金 8:45〜17:00、第2・第4土曜（祝日も）9:00〜12:00"],
