@@ -216,7 +216,7 @@ function shopLi(sh, detail, compact){
 }
 // ごはん・おむつタブ：ショッピングモール（百貨店・駅ビルを含む）の中にあるものを先に、残りはエリアの中心（トレッサ・ららぽーと等のモールのエリアはそのモール）から近い順に並べる（利用者の希望、2026年12月4日）
 // モールかどうかは名前で決める（tools/build_pages.py の SPOT_TYPES の ShoppingCenter・DepartmentStore と同じ言葉）
-const MALL_RE = /モール|ららぽーと|ワールドポーターズ|クイーンズスクエア|ランドマークプラザ|MARK IS|ルミネ|ジョイナス|モアーズ|ポルタ|シァル|CIAL|トレッサ|アウトレット|東急スクエア|ニュウマン|NEWoMan|コレットマーレ|ベイクォーター|ソラトス|ミオカ|みなも|TOKYU S\.C|カエデウォーク|テラス|ビブレ|スカイビル|アソビル|BASEGATE|モディ|サクラス|トツカーナ|アベニュー|LICOPA|イオン|アピタ|S\.C\.|MARINE & WALK|赤レンガ倉庫|ハンマーヘッド|HOME'S|島忠ホームズ|キュービックプラザ|プリンスペペ|港南台バース|港南台バーズ|ウィング上大岡|ブランチ|ショッピングストリート|百貨店|高島屋|そごう/;
+const MALL_RE = /モール|ららぽーと|ワールドポーターズ|クイーンズスクエア|ランドマークプラザ|MARK IS|ルミネ|ジョイナス|モアーズ|ポルタ|シァル|CIAL|トレッサ|アウトレット|東急スクエア|ニュウマン|NEWoMan|コレットマーレ|ベイクォーター|ソラトス|ミオカ|みなも|TOKYU S\.C|カエデウォーク|テラス|ビブレ|スカイビル|アソビル|BASEGATE|モディ|サクラス|トツカーナ|アベニュー|LICOPA|イオン|アピタ|S\.C\.|MARINE & WALK|赤レンガ倉庫|ハンマーヘッド|HOME'S|島忠ホームズ|プライムギャラリー|キュービックプラザ|プリンスペペ|港南台バース|港南台バーズ|ウィング上大岡|ブランチ|ショッピングストリート|百貨店|高島屋|そごう/;
 const NOT_MALL_RE = /象の鼻テラス|ホテル|公園|動物園|シーパラダイス/;
 function isMall(x){ const n = x.n || ""; return MALL_RE.test(n) && !NOT_MALL_RE.test(n); }
 function placeGeo(x){ if (x.g) return x.g; if (SPOT_GEO[x.n]) return SPOT_GEO[x.n]; for (const [re, g] of VENUE_GEO) if (re.test(x.n || "")) return g; return null; }
