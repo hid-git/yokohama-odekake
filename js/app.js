@@ -165,9 +165,11 @@ function renderOutfit(){
     <div class="scenes">${scene("日中 ", w.max, dayNote, rain && !/のち雨/.test(w.sky) || /^雨/.test(w.sky))}${scene("朝・夕方・夜 ", w.min, "海沿い・花火を見るときは風で寒く感じるので、もう1枚。", rain && /のち雨|雨/.test(w.sky.split(/のち/).pop()))}</div>`;
   el.querySelectorAll(".odchip").forEach(btn => btn.addEventListener("click", () => { OUTFIT_DAY = +btn.dataset.i; renderOutfit(); }));
 }
+// 出典は本文から外し、「ℹ️ 情報元」を押すと開く形にする（利用者の方針、2026年12月4日。出典は消さない）
+function srcTag(t, pre){ return t ? `<details class="srcd"><summary>ℹ️ 情報元</summary><span>${pre ? esc(pre) : ""}${esc(t)}</span></details>` : ""; }
 function shopHtml(sh){
   return `<div class="shop"><span class="nm"><a href="${esc(sh.url)}" target="_blank" rel="noopener">${esc(sh.n)}</a></span>
-    <p class="meta">${esc(sh.kind)}・${esc(sh.hours)}（出典：${esc(sh.src)}）</p>
+    <p class="meta">${esc(sh.kind)}・${esc(sh.hours)}</p>${srcTag(sh.src)}
     <ul class="ktags">${sh.tags.map(t => `<li class="ktag">${esc(t)}</li>`).join("")}</ul>
     <p class="ds">${esc(sh.d)}</p>${asofHtml(sh.n)}<div data-spot="${esc(sh.n)}"></div></div>`;
 }
@@ -235,7 +237,7 @@ function kidsFoodHtml(e){
   let list = shopSort(near, x => x.sh); const cp = near.length > SHOP_COMPACT;
   let ageSt = ""; try { ageSt = localStorage.getItem("mealAge") || ""; } catch (_) {}
   if (["s1","s2","s3"].includes(ageSt)) { const bfs = x => (MEAL_FLAGS.bring.t.test(x.sh.tags.join(" ") + " " + (x.sh.k || "")) || MEAL_FLAGS.warm.t.test(x.sh.tags.join(" ") + " " + (x.sh.k || ""))) ? 0 : 1; list = list.slice().sort((a, b) => bfs(a) - bfs(b)); }
-  return `<div class="bfood kfood"><b>🍽 歩いて10分以内の子連れで入りやすいお店（${near.length}店）</b><ul>${list.map(x => shopLi(x.sh, `${esc(x.sh.k)}<br>${x.sh.tags.map(t=>`<span class="ktag">${esc(t)}</span>`).join("")}<br>会場からベビーカーで約${x.min}分（目安）（${esc(x.sh.src)}）`, cp)).join("")}</ul><div class="note">メニュー・値段は記事掲載時点のものです。行く前にお店の情報を確認してください。</div></div>`;
+  return `<div class="bfood kfood"><b>🍽 歩いて10分以内の子連れで入りやすいお店（${near.length}店）</b><ul>${list.map(x => shopLi(x.sh, `${esc(x.sh.k)}<br>${x.sh.tags.map(t=>`<span class="ktag">${esc(t)}</span>`).join("")}<br>会場からベビーカーで約${x.min}分（目安）${srcTag(x.sh.src)}`, cp)).join("")}</ul><div class="note">メニュー・値段は記事掲載時点のものです。行く前にお店の情報を確認してください。</div></div>`;
 }
 function foodCourtNear(e){
   const g = venueGeo(e); if (!g) return [];
@@ -243,7 +245,7 @@ function foodCourtNear(e){
 }
 function foodCourtHtml(e){
   const near = foodCourtNear(e); if (!near.length) return "";
-  return `<div class="bfood fcourt"><b>🍴 歩いて10分以内のフードコート</b><ul>${near.map(x => `<li><b>${esc(x.c.n)}</b>　<span class="m">${esc(x.c.f)}${x.c.seat ? "・" + esc(x.c.seat) : ""}<br>${x.c.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}<br>会場からベビーカーで約${x.min}分（目安）（${esc(x.c.src)}）</span></li>`).join("")}</ul></div>`;
+  return `<div class="bfood fcourt"><b>🍴 歩いて10分以内のフードコート</b><ul>${near.map(x => `<li><b>${esc(x.c.n)}</b>　<span class="m">${esc(x.c.f)}${x.c.seat ? "・" + esc(x.c.seat) : ""}<br>${x.c.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}<br>会場からベビーカーで約${x.min}分（目安）${srcTag(x.c.src)}</span></li>`).join("")}</ul></div>`;
 }
 function famiresHtml(e){
   const g = venueGeo(e); if (!g) return "";
@@ -318,9 +320,9 @@ function renderFoodAll(){
     }
     if (nFood) {
       h += `<details class="fold gfold" data-g="food"><summary>🍽 ごはん（${nFood}か所）</summary><div class="fbody">`;
-      if (a.courts.length) h += `<p class="for"><b>🍴 フードコート</b></p><ul class="flist">${a.courts.map(c => li(c.n, `${esc(c.f)}${c.seat ? "・" + esc(c.seat) : ""}<br>${c.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(c.src)}）`)).join("")}</ul>`;
-      if (a.free.length) h += `<p class="for"><b>🥣 離乳食が無料でもらえるお店</b></p><ul class="flist">${a.free.map(x => li(x.n, `${esc(x.d || "")}（${esc(x.src || "")}）`)).join("")}</ul>`;
-      if (a.kids.length) h += `<p class="for"><b>🍽 子連れで入りやすいお店（${a.kids.length}店）</b></p><ul class="flist">${a.kids.map(x => shopLi(x, `${esc(x.k)}<br>${x.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(x.src)}）`, a.kids.length > SHOP_COMPACT)).join("")}</ul>`;
+      if (a.courts.length) h += `<p class="for"><b>🍴 フードコート</b></p><ul class="flist">${a.courts.map(c => li(c.n, `${esc(c.f)}${c.seat ? "・" + esc(c.seat) : ""}<br>${c.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}${srcTag(c.src)}`)).join("")}</ul>`;
+      if (a.free.length) h += `<p class="for"><b>🥣 離乳食が無料でもらえるお店</b></p><ul class="flist">${a.free.map(x => li(x.n, `${esc(x.d || "")}${srcTag(x.src)}`)).join("")}</ul>`;
+      if (a.kids.length) h += `<p class="for"><b>🍽 子連れで入りやすいお店（${a.kids.length}店）</b></p><ul class="flist">${a.kids.map(x => shopLi(x, `${esc(x.k)}<br>${x.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}${srcTag(x.src)}`, a.kids.length > SHOP_COMPACT)).join("")}</ul>`;
       if (a.shops.length) h += `<p class="for"><b>ごはん</b></p><div class="shops">${a.shops.map(shopHtml).join("")}</div>`;
       h += `</div></details>`;
     }
@@ -385,7 +387,7 @@ function setOrigin(v){ ORIGIN = v.trim().replace(/駅$/,""); try { localStorage.
 function papaOf(b){ return PAPA[b.n] || { v:"unk", t:"男性トイレ・多機能トイレのどちらにあるかは未確認" }; }
 function papaHtml(b){
   const p = papaOf(b);
-  return `<p class="papa ${p.v}"><b>${PAPA_LABEL[p.v]}</b>　${esc(p.t)}${p.src ? `（${esc(p.src)}）` : ""}</p>`;
+  return `<p class="papa ${p.v}"><b>${PAPA_LABEL[p.v]}</b>　${esc(p.t)}</p>${srcTag(p.src)}`;
 }
 // 設備の一覧表（おむつ替え・授乳室・お湯を ○ × ？ で並べる）
 function bmark(v){ return v === true ? `<td class="mk y" aria-label="あり">○</td>` : v === false ? `<td class="mk n" aria-label="なし">×</td>` : `<td class="mk u" aria-label="未確認">？</td>`; }
@@ -396,7 +398,7 @@ function matrixHtml(list){
 }
 function bspotHtml(b, e){
   return `<div class="bspot${state.flags.has("papa") && papaOf(b).v === "women" ? " dim" : ""}"><span class="nm"><a href="${esc(b.url)}" target="_blank" rel="noopener">${esc(b.n)}</a></span>
-    <p class="meta">${esc(b.where)}（出典：${esc(b.src)}）</p>
+    <p class="meta">${esc(b.where)}</p>${srcTag(b.src)}
     <ul class="bicons">${bi("おむつ替え", b.d)}${bi("授乳室", b.f)}${bi("調乳のお湯", b.w)}${b.mw === true || b.mw === false ? bi("離乳食のレンジ", b.mw) : ""}${b.ex.map(x => `<li class="bi y">${esc(x)}</li>`).join("")}</ul>
     <p class="ds">${esc(b.note)}</p>${papaHtml(b)}${walkHtml(e, b)}${asofHtml(b.n)}<div data-spot="${esc(b.n)}"></div></div>`;
 }
@@ -648,7 +650,7 @@ function bikeHtml(e){
   const g = venueGeo(e);
   const map = g ? `<a href="https://www.google.com/maps/search/${encodeURIComponent("駐輪場")}/@${g[0]},${g[1]},16z" target="_blank" rel="noopener">地図で近くの駐輪場を探す</a>` : "";
   if (!near.length) return g ? `<div class="bikes"><b>🚲 駐輪場</b><p class="note">このあたりの駐輪場はまだ調べていません。${map}</p></div>` : "";
-  return `<div class="bikes"><b>🚲 歩いて10分以内の駐輪場</b>${pickHtml(near.map(x => ({ label: `${shortName(x.b.n)} 約${x.min}分`, html: `<li><b>${esc(x.b.n)}</b><br><span class="m">${esc(x.b.fee)}<br>${x.b.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}<br>会場まで歩いて約${x.min}分（目安）（${esc(x.b.src)}）</span></li>` })), h => `<ul class="flist">${h}</ul>`)}
+  return `<div class="bikes"><b>🚲 歩いて10分以内の駐輪場</b>${pickHtml(near.map(x => ({ label: `${shortName(x.b.n)} 約${x.min}分`, html: `<li><b>${esc(x.b.n)}</b><br><span class="m">${esc(x.b.fee)}<br>${x.b.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}<br>会場まで歩いて約${x.min}分（目安）${srcTag(x.b.src)}</span></li>` })), h => `<ul class="flist">${h}</ul>`)}
     <p class="note">子乗せ自転車は2段ラックの上段に入らないことが多いので、平置きか下段の空きを探してください。みなとみらいの遊歩道や公園の中は自転車に乗って走れない場所が多く、押して歩きます。料金は変わることがあるので、現地の表示を確認してください。${map}</p></div>`;
 }
 function parkHtml(e, k){
@@ -658,7 +660,7 @@ function parkHtml(e, k){
   const map = g ? `https://www.google.com/maps/search/${encodeURIComponent("駐車場")}/@${g[0]},${g[1]},16z` : `https://www.google.com/maps/search/${encodeURIComponent(e.venue.replace(/（.*?）/g,"") + " 駐車場")}`;
   return `<div class="park"><b>🅿 近くの駐車場</b>
     ${free ? `<p>${esc(free[1])}</p>` : ""}
-    ${pickHtml(lots.map(l => ({ label: shortName(l.n), html: `<li><b>${esc(l.n)}</b><span class="m">${esc(l.fee)}</span>${l.note ? `<span class="m">${esc(l.note)}</span>` : ""}<span class="src">出典：${esc(l.src)}</span></li>` })), h => `<ul>${h}</ul>`)}
+    ${pickHtml(lots.map(l => ({ label: shortName(l.n), html: `<li><b>${esc(l.n)}</b><span class="m">${esc(l.fee)}</span>${l.note ? `<span class="m">${esc(l.note)}</span>` : ""}${srcTag(l.src)}</li>` })), h => `<ul>${h}</ul>`)}
     <p class="links"><a href="${esc(map)}" target="_blank" rel="noopener">会場のまわりの駐車場を地図で見る</a>${k && PARK_RESERVE[k] ? `　<a href="${esc(PARK_RESERVE[k])}" target="_blank" rel="noopener">予約できる駐車場を探す（akippa）</a>` : ""}</p>
     <p class="note">料金は変わることがあります。イベントの日は満車になりやすいので、予約できる駐車場か電車がおすすめです。</p></div>`;
 }
@@ -826,8 +828,8 @@ function card(e, ctx){
     <p class="where">料金：${esc(e.priceText)}／予約：${telify(esc(e.resvText))}</p>
     <details class="evmore"><summary>くわしく見る（公式・行き方・おむつ・ごはん）</summary><div class="evbody">
     <p class="tip" style="display:${e.tip ? "block" : "none"}">${telify(esc(e.tip || ""))}</p>
-    <p class="asof">情報の時点：${esc(e.asof || "2026年11月9日")}</p>
-    <div class="cardfoot"><a class="more" data-act="official" href="${esc(e.url)}" target="_blank" rel="noopener">${e.officialOnly ? esc(e.officialLabel || "主催の公式ページを開く") : `詳細はこちら（${esc(e.src)}）`}</a>${e.officialOnly || !routable(e) ? "" : `<a class="more" href="${esc("https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=" + encodeURIComponent(routeDest(e) + " 横浜"))}" target="_blank" rel="noopener">🚃 経路を調べる（Googleマップ）</a>`}${e.resvUrl ? `<a class="more" data-act="resv" href="${esc(e.resvUrl)}" target="_blank" rel="noopener">予約ページへ</a>` : ""}
+    <p class="asof">情報の時点：${esc(e.asof || "2026年11月9日")}</p>${srcTag(e.src)}
+    <div class="cardfoot"><a class="more" data-act="official" href="${esc(e.url)}" target="_blank" rel="noopener">${e.officialOnly ? esc(e.officialLabel || "主催の公式ページを開く") : "詳細はこちら（元のページを開く）"}</a>${e.officialOnly || !routable(e) ? "" : `<a class="more" href="${esc("https://www.google.com/maps/dir/?api=1&travelmode=transit&destination=" + encodeURIComponent(routeDest(e) + " 横浜"))}" target="_blank" rel="noopener">🚃 経路を調べる（Googleマップ）</a>`}${e.resvUrl ? `<a class="more" data-act="resv" href="${esc(e.resvUrl)}" target="_blank" rel="noopener">予約ページへ</a>` : ""}
 </div>
     ${routeHtml(e)}
     ${accessHtml(e)}
@@ -1415,7 +1417,7 @@ function renderPlay(){
     ${e.sum ? `<div>${esc(e.sum)}</div>` : ""}${e.tip ? `<div>💡 ${esc(e.tip)}</div>` : ""}
     ${e.circles && e.circles.length ? `<div class="plc"><b>👟 子ども向けサークル（地区センターで活動）</b><ul>${e.circles.map(c => `<li>${esc(c.n)}：${esc(c.what)}／${esc(c.when)}／${esc(c.age)}</li>`).join("")}</ul><span class="plw">活動日は団体の登録時の情報で、変わっていることがあります。入会・見学は地区センターに問い合わせ。${e.circlesUrl ? `<a href="${esc(e.circlesUrl)}" target="_blank" rel="noopener" data-play-out="${esc(e.id)}">サークル紹介 ↗</a>` : ""}（${esc(e.circlesAsof || "")}）</span></div>` : ""}
     <div class="lk"><a href="${esc(e.url)}" target="_blank" rel="noopener" data-play-out="${esc(e.id)}">公式ページ ↗</a><a href="?e=${encodeURIComponent(e.id)}#events">近くのおむつ替え・ごはん</a><a href="${esc(evLink(e))}">この場所のページ</a>${favBtn(e)}</div>
-    <div class="plw">出典：${esc(e.src || "")}（${esc(e.asof || "")}時点）</div></div></details></li>`;
+    <div class="plw">${esc(e.asof || "")}時点</div>${srcTag(e.src)}</div></details></li>`;
   const groups = PLAY.ward ? [PLAY.ward] : [...WARD_ORDER, "市内のまとめ"];
   const html = groups.map(w => { const xs = hit.filter(e => playWards(e).includes(w)); if (!xs.length) return "";
     xs.sort((a, b) => PLAY_TYPES.indexOf(playType(a)) - PLAY_TYPES.indexOf(playType(b)) || a.t.localeCompare(b.t, "ja"));
