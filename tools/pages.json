@@ -2150,6 +2150,15 @@
    "name": "SEYA BLOOMING FESTIVAL 100 Days to Go（横浜グリーンエクスポ100日前・瀬谷区）",
    "type": "Event"
   },
+  "1ivxnbr": {
+   "added": "2026-12-05",
+   "chars": 1204,
+   "hash": "ad60f1cf4dd7",
+   "lastmod": "2026-12-05",
+   "links": 15,
+   "name": "初めてのおすし教室（横浜市中央卸売市場・小学4年生から）",
+   "type": "Event"
+  },
   "1ivz1h3": {
    "added": "2026-11-12",
    "chars": 3066,
@@ -8310,7 +8319,7 @@
  "gakudo": {
   "area/": {
    "chars": 2649,
-   "hash": "da35a4b1d2b2",
+   "hash": "17cd0efd9f8d",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8357,10 +8366,10 @@
    "type": "CollectionPage"
   },
   "area/kanagawa/": {
-   "chars": 7146,
-   "hash": "7e1e2fde2304",
+   "chars": 7184,
+   "hash": "b7c8bd0c0842",
    "lastmod": "2026-12-05",
-   "links": 34,
+   "links": 35,
    "name": "神奈川区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8477,10 +8486,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 16914,
-   "hash": "c22a6279099b",
+   "chars": 16957,
+   "hash": "c9010df1ae17",
    "lastmod": "2026-12-05",
-   "links": 365,
+   "links": 366,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -8638,7 +8647,7 @@
   },
   "matome/": {
    "chars": 936,
-   "hash": "10ed38ea0f8f",
+   "hash": "fb6e7101b869",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8677,10 +8686,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 58899,
-   "hash": "27cc63561de5",
+   "chars": 59046,
+   "hash": "a5f287f1d587",
    "lastmod": "2026-12-05",
-   "links": 378,
+   "links": 379,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -9085,6 +9094,7 @@
   "1imqhxg": "2fece63291fa",
   "1ipin62": "afb7259093af",
   "1ivffrx": "f54609fa3ce2",
+  "1ivxnbr": "ae735852aaa4",
   "1ivz1h3": "1eef67239791",
   "1ixax73": "87a1765d9b44",
   "1izy7j9": "0d0b805292a8",
@@ -10769,9 +10779,9 @@
   },
   "18kwe75": {
    "added": "2026-11-22",
-   "chars": 3837,
-   "hash": "7dcf616351e0",
-   "lastmod": "2026-12-04",
+   "chars": 3820,
+   "hash": "0f242bb0bf36",
+   "lastmod": "2026-12-05",
    "links": 80,
    "name": "Kアリーナ横浜（公演の来場者向け）",
    "type": "StadiumOrArena"
@@ -12812,9 +12822,9 @@
   },
   "76uq3r": {
    "added": "2026-12-04",
-   "chars": 3869,
-   "hash": "1c57a0da84db",
-   "lastmod": "2026-12-04",
+   "chars": 3852,
+   "hash": "a010f908f792",
+   "lastmod": "2026-12-05",
    "links": 80,
    "name": "ヒルトン横浜（Kアリーナ横浜となり）",
    "type": "StadiumOrArena"
@@ -14461,9 +14471,9 @@
   },
   "ubsrwe": {
    "added": "2026-11-22",
-   "chars": 3073,
-   "hash": "db0147bcace3",
-   "lastmod": "2026-12-04",
+   "chars": 3038,
+   "hash": "f4d974af36f7",
+   "lastmod": "2026-12-05",
    "links": 80,
    "name": "横浜ティンバーワーフ（臨港パーク内）",
    "type": "Place"
