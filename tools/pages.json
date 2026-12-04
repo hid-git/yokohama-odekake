@@ -3985,6 +3985,15 @@
    "name": "はっち（港南区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
+  "1yvazyq": {
+   "added": "2026-12-04",
+   "chars": 988,
+   "hash": "8ee08961ea59",
+   "lastmod": "2026-12-04",
+   "links": 8,
+   "name": "ヨコハマイルミネーション2026「ヨコハマイルミナスクエア」（横浜駅西口）",
+   "type": "TouristAttraction"
+  },
   "1yxqd8y": {
    "added": "2026-11-17",
    "chars": 957,
@@ -8197,7 +8206,7 @@
  "gakudo": {
   "area/": {
    "chars": 2657,
-   "hash": "f3c94b546a7a",
+   "hash": "9a4ad5a2aa26",
    "lastmod": "2026-12-04",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8300,10 +8309,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 12335,
-   "hash": "7e1e40c13250",
+   "chars": 12448,
+   "hash": "d3bfe5454524",
    "lastmod": "2026-12-04",
-   "links": 72,
+   "links": 73,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8540,10 +8549,10 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 20547,
-   "hash": "b6632ccd2ad8",
+   "chars": 20809,
+   "hash": "6ff0c571986e",
    "lastmod": "2026-12-04",
-   "links": 121,
+   "links": 122,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
@@ -9134,6 +9143,7 @@
   "1yg1iyd": "fc23e53f22eb",
   "1yi43jv": "124aaa40f6fc",
   "1yp0mnm": "ff9f297c213b",
+  "1yvazyq": "d18edd5cf080",
   "1yxqd8y": "9e710ced547c",
   "1zlwk4": "8817889daeb2",
   "21nb8w": "657e0648ce48",
