@@ -1575,6 +1575,8 @@ const BABY = {
       note:"ゲートプラザ（駅の上のモール）のベビーテラスと、ノースプラザ（東急百貨店）3Fのベビー休憩室の両方に、お湯と電子レンジがある。百貨店3Fは個室授乳室・調乳シンク・洗面台も、5Fにも授乳室・おむつ替えベッド・子供用トイレのあるベビー休憩室。男性の利用は公式ページに記載なし（mamaroは性別を問わず使える）。ショップ10:00〜20:00、テラスダイニング11:00〜22:00。駅直結。", url:"https://www.tamaplaza-terrace.com/", src:"たまプラーザ テラス 公式（施設案内・こそだてプラス。利用者が送った本文、2026年11月29日・30日）・東急百貨店たまプラーザ店 公式（サービスガイド・フロアマップ・2026年11月20日確認）・Trim（mamaroの会社）公式の設置場所一覧（2026年11月29日）" }
   ],
   "kamiooka": [
+    { n:"ひまわりの郷（港南区民文化センター・上大岡駅ビル）", where:"一般トイレにおむつ交換台あり（授乳室はなし）／多目的トイレは4〜7F", d:true, f:false, w:null, ex:["エレベーター（車いす対応1台、9:00〜22:00）","車いすの貸し出し","音楽ホール（381席）・ギャラリー"],
+      note:"上大岡駅の駅ビル（バスターミナルの上）の屋上広場にある区民文化センター。授乳室はないので、授乳は同じ駅ビルの京急百貨店（5F みんなのベビールーム・10F 授乳室）で。港南区上大岡西1-6-1。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16143.html", src:"横浜市「市内公共施設等バリアフリー情報」ひまわりの郷（港南区民文化センター）（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16143.html 。利用者が送った本文、2026年12月4日）" },
     { n:"市営地下鉄 上大岡駅", where:"駅のトイレ（ベビーベッド：改札内だけ）", d:true, f:null, w:null, ex:["ベビーベッドのあるトイレ（改札内だけ）", "車いす対応トイレ（改札内だけ）", "オストメイト対応（改札内だけ）", "路線：横浜市営ブルーライン"],
       note:"トイレは改札内だけ。ベビーベッドは改札内だけ。授乳室・お湯・電子レンジは記載なし。所在地：横浜市港南区上大岡西一丁目9-B-1。改札へは、ゆめおおおかビルの前のエレベーターで。", url:"https://www.ecomo-rakuraku.jp/ja/station/%E4%B8%8A%E5%A4%A7%E5%B2%A1/", src:"らくらくおでかけネット（交通エコロジー・モビリティ財団）の駅のページ（利用者が送った本文、2026年11月30日）" },
     { n:"市営地下鉄 港南中央駅", where:"駅のトイレ（ベビーベッドの記載なし）", d:false, f:null, w:null, ex:["車いす対応トイレ（改札内だけ）", "オストメイト対応（改札内だけ）", "路線：横浜市営ブルーライン"],
@@ -2228,6 +2230,7 @@ const VENUE_GEO = [
 // 番地まで揃ったときだけ書く（「みなとみらい2-3」のような途中までの住所は入れない）。名前で自動に突き合わせない（1件ずつ目で確かめる）。郵便番号も公式にあるものだけ。
 // ward＝区、st＝区より後ろ（番地・建物名）、zip＝郵便番号、src＝確かめたページ、checked＝確かめた日、via＝利用者が送ってくれた内容のときに書く
 const SPOT_ADDR = {
+  "ひまわりの郷（港南区民文化センター・上大岡駅ビル）": { zip:"233-0002", ward:"港南区", st:"上大岡西1-6-1", src:"横浜市「市内公共施設等バリアフリー情報」ひまわりの郷（港南区民文化センター）（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16143.html 。利用者が送った本文、2026年12月4日）", checked:"2026-12-04" },
   "都筑区役所": { zip:"224-0032", ward:"都筑区", st:"茅ケ崎中央32-1", src:"https://www.city.yokohama.lg.jp/tsuzuki/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", checked:"2026-12-04" },
   "緑区役所": { zip:"226-0013", ward:"緑区", st:"寺山町118", src:"https://www.city.yokohama.lg.jp/midori/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", checked:"2026-12-04" },
   "西区役所": { zip:"220-0051", ward:"西区", st:"中央1-5-10", src:"https://www.city.yokohama.lg.jp/nishi/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", checked:"2026-12-04" },
@@ -2345,6 +2348,7 @@ const SPOT_ADDR = {
 // 座標の出どころ：施設の公式の住所・地図で確かめた座標だけ "official" と書く。書いていないものは unknown（地図リンクには使わない）
 const GEO_SRC = {};
 const SPOT_GEO = {
+  "ひまわりの郷（港南区民文化センター・上大岡駅ビル）":[35.4093,139.5967], /* 京急百貨店（同じ上大岡西1-6-1の駅ビル）と同じ位置 */
   "都筑区役所":[35.544849,139.570541], /* 国土地理院の住所検索：横浜市都筑区茅ケ崎中央32-1（2026年12月4日） */
   "緑区役所":[35.511959,139.537979], /* 国土地理院の住所検索：横浜市緑区寺山町118（2026年12月4日） */
   "西区役所":[35.453632,139.616882], /* 国土地理院の住所検索：横浜市西区中央1-5-10（2026年12月4日） */
