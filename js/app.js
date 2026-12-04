@@ -461,20 +461,20 @@ for (const e of EVENTS) {
   }
 }
 Object.assign(FOOD_OF, {
-  "ヨコハマミライト2026（横浜駅東口〜みなとみらいのイルミネーション）":"mm", "本は港（日本大通りのブックマーケット・絵本の朗読会も）":"yamashita",
-  "子ども縁日（ワールドポーターズ屋上）":"yamashita", "チョコクロ キッズ手作り体験教室（ワールドポーターズ）":"yamashita", "クリスマスリースづくり（ワールドポーターズ）":"yamashita", "防災フェス（消防車の展示・子ども防火服）":"yamashita",
+  "ヨコハマミライト2026（横浜駅東口〜みなとみらいのイルミネーション）":"mm", "本は港（日本大通りのブックマーケット・絵本の朗読会も）":"kannai",
+  "子ども縁日（ワールドポーターズ屋上）":"akarenga", "チョコクロ キッズ手作り体験教室（ワールドポーターズ）":"akarenga", "クリスマスリースづくり（ワールドポーターズ）":"akarenga", "防災フェス（消防車の展示・子ども防火服）":"yamashita",
   "抱っこdeシネマ（赤ちゃん連れで見られる映画の回・MARK IS 5F）":"mm",
   "みんなの庭 秋の収穫体験（東京ガスのキッチンで試食・MARK IS）":"mm", "みんなの庭 秋のミニランタン作り（MARK IS）":"mm", "みんなの庭 植物のクリスマスオーナメント作り（MARK IS）":"mm",
   "アドベンチャーアイランド ららぽーと横浜":"lalaport", "ディノグランプリ！（恐竜をぬって走らせるデジタル体験）":"lalaport",
   "よこはまコスモワールド（入園無料・キッズカーニバル・ゾーン）":"mm", "横浜美術館「じゆうエリア」（無料・親子で絵本の「くつぬぎスポット」）":"mm",
   "トレッサ横浜 無料キッズスペース（駐車場も無料）":"tressa", "トレッサ横浜 遊Kids愛ランド／キンダープラッツ":"tressa", "わくわくアイスワールド（トレッサ横浜の屋内スケートリンク）":"tressa",
-  "名探偵コナン 芸術花火2026":"yamashita", "Vintage & Artisan Market in みなとみらい（蚤の市）":"mm",
+  "名探偵コナン 芸術花火2026":"akarenga", "Vintage & Artisan Market in みなとみらい（蚤の市）":"mm",
   "こどもの国 冬のブラスフェス":"kodomonokuni", "こどもの国 もみじのかざぐるま":"kodomonokuni", "こどもの国 自然スタンプビンゴ＜紅葉バージョン＞":"kodomonokuni",
   "こどもの国 工作教室「ヒツジをつくろう」":"kodomonokuni", "こどもの国 エコスポ！フェス2026":"kodomonokuni",
   "旧横ギャラリー 展示ガイド（中等客車に乗れる）":"mm", "ANAの飛行機に色をぬろう！親子ワークショップ":"mm", "日本丸「飾り毛布」作り体験":"mm",
-  "みなとみらい熱気球係留搭乗体験会":"yamashita",
-  "Christmas Market in 横浜赤レンガ倉庫":"yamashita", "BALLPARK Xmas YOKOHAMA KANNAI 2026":"yamashita", "パウ・パトロールのクイズラリー＆マーシャルのグリーティング（BALLPARK Xmas）":"yamashita", "ムーミン MEET & GREET（BALLPARK Xmas・横浜公園）":"yamashita", "アートリンク in 横浜赤レンガ倉庫（屋外スケート）":"yamashita",
-  "横浜消防出初式2027（パウパトロールのステージ・消防車の展示）":"yamashita", "TOWERS Milight \"UP\"（みなとみらいのビルが一斉に点灯）":"mm"
+  "みなとみらい熱気球係留搭乗体験会":"akarenga",
+  "Christmas Market in 横浜赤レンガ倉庫":"akarenga", "BALLPARK Xmas YOKOHAMA KANNAI 2026":"kannai", "パウ・パトロールのクイズラリー＆マーシャルのグリーティング（BALLPARK Xmas）":"kannai", "ムーミン MEET & GREET（BALLPARK Xmas・横浜公園）":"kannai", "アートリンク in 横浜赤レンガ倉庫（屋外スケート）":"akarenga",
+  "横浜消防出初式2027（パウパトロールのステージ・消防車の展示）":"akarenga", "TOWERS Milight \"UP\"（みなとみらいのビルが一斉に点灯）":"mm"
 });
 function dayChips(e){
   if (e.kind === "ongoing") return `<span class="period">${e.wk || /確認|要確認|以外|いつでも/.test(e.period) ? "" : "会期 "}${esc(e.period)}</span>${e.wk ? `<span class="period wk">平日：${esc(e.wk)}</span>` : ""}`;
@@ -1036,7 +1036,7 @@ function bind(){
     render();
   });
 }
-{ const AREA_WARD = { mm:"西区", yamashita:"中区", "yokohama-st":"西区", honmoku:"中区", kodomonokuni:"青葉区", zoorasia:"旭区", centerkita:"都筑区" };
+{ const AREA_WARD = { mm:"西区", akarenga:"中区", kannai:"中区", yamashita:"中区", "yokohama-st":"西区", honmoku:"中区", kodomonokuni:"青葉区", zoorasia:"旭区", centerkita:"都筑区" };
   const seen = new Set(FAC.map(f => f[1]));
   Object.entries(FOOD).forEach(([k, a]) => (a.shops || []).forEach(sh => { if (!seen.has(sh.n)) { seen.add(sh.n); FAC.push(["r" + hashKey(sh.n), sh.n, AREA_WARD[k] || "西区", "food"]); } }));
   BABYFOOD_SHOPS.forEach(sh => { if (!seen.has(sh.n)) { seen.add(sh.n); FAC.push(["r" + hashKey(sh.n), sh.n, sh.ward || "西区", "food"]); } }); }
