@@ -18,6 +18,7 @@
 - 横浜市スポーツ協会 イベント：https://yokohama-sport.or.jp/event/ （はつらつキンダーフェスタ・ゆるスポーツ子どもデー・よしお兄さんと遊ぼう・日本丸Sailor体験など、親子のスポーツイベント。採用説明会や大人向けの講座は入れない）
 - 各区のホームページの「イベント」「子育て」ページ（中区・西区・神奈川区・港北区・都筑区・青葉区・緑区・港南区・旭区・瀬谷区・磯子区・金沢区 ほか）
 - 中区の子育てイベントカレンダー：https://www.city.yokohama.lg.jp/naka/event-bosyu/kosodate/calendar/list_calendar.html （開ける。親子のひろばなど。利用者が送ったURL、2026年12月3日。12月のイベントカレンダー（その他）の list_calendar202612.html は市のサイトのエラーで開けない）
+- 中区のイベントカレンダー（全種類・今月分）：https://www.city.yokohama.lg.jp/naka/event-bosyu/calendar/list_calendar.html （開ける。多文化フェスタ・音楽祭・図書館のおはなし会など。利用者が送ったURL、2026年12月5日）
 - 横浜市の地区センター・こどもログハウス・図書館（おはなし会）・地域子育て支援拠点
 
 ## 施設の公式
