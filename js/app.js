@@ -214,6 +214,17 @@ function shopLi(sh, detail, compact){
   const head = `<b>${esc(sh.n)}</b>${sh.gen ? `<span class="gen">${esc(sh.gen)}</span>` : ""}<span class="fbs">${featBadges(sh)}${toBadge(sh)}</span>`;
   return compact ? `<li class="kl">${head}<details class="kd"><summary>くわしく</summary><span class="m">${detail}</span></details></li>` : `<li class="kl">${head}<br><span class="m">${detail}</span></li>`;
 }
+// ごはん・おむつタブ：ショッピングモール（百貨店・駅ビルを含む）の中にあるものを先に、残りはエリアの中心（トレッサ・ららぽーと等のモールのエリアはそのモール）から近い順に並べる（利用者の希望、2026年12月4日）
+// モールかどうかは名前で決める（tools/build_pages.py の SPOT_TYPES の ShoppingCenter・DepartmentStore と同じ言葉）
+const MALL_RE = /モール|ららぽーと|ワールドポーターズ|クイーンズスクエア|ランドマークプラザ|MARK IS|ルミネ|ジョイナス|モアーズ|ポルタ|シァル|CIAL|トレッサ|アウトレット|東急スクエア|ニュウマン|NEWoMan|コレットマーレ|ベイクォーター|ソラトス|ミオカ|みなも|TOKYU S\.C|カエデウォーク|テラス|ビブレ|スカイビル|アソビル|BASEGATE|モディ|サクラス|トツカーナ|アベニュー|LICOPA|イオン|アピタ|S\.C\.|MARINE & WALK|赤レンガ倉庫|ハンマーヘッド|HOME'S|キュービックプラザ|プリンスペペ|港南台バース|ブランチ|ショッピングストリート|百貨店|高島屋|そごう/;
+const NOT_MALL_RE = /象の鼻テラス|ホテル|公園|動物園|シーパラダイス/;
+function isMall(x){ const n = x.n || ""; return MALL_RE.test(n) && !NOT_MALL_RE.test(n); }
+function placeGeo(x){ if (x.g) return x.g; if (SPOT_GEO[x.n]) return SPOT_GEO[x.n]; for (const [re, g] of VENUE_GEO) if (re.test(x.n || "")) return g; return null; }
+function mallSort(list, center){
+  // ①エリアの中心から300m以内のモールの中にあるもの（トレッサのエリアならトレッサの中のお店・授乳室）→ ②ほかはすべて中心から近い順 → 位置が分からないものは最後
+  const rows = list.map((x, i) => { const g = placeGeo(x), d = g ? distM(center, g) : Infinity; return { x, i, d, in: isMall(x) && d <= 300 }; });
+  return rows.sort((a, b) => (a.in === b.in ? 0 : a.in ? -1 : 1) || a.d - b.d || a.i - b.i).map(r => r.x);
+}
 function shopSort(list, key){ return list.slice().sort((a, b) => (isTOonly(key ? key(a) : a) - isTOonly(key ? key(b) : b))); }
 function kidsFoodHtml(e){
   const near = kidsFoodNear(e);
@@ -277,7 +288,7 @@ function renderFoodAll(){
     const kids = typeof KIDS_SHOPS !== "undefined" ? KIDS_SHOPS.filter(x => x.g && nearestArea(x.g) === A.k) : [];
     const courts = typeof FOOD_COURTS !== "undefined" ? FOOD_COURTS.filter(x => nearestArea(x.g) === A.k) : [];
     const free = typeof BABYFOOD_SHOPS !== "undefined" ? BABYFOOD_SHOPS.filter(x => x.g && nearestArea(x.g) === A.k) : [];
-    return { k:A.k, name: f.name || A.name, note: f.note || A.note || "", shops: f.shops || [], baby: BABY[A.k] || [], kids, courts, free };
+    return { k:A.k, name: f.name || A.name, note: f.note || A.note || "", shops: mallSort(f.shops || [], A.c), baby: mallSort(BABY[A.k] || [], A.c), kids: mallSort(kids, A.c), courts: mallSort(courts, A.c), free: mallSort(free, A.c) };
   }).filter(a => a.shops.length || a.baby.length || a.kids.length || a.courts.length || a.free.length);
   const pick = areas.some(a => a.k === FOOD_PICK) ? FOOD_PICK : "all";
   const chips = `<div class="areabar" role="group" aria-label="エリアを選ぶ"><button type="button" class="achip${pick === "all" ? " on" : ""}" data-k="all">すべて</button>${areas.map(a => `<button type="button" class="achip${pick === a.k ? " on" : ""}" data-k="${a.k}">${esc(a.name.split("（")[0].split("・").slice(0, 2).join("・"))}</button>`).join("")}</div>`;
@@ -299,7 +310,7 @@ function renderFoodAll(){
     if (a.baby.length) h += `<p class="for"><b>おむつ替え・授乳・お湯</b></p><div class="shops">${a.baby.map(b => bspotHtml(b)).join("")}</div>`;
     if (a.courts.length) h += `<p class="for"><b>🍴 フードコート</b></p><ul class="flist">${a.courts.map(c => li(c.n, `${esc(c.f)}${c.seat ? "・" + esc(c.seat) : ""}<br>${c.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(c.src)}）`)).join("")}</ul>`;
     if (a.free.length) h += `<p class="for"><b>🥣 離乳食が無料でもらえるお店</b></p><ul class="flist">${a.free.map(x => li(x.n, `${esc(x.d || "")}（${esc(x.src || "")}）`)).join("")}</ul>`;
-    if (a.kids.length) h += `<p class="for"><b>🍽 子連れで入りやすいお店（${a.kids.length}店）</b></p><ul class="flist">${shopSort(a.kids).map(x => shopLi(x, `${esc(x.k)}<br>${x.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(x.src)}）`, a.kids.length > SHOP_COMPACT)).join("")}</ul>`;
+    if (a.kids.length) h += `<p class="for"><b>🍽 子連れで入りやすいお店（${a.kids.length}店）</b></p><ul class="flist">${a.kids.map(x => shopLi(x, `${esc(x.k)}<br>${x.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(x.src)}）`, a.kids.length > SHOP_COMPACT)).join("")}</ul>`;
     if (a.shops.length) h += `<p class="for"><b>ごはん</b></p><div class="shops">${a.shops.map(shopHtml).join("")}</div>`;
     return h + `</div></details></div>`;
   }).join("");
