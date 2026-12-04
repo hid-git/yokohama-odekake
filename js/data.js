@@ -1029,6 +1029,16 @@ const BABY = {
       note:"授乳室・おむつ交換・調乳器は1Fと3F。1Fのファミリーステーションに離乳食を温める電子レンジ。3Fのミュージアム内はベビーカー不可（1Fは可）で、ベビーカーや抱っこひもの貸し出しはなし。2F・3Fのミュージアムは日時指定のWebチケットのみ（来館日の28日前10:00から）、当日中なら再入館できる。1Fのファミリーステーションの中に、横浜市の「よこはま子育て情報スポット」があり、市の子育て支援やイベントのチラシ・掲示板を見られる（10:00〜18:00、1Fショッピングモールの営業日。問い合わせは市こども青少年局企画調整課 045-671-4281）。", url:"https://www.yokohama-anpanman.jp/qa/", src:"横浜アンパンマンこどもミュージアム 公式（よくある質問・2026年11月）。台数・男性トイレのおむつ交換台はパマトコ（横浜市子育て応援アプリ）のハマハグ協賛店舗・施設のページ。利用者が送ったテキスト、2026年11月。よこはま子育て情報スポットは横浜市の公式ページ（https://www.city.yokohama.lg.jp/kosodate-kyoiku/kosodateshien/shiensodan/anone.html 、2026年7月15日更新。利用者が送ったテキスト、2026年12月）" }
   ],
   "yamashita": [
+    { n:"横浜情報文化センター（情文ホール）", where:"授乳室はなし／おむつ交換台：多目的トイレにおむつ交換台あり（多目的トイレは1階、6階）／多目的トイレ：1階、6階", d:true, f:false, w:null, ex:[],
+      note:"エレベーターあり（開館時間中）。駐車場あり（車いす仕様1台分、事前に確認） 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/05050.html", src:"横浜市「市内公共施設等バリアフリー情報」横浜情報文化センター（情文ホール）（最終更新2026年10月29日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/05050.html 、2026年12月4日確認）" },
+    { n:"横浜公園", where:"おむつ交換台：一般トイレにおむつ交換台あり（階は記載なし）", d:true, f:null, w:null, ex:[],
+      note:"多目的トイレは日本大通側出入口近く（オストメイト対応）。駐車場なし 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/05047.html", src:"横浜市「市内公共施設等バリアフリー情報」横浜公園（最終更新2026年10月26日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/05047.html 、2026年12月4日確認）" },
+    { n:"山下公園", where:"おむつ交換台：一般トイレにおむつ交換台あり。ベビーキープ・ベビーチェアあり（一般トイレは公園内3か所）", d:true, f:null, w:null, ex:[],
+      note:"多目的トイレは「石のステージ」付近。駐車場あり（車いす専用2台分・1階）。エレベーターあり（駐車場から世界の広場まで、8:30〜17:00。時間外は駐車場事務所に連絡） 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/05069.html", src:"横浜市「市内公共施設等バリアフリー情報」山下公園（最終更新2026年10月26日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/05069.html 、2026年12月4日確認）" },
+    { n:"港の見える丘公園", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台・ベビーキープ・ベビーチェアあり。多目的トイレ（公園入口付近2か所）に幼児用の小便器・ベビーキープ・おむつ交換台あり", d:true, f:false, w:null, ex:[],
+      note:"多目的トイレは公園入口付近2か所。駐車場あり（車いす仕様スペースなし）。エレベーターなし。展望台へはスロープで行ける 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/06082.html", src:"横浜市「市内公共施設等バリアフリー情報」港の見える丘公園（最終更新2026年10月26日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/06082.html 、2026年12月4日確認）" },
+    { n:"本牧山頂公園", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり。ベビーキープ・ベビーチェアあり", d:true, f:false, w:null, ex:[],
+      note:"多目的トイレ設置箇所3か所。駐車場あり（車いす仕様3台分）。エレベーターなし。散策マップは外部サイト 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/06092.html", src:"横浜市「市内公共施設等バリアフリー情報」本牧山頂公園（最終更新2025年12月4日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/06092.html 、2026年12月4日確認）" },
     { n:"ニトリ 新山下店（中区新山下3丁目）", where:"授乳室・多目的トイレ（店内の場所は公式ページに記載なし）", d:null, f:true, w:null, ex:["ベビー用品を扱う","貸し出し車いす","大型店"],
       note:"中区新山下3-2-20の大型店（島忠ホームズ新山下とは別の建物）。ニトリ公式の店舗ページに授乳室と多目的トイレがある（おむつ交換台・お湯は記載なし）。10:00〜20:00。", url:"https://shop.nitori-net.jp/nitori/spot/detail?code=0000005695", src:"ニトリ公式 店舗ページ（https://shop.nitori-net.jp/nitori/spot/detail?code=0000005695、2026年12月4日確認）。ニトリ公式の店舗検索「授乳室のある店舗一覧」（利用者が送った本文、2026年12月4日）" },
     { n:"JR山手駅", where:"駅のトイレ（ベビーベッド：改札内だけ）", d:true, f:null, w:null, ex:["ベビーベッドのあるトイレ（改札内だけ）", "車いす対応トイレ（改札内だけ）", "オストメイト対応（改札内だけ）", "路線：京浜東北線/根岸線"],
@@ -1297,6 +1307,12 @@ const BABY = {
       note:"調乳用のお湯あり。園内に遊具のある遊び場が3か所あります。", url:"https://www.welcome.city.yokohama.jp/accessibility/spot/details.php?sid=111", src:"mamaroはTrim（mamaroの会社）公式の設置場所一覧（神奈川県、利用者が送った本文、2026年11月29日）・横浜市観光情報サイト バリアフリー情報（2025年1月更新）" }
   ],
   "centerkita": [
+    { n:"都筑民家園（旧長沢家住宅）", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）", d:true, f:false, w:null, ex:[],
+      note:"多目的トイレなし。駐車場あり（車いす仕様スペースなし。障害者対応駐車場の利用時は横浜市歴史博物館へ連絡）。エレベーターなし。大塚・歳勝土遺跡公園内。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/08114.html", src:"横浜市「市内公共施設等バリアフリー情報」都筑民家園（旧長沢家住宅）（最終更新2025年12月4日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/08114.html 、2026年12月4日確認）" },
+    { n:"都筑図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）", d:true, f:false, w:null, ex:[],
+      note:"オストメイト対応の多目的トイレが都筑区総合庁舎内。一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（総合庁舎と共用、車いす仕様5台分）。エレベーターなし。車いすは総合庁舎で貸出し。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l10.html", src:"横浜市「市内公共施設等バリアフリー情報」都筑図書館（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l10.html 、2026年12月4日確認）" },
+    { n:"都筑公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）", d:true, f:false, w:null, ex:[],
+      note:"多目的トイレあり（階の記載なし）。ベビーキープ・ベビーチェアあり。駐車場あり（障害者対応5台分、総合庁舎と共有）。エレベーターなし。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k11.html", src:"横浜市「市内公共施設等バリアフリー情報」都筑公会堂（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k11.html 、2026年12月4日確認）" },
     { n:"都筑区役所", where:"2F 中央エレベーター近くの「赤ちゃん休憩室」／1F 福祉保健センター内の授乳室（女性専用）", d:true, f:true, w:null, ex:["おむつ交換台は1〜6Fの多目的トイレ","使える時間は記載なし（区役所の開庁時間は月〜金 8:45〜17:00）"],
       note:"センター南駅の近く。お湯（調乳用温水器）・電子レンジは記載なし。駐車場は有料で、乳幼児健診・集団予防接種の人と保護者は使った時間ぶん無料（授乳室だけの利用は対象外）。", url:"https://www.city.yokohama.lg.jp/tsuzuki/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", src:"都筑区 公式「都筑区役所 アクセス・駐車場」の庁舎設備（2026年12月4日確認）" },
     { n:"ニトリ 港北ニュータウン店（都筑区あゆみが丘）", where:"授乳室・多目的トイレ（店内の場所は公式ページに記載なし）", d:null, f:true, w:null, ex:["ベビー用品を扱う","貸し出し車いす","大型店（家具アウトレット売場あり）"],
@@ -1343,6 +1359,12 @@ const BABY = {
       note:"4か所とも個室の授乳室（各2室）と温水サーバーあり。おむつ交換台は3〜4台ずつ。公式サイトの記事（トレパト）では、4か所とも離乳食を温められる電子レンジがあると紹介されています。授乳エリアは男性は入れないが、その手前までは入れる。食事スペースは北棟3Fの森の授乳室だけ。紙おむつの自販機は南棟3F。ベビーカーは2か月〜4歳（北棟2F・南棟2F）、車型カートは1〜4歳未満（北棟3F）、返却は19:45まで。南棟3Fの「南3トイレ」のベビー休憩室には、電子レンジ・ウォーターサーバー（お湯と冷水）・おむつ交換台3台・授乳室があり、同じ南3トイレの男性トイレの個室にもおむつ交換台がある。どちらもおむつを捨てられる（利用者の情報・2026年11月）。", url:"https://www.tressa-yokohama.jp/shop/page.jsp?id=10", src:"トレッサ横浜 公式" }
   ],
   "kanazawa": [
+    { n:"金沢公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"駐車場なし（タイムズを利用、公会堂で減免措置が可能）。車いす対応エレベーター2台（会議室・和室利用のみ区庁舎エレベーター利用可）。車いすの貸出しあり（1台）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k06.html", src:"横浜市「市内公共施設等バリアフリー情報」金沢公会堂（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k06.html 、2026年12月4日確認）" },
+    { n:"柴シーサイドファーム", where:"おむつ交換台：多目的トイレの項におむつ交換台あり（階は個別記載なし）／多目的トイレ：1階、2階", d:true, f:null, w:null, ex:[],
+      note:"駐車場あり（車いす仕様1台分）。エレベーターなし。車いすのまま作業できる区画、車いす対応トイレのある管理棟あり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/14154.html", src:"横浜市「市内公共施設等バリアフリー情報」柴シーサイドファーム（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/14154.html 、2026年12月4日確認）" },
+    { n:"金沢図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（車いす仕様1台分）。車いす対応エレベーター1台（9時～21時、日曜・祝日は17時まで）。施設は地区センターと共用。車いすの貸出しあり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l05.html", src:"横浜市「市内公共施設等バリアフリー情報」金沢図書館（最終更新2026年11月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l05.html 、2026年12月4日確認）" },
     { n:"金沢区役所", where:"1F・3F・5Fに「調乳・授乳室」／1〜6Fの多目的トイレにベビーチェア", d:null, f:true, w:true, ex:["多目的トイレ（1〜6F）にベビーチェア・大きめの介助用ベッド","おむつ交換台は記載なし（介助用ベッドはある）"],
       note:"京急 金沢文庫駅から歩いて11分、金沢八景駅から13分。駐車場74台。使える時間・電子レンジは記載なし。駐車場は有料で、乳幼児健診・集団予防接種の人と保護者は使った時間ぶん無料（授乳室だけの利用は対象外）。", url:"https://www.city.yokohama.lg.jp/kanazawa/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", src:"金沢区 公式「金沢区役所 アクセス・駐車場」の庁舎設備（2026年12月4日確認）" },
     { n:"金沢区の保育園「あかちゃんの駅」（34園）", where:"保育園の中（登録している園は入口の近くに「あかちゃんの駅」の看板）", d:true, f:true, w:null, ex:["おむつ替え・授乳ができる（金沢区子育てキラキラMAP）","富岡東・並木：並木保育園（並木1-4-4）、しののめ並木保育園（並木3-9-1）、ピアレ横浜スマイル保育園（並木2-13-2 ピアレヨコハマ新館2F）、ちゃいれっく並木二丁目保育室（並木2-3-1-104）、わらべシーサイド保育園（富岡東4-13-4）、金沢ふたば保育園（富岡東2-1-14）、とみおかスマイル保育園（富岡東5-19-9）、アイグラン保育園富岡東（富岡東6-3-10）／富岡西・能見台・西柴：金沢ぴよっこ保育園（堀口19-3）、きらら保育園（能見台東2-3）、YMCAマナ保育園（能見台東1-1 ビーコンヒル能見台イーストプラザ）、アイン能見台駅前保育園（能見台通2-6 能見台クオレ1F）、マミングステーション（能見台通1-5 能見台駅前GCIビル2F）、西柴保育園（西柴3-31-1）、きらら子どもの家（能見台5-20-16）／釜利谷：かまりや保育園（釜利谷東1-1-3）、にじいろ保育園金沢文庫（釜利谷東2-18-22）、にじいろ保育園釜利谷（釜利谷東2-15-8）、明日葉保育園金沢文庫園（釜利谷東2-16-10）、明徳釜利谷保育園（釜利谷南4-29-4）、アイン金沢文庫保育園（釜利谷東2-19-35）、コンビプラザレイディアント保育園（大川・レイディアントシティ横濱 シーサイドアネックス4F）／金沢地区：金沢さくら保育園（泥亀1-21-1）、しののめ保育園（寺前1-8-28）、あおぞら谷津保育園（谷津町231-5）、京急キッズランド金沢文庫保育園（谷津町384 金沢文庫京急第2ビル）、金沢愛児園（町屋町16-23）、聖星保育園（平潟町17-1）、わかくさ保育園（平潟町12-1）、スターチャイルド金沢文庫ナーサリー（谷津町35 VICSビル4F）、金沢八景YMCA保育園（瀬戸23-21）／六浦：ひかりとたねの保育園（柳町1-3）、南六浦保育園（六浦5-20-1）、北六浦いちい保育園（六浦3-35-11）、家庭的保育室マリン（六浦4-19-18 マリンレジデンス1F）"],
@@ -1407,6 +1429,12 @@ const BABY = {
       note:"ベビー休憩室におむつ替え・着替え・授乳スペース。調乳器はmamaro・Cブロック1F・Cブロック2Fフードコート。", url:"https://mitsui-shopping-park.com/mop/yokohama/special/oyako_navi", src:"三井アウトレットパーク 横浜ベイサイド公式「おやこなび」" }
   ],
   "yokohama": [
+    { n:"かなっくホール（神奈川区民文化センター）", where:"授乳室はなし（なし（対応は可能））／おむつ交換台：一般トイレにおむつ交換台あり（2階）／多目的トイレ：2階", d:true, f:false, w:null, ex:[],
+      note:"ベビーキープ・ベビーチェアあり（2階）。駐車場なし（車いす対応のみ2台分あり、事前予約制）。車いす対応エレベーター1台。車いすの貸出しあり（1台）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/kb3.html", src:"横浜市「市内公共施設等バリアフリー情報」かなっくホール（神奈川区民文化センター）（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/kb3.html 、2026年12月4日確認）" },
+    { n:"神奈川図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"駐車場は障害者対応スペース1台分あり。エレベーターなし。ブックカートあり（2台）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l04.html", src:"横浜市「市内公共施設等バリアフリー情報」神奈川図書館（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l04.html 、2026年12月4日確認）" },
+    { n:"神奈川公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレにおむつ交換台あり（1階）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（車いす仕様スペースなし）。エレベーターなし。車いすの貸出しあり（1台）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k05.html", src:"横浜市「市内公共施設等バリアフリー情報」神奈川公会堂（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k05.html 、2026年12月4日確認）" },
     { n:"神奈川区役所", where:"別館2F（健診フロアの奥）授乳室／別館3F キッズスペース（こども家庭支援課の待合）", d:null, f:true, w:null, ex:["使える時間（授乳室・キッズスペース）：月〜金 8:45〜17:00、第2・第4土曜（祝日も）9:00〜12:00","おむつ交換台の場所は記載なし","本館と別館は2F（坂）と3F（平ら）の連絡通路でつながっている"],
       note:"東急 反町駅・JR 東神奈川駅から歩いて7分。お湯・電子レンジは記載なし。駐車場は有料で、乳幼児健診・集団予防接種の人と保護者は使った時間ぶん無料（授乳室だけの利用は対象外）。", url:"https://www.city.yokohama.lg.jp/kanagawa/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", src:"神奈川区 公式「神奈川区役所 アクセス・駐車場」の庁舎設備（2026年12月4日確認）" },
     { n:"西区役所", where:"3F 授乳室（月〜金 8:45〜17:00）／多目的トイレは1F・2F（第2・第4土曜の午前は1Fだけ）", d:null, f:true, w:null, ex:["授乳室は平日だけ（第2・第4土曜は記載なし）","おむつ交換台の場所は記載なし"],
@@ -1527,6 +1555,12 @@ const BABY = {
       note:"3Fのベビー休憩室に、授乳室・おむつ替えベッド・給湯設備・こどもトイレがある。授乳室以外は男性も使える。電子レンジ・ベビーカー貸出は公式ページに記載なし。相鉄線横浜駅直結。", url:"https://www.sotetsu-joinus.com/facility", src:"mamaroはTrim（mamaroの会社）公式の設置場所一覧（神奈川県、利用者が送った本文、2026年11月29日）・相鉄ジョイナス 公式（施設・サービス・2026年11月20日確認）" }
   ],
   "shinyokohama": [
+    { n:"横浜ラポール 障害者スポーツ文化センター", where:"授乳室はなし（「授乳室はありませんが、お申し出があれば対応いたします。」）／おむつ交換台：一般トイレにおむつ交換台あり。ベビーキープ・ベビーチェアあり／多目的トイレ：1階、2階、3階", d:true, f:false, w:null, ex:[],
+      note:"エレベーターあり（2台）。駐車場あり（車いす仕様30台分）。車いす館内貸出。新横浜から車いす用リフトつき送迎バス 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/07105.html", src:"横浜市「市内公共施設等バリアフリー情報」横浜ラポール　障害者スポーツ文化センター（最終更新2025年6月11日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/07105.html 、2026年12月4日確認）" },
+    { n:"新横浜公園", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）", d:true, f:false, w:null, ex:[],
+      note:"多目的トイレは第3レストハウス内2ヶ所。レストハウスなど7か所にトイレ。一般トイレにベビーキープ、ベビーチェアあり。駐車場あり（車いす仕様27台分）。車いす対応エレベーター4台。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/07109.html", src:"横浜市「市内公共施設等バリアフリー情報」新横浜公園（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/07109.html 、2026年12月4日確認）" },
+    { n:"港北図書館", where:"授乳室あり（あり（休憩所にて対応可能です））／おむつ交換台：おむつ交換台は授乳室内にあります。／多目的トイレ：1階", d:true, f:true, w:null, ex:[],
+      note:"一般トイレにベビーキープ・ベビーチェア。駐車場なし（車いすには対応、スペース1台分、障害者の方の利用のみ）。車いす対応エレベーター1台。車いすの貸出しあり（1台）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l07.html", src:"横浜市「市内公共施設等バリアフリー情報」港北図書館（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l07.html 、2026年12月4日確認）" },
     { n:"cafeえんと（新横浜）", where:"店内に授乳室（1室）。おむつ交換台は授乳室に1台・バリアフリートイレに1台。ベビーキープはバリアフリートイレに1台", d:true, f:true, w:true, ex:["ベビーカーのまま入れる","畳の小上がり","授乳室・おむつ交換台","粉ミルクのお湯","離乳食の持ち込み・温めOK","絵本の貸し出し"],
       note:"子連れ歓迎のカフェ（ハマハグ協賛）。ベビーカーのまま入れて、畳の小上がり・ベビーチェア2台・おもちゃ・借りられる絵本がある。粉ミルクのお湯をもらえ、離乳食の持ち込み・温めもできる。キッズドリンクあり。月〜金9:00〜17:00（ランチ11:30〜14:00、ドリンクL.O.16:30）、土日祝と第1水曜は休み。12月は7日が通常営業なし・20日が貸切、19日(土)は12:00〜16:00に営業（ワークショップあり）、26日〜31日は休み。港北区新横浜1-18-11 レ・ジェイド新横浜1F（新横浜駅から歩いて10分）、電話080-6591-1957。", url:"https://www.instagram.com/cafe.ento/", src:"パマトコ（横浜市子育て応援アプリ）のハマハグ協賛店舗・施設のページ。利用者が送った画面（2026年12月4日）・cafeえんと公式Instagram（@cafe.ento）の12月の営業日カレンダー（利用者が送った画面、2026年12月4日）" },
     { n:"新横浜グレイスホテル", where:"授乳室・おむつ替えは公式ページに記載なし", d:null, f:null, w:null, mw:true, mwText:"9Fのエレベーターホールに電子レンジ（泊まる人用。公式のよくあるご質問、2026年12月4日確認）", ex:["未就学児は大人1人につき1人まで添い寝無料","ベビーベッド（12か月まで）・ベッドガード（18か月から）を貸し出し","最大5人の和洋室あり","9Fに電子レンジ"],
@@ -1575,6 +1609,10 @@ const BABY = {
       note:"ゲートプラザ（駅の上のモール）のベビーテラスと、ノースプラザ（東急百貨店）3Fのベビー休憩室の両方に、お湯と電子レンジがある。百貨店3Fは個室授乳室・調乳シンク・洗面台も、5Fにも授乳室・おむつ替えベッド・子供用トイレのあるベビー休憩室。男性の利用は公式ページに記載なし（mamaroは性別を問わず使える）。ショップ10:00〜20:00、テラスダイニング11:00〜22:00。駅直結。", url:"https://www.tamaplaza-terrace.com/", src:"たまプラーザ テラス 公式（施設案内・こそだてプラス。利用者が送った本文、2026年11月29日・30日）・東急百貨店たまプラーザ店 公式（サービスガイド・フロアマップ・2026年11月20日確認）・Trim（mamaroの会社）公式の設置場所一覧（2026年11月29日）" }
   ],
   "kamiooka": [
+    { n:"港南図書館", where:"授乳室はなし（なし（対応は可能です））／おむつ交換台：多目的トイレの項におむつ交換台あり（階は個別記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"ベビーキープ・ベビーチェアあり。駐車場なし（車いすには対応、スペース1台分）。車いす対応エレベーター1台（9時30分～19時、土・日・月・祝日は17時まで）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l06.html", src:"横浜市「市内公共施設等バリアフリー情報」港南図書館（最終更新2024年9月19日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l06.html 、2026年12月4日確認）" },
+    { n:"港南公会堂", where:"授乳室あり（場所の記載なし）／おむつ交換台：多目的トイレの項におむつ交換台あり（階は個別記載なし）／多目的トイレ：港南公会堂棟 2階、3階", d:true, f:true, w:null, ex:[],
+      note:"ベビーキープ・ベビーチェアあり。駐車場は障害者対応スペース1台分あり。車いす対応エレベーター2台。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k07.html", src:"横浜市「市内公共施設等バリアフリー情報」港南公会堂（最終更新2024年9月19日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k07.html 、2026年12月4日確認）" },
     { n:"ひまわりの郷（港南区民文化センター・上大岡駅ビル）", where:"一般トイレにおむつ交換台あり（授乳室はなし）／多目的トイレは4〜7F", d:true, f:false, w:null, ex:["エレベーター（車いす対応1台、9:00〜22:00）","車いすの貸し出し","音楽ホール（381席）・ギャラリー"],
       note:"上大岡駅の駅ビル（バスターミナルの上）の屋上広場にある区民文化センター。授乳室はないので、授乳は同じ駅ビルの京急百貨店（5F みんなのベビールーム・10F 授乳室）で。港南区上大岡西1-6-1。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16143.html", src:"横浜市「市内公共施設等バリアフリー情報」ひまわりの郷（港南区民文化センター）（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16143.html 。利用者が送った本文、2026年12月4日）" },
     { n:"市営地下鉄 上大岡駅", where:"駅のトイレ（ベビーベッド：改札内だけ）", d:true, f:null, w:null, ex:["ベビーベッドのあるトイレ（改札内だけ）", "車いす対応トイレ（改札内だけ）", "オストメイト対応（改札内だけ）", "路線：横浜市営ブルーライン"],
@@ -1603,6 +1641,34 @@ const BABY = {
       note:"授乳・おむつ替え・搾乳に使える個室。男性も使える。ソファ・スツール・コンセントあり。手続きは不要。らくらくおでかけネットでは、駅のトイレ（改札内）は車いす対応だが、トイレの中にベビーベッドはない。おむつ替えはこのベビーケアスペースで。", url:"https://www.city.yokohama.lg.jp/kotsu/sub/kosodate.html", src:"横浜市交通局「子育て応援」（駅の授乳スペース・2026年7月14日更新。利用者が送った本文、2026年11月29日）・mamaroはTrim（mamaroの会社）公式の設置場所一覧（神奈川県、利用者が送った本文、2026年11月29日）・横浜市交通局（2026年7月）・らくらくおでかけネット（交通エコロジー・モビリティ財団、利用者が送った本文、2026年11月30日）" }
   ],
   "other": [
+    { n:"リリス（栄区民文化センター）", where:"授乳室はなし／おむつ交換台：多目的トイレにおむつ交換台あり（階は記載なし）", d:true, f:false, w:null, ex:[],
+      note:"エレベーターあり（1台）。駐車場あり（車いす仕様2台分）。車いす貸出あり 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16139.html", src:"横浜市「市内公共施設等バリアフリー情報」リリス（栄区民文化センター）（最終更新2025年12月4日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16139.html 、2026年12月4日確認）" },
+    { n:"横浜市上郷・森の家", where:"授乳室はなし／おむつ交換台：多目的トイレにおむつ交換台あり（多目的トイレは1階、2階）／多目的トイレ：1階、2階", d:true, f:false, w:null, ex:[],
+      note:"エレベーターあり（1台）。駐車場あり（車いす仕様2台分） 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/12140.html", src:"横浜市「市内公共施設等バリアフリー情報」横浜市上郷・森の家（最終更新2025年12月4日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/12140.html 、2026年12月4日確認）" },
+    { n:"南図書館", where:"おむつ交換台：一般トイレにおむつ交換台あり（階は記載なし）／多目的トイレ：1階", d:true, f:null, w:null, ex:[],
+      note:"エレベーターあり（1台、9:30〜19:00、土日月祝は17:00まで）。駐車場なし 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l17.html", src:"横浜市「市内公共施設等バリアフリー情報」南図書館（最終更新2026年10月26日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l17.html 、2026年12月4日確認）" },
+    { n:"緑図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階は記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"エレベーターあり（1台、終日）。駐車場あり（車いす仕様1台分、老人福祉センター・地域ケアプラザと共用） 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l16.html", src:"横浜市「市内公共施設等バリアフリー情報」緑図書館（最終更新2025年12月1日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l16.html 、2026年12月4日確認）" },
+    { n:"テアトルフォンテ（泉区民文化センター）", where:"おむつ交換台：おむつ交換台あり（トイレの種類・階の記載なし）／多目的トイレ：3階", d:true, f:null, w:null, ex:[],
+      note:"駐車場なし。車いす専用対応エレベーター1台。車いすの貸出しあり（1台）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/kb2.html", src:"横浜市「市内公共施設等バリアフリー情報」テアトルフォンテ（泉区民文化センター）（最終更新2024年1月24日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/kb2.html 、2026年12月4日確認）" },
+    { n:"男女共同参画センター横浜南フォーラム南太田", where:"授乳室はなし（「子どもの部屋」で対応可能（利用時は申し出が必要））／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"一般トイレにベビーキープ、ベビーチェアあり。駐車場あり（車いす仕様1台分）。車いす対応エレベーター1台。車いすの貸し出しあり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11139.html", src:"横浜市「市内公共施設等バリアフリー情報」男女共同参画センター横浜南フォーラム南太田（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11139.html 、2026年12月4日確認）" },
+    { n:"瀬谷図書館", where:"授乳室あり（場所の記載なし）／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：中2階", d:true, f:true, w:null, ex:[],
+      note:"駐車場あり（車いす仕様2台）。車いす対応エレベーター1台（終日）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l09.html", src:"横浜市「市内公共施設等バリアフリー情報」瀬谷図書館（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l09.html 、2026年12月4日確認）" },
+    { n:"瀬谷公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1・2階", d:true, f:false, w:null, ex:[],
+      note:"駐車場あり（車いす仕様3台分、車いすで利用する場合は事前に相談）。車いす対応エレベーター1台。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k10.html", src:"横浜市「市内公共施設等バリアフリー情報」瀬谷公会堂（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k10.html 、2026年12月4日確認）" },
+    { n:"栄図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"駐車場あり（車いす仕様1台分）。車いす対応エレベーター（9時30分～19時、土・日・月・祝日は17時まで）。入口・トイレ入口は段差なくスロープ。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l08.html", src:"横浜市「市内公共施設等バリアフリー情報」栄図書館（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l08.html 、2026年12月4日確認）" },
+    { n:"栄公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）", d:true, f:false, w:null, ex:[],
+      note:"多目的トイレあり（階の記載なし）。一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（車いす仕様2台分）。車いす対応エレベーター1台。車いすの貸出しあり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k09.html", src:"横浜市「市内公共施設等バリアフリー情報」栄公会堂（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k09.html 、2026年12月4日確認）" },
+    { n:"磯子図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：地下1階", d:true, f:false, w:null, ex:[],
+      note:"ベビーカーの貸出しあり。一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（車いす仕様2台分、総合庁舎と共用・原則2時間まで）。車いす対応エレベーター2台。エスカレーターで地下1階へ。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l03.html", src:"横浜市「市内公共施設等バリアフリー情報」磯子図書館（最終更新2026年9月2日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l03.html 、2026年12月4日確認）" },
+    { n:"磯子公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1,2階", d:true, f:false, w:null, ex:[],
+      note:"一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（車いす使用2台分）。車いす対応エレベーター1台。車いすは区庁舎で貸出し。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k04.html", src:"横浜市「市内公共施設等バリアフリー情報」磯子公会堂（最終更新2026年9月2日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k04.html 、2026年12月4日確認）" },
+    { n:"泉図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"駐車場あり（車いす仕様2台分）。車いす対応エレベーター1台。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l02.html", src:"横浜市「市内公共施設等バリアフリー情報」泉図書館（最終更新2026年9月2日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l02.html 、2026年12月4日確認）" },
+    { n:"泉公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1,2階", d:true, f:false, w:null, ex:[],
+      note:"駐車場あり（車いす仕様4台分）。車いす対応エレベーター1台。車いすの貸出しあり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k03.html", src:"横浜市「市内公共施設等バリアフリー情報」泉公会堂（最終更新2024年9月19日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k03.html 、2026年12月4日確認）" },
     { n:"瀬谷区役所", where:"5F 授乳室／多機能トイレは1〜5Fの各階", d:null, f:true, w:null, ex:["おむつ交換台の場所・使える時間は記載なし"],
       note:"相鉄 三ツ境駅・瀬谷駅からバス。お湯・電子レンジは記載なし。駐車場は乳幼児健診の人は当日の料金が減免になる。", url:"https://www.city.yokohama.lg.jp/seya/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", src:"瀬谷区 公式「瀬谷区役所 アクセス・駐車場」の庁舎設備（2026年12月4日確認）" },
     { n:"南区役所", where:"1F 女性トイレの横に授乳室／各階の男女トイレにベビーシート（おむつ交換台）", d:true, f:true, w:null, ex:["南区総合庁舎の中"],
@@ -1796,6 +1862,14 @@ const BABY = {
       note:"市営地下鉄では立場・仲町台・センター北・センター南・あざみ野・日吉本町の6駅にベビーケアスペースがある。らくらくおでかけネットでは、日吉本町駅の改札内のトイレにもベビーベッドがある。", url:"https://www.city.yokohama.lg.jp/kotsu/sub/kosodate.html", src:"横浜市交通局「子育て応援」（駅の授乳スペース・2026年7月14日更新。利用者が送った本文、2026年11月29日）・mamaroはTrim（mamaroの会社）公式の設置場所一覧（神奈川県、利用者が送った本文、2026年11月29日）・横浜市交通局（2026年7月）・らくらくおでかけネット（交通エコロジー・モビリティ財団、利用者が送った本文、2026年11月30日）" }
   ],
   "futamatagawa": [
+    { n:"サンハート（旭区民文化センター）", where:"授乳室はなし／おむつ交換台：多目的トイレにおむつ交換台あり（5階）／多目的トイレ：5階（ホールと同フロア）", d:true, f:false, w:null, ex:[],
+      note:"駐車場なし（近隣の有料駐車場を利用）。車いす対応エレベーター1台。すべての施設が同一階で階段なし。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16130.html", src:"横浜市「市内公共施設等バリアフリー情報」サンハート（旭区民文化センター）（最終更新2025年12月4日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16130.html 、2026年12月4日確認）" },
+    { n:"こども自然公園", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり", d:true, f:false, w:null, ex:[],
+      note:"多目的トイレは園内5ヶ所（9時～16時）。一般トイレにベビーキープ、ベビーチェアあり。ちびっこ動物園あり。駐車場あり（車いす仕様9台分）。エレベーターなし。園路は未舗装で多少の砂利、急な坂道もあり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/10131.html", src:"横浜市「市内公共施設等バリアフリー情報」こども自然公園（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/10131.html 、2026年12月4日確認）" },
+    { n:"旭図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり／多目的トイレ内におむつ交換台あり（1階）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（車いす仕様4台分）。車いす対応エレベーター1台。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l01.html", src:"横浜市「市内公共施設等バリアフリー情報」旭図書館（最終更新2026年9月2日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l01.html 、2026年12月4日確認）" },
+    { n:"旭公会堂", where:"授乳室はなし（なし（対応は可能です））／おむつ交換台：多目的トイレにおむつ交換台あり（4階）／多目的トイレ：4階", d:true, f:false, w:null, ex:[],
+      note:"駐車場あり（車いす仕様2台分、区役所と共用）。車いす対応エレベーター2台。車いすの貸出しあり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k02.html", src:"横浜市「市内公共施設等バリアフリー情報」旭公会堂（最終更新2026年9月2日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k02.html 、2026年12月4日確認）" },
     { n:"相鉄線 二俣川駅", where:"駅のトイレ（くわしい場所は相鉄の駅構内マップで）", d:true, f:null, w:null, ex:["ベビーシートのあるトイレ", "ベビーキープのあるトイレ", "バリアフリートイレ（オストメイト対応）", "エレベーター・エスカレーター"],
       note:"相鉄の駅のページの設備：バリアフリートイレ・オストメイト対応・ベビーシート・ベビーキープは「あり」、ユニバーサルシートは「－」。改札の外のジョイナステラス二俣川にもベビー休憩室がある。授乳室・お湯・電子レンジは公式ページに記載なし。駅の北口バスターミナルにはベビーベッドのあるトイレはない（らくらくおでかけネットの二俣川駅北口バスターミナルのページ）。", url:"https://www.sotetsu.co.jp/station/futamatagawa/", src:"相鉄公式の駅のページ（利用者が送った本文、2026年11月30日）・らくらくおでかけネット（交通エコロジー・モビリティ財団、利用者が送った本文、2026年11月30日）" },
     { n:"ジョイナステラス二俣川（二俣川駅直結）", where:"授乳室：ジョイナステラス1・2・3の各2F・3F・4F／ベビールーム（授乳室・おむつ交換台・調乳機）：ジョイナステラス3のフードコートの階", d:true, f:true, w:true, ex:["キッズスペース（フードコートテラス・ジョイナステラス3 4F・小上がり）","フードコート入口にベビーカー置き場"],
@@ -1810,6 +1884,12 @@ const BABY = {
       note:"授乳室は未就学児を除き男性は入れない。おむつ交換台は男性トイレにも（1F・5F）、バリアフリートイレにも（2F・5F）ある。", url:"https://www.konandai-birds.com/mama/", src:"港南台バース 公式（2026年11月）" }
   ],
   "totsuka": [
+    { n:"戸塚図書館", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1階", d:true, f:false, w:null, ex:[],
+      note:"一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（障害者対応1台分、公会堂・地区センターと共用）。車いす対応エレベーター2台。図書館は1階。車いすの貸出しあり（1台）。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l12.html", src:"横浜市「市内公共施設等バリアフリー情報」戸塚図書館（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l12.html 、2026年12月4日確認）" },
+    { n:"戸塚公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：3階", d:true, f:false, w:null, ex:[],
+      note:"一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（車いす仕様1台分）。車いす対応エレベーター1台。車いすの貸出しあり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k13.html", src:"横浜市「市内公共施設等バリアフリー情報」戸塚公会堂（最終更新2026年10月23日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k13.html 、2026年12月4日確認）" },
+    { n:"男女共同参画センター横浜フォーラム", where:"授乳室あり（「子どもの部屋」で授乳可能です。）／おむつ交換台：一般トイレにおむつ交換台あり（階の記載なし）／多目的トイレ：1階", d:true, f:true, w:null, ex:[],
+      note:"一般トイレにベビーキープ、ベビーチェアあり。駐車場あり（車いす仕様2台分）。車いす対応エレベーター1台。車いす貸し出しあり。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11138.html", src:"横浜市「市内公共施設等バリアフリー情報」男女共同参画センター横浜フォーラム（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11138.html 、2026年12月4日確認）" },
     { n:"市営地下鉄 戸塚駅", where:"駅のトイレ（ベビーベッド：改札内だけ）", d:true, f:null, w:null, ex:["ベビーベッドのあるトイレ（改札内だけ）", "車いす対応トイレ（改札内だけ）", "オストメイト対応（改札内だけ）", "路線：横浜市営ブルーライン"],
       note:"トイレは改札内だけ。ベビーベッドは改札内だけ。授乳室・お湯・電子レンジは記載なし。所在地：横浜市戸塚区戸塚町12-1。改札へは、西口の丸井ビル正面出入口の横のエレベーターで。", url:"https://www.ecomo-rakuraku.jp/ja/station/%E6%88%B8%E5%A1%9A/", src:"らくらくおでかけネット（交通エコロジー・モビリティ財団）の駅のページ（利用者が送った本文、2026年11月30日）" },
     { n:"JR東戸塚駅", where:"駅のトイレ（ベビーベッド：改札内だけ）", d:true, f:null, w:null, ex:["ベビーベッドのあるトイレ（改札内だけ）", "車いす対応トイレ（改札内だけ）", "オストメイト対応（改札内だけ）", "路線：東海道本線/横須賀線"],
@@ -1830,6 +1910,10 @@ const BABY = {
       note:"授乳スペースはトツカーナ4Fのキッズスペースの中。お湯・電子レンジ・ベビーカー貸出は公式ページに記載なし。", url:"https://www.tokyu-plaza.com/totsuka/facility/detail/8", src:"mamaroはTrim（mamaroの会社）公式の設置場所一覧（神奈川県、利用者が送った本文、2026年11月29日）・東急プラザ戸塚 公式（2026年11月）" }
   ],
   "aobadai": [
+    { n:"山内図書館", where:"授乳室あり（「授乳には和室を利用できますのでお申し出ください（1室あります）。」）／おむつ交換台：一般トイレにおむつ交換台あり（階は記載なし）。ベビーキープ・ベビーチェアあり／多目的トイレ：1階", d:true, f:true, w:null, ex:[],
+      note:"歩行器・ベビーカーの貸出あり（各1台）。エレベーターなし。駐車場あり（車いす仕様1台分） 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l18.html", src:"横浜市「市内公共施設等バリアフリー情報」山内図書館（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l18.html 、2026年12月4日確認）" },
+    { n:"男女共同参画センター横浜北アートフォーラムあざみ野", where:"授乳室あり（親子の広場にはミルク用のお湯、授乳室もあります。（階の記載なし））／多目的トイレ：1階、2階、3階", d:null, f:true, w:true, ex:[],
+      note:"ベビーカーの貸出しあり。子どもの部屋に「親子のひろば」と一時保育の「保育室」あり。一般トイレにベビーキープ・ベビーチェアあり。駐車場あり（車いす仕様2台分）。車いす対応エレベーター2台。 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11140.html", src:"横浜市「市内公共施設等バリアフリー情報」男女共同参画センター横浜北アートフォーラムあざみ野（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11140.html 、2026年12月4日確認）" },
     { n:"東急 長津田駅", where:"駅のトイレ（ベビーベッド：改札外だけ）", d:true, f:null, w:null, ex:["ベビーベッドのあるトイレ（改札外だけ）", "車いす対応トイレ（改札外だけ）", "オストメイト対応（改札外だけ）", "路線：こどもの国線"],
       note:"トイレは改札外だけ。ベビーベッドは改札外だけ。授乳室・お湯・電子レンジは記載なし。所在地：神奈川県横浜市緑区長津田4-1-1。田園都市線・こどもの国線とも、東急のトイレは改札の外にある（改札内にはない）。エレベーターはこどもの国線側の西口。こどもの国へ行くなら、東急の改札に入る前にトイレを済ませて（こどもの国駅にはトイレがない）。", url:"https://www.ecomo-rakuraku.jp/ja/station/%E9%95%B7%E6%B4%A5%E7%94%B0/", src:"らくらくおでかけネット（交通エコロジー・モビリティ財団）の駅のページ（利用者が送った本文、2026年11月30日）" },
     { n:"JR長津田駅", where:"駅のトイレ（ベビーベッド：改札内だけ）", d:true, f:null, w:null, ex:["ベビーベッドのあるトイレ（改札内だけ）", "車いす対応トイレ（改札内だけ）", "オストメイト対応（改札内だけ）", "路線：横浜線"],
@@ -1866,6 +1950,8 @@ const BABY = {
       note:"利用時間・男性の利用・電子レンジは公式ページに記載なし。", url:"https://www.tokyu-dept.co.jp/hiyoshi/service/", src:"日吉東急アベニュー公式（サービスガイド・2026年11月確認）" },
   ],
   "tsurumi": [
+    { n:"ふれーゆ（横浜市高齢者保養研修施設）", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり。ベビーキープ・ベビーチェアあり／多目的トイレ：1階、2階、3階", d:true, f:false, w:null, ex:[],
+      note:"エレベーターあり（2台）。駐車場あり（車いす仕様4台・優先区画5台）。車いす貸出あり 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/09125.html", src:"横浜市「市内公共施設等バリアフリー情報」ふれーゆ（横浜市高齢者保養研修施設）（最終更新2026年10月15日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/09125.html 、2026年12月4日確認）" },
     { n:"イオン駒岡店（鶴見区駒岡）", where:"2F 赤ちゃんルーム（手芸用品（パンドラハウス）の横の奥。授乳スペース2・おむつ交換台2台・粉ミルクのお湯）", d:true, f:true, w:true, ex:["1F フードコート（コメダ珈琲・バーガーキングの前）とイートイン（ベーカリーの横）","2F キッズ・ベビー売場、キッズインナー","子ども用トイレ2台（男性用のみ）","ベビーカーのまま入店できるよう配慮","荷物の一時預かり","2F グリーンボックス（子ども靴）・キャンドゥ","ごはん：1F コメダ珈琲（7:00〜22:00）・バーガーキング（9:00〜21:00）・ベーカーシェフ（パン）（イオン公式の専門店一覧）","駐車場：第一272台（3時間無料）・第二204台（お店のサービス券で2時間無料）。高さ2.1mまで（イオン公式）","ハマハグ登録証を見せると毎月11日は子ども・ベビー衣料5%OFF"],
       note:"鶴見区駒岡5-6-1のショッピングセンター。2Fの赤ちゃんルームは静かで、ゆっくりおむつ替え・授乳ができる（ハマハグの紹介文）。2Fは9:00〜21:00、1Fの食品は24時間営業、サービスカウンターは9:00〜20:00（イオン公式）。年中無休（年末年始などは公式で確かめて）。綱島駅からバス10〜15分、鶴見駅からバス25〜30分、川崎駅からバス30〜40分。電子レンジは記載なし。", url:"http://www.aeon.jp/aeon/komaoka/", src:"パマトコ（横浜市子育て応援アプリ）のハマハグ協賛店舗・施設のページ。利用者が送った画面（2026年12月4日）。営業時間・駐車場・専門店・郵便番号はイオン公式の店舗ページ（利用者が送った本文、2026年12月4日）。赤ちゃんルームとフードコートの場所はイオン公式のフロアガイド（利用者が送った画面、2026年12月4日）" },
     { n:"島忠ホームズ 新川崎店（鶴見区江ヶ崎町）", where:"授乳室あり（島忠公式の施設一覧。何階のどこかは公式ページに記載なし）", d:null, f:true, w:null, ex:["2F ニトリ新川崎店とN+（ニトリ）にも授乳室・多目的トイレ（ニトリ公式の店舗検索「授乳室のある店舗一覧」（利用者が送った本文、2026年12月4日））。ニトリ新川崎店はベビー用品も扱う","フードコート（島忠公式の施設一覧）","西松屋・しまむらも入っている","駐車場は無料（島忠公式）"],
@@ -1895,6 +1981,10 @@ const BABY = {
       note:"お湯の出る純水給湯器あり。電子レンジ・キッズトイレは公式ページに記載なし。", url:"https://apita-terrace.com/guide/", src:"アピタテラス横浜綱島 公式（2026年11月）" }
   ],
   "tennocho": [
+    { n:"保土ケ谷図書館", where:"授乳室はなし（申し出があれば会議室・和室を授乳室として利用可（その他の欄））／おむつ交換台：一般トイレにおむつ交換台あり（階は記載なし）。ベビーキープ・ベビーチェアあり／多目的トイレ：2階、3階", d:true, f:false, w:null, ex:[],
+      note:"エレベーターあり（9:30〜19:00、土日月祝は17:00まで）。駐車場あり（車いす仕様1台分、公会堂と共用）。車いす貸出1台 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l15.html", src:"横浜市「市内公共施設等バリアフリー情報」保土ケ谷図書館（最終更新2026年10月26日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l15.html 、2026年12月4日確認）" },
+    { n:"保土ケ谷公会堂", where:"授乳室はなし／おむつ交換台：一般トイレにおむつ交換台あり（階は記載なし）。ベビーキープ・ベビーチェアあり", d:true, f:false, w:null, ex:[],
+      note:"駐車場あり（車いす仕様1台分）。エレベーターなし。車いす対応席5席 子連れで使う前に、施設の開館日・時間は施設の公式で確かめて。", url:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k15.html", src:"横浜市「市内公共施設等バリアフリー情報」保土ケ谷公会堂（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k15.html 、2026年12月4日確認）" },
     { n:"横浜ビジネスパーク（天王町）", where:"個室のベビーケアルーム「mamaro」（設置場所は施設で確かめて）", d:true, f:true, w:null, ex:["mamaro（授乳・おむつ替え・着替えに使える鍵付きの個室。性別を問わず使える）"],
       note:"mamaroの会社の設置場所一覧に載っている。mamaroは畳1畳ほどの鍵付き個室で、授乳・おむつ替え・着替えができ、性別を問わず使える（搾乳も可）。お湯・電子レンジ・使える時間は公式ページに記載なし。一覧が古いこともあるので、行く前に施設で確かめて。", url:"https://trim-inc.com/maps", src:"Trim（mamaroの会社）公式の設置場所一覧（神奈川県、利用者が送った本文、2026年11月29日）。一覧が古く撤去されていることもある（セルテは閉店済みなのに載っていた）" },
     { n:"イオン天王町ショッピングセンター", where:"3F ベビールーム（フロア中央の奥、ホビー・アスビーキッズの近く）／3F 西側にトイレ・多目的トイレ", d:null, f:true, w:null, ex:["3F フードコート「かるがもキッチン」","3F 子ども服・ベビー用品売場（KIDS REPUBLIC）"],
@@ -2230,6 +2320,50 @@ const VENUE_GEO = [
 // 番地まで揃ったときだけ書く（「みなとみらい2-3」のような途中までの住所は入れない）。名前で自動に突き合わせない（1件ずつ目で確かめる）。郵便番号も公式にあるものだけ。
 // ward＝区、st＝区より後ろ（番地・建物名）、zip＝郵便番号、src＝確かめたページ、checked＝確かめた日、via＝利用者が送ってくれた内容のときに書く
 const SPOT_ADDR = {
+  "金沢公会堂": { zip:"236-0021", ward:"金沢区", st:"泥亀2-9-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k06.html", checked:"2026-12-04" },
+  "旭公会堂": { zip:"241-0022", ward:"旭区", st:"鶴ケ峰1-4-12", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k02.html", checked:"2026-12-04" },
+  "旭図書館": { zip:"241-0005", ward:"旭区", st:"白根4-6-2", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l01.html", checked:"2026-12-04" },
+  "泉公会堂": { zip:"245-0024", ward:"泉区", st:"和泉中央北五丁目1番1号", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k03.html", checked:"2026-12-04" },
+  "泉図書館": { zip:"245-0016", ward:"泉区", st:"和泉町6207-5", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l02.html", checked:"2026-12-04" },
+  "磯子公会堂": { zip:"235-0016", ward:"磯子区", st:"磯子3-5-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k04.html", checked:"2026-12-04" },
+  "磯子図書館": { zip:"235-0016", ward:"磯子区", st:"磯子3-5-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l03.html", checked:"2026-12-04" },
+  "神奈川公会堂": { zip:"221-0821", ward:"神奈川区", st:"富家町1-3", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k05.html", checked:"2026-12-04" },
+  "神奈川図書館": { zip:"221-0063", ward:"神奈川区", st:"立町20-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l04.html", checked:"2026-12-04" },
+  "金沢図書館": { zip:"236-0021", ward:"金沢区", st:"泥亀2-14-5", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l05.html", checked:"2026-12-04" },
+  "かなっくホール（神奈川区民文化センター）": { zip:"221-0044", ward:"神奈川区", st:"東神奈川1-10-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/kb3.html", checked:"2026-12-04" },
+  "港南公会堂": { zip:"233-0004", ward:"港南区", st:"港南中央通10-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k07.html", checked:"2026-12-04" },
+  "港南図書館": { zip:"234-0056", ward:"港南区", st:"野庭町125", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l06.html", checked:"2026-12-04" },
+  "港北図書館": { zip:"222-0011", ward:"港北区", st:"菊名6-18-10", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l07.html", checked:"2026-12-04" },
+  "こども自然公園": { zip:"241-0834", ward:"旭区", st:"大池65-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/10131.html", checked:"2026-12-04" },
+  "栄公会堂": { zip:"247-0005", ward:"栄区", st:"桂町279-29", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k09.html", checked:"2026-12-04" },
+  "栄図書館": { zip:"247-0014", ward:"栄区", st:"公田町634-9", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l08.html", checked:"2026-12-04" },
+  "サンハート（旭区民文化センター）": { zip:"241-0821", ward:"旭区", st:"二俣川1-3", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16130.html", checked:"2026-12-04" },
+  "柴シーサイドファーム": { zip:"236-0012", ward:"金沢区", st:"柴町464", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/14154.html", checked:"2026-12-04" },
+  "新横浜公園": { zip:"222-0036", ward:"港北区", st:"小机町3300", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/07109.html", checked:"2026-12-04" },
+  "瀬谷公会堂": { zip:"246-0021", ward:"瀬谷区", st:"二ツ橋町190", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k10.html", checked:"2026-12-04" },
+  "瀬谷図書館": { zip:"246-0015", ward:"瀬谷区", st:"本郷3-22-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l09.html", checked:"2026-12-04" },
+  "男女共同参画センター横浜フォーラム": { zip:"244-0816", ward:"戸塚区", st:"上倉田町435-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11138.html", checked:"2026-12-04" },
+  "男女共同参画センター横浜南フォーラム南太田": { zip:"232-0006", ward:"南区", st:"南太田1-7-20", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11139.html", checked:"2026-12-04" },
+  "男女共同参画センター横浜北アートフォーラムあざみ野": { zip:"225-0012", ward:"青葉区", st:"あざみ野南1-17-3", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/11140.html", checked:"2026-12-04" },
+  "都筑公会堂": { zip:"224-0032", ward:"都筑区", st:"茅ケ崎中央32-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k11.html", checked:"2026-12-04" },
+  "都筑図書館": { zip:"224-0032", ward:"都筑区", st:"茅ケ崎中央32-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l10.html", checked:"2026-12-04" },
+  "都筑民家園（旧長沢家住宅）": { zip:"224-0028", ward:"都筑区", st:"大棚西1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/08114.html", checked:"2026-12-04" },
+  "テアトルフォンテ（泉区民文化センター）": { zip:"245-0023", ward:"泉区", st:"和泉中央南5-4-13", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/kb2.html", checked:"2026-12-04" },
+  "戸塚公会堂": { zip:"244-0003", ward:"戸塚区", st:"戸塚町127", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k13.html", checked:"2026-12-04" },
+  "戸塚図書館": { zip:"244-0003", ward:"戸塚区", st:"戸塚町127", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l12.html", checked:"2026-12-04" },
+  "ふれーゆ（横浜市高齢者保養研修施設）": { zip:"230-0045", ward:"鶴見区", st:"末広町1-15-2", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/09125.html", checked:"2026-12-04" },
+  "保土ケ谷公会堂": { zip:"240-0006", ward:"保土ケ谷区", st:"星川1-2-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/k15.html", checked:"2026-12-04" },
+  "保土ケ谷図書館": { zip:"240-0006", ward:"保土ケ谷区", st:"星川1-2-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l15.html", checked:"2026-12-04" },
+  "本牧山頂公園": { zip:"231-0805", ward:"中区", st:"和田山1-5", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/06092.html", checked:"2026-12-04" },
+  "緑図書館": { zip:"226-0025", ward:"緑区", st:"十日市場町825-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l16.html", checked:"2026-12-04" },
+  "港の見える丘公園": { zip:"231-0862", ward:"中区", st:"山手町114", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/06082.html", checked:"2026-12-04" },
+  "南図書館": { zip:"232-0067", ward:"南区", st:"弘明寺町265-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l17.html", checked:"2026-12-04" },
+  "山内図書館": { zip:"225-0011", ward:"青葉区", st:"あざみ野2-3-2", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/l18.html", checked:"2026-12-04" },
+  "山下公園": { zip:"231-0023", ward:"中区", st:"山下町279", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/05069.html", checked:"2026-12-04" },
+  "横浜市上郷・森の家": { zip:"247-0013", ward:"栄区", st:"上郷町1499-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/12140.html", checked:"2026-12-04" },
+  "横浜情報文化センター（情文ホール）": { zip:"231-0021", ward:"中区", st:"日本大通11", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/05050.html", checked:"2026-12-04" },
+  "横浜ラポール 障害者スポーツ文化センター": { zip:"222-0035", ward:"港北区", st:"鳥山町1752", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/07105.html", checked:"2026-12-04" },
+  "リリス（栄区民文化センター）": { zip:"247-0007", ward:"栄区", st:"小菅ヶ谷1-2-1", src:"https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16139.html", checked:"2026-12-04" },
   "ひまわりの郷（港南区民文化センター・上大岡駅ビル）": { zip:"233-0002", ward:"港南区", st:"上大岡西1-6-1", src:"横浜市「市内公共施設等バリアフリー情報」ひまわりの郷（港南区民文化センター）（最終更新2025年12月5日。https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/fukushi-kaigo/fuku-machi/barrierfree/shisetsu/shisetsu/16143.html 。利用者が送った本文、2026年12月4日）", checked:"2026-12-04" },
   "都筑区役所": { zip:"224-0032", ward:"都筑区", st:"茅ケ崎中央32-1", src:"https://www.city.yokohama.lg.jp/tsuzuki/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", checked:"2026-12-04" },
   "緑区役所": { zip:"226-0013", ward:"緑区", st:"寺山町118", src:"https://www.city.yokohama.lg.jp/midori/madoguchi-shisetsu/kuyakusho/annai/access-parking.html", checked:"2026-12-04" },
@@ -2348,6 +2482,47 @@ const SPOT_ADDR = {
 // 座標の出どころ：施設の公式の住所・地図で確かめた座標だけ "official" と書く。書いていないものは unknown（地図リンクには使わない）
 const GEO_SRC = {};
 const SPOT_GEO = {
+  "金沢公会堂":[35.337433,139.624435], /* 国土地理院の住所検索：神奈川県横浜市金沢区泥亀二丁目９番（2026年12月4日） */
+  "旭公会堂":[35.474888,139.544846], /* 国土地理院の住所検索：神奈川県横浜市旭区鶴ケ峰一丁目４番（2026年12月4日） */
+  "旭図書館":[35.481087,139.54715], /* 国土地理院の住所検索：神奈川県横浜市旭区白根四丁目６番（2026年12月4日） */
+  "泉公会堂":[35.418259,139.488937], /* 国土地理院の住所検索：神奈川県横浜市泉区和泉中央北五丁目１番（2026年12月4日） */
+  "泉図書館":[35.43063,139.496536], /* 国土地理院の住所検索：神奈川県横浜市泉区和泉町６２０７番地（2026年12月4日） */
+  "磯子公会堂":[35.402821,139.618546], /* 国土地理院の住所検索：神奈川県横浜市磯子区磯子三丁目５番１号（2026年12月4日） */
+  "磯子図書館":[35.402821,139.618546], /* 国土地理院の住所検索：神奈川県横浜市磯子区磯子三丁目５番１号（2026年12月4日） */
+  "神奈川公会堂":[35.479996,139.634232], /* 国土地理院の住所検索：神奈川県横浜市神奈川区富家町１番地（2026年12月4日） */
+  "神奈川図書館":[35.48312,139.635498], /* 国土地理院の住所検索：神奈川県横浜市神奈川区立町２０番地（2026年12月4日） */
+  "金沢図書館":[35.334587,139.624329], /* 国土地理院の住所検索：神奈川県横浜市金沢区泥亀二丁目１４番（2026年12月4日） */
+  "かなっくホール（神奈川区民文化センター）":[35.477715,139.633194], /* 国土地理院の住所検索：神奈川県横浜市神奈川区東神奈川一丁目１０番地（2026年12月4日） */
+  "港南公会堂":[35.400707,139.591141], /* 国土地理院の住所検索：神奈川県横浜市港南区港南中央通１０番（2026年12月4日） */
+  "港南図書館":[35.399296,139.574402], /* 国土地理院の住所検索：神奈川県横浜市港南区野庭町１２５番地（2026年12月4日） */
+  "港北図書館":[35.513645,139.632263], /* 国土地理院の住所検索：神奈川県横浜市港北区菊名六丁目１８番１０号（2026年12月4日） */
+  "栄公会堂":[35.363243,139.552963], /* 国土地理院の住所検索：神奈川県横浜市栄区桂町２７９番地（2026年12月4日） */
+  "栄図書館":[35.361622,139.553635], /* 国土地理院の住所検索：神奈川県横浜市栄区公田町６３４番地（2026年12月4日） */
+  "サンハート（旭区民文化センター）":[35.463856,139.5327], /* 国土地理院の住所検索：神奈川県横浜市旭区二俣川一丁目３番（2026年12月4日） */
+  "新横浜公園":[35.51012,139.606674], /* 国土地理院の住所検索：神奈川県横浜市港北区小机町３３００番地（2026年12月4日） */
+  "瀬谷公会堂":[35.466015,139.498642], /* 国土地理院の住所検索：神奈川県横浜市瀬谷区二ツ橋町１９０番地（2026年12月4日） */
+  "瀬谷図書館":[35.473614,139.476913], /* 国土地理院の住所検索：神奈川県横浜市瀬谷区本郷三丁目２２番（2026年12月4日） */
+  "男女共同参画センター横浜フォーラム":[35.397617,139.53447], /* 国土地理院の住所検索：神奈川県横浜市戸塚区上倉田町４３５番地（2026年12月4日） */
+  "男女共同参画センター横浜南フォーラム南太田":[35.436153,139.615143], /* 国土地理院の住所検索：神奈川県横浜市南区南太田一丁目７番２０号（2026年12月4日） */
+  "男女共同参画センター横浜北アートフォーラムあざみ野":[35.564774,139.553879], /* 国土地理院の住所検索：神奈川県横浜市青葉区あざみ野南一丁目１７番（2026年12月4日） */
+  "都筑公会堂":[35.544849,139.570541], /* 国土地理院の住所検索：神奈川県横浜市都筑区茅ケ崎中央３２番（2026年12月4日） */
+  "都筑図書館":[35.544849,139.570541], /* 国土地理院の住所検索：神奈川県横浜市都筑区茅ケ崎中央３２番（2026年12月4日） */
+  "都筑民家園（旧長沢家住宅）":[35.551113,139.580322], /* 国土地理院の住所検索：神奈川県横浜市都筑区大棚西１番（2026年12月4日） */
+  "テアトルフォンテ（泉区民文化センター）":[35.415619,139.487167], /* 国土地理院の住所検索：神奈川県横浜市泉区和泉中央南五丁目４番（2026年12月4日） */
+  "戸塚公会堂":[35.397251,139.532486], /* 国土地理院の住所検索：神奈川県横浜市戸塚区戸塚町１２７番地（2026年12月4日） */
+  "戸塚図書館":[35.397251,139.532486], /* 国土地理院の住所検索：神奈川県横浜市戸塚区戸塚町１２７番地（2026年12月4日） */
+  "ふれーゆ（横浜市高齢者保養研修施設）":[35.480968,139.688644], /* 国土地理院の住所検索：神奈川県横浜市鶴見区末広町一丁目１５番地（2026年12月4日） */
+  "保土ケ谷公会堂":[35.457436,139.596634], /* 国土地理院の住所検索：神奈川県横浜市保土ケ谷区星川一丁目２番（2026年12月4日） */
+  "保土ケ谷図書館":[35.457436,139.596634], /* 国土地理院の住所検索：神奈川県横浜市保土ケ谷区星川一丁目２番（2026年12月4日） */
+  "本牧山頂公園":[35.426319,139.663193], /* 国土地理院の住所検索：神奈川県横浜市中区和田山１番（2026年12月4日） */
+  "緑図書館":[35.524155,139.518036], /* 国土地理院の住所検索：神奈川県横浜市緑区十日市場町８２５番地（2026年12月4日） */
+  "港の見える丘公園":[35.43898,139.655029], /* 国土地理院の住所検索：神奈川県横浜市中区山手町１１４番地（2026年12月4日） */
+  "山内図書館":[35.566383,139.553558], /* 国土地理院の住所検索：神奈川県横浜市青葉区あざみ野二丁目３番（2026年12月4日） */
+  "山下公園":[35.444874,139.653641], /* 国土地理院の住所検索：神奈川県横浜市中区山下町２７９番地（2026年12月4日） */
+  "横浜市上郷・森の家":[35.341816,139.586823], /* 国土地理院の住所検索：神奈川県横浜市栄区上郷町１４９９番地（2026年12月4日） */
+  "横浜情報文化センター（情文ホール）":[35.446171,139.642929], /* 国土地理院の住所検索：神奈川県横浜市中区日本大通１１番地（2026年12月4日） */
+  "横浜ラポール 障害者スポーツ文化センター":[35.508659,139.608887], /* 国土地理院の住所検索：神奈川県横浜市港北区鳥山町１７５２番地（2026年12月4日） */
+  "リリス（栄区民文化センター）":[35.367752,139.553055], /* 国土地理院の住所検索：神奈川県横浜市栄区小菅ケ谷一丁目２番（2026年12月4日） */
   "ひまわりの郷（港南区民文化センター・上大岡駅ビル）":[35.4093,139.5967], /* 京急百貨店（同じ上大岡西1-6-1の駅ビル）と同じ位置 */
   "都筑区役所":[35.544849,139.570541], /* 国土地理院の住所検索：横浜市都筑区茅ケ崎中央32-1（2026年12月4日） */
   "緑区役所":[35.511959,139.537979], /* 国土地理院の住所検索：横浜市緑区寺山町118（2026年12月4日） */
