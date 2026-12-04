@@ -7878,6 +7878,15 @@
    "name": "ベビーマッサージ（長津田地区センター）",
    "type": "Event"
   },
+  "xd1tmd": {
+   "added": "2026-12-04",
+   "chars": 1819,
+   "hash": "e5c4f12764f3",
+   "lastmod": "2026-12-04",
+   "links": 14,
+   "name": "べるべるパーク横浜関内店（0歳から遊べるキッズパーク・カラオケ個室つき）",
+   "type": "TouristAttraction"
+  },
   "xe9w4v": {
    "added": "2026-11-28",
    "chars": 2847,
@@ -8161,7 +8170,7 @@
  "gakudo": {
   "area/": {
    "chars": 2657,
-   "hash": "1625b024269c",
+   "hash": "ca8165f93701",
    "lastmod": "2026-12-04",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8256,10 +8265,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 18079,
-   "hash": "e27c481a18f9",
+   "chars": 18188,
+   "hash": "cfd3715696c5",
    "lastmod": "2026-12-04",
-   "links": 72,
+   "links": 73,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8489,7 +8498,7 @@
   },
   "matome/": {
    "chars": 936,
-   "hash": "635a6c09df20",
+   "hash": "a1a0ff977ca1",
    "lastmod": "2026-12-04",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8528,10 +8537,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 57973,
-   "hash": "ec6357320c29",
+   "chars": 58169,
+   "hash": "0616a4e847a9",
    "lastmod": "2026-12-04",
-   "links": 372,
+   "links": 373,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -9401,6 +9410,7 @@
   "x8q74w": "7b7f9d0de9c9",
   "xafpzy": "602ca0e91c0b",
   "xb99uu": "270b7e6546cd",
+  "xd1tmd": "d0359bfbbc3d",
   "xe9w4v": "3855f51a6bf9",
   "xfgt96": "9067ec1ace5a",
   "xinpqm": "45df6cb38bf2",
@@ -10245,8 +10255,8 @@
   },
   "15qjwmu": {
    "added": "2026-11-23",
-   "chars": 3126,
-   "hash": "7ae7426653dc",
+   "chars": 3138,
+   "hash": "30d4e2d72a04",
    "lastmod": "2026-12-04",
    "links": 114,
    "name": "Baby Kids Smile 関内園（一時預かり保育）",
@@ -10380,10 +10390,10 @@
   },
   "185c09g": {
    "added": "2026-11-23",
-   "chars": 2725,
-   "hash": "8627f18399f2",
+   "chars": 2774,
+   "hash": "910693968f5e",
    "lastmod": "2026-12-04",
-   "links": 111,
+   "links": 112,
    "name": "田中薬局（伊勢佐木町6丁目）",
    "type": "Pharmacy"
   },
@@ -10551,10 +10561,10 @@
   },
   "1b4sz2f": {
    "added": "2026-11-23",
-   "chars": 2865,
-   "hash": "1208ba77352b",
+   "chars": 2914,
+   "hash": "32439aaf39c2",
    "lastmod": "2026-12-04",
-   "links": 112,
+   "links": 113,
    "name": "セブン-イレブン 横浜伊勢佐木町4丁目店",
    "type": "ConvenienceStore"
   },
@@ -10722,8 +10732,8 @@
   },
   "1dsid6h": {
    "added": "2026-11-23",
-   "chars": 3135,
-   "hash": "fc2820d8adb9",
+   "chars": 3141,
+   "hash": "cc22309cc4bb",
    "lastmod": "2026-12-04",
    "links": 114,
    "name": "Hair & Make Passo（伊勢佐木長者町の美容室）",
@@ -10920,8 +10930,8 @@
   },
   "1h96vr8": {
    "added": "2026-11-23",
-   "chars": 3126,
-   "hash": "c57be1dc7c49",
+   "chars": 3118,
+   "hash": "2c53599ab428",
    "lastmod": "2026-12-04",
    "links": 113,
    "name": "眼鏡市場 伊勢佐木モール店",
@@ -11091,8 +11101,8 @@
   },
   "1jupo0i": {
    "added": "2026-11-23",
-   "chars": 2983,
-   "hash": "970e3e633c8b",
+   "chars": 2992,
+   "hash": "21d433a0e4ae",
    "lastmod": "2026-12-04",
    "links": 114,
    "name": "セブン-イレブン 横浜長者町清正公通り店",
@@ -11280,8 +11290,8 @@
   },
   "1mxkz1g": {
    "added": "2026-11-23",
-   "chars": 2907,
-   "hash": "7ae7dc7feb42",
+   "chars": 2899,
+   "hash": "9641e5a39aad",
    "lastmod": "2026-12-04",
    "links": 80,
    "name": "パセラリゾーツ 横浜関内店（カラオケ）",
@@ -11289,10 +11299,10 @@
   },
   "1n21shp": {
    "added": "2026-11-23",
-   "chars": 2665,
-   "hash": "6d4fde9f64fa",
+   "chars": 2714,
+   "hash": "962f39a0911c",
    "lastmod": "2026-12-04",
-   "links": 108,
+   "links": 109,
    "name": "文具の昭和堂（伊勢佐木町）",
    "type": "Store"
   },
@@ -11946,8 +11956,8 @@
   },
   "1yp2vk1": {
    "added": "2026-11-30",
-   "chars": 3101,
-   "hash": "0accd8f2dfc0",
+   "chars": 3093,
+   "hash": "17011a06621a",
    "lastmod": "2026-12-04",
    "links": 113,
    "name": "市営地下鉄 伊勢佐木長者町駅",
@@ -12387,8 +12397,8 @@
   },
   "8xe02h": {
    "added": "2026-11-23",
-   "chars": 2944,
-   "hash": "7fd764eeec06",
+   "chars": 2929,
+   "hash": "1064fdfa87ca",
    "lastmod": "2026-12-04",
    "links": 80,
    "name": "ナチュラルローソン 横浜住吉町四丁目店",
@@ -12585,17 +12595,17 @@
   },
   "cvsdxj": {
    "added": "2026-11-23",
-   "chars": 2724,
-   "hash": "de6a1fdffc63",
+   "chars": 2773,
+   "hash": "d3b83b36f974",
    "lastmod": "2026-12-04",
-   "links": 111,
+   "links": 112,
    "name": "シネマ・ジャック＆ベティ（映画館）",
    "type": "MovieTheater"
   },
   "cwv5hg": {
    "added": "2026-11-23",
-   "chars": 3069,
-   "hash": "84324381983f",
+   "chars": 3081,
+   "hash": "fafb4284f958",
    "lastmod": "2026-12-04",
    "links": 113,
    "name": "横浜武道館（関内）",
@@ -12999,8 +13009,8 @@
   },
   "hn1ug1": {
    "added": "2026-11-23",
-   "chars": 2663,
-   "hash": "fb69010e899e",
+   "chars": 2655,
+   "hash": "1511fee4d6d7",
    "lastmod": "2026-12-04",
    "links": 80,
    "name": "セブン-イレブン 横浜羽衣町2丁目店",
@@ -13271,8 +13281,8 @@
   },
   "m8ab5h": {
    "added": "2026-11-23",
-   "chars": 3167,
-   "hash": "c122292f65ae",
+   "chars": 3179,
+   "hash": "9a34dee28c4a",
    "lastmod": "2026-12-04",
    "links": 113,
    "name": "Ash 関内店（美容室）",
@@ -13514,8 +13524,8 @@
   },
   "qgpiht": {
    "added": "2026-11-23",
-   "chars": 3107,
-   "hash": "99fa158986e8",
+   "chars": 3116,
+   "hash": "4599bb5ce551",
    "lastmod": "2026-12-04",
    "links": 80,
    "name": "関内ホール（横浜市市民文化会館）",
@@ -13568,10 +13578,10 @@
   },
   "r90frm": {
    "added": "2026-11-23",
-   "chars": 3119,
-   "hash": "ad083835a580",
+   "chars": 3168,
+   "hash": "ff23088deda0",
    "lastmod": "2026-12-04",
-   "links": 113,
+   "links": 114,
    "name": "NOB Hair Design 伊勢佐木町（美容室）",
    "type": "HairSalon"
   },
