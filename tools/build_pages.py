@@ -472,6 +472,13 @@ def event_page(e, d, spot_ids, track_url):
     _v = re.sub(r"\s*(B?\d+|[０-９]+)\s*(F|Ｆ|階).*$", "", re.sub(r"（.*?）|「.*?」", "", e.get("venue") or "")).strip()
     route_btn = "" if (e.get("officialOnly") or not _v or re.search(r"各区|各地|市内各|\d+会場|か所|区内の会場|日によって違う|集合：|／|ほか|など", e.get("venue") or "")) else (
         '<a class="btn" data-act="route" href="https://www.google.com/maps/dir/?api=1&amp;travelmode=transit&amp;destination=' + urllib.parse.quote(_v + " 横浜") + '" target="_blank" rel="noopener">🚃 経路を調べる（Googleマップ）</a>')
+    # エリアの施設が多いとき（関内・中華街は97か所）は、会場から歩いて10分以内だけを出し、全体は授乳室の一覧へ（2026年12月4日）
+    if babies and spot_rows and len(babies) > 8:
+        baby_sec = near_spots_html + f'<p class="small">{E(d["areas"].get(area, ""))}のエリア全体（{len(babies)}か所）は<a href="/spot/">授乳室・おむつ替えのある施設の一覧</a>や、<a href="/?e={E(e["id"])}">一覧で見る</a>のカードの中で見られます。</p>'
+    elif babies:
+        baby_sec = f'<h2>近くのおむつ替え・授乳室・お湯（{E(d["areas"].get(area, ""))}）</h2>' + matrix(babies, spot_ids)
+    else:
+        baby_sec = near_spots_html
     acc_html = ('<h2>行き方のめやす</h2><ul class="links">' + "".join(f"<li>{E(x)}</li>" for x in ex["acc"]) + "</ul>") if ex.get("acc") else ""
     food_html = food_list(ex.get("food", []), ex.get("courts", []))
     w1 = (e.get("ward") or "").split("・")[0]
@@ -514,7 +521,7 @@ def event_page(e, d, spot_ids, track_url):
 </article>
 {related_html(e, d, rel)}
 {same_spot}
-{f'<h2>近くのおむつ替え・授乳室・お湯（{E(d["areas"].get(area, ""))}）</h2>' + matrix(babies, spot_ids) if babies else near_spots_html}
+{baby_sec}
 {acc_html}
 {food_html}
 {clothes_list(ex.get("clothes", []))}

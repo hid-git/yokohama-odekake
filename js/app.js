@@ -403,9 +403,18 @@ function bspotHtml(b, e){
 function babyHtml(e){
   const k = FOOD_OF[e.t]; if (!k || !BABY[k]) return "";
   let list = BABY[k].slice(); if (state.flags.has("papa")) list.sort((a, b) => PAPA_RANK[papaOf(a).v] - PAPA_RANK[papaOf(b).v]); const hot = list.filter(b => b.w === true).length;
-  return `<details class="food baby"><summary>おむつ替え・授乳・お湯（${list.length}か所${hot ? `・お湯あり${hot}` : ""}）</summary>
-    ${matrixHtml(list)}
-    <div class="shops">${list.map(b => bspotHtml(b, e)).join("")}</div>
+  // 会場の位置が分かるときは、歩いて10分以内（ベビーカーの目安）だけを先に見せ、遠いもの・位置が分からないものは「もっと見る」にたたむ（エリアが広いと97か所も並んでいたため。2026年12月4日）
+  const g = venueGeo(e); let near = list, far = [];
+  if (g && list.length > 8) {
+    const m = b => { const p = SPOT_GEO[b.n] || placeGeo(b); return p ? Math.max(1, Math.round(distM(g, p) * 1.3 / 70)) : Infinity; };
+    const rows = list.map((b, i) => ({ b, i, m: m(b) }));
+    const n = rows.filter(r => r.m <= 10);
+    if (n.length) { near = n.sort((a, c) => state.flags.has("papa") ? a.i - c.i : a.m - c.m).map(r => r.b); far = rows.filter(r => r.m > 10).sort((a, c) => a.m - c.m).map(r => r.b); }
+  }
+  return `<details class="food baby"><summary>おむつ替え・授乳・お湯（${far.length ? `歩いて10分以内${near.length}か所・エリア全体${list.length}か所` : `${list.length}か所`}${hot ? `・お湯あり${hot}` : ""}）</summary>
+    ${matrixHtml(near)}
+    <div class="shops">${near.map(b => bspotHtml(b, e)).join("")}</div>
+    ${far.length ? `<details class="fold"><summary>もっと見る：会場から歩いて10分より遠い・位置が分からない施設（${far.length}か所）</summary><div class="fbody">${matrixHtml(far)}<div class="shops">${far.map(b => bspotHtml(b, e)).join("")}</div></div></details>` : ""}
     <p class="note">横浜市内のハマハグ協賛店・かながわ子育て応援パスポートの協力施設では、登録証を見せるとお湯の提供や割引などのサービスが受けられることがあります（<a href="https://www.city.yokohama.lg.jp/kurashi/kosodate-kyoiku/kosodateshien/default2020091.html" target="_blank" rel="noopener">ハマハグについて</a>）。</p></details>`;
 }
 function hasHotWater(e){ const k = FOOD_OF[e.t]; return !!(k && BABY[k] && BABY[k].some(b => b.w === true)); }
