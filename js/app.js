@@ -291,8 +291,9 @@ function renderFoodAll(){
     const kids = typeof KIDS_SHOPS !== "undefined" ? KIDS_SHOPS.filter(x => x.g && nearestArea(x.g) === A.k) : [];
     const courts = typeof FOOD_COURTS !== "undefined" ? FOOD_COURTS.filter(x => nearestArea(x.g) === A.k) : [];
     const free = typeof BABYFOOD_SHOPS !== "undefined" ? BABYFOOD_SHOPS.filter(x => x.g && nearestArea(x.g) === A.k) : [];
-    return { k:A.k, name: f.name || A.name, note: f.note || A.note || "", shops: mallSort(f.shops || [], A.c), baby: mallSort(BABY[A.k] || [], A.c), kids: mallSort(kids, A.c), courts: mallSort(courts, A.c), free: mallSort(free, A.c) };
-  }).filter(a => a.shops.length || a.baby.length || a.kids.length || a.courts.length || a.free.length);
+    const clothes = typeof CLOTHES !== "undefined" ? CLOTHES.filter(x => x.g && nearestArea(x.g) === A.k) : [];
+    return { k:A.k, name: f.name || A.name, note: f.note || A.note || "", clothes: mallSort(clothes, A.c), shops: mallSort(f.shops || [], A.c), baby: mallSort(BABY[A.k] || [], A.c), kids: mallSort(kids, A.c), courts: mallSort(courts, A.c), free: mallSort(free, A.c) };
+  }).filter(a => a.shops.length || a.baby.length || a.kids.length || a.courts.length || a.free.length || a.clothes.length);
   const pick = areas.some(a => a.k === FOOD_PICK) ? FOOD_PICK : "all";
   const chips = `<div class="areabar" role="group" aria-label="エリアを選ぶ"><button type="button" class="achip${pick === "all" ? " on" : ""}" data-k="all">すべて</button>${areas.map(a => `<button type="button" class="achip${pick === a.k ? " on" : ""}" data-k="${a.k}">${esc(a.name.split("（")[0].split("・").slice(0, 2).join("・"))}</button>`).join("")}</div>`;
   const li = (n, sub) => `<li><b>${esc(n)}</b>${sub ? `<br><span class="m">${sub}</span>` : ""}</li>`;
@@ -308,14 +309,23 @@ function renderFoodAll(){
     const eat = [a.courts.length ? `フードコート${a.courts.length}` : "", a.free.length ? `離乳食無料${a.free.length}` : "", a.kids.length || a.shops.length ? `子連れで入りやすいお店${a.kids.length + a.shops.length}` : ""].filter(Boolean);
     if (eat.length) pts.push(["🍽", eat.join("・")]);
     if (pts.length) h += `<ul class="points">${pts.map(([i, t]) => `<li><span class="pi">${i}</span><span>${esc(t)}</span></li>`).join("")}</ul>`;
-    if (a.baby.length) h += matrixHtml(a.baby);
-    h += `<details class="fold"${pick !== "all" ? " open" : ""}><summary>くわしく見る（施設${a.baby.length}・お店${a.courts.length + a.free.length + a.kids.length + a.shops.length}）</summary><div class="fbody">`;
-    if (a.baby.length) h += `<p class="for"><b>おむつ替え・授乳・お湯</b></p><div class="shops">${a.baby.map(b => bspotHtml(b)).join("")}</div>`;
-    if (a.courts.length) h += `<p class="for"><b>🍴 フードコート</b></p><ul class="flist">${a.courts.map(c => li(c.n, `${esc(c.f)}${c.seat ? "・" + esc(c.seat) : ""}<br>${c.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(c.src)}）`)).join("")}</ul>`;
-    if (a.free.length) h += `<p class="for"><b>🥣 離乳食が無料でもらえるお店</b></p><ul class="flist">${a.free.map(x => li(x.n, `${esc(x.d || "")}（${esc(x.src || "")}）`)).join("")}</ul>`;
-    if (a.kids.length) h += `<p class="for"><b>🍽 子連れで入りやすいお店（${a.kids.length}店）</b></p><ul class="flist">${a.kids.map(x => shopLi(x, `${esc(x.k)}<br>${x.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(x.src)}）`, a.kids.length > SHOP_COMPACT)).join("")}</ul>`;
-    if (a.shops.length) h += `<p class="for"><b>ごはん</b></p><div class="shops">${a.shops.map(shopHtml).join("")}</div>`;
-    return h + `</div></details></div>`;
+    // ジャンルごとにたたむ（おむつ替え・授乳／ごはん／服）。見たい人が開く（利用者の希望、2026年12月4日）
+    const nFood = a.courts.length + a.free.length + a.kids.length + a.shops.length;
+    if (a.baby.length) {
+      h += `<details class="fold gfold" data-g="baby"><summary>🍼 おむつ替え・授乳室・お湯（${a.baby.length}か所）</summary><div class="fbody">` + matrixHtml(a.baby);
+    if (a.baby.length) h += `<div class="shops">${a.baby.map(b => bspotHtml(b)).join("")}</div>`;
+      h += `</div></details>`;
+    }
+    if (nFood) {
+      h += `<details class="fold gfold" data-g="food"><summary>🍽 ごはん（${nFood}か所）</summary><div class="fbody">`;
+      if (a.courts.length) h += `<p class="for"><b>🍴 フードコート</b></p><ul class="flist">${a.courts.map(c => li(c.n, `${esc(c.f)}${c.seat ? "・" + esc(c.seat) : ""}<br>${c.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(c.src)}）`)).join("")}</ul>`;
+      if (a.free.length) h += `<p class="for"><b>🥣 離乳食が無料でもらえるお店</b></p><ul class="flist">${a.free.map(x => li(x.n, `${esc(x.d || "")}（${esc(x.src || "")}）`)).join("")}</ul>`;
+      if (a.kids.length) h += `<p class="for"><b>🍽 子連れで入りやすいお店（${a.kids.length}店）</b></p><ul class="flist">${a.kids.map(x => shopLi(x, `${esc(x.k)}<br>${x.tags.map(t => `<span class="ktag">${esc(t)}</span>`).join("")}（${esc(x.src)}）`, a.kids.length > SHOP_COMPACT)).join("")}</ul>`;
+      if (a.shops.length) h += `<p class="for"><b>ごはん</b></p><div class="shops">${a.shops.map(shopHtml).join("")}</div>`;
+      h += `</div></details>`;
+    }
+    if (a.clothes.length) h += `<details class="fold gfold" data-g="clothes"><summary>👕 ベビー服・子ども服・靴（${a.clothes.length}店）</summary><div class="fbody"><ul class="flist">${a.clothes.map(c => `<li><a href="${esc(c.url)}" target="_blank" rel="noopener">${esc(c.n)}</a> ${clothesKinds(c)}<br><span class="m">${esc(c.addr)}／${esc(c.hours)}</span></li>`).join("")}</ul></div></details>`;
+    return h + `</div>`;
   }).join("");
   const el = document.getElementById("foodall");
   const sp = el.querySelector(".points.static"), spHtml = sp ? sp.outerHTML : "";
