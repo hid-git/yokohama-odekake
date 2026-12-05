@@ -5797,6 +5797,15 @@
    "name": "大人も子どもも楽しめる秋のおはなし会（永田地区センター）",
    "type": "Event"
   },
+  "dffb6t": {
+   "added": "2026-12-05",
+   "chars": 863,
+   "hash": "6b084ec820d1",
+   "lastmod": "2026-12-05",
+   "links": 8,
+   "name": "どど～んとつなしまプレ1000ト！（綱島商店街の抽選キャンペーン）",
+   "type": "TouristAttraction"
+  },
   "dmcmn5": {
    "added": "2026-11-17",
    "chars": 891,
@@ -8653,7 +8662,7 @@
  "gakudo": {
   "area/": {
    "chars": 2636,
-   "hash": "891015b33e14",
+   "hash": "a4ed0d135da6",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8716,10 +8725,10 @@
    "type": "CollectionPage"
   },
   "area/kohoku/": {
-   "chars": 13569,
-   "hash": "2e6a58cc8342",
+   "chars": 13677,
+   "hash": "56882c0008d9",
    "lastmod": "2026-12-05",
-   "links": 45,
+   "links": 46,
    "name": "港北区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8981,7 +8990,7 @@
   },
   "matome/": {
    "chars": 940,
-   "hash": "0f31cf0d7525",
+   "hash": "29f3444a18e3",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -9020,10 +9029,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 62199,
-   "hash": "eb4a4327e66c",
+   "chars": 62427,
+   "hash": "e9bf080dc70f",
    "lastmod": "2026-12-05",
-   "links": 407,
+   "links": 408,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -9771,6 +9780,7 @@
   "dc2w5z": "818601dcd2fa",
   "dc7yez": "f463ce238be4",
   "ddkcvl": "b2a477ab071e",
+  "dffb6t": "0a77e9e6e7a2",
   "dmcmn5": "804925aa6a2f",
   "dvajzg": "f2fce0abd936",
   "dwhery": "a591fd07d95f",
