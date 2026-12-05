@@ -390,6 +390,7 @@
   "12wxrm": {
    "added": "2026-12-05",
    "chars": 2515,
+   "ended": true,
    "hash": "de7535abb0b6",
    "lastmod": "2026-12-05",
    "links": 30,
@@ -1297,8 +1298,8 @@
   },
   "1aptj4v": {
    "added": "2026-11-15",
-   "chars": 1443,
-   "hash": "ee9212807223",
+   "chars": 1424,
+   "hash": "3cc22fd14aff",
    "lastmod": "2026-12-05",
    "links": 25,
    "name": "どんぐりおはなし会（港北図書館・0〜4歳）",
@@ -2215,8 +2216,8 @@
   },
   "1j4dqco": {
    "added": "2026-11-27",
-   "chars": 1775,
-   "hash": "be6e404e8c07",
+   "chars": 1756,
+   "hash": "d91f7403b2b1",
    "lastmod": "2026-12-05",
    "links": 27,
    "name": "第42回 小さな丘のメリークリスマス（大倉山記念館）",
@@ -8224,8 +8225,8 @@
   },
   "z45dln": {
    "added": "2026-12-04",
-   "chars": 2367,
-   "hash": "cfa787bd3662",
+   "chars": 2431,
+   "hash": "e224467ada7a",
    "lastmod": "2026-12-05",
    "links": 30,
    "name": "出張！サンゴ礁ラボ in 横浜ベイクォーター（小学4年生から）",
@@ -8346,7 +8347,7 @@
  "gakudo": {
   "area/": {
    "chars": 2636,
-   "hash": "35aae7d0b842",
+   "hash": "04c085d5c3d7",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8393,8 +8394,8 @@
    "type": "CollectionPage"
   },
   "area/kanagawa/": {
-   "chars": 7224,
-   "hash": "e160090bd9a9",
+   "chars": 7184,
+   "hash": "b7c8bd0c0842",
    "lastmod": "2026-12-05",
    "links": 35,
    "name": "神奈川区の子連れで行ける施設・遊び場",
@@ -8513,10 +8514,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 17116,
-   "hash": "a5dc9c0243c6",
+   "chars": 17060,
+   "hash": "44ed472b63e5",
    "lastmod": "2026-12-05",
-   "links": 369,
+   "links": 368,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -8674,7 +8675,7 @@
   },
   "matome/": {
    "chars": 936,
-   "hash": "e62eb1b058c3",
+   "hash": "9a00f23110d3",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8697,10 +8698,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 26372,
-   "hash": "2a767ce318a1",
+   "chars": 26178,
+   "hash": "c1f99f29cab2",
    "lastmod": "2026-12-05",
-   "links": 178,
+   "links": 177,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -8713,10 +8714,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 59661,
-   "hash": "b43e42429df5",
+   "chars": 59468,
+   "hash": "854dc310af68",
    "lastmod": "2026-12-05",
-   "links": 382,
+   "links": 381,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -8981,7 +8982,6 @@
   "12ryqgx": "ad5d3071a180",
   "12siovg": "0bfc616c4656",
   "12upww1": "91819c7f26cc",
-  "12wxrm": "305ec00a8448",
   "137ip9p": "0029e6c56ac6",
   "13gt394": "11ffd86ab6a3",
   "13rwldt": "76eb1c9a819a",
@@ -10685,8 +10685,8 @@
   },
   "14h7ps5": {
    "added": "2026-12-03",
-   "chars": 3096,
-   "hash": "8f424eae676c",
+   "chars": 3133,
+   "hash": "ee22de5429f3",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "リッチモンドホテル横浜駅前",
@@ -10775,8 +10775,8 @@
   },
   "14xdm7p": {
    "added": "2026-11-13",
-   "chars": 2627,
-   "hash": "b10fe05039ed",
+   "chars": 2613,
+   "hash": "bf3d1e157e3d",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "横浜モアーズ（横浜駅西口）",
@@ -12324,8 +12324,8 @@
   },
   "1m8igbx": {
    "added": "2026-11-30",
-   "chars": 3347,
-   "hash": "20ac6b5187bc",
+   "chars": 3330,
+   "hash": "3a79ccfabd9f",
    "lastmod": "2026-12-05",
    "links": 206,
    "name": "東急 反町駅",
@@ -12639,8 +12639,8 @@
   },
   "1pro1d7": {
    "added": "2026-11-29",
-   "chars": 2638,
-   "hash": "3b7f783ad49f",
+   "chars": 2654,
+   "hash": "2b1bcedffd9a",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "かながわ県民センター（横浜駅西口）",
@@ -13989,8 +13989,8 @@
   },
   "ajwjzq": {
    "added": "2026-12-05",
-   "chars": 2424,
-   "hash": "41342cecbec3",
+   "chars": 2423,
+   "hash": "17e4bbcb6948",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "ひびき金港町保育園（神奈川区・あかちゃんの駅）",
@@ -14980,8 +14980,8 @@
   },
   "kr6z0u": {
    "added": "2026-11-29",
-   "chars": 2232,
-   "hash": "b073e161b73f",
+   "chars": 2224,
+   "hash": "8b3c997ff077",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "京急 神奈川駅",
@@ -15025,8 +15025,8 @@
   },
   "lg4yuc": {
    "added": "2026-11-12",
-   "chars": 3231,
-   "hash": "9e9973b1b209",
+   "chars": 3268,
+   "hash": "6099b94f5ad1",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "ニュウマン横浜",
@@ -15188,8 +15188,8 @@
   },
   "npxufp": {
    "added": "2026-11-12",
-   "chars": 2926,
-   "hash": "5cfd4fbba55f",
+   "chars": 2963,
+   "hash": "9fa0905509df",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "横浜ベイクォーター",
@@ -15764,10 +15764,10 @@
   },
   "uiszqc": {
    "added": "2026-12-05",
-   "chars": 3651,
-   "hash": "13876250cfcc",
+   "chars": 3600,
+   "hash": "13c4ac6bf5d5",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 205,
    "name": "Gakkenほいくえん反町（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
