@@ -2673,6 +2673,32 @@ const VENUE_GEO = [
 // 番地まで揃ったときだけ書く（「みなとみらい2-3」のような途中までの住所は入れない）。名前で自動に突き合わせない（1件ずつ目で確かめる）。郵便番号も公式にあるものだけ。
 // ward＝区、st＝区より後ろ（番地・建物名）、zip＝郵便番号、src＝確かめたページ、checked＝確かめた日、via＝利用者が送ってくれた内容のときに書く
 const SPOT_ADDR = {
+  "横浜平和プラザホテル（関内）": { ward:"中区", st:"太田町5-65", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "カシワバ薬局 本牧店": { ward:"中区", st:"本牧1-100", sub:"武本ビル", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "都筑区休日急患診療所（小児科・内科）": { ward:"都筑区", st:"牛久保西1-23-4", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "すみれが丘クリニック（都筑区・小児科）": { ward:"都筑区", st:"すみれが丘6-3", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "バンビーナ小児科（都筑区南山田）": { ward:"都筑区", st:"南山田2-36-16", sub:"セントエミネンス102", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "はるくるキッズクリニック（都筑区北山田・小児科）": { ward:"都筑区", st:"北山田1-9-3", sub:"EKINIWA KITAYAMATA 1F", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "パッパパスタ 港北ニュータウン店": { ward:"都筑区", st:"見花山40-67", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "長浜医院 病児保育室（青葉区あざみ野）": { ward:"青葉区", st:"あざみ野4-2-4", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "ふるた内科小児科クリニック（青葉区鉄町）": { ward:"青葉区", st:"鉄町57-1", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "緑園こどもクリニック（泉区・小児科）": { ward:"泉区", st:"緑園2-1-6", sub:"アムニス201", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "村瀬クリニック（神奈川区・小児科）": { ward:"神奈川区", st:"西神奈川1-12-7", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "大口通商店街（神奈川区）": { ward:"神奈川区", st:"大口通7-4", sub:"大口通商店街協同組合", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "FUJI 横浜南店（スーパー）": { ward:"南区", st:"南太田1-21-6", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "FUJI 本郷台店（スーパー）": { ward:"栄区", st:"小菅ケ谷1-2-2", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "パッパパスタ 霧が丘店": { ward:"緑区", st:"霧が丘5-2-9", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "マンマパスタ 金沢文庫店": { ward:"金沢区", st:"釜利谷東2-6-27", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "サンマルク 山手台店（泉区・レストラン）": { ward:"泉区", st:"岡津町148-1", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "サンマルク 三ツ境店（瀬谷区・レストラン）": { ward:"瀬谷区", st:"二ツ橋町165-1", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "ドンドンダウン オン ウェンズデイ 横浜上郷店（栄区）": { ward:"栄区", st:"上郷町177", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "カメラのキタムラ 横浜／瀬谷店": { ward:"瀬谷区", st:"橋戸2-5-1", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "ヨコヤマユーランド緑（緑区・銭湯と回転寿司）": { ward:"緑区", st:"西八朔町1201-1", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "コナカ 戸塚東口店（戸塚区吉田町）": { ward:"戸塚区", st:"吉田町127-1", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "まつみ医院（日吉本町・小児科も）": { ward:"港北区", st:"日吉本町5-4-1", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "ヨコヤマ・ユーランド鶴見（天然温泉）": { ward:"鶴見区", st:"下末吉2-21-21", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "日本調剤 星川薬局（保土ケ谷区）": { ward:"保土ケ谷区", st:"星川2-4-1", sub:"星川SFビル1F", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
+  "コナカ 東戸塚総本店（戸塚区品濃町）": { ward:"戸塚区", st:"品濃町517-2", src:"https://www.pref.kanagawa.jp/docs/sy8/kosodateshien.html", via:"かながわ子育て応援パスポートの協力施設情報（利用者が送った検索結果の画面、2026年12月5日）", checked:"2026-12-05" },
   "横浜市役所（桜木町駅前）": { zip:"231-0005", ward:"中区", st:"本町6-50-10", src:"https://www.city.yokohama.lg.jp/city-info/yokohamashi/shichosha/siyakushotorikumi.html", checked:"2026-12-05" },
   "横浜アンパンマンこどもミュージアム": { zip:"220-0012", ward:"西区", st:"みなとみらい6-2-9", src:"https://www.yokohama-anpanman.jp/access/", checked:"2026-12-05" },
   "カップヌードルミュージアム 横浜": { zip:"231-0001", ward:"中区", st:"新港2-3-4", src:"https://www.cupnoodles-museum.jp/en/yokohama/guide/access/", checked:"2026-12-05" },
@@ -2937,6 +2963,7 @@ const SPOT_ADDR = {
 // 座標の出どころ：施設の公式の住所・地図で確かめた座標だけ "official" と書く。書いていないものは unknown（地図リンクには使わない）
 const GEO_SRC = {};
 const SPOT_GEO = {
+  "カメラのキタムラ 横浜／瀬谷店":[35.464523,139.479584], /* 国土地理院の住所検索：瀬谷区橋戸二丁目5番（2026年12月5日） */
   "村瀬クリニック（神奈川区・小児科）":[35.479507,139.630768], /* 国土地理院の住所検索：神奈川県横浜市神奈川区西神奈川一丁目１２番地（2026-12-05） */
   "はるくるキッズクリニック（都筑区北山田・小児科）":[35.56179,139.592453], /* 国土地理院の住所検索：神奈川県横浜市都筑区北山田一丁目９番３号（2026-12-05） */
   "バンビーナ小児科（都筑区南山田）":[35.554657,139.592453], /* 国土地理院の住所検索：神奈川県横浜市都筑区南山田二丁目３６番１６号（2026-12-05） */
