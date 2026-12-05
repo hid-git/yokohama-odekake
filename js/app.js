@@ -853,7 +853,8 @@ function renderNear(){
   if (!near.c) { out.innerHTML = `<p class="note">「現在地から探す」を押すか、近くの駅を選んでください。</p>`; return; }
   const items = [];
   EVENTS.filter(matches).forEach(e => { const g = venueGeo(e); if (g) { const d = distM(near.c, g); if (d <= near.r) items.push({ kind:"ev", e, g, d }); } });
-  Object.entries(SPOT_GEO).forEach(([n, g]) => { const d = distM(near.c, g); if (d <= near.r) items.push({ kind:"baby", n, g, d }); });
+  const hoji = new Set(((typeof BABY !== "undefined" && BABY.hoji) || []).map(b => b.n));
+  Object.entries(SPOT_GEO).forEach(([n, g]) => { if (hoji.has(n)) return; const d = distM(near.c, g); if (d <= near.r) items.push({ kind:"baby", n, g, d }); });
   BABYFOOD_SHOPS.forEach(x => { const d = distM(near.c, x.g); if (d <= near.r) items.push({ kind:"food", n:x.n, g:x.g, d, sub:x.d }); });
   items.sort((a, b) => a.d - b.d);
   // 地図（自前のSVG。上が北）
@@ -1527,7 +1528,7 @@ function fcLoad(){
     const names = new Set(rows.filter(r => r.ev).map(r => r.ev));
     const all = rows.concat(evRows.filter(r => !names.has(r.ev)));
     // 赤ちゃん設備の一覧（BABY）の施設・お店も、名前やエリアで探せるように足す（区は持っていないので、エリア名で出す）
-    const areaName = k => { const a = (typeof FOOD_AREAS !== "undefined" ? FOOD_AREAS : []).find(a => a.k === k); return a ? ((typeof FOOD !== "undefined" && FOOD[k] && FOOD[k].name) || a.name || "") : ""; };
+    const areaName = k => { if (k === "hoji") return "法事・お葬式のとき"; const a = (typeof FOOD_AREAS !== "undefined" ? FOOD_AREAS : []).find(a => a.k === k); return a ? ((typeof FOOD !== "undefined" && FOOD[k] && FOOD[k].name) || a.name || "") : ""; };
     const seen = new Set(all.map(r => r.name));
     if (typeof BABY !== "undefined") Object.entries(BABY).forEach(([k, list]) => list.forEach(x => { if (seen.has(x.n)) return; seen.add(x.n);
       const has = [x.d && "おむつ替え", x.f && "授乳室", x.w && "お湯", x.mw && "電子レンジ"].filter(Boolean).join("・");

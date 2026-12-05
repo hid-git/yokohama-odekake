@@ -44,7 +44,7 @@ def load_data():
         d = pg.evaluate("""() => ({
           events: EVENTS.map(e => Object.assign({}, e, { area: FOOD_OF[e.t] || "" })),
           baby: BABY,
-          areas: Object.fromEntries(FOOD_AREAS.map(a => [a.k, (FOOD[a.k] && FOOD[a.k].name) || a.name || ""])),
+          areas: Object.assign(Object.fromEntries(FOOD_AREAS.map(a => [a.k, (FOOD[a.k] && FOOD[a.k].name) || a.name || ""])), { hoji: "法事・お葬式のとき（葬祭ホール）" }),
           rain: RAIN_LABEL,
           weekends: WEEKENDS,
           // 個別ページを厚くするための、データから出せる周りの情報（推測はしない）
@@ -54,7 +54,8 @@ def load_data():
             const ev = {}, sp = {};
             // 施設の位置：SPOT_GEO にないものは、会場の位置（VENUE_GEO）の名前で引く
             const SPOT_GEO_ALL = {};
-            Object.values(BABY).forEach(list => list.forEach(b => { const g = SPOT_GEO[b.n] || (VENUE_GEO.find(([re]) => re.test(b.n)) || [])[1]; if (g) SPOT_GEO_ALL[b.n] = g; }));
+            // 法事・お葬式のとき（BABY.hoji）の施設は、イベントの「近くのおむつ替え」には出さない（利用者の希望、2026年12月5日）
+            Object.entries(BABY).forEach(([k, list]) => { if (k === "hoji") return; list.forEach(b => { const g = SPOT_GEO[b.n] || (VENUE_GEO.find(([re]) => re.test(b.n)) || [])[1]; if (g) SPOT_GEO_ALL[b.n] = g; }); });
             EVENTS.forEach(e => {
               const k = accessKey(e), a = k ? ACCESS[k] : null, g = venueGeo(e);
               ev[e.id] = {
@@ -1554,7 +1555,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     for n, (b, area) in spots.items():
         by_area.setdefault(area, []).append(b)
     order = list(d["baby"].keys())
-    sec = "".join(f'<h2>{E(d["areas"].get(a, "") or "そのほか")}（{len(by_area[a])}か所）</h2>' + matrix(by_area[a], spot_ids) for a in order if by_area.get(a))
+    sec = "".join(f'<h2>{E(d["areas"].get(a, "") or "そのほか")}（{len(by_area[a])}か所）</h2>' + ('<p class="small">子どもを連れてお葬式・法事に行くときのために。ふだんのエリアの一覧や近くの施設には出していません。</p>' if a == "hoji" else "") + matrix(by_area[a], spot_ids) for a in order if by_area.get(a))
     nw = sum(1 for b, _ in spots.values() if b.get("w") is True)
     nmw = sum(1 for b, _ in spots.values() if b.get("mw") is True)
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "")])
