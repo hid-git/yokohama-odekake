@@ -1152,10 +1152,10 @@
   },
   "19rnwd8": {
    "added": "2026-11-13",
-   "chars": 1011,
-   "hash": "4d217acbc520",
+   "chars": 1209,
+   "hash": "c981be680096",
    "lastmod": "2026-12-05",
-   "links": 5,
+   "links": 6,
    "name": "にこてらす（瀬谷区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -8748,10 +8748,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 10446,
-   "hash": "43bf8b3100b3",
+   "chars": 10455,
+   "hash": "e1499864011e",
    "lastmod": "2026-12-05",
-   "links": 648,
+   "links": 649,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -9730,6 +9730,7 @@
   "124no52": "fa21beccfb57",
   "12bh9xd": "329a4c01f42d",
   "12h7kr9": "5b5f9794e1bf",
+  "12jx1pm": "cd011307fb08",
   "12lvdp1": "e02b807aefb7",
   "12lzhrn": "b42e200cfc6a",
   "12pvzvc": "4a2cf589d706",
@@ -10372,10 +10373,10 @@
   },
   "10c089q": {
    "added": "2026-11-30",
-   "chars": 2901,
-   "hash": "cba860259ac7",
+   "chars": 2910,
+   "hash": "9d161aa06824",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 三ツ境駅",
    "type": "Place"
   },
@@ -10390,19 +10391,19 @@
   },
   "10h79ta": {
    "added": "2026-12-05",
-   "chars": 3192,
-   "hash": "499caee9d098",
+   "chars": 3201,
+   "hash": "1359dd79c18f",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "フレール保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "10mqivc": {
    "added": "2026-11-30",
-   "chars": 2833,
-   "hash": "793723b6ea35",
+   "chars": 2842,
+   "hash": "22650e6e12ed",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "JR東神奈川駅",
    "type": "Place"
   },
@@ -10516,21 +10517,30 @@
   },
   "12bh9xd": {
    "added": "2026-11-30",
-   "chars": 3312,
-   "hash": "4886b2baac96",
+   "chars": 3321,
+   "hash": "d7ba5d468e22",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "東急 東白楽駅",
    "type": "Place"
   },
   "12h7kr9": {
    "added": "2026-12-04",
-   "chars": 3419,
-   "hash": "e1559ce8df66",
+   "chars": 3428,
+   "hash": "c8b35f4d2791",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "男女共同参画センター横浜南フォーラム南太田",
    "type": "Place"
+  },
+  "12jx1pm": {
+   "added": "2026-12-05",
+   "chars": 3602,
+   "hash": "71fffe769281",
+   "lastmod": "2026-12-05",
+   "links": 206,
+   "name": "にこてらす（瀬谷区の地域子育て支援拠点・せやまる・ふれあい館1F）",
+   "type": "CivicStructure"
   },
   "12lvdp1": {
    "added": "2026-11-29",
@@ -10543,10 +10553,10 @@
   },
   "12lzhrn": {
    "added": "2026-12-05",
-   "chars": 3358,
-   "hash": "0540819dff24",
+   "chars": 3367,
+   "hash": "35c882eac2b8",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "めばえ横浜保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -10561,10 +10571,10 @@
   },
   "12qe79u": {
    "added": "2026-12-05",
-   "chars": 3401,
-   "hash": "a4580537defd",
+   "chars": 3410,
+   "hash": "25cfaee9cc05",
    "lastmod": "2026-12-05",
-   "links": 205,
+   "links": 206,
    "name": "反町ひかり保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -10579,10 +10589,10 @@
   },
   "130avtn": {
    "added": "2026-11-29",
-   "chars": 2954,
-   "hash": "bce41483fe75",
+   "chars": 2963,
+   "hash": "56866159dc51",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "横浜市技能文化会館（関内）",
    "type": "Place"
   },
@@ -10597,28 +10607,28 @@
   },
   "13484hp": {
    "added": "2026-11-12",
-   "chars": 3098,
-   "hash": "caf010e12012",
+   "chars": 3107,
+   "hash": "c35a6534890e",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "市営地下鉄 あざみ野駅・日吉本町駅のベビーケアスペース",
    "type": "TrainStation"
   },
   "134927x": {
    "added": "2026-11-29",
-   "chars": 3315,
-   "hash": "abcff97c7201",
+   "chars": 3324,
+   "hash": "eb33eb0b3055",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "京急 弘明寺駅",
    "type": "Place"
   },
   "137qt4t": {
    "added": "2026-12-04",
-   "chars": 3175,
-   "hash": "ec59936730ff",
+   "chars": 3184,
+   "hash": "89423119b210",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "瀬谷図書館",
    "type": "Library"
   },
@@ -10633,10 +10643,10 @@
   },
   "13ierte": {
    "added": "2026-11-30",
-   "chars": 3197,
-   "hash": "d00ec6bd7e0e",
+   "chars": 3206,
+   "hash": "13f16932e1b3",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "市営地下鉄 吉野町駅",
    "type": "Place"
   },
@@ -10651,19 +10661,19 @@
   },
   "13onigi": {
    "added": "2026-12-05",
-   "chars": 2851,
-   "hash": "b2d7db60e11c",
+   "chars": 2860,
+   "hash": "615568b41c20",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "横浜市鴨居保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
   "13orvm": {
    "added": "2026-11-30",
-   "chars": 3009,
-   "hash": "e3b061d0204f",
+   "chars": 3018,
+   "hash": "1ad381ecca82",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "JR洋光台駅",
    "type": "Place"
   },
@@ -10678,10 +10688,10 @@
   },
   "149xj8q": {
    "added": "2026-11-30",
-   "chars": 3046,
-   "hash": "1d735107d756",
+   "chars": 3055,
+   "hash": "0fdec9986a16",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "東急 白楽駅",
    "type": "Place"
   },
@@ -10696,10 +10706,10 @@
   },
   "14gjoof": {
    "added": "2026-11-30",
-   "chars": 2909,
-   "hash": "18e6d637628c",
+   "chars": 2918,
+   "hash": "b4ca108f4b05",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 いずみ野駅",
    "type": "Place"
   },
@@ -10732,10 +10742,10 @@
   },
   "14l5afz": {
    "added": "2026-12-05",
-   "chars": 2855,
-   "hash": "e824605a306d",
+   "chars": 2864,
+   "hash": "a5d511ba7225",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "横浜市長津田保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -10804,19 +10814,19 @@
   },
   "15463dt": {
    "added": "2026-12-05",
-   "chars": 2847,
-   "hash": "eaeb150f6bda",
+   "chars": 2856,
+   "hash": "128021b3213a",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "森の台保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
   "156wdf4": {
    "added": "2026-11-29",
-   "chars": 3560,
-   "hash": "f8aa75139155",
+   "chars": 3569,
+   "hash": "941ead511bb5",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "京急 黄金町駅",
    "type": "Place"
   },
@@ -10832,19 +10842,19 @@
   },
   "15iovgl": {
    "added": "2026-11-30",
-   "chars": 2798,
-   "hash": "df57f1915166",
+   "chars": 2807,
+   "hash": "293dec85eb5b",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "市営地下鉄 下飯田駅",
    "type": "Place"
   },
   "15n3z0y": {
    "added": "2026-12-05",
-   "chars": 2851,
-   "hash": "20ab75db8c4a",
+   "chars": 2860,
+   "hash": "a4204bcab7a4",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "長津田こども園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -10922,10 +10932,10 @@
   },
   "16b59zv": {
    "added": "2026-12-05",
-   "chars": 3318,
-   "hash": "00b72589d20d",
+   "chars": 3327,
+   "hash": "63bbf51bb520",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "Gakkenほいくえん片倉（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -10985,28 +10995,28 @@
   },
   "17f5jo0": {
    "added": "2026-11-30",
-   "chars": 3309,
-   "hash": "2712772ad485",
+   "chars": 3318,
+   "hash": "5e256135d1ad",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "シーサイドライン 新杉田駅",
    "type": "Place"
   },
   "17mxbyw": {
    "added": "2026-12-05",
-   "chars": 3296,
-   "hash": "38bb11ee7a2d",
+   "chars": 3305,
+   "hash": "5ec100d8bd5f",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "はっち（港南区の地域子育て支援拠点・港南中央）",
    "type": "CivicStructure"
   },
   "17r5wyu": {
    "added": "2026-12-05",
-   "chars": 3141,
-   "hash": "00ae17592f0d",
+   "chars": 3150,
+   "hash": "684bb88ee380",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "ゆうゆうきっず新子安（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -11039,10 +11049,10 @@
   },
   "182ntdx": {
    "added": "2026-11-30",
-   "chars": 3018,
-   "hash": "a79d68e0c866",
+   "chars": 3027,
+   "hash": "3ee4a302403f",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 羽沢横浜国大駅",
    "type": "Place"
   },
@@ -11129,10 +11139,10 @@
   },
   "18vtnrr": {
    "added": "2026-12-04",
-   "chars": 2952,
-   "hash": "c20267369993",
+   "chars": 2961,
+   "hash": "e021588414dc",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "南図書館",
    "type": "Library"
   },
@@ -11165,10 +11175,10 @@
   },
   "19eun7q": {
    "added": "2026-12-05",
-   "chars": 3482,
-   "hash": "b1b16e361cb3",
+   "chars": 3491,
+   "hash": "be537d485ef9",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "ハーモニーみどり（中山地域ケアプラザ・中山地区センター）",
    "type": "CivicStructure"
   },
@@ -11228,10 +11238,10 @@
   },
   "19zl4q0": {
    "added": "2026-12-05",
-   "chars": 2865,
-   "hash": "5f0b4ba21992",
+   "chars": 2874,
+   "hash": "4ee63f703daf",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "小学館アカデミーなかやま保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -11264,19 +11274,19 @@
   },
   "1am4lcv": {
    "added": "2026-12-05",
-   "chars": 3626,
-   "hash": "61dc1556a8ce",
+   "chars": 3635,
+   "hash": "6d2f753f7b9a",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "かなーちえ（神奈川区の地域子育て支援拠点・東神奈川）",
    "type": "CivicStructure"
   },
   "1anvq36": {
    "added": "2026-12-05",
-   "chars": 3038,
-   "hash": "3160b3741290",
+   "chars": 3047,
+   "hash": "bfdee064f326",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "あおぞら菅田保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -11300,19 +11310,19 @@
   },
   "1avghi2": {
    "added": "2026-11-30",
-   "chars": 2910,
-   "hash": "021828ae1704",
+   "chars": 2919,
+   "hash": "a38b05d65cd3",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 希望ケ丘駅",
    "type": "Place"
   },
   "1awuf7y": {
    "added": "2026-12-05",
-   "chars": 2919,
-   "hash": "ad77035a113e",
+   "chars": 2928,
+   "hash": "fdbc118af4c1",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "横浜市西菅田保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -11336,10 +11346,10 @@
   },
   "1bevsaf": {
    "added": "2026-12-04",
-   "chars": 3275,
-   "hash": "c707ae5cd8cb",
+   "chars": 3284,
+   "hash": "6e21744c3e88",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "旭区役所",
    "type": "GovernmentBuilding"
   },
@@ -11417,10 +11427,10 @@
   },
   "1c1lf89": {
    "added": "2026-11-30",
-   "chars": 3234,
-   "hash": "a452ec96f9b6",
+   "chars": 3243,
+   "hash": "7bf6cd26913e",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "相鉄線 瀬谷駅",
    "type": "Place"
   },
@@ -11435,10 +11445,10 @@
   },
   "1co3r1b": {
    "added": "2026-11-29",
-   "chars": 2967,
-   "hash": "863fb583c353",
+   "chars": 2976,
+   "hash": "53e12a482692",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄ライフ三ツ境",
    "type": "Place"
   },
@@ -11498,19 +11508,19 @@
   },
   "1dd9igx": {
    "added": "2026-12-05",
-   "chars": 2857,
-   "hash": "913bfaf02f13",
+   "chars": 2866,
+   "hash": "ee576352bb26",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "太陽の子鴨居駅前保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
   "1dfrlxr": {
    "added": "2026-11-30",
-   "chars": 3108,
-   "hash": "9c598f9d9b4a",
+   "chars": 3117,
+   "hash": "a987542946e8",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "市営地下鉄 蒔田駅",
    "type": "Place"
   },
@@ -11525,10 +11535,10 @@
   },
   "1dn2uo": {
    "added": "2026-11-29",
-   "chars": 3146,
-   "hash": "fbcc6734fe8b",
+   "chars": 3155,
+   "hash": "b5f764e03df1",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "京急 屏風浦駅",
    "type": "Place"
   },
@@ -11552,10 +11562,10 @@
   },
   "1ds32d3": {
    "added": "2026-11-22",
-   "chars": 3438,
-   "hash": "67dc6cab1082",
+   "chars": 3447,
+   "hash": "62694c605567",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "シァルプラット東神奈川（JR東神奈川駅ビル）",
    "type": "ShoppingCenter"
   },
@@ -11579,19 +11589,19 @@
   },
   "1e7lo9y": {
    "added": "2026-12-05",
-   "chars": 3304,
-   "hash": "09dead42a512",
+   "chars": 3313,
+   "hash": "59d5524a8d30",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "こころベイビー（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "1e9in2n": {
    "added": "2026-12-05",
-   "chars": 3110,
-   "hash": "88cfc742083d",
+   "chars": 3119,
+   "hash": "64d2d0ed4eda",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "横浜市神大寺保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -11615,10 +11625,10 @@
   },
   "1ejfzel": {
    "added": "2026-12-05",
-   "chars": 2864,
-   "hash": "aa14fb47e0d4",
+   "chars": 2873,
+   "hash": "177c8a773305",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "長津田地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -11633,19 +11643,19 @@
   },
   "1ekn78d": {
    "added": "2026-11-30",
-   "chars": 3152,
-   "hash": "efafbc38ab4f",
+   "chars": 3161,
+   "hash": "9827751c00f3",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "市営地下鉄 踊場駅",
    "type": "Place"
   },
   "1ev6b1n": {
    "added": "2026-12-04",
-   "chars": 3050,
-   "hash": "5c00d2c4648f",
+   "chars": 3059,
+   "hash": "052d48954ce6",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "瀬谷区役所",
    "type": "GovernmentBuilding"
   },
@@ -11714,28 +11724,28 @@
   },
   "1fi2psb": {
    "added": "2026-11-13",
-   "chars": 3188,
-   "hash": "91c7185e59d6",
+   "chars": 3197,
+   "hash": "9636a31196c3",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "大本山總持寺",
    "type": "BuddhistTemple"
   },
   "1fkkiwd": {
    "added": "2026-12-05",
-   "chars": 3226,
-   "hash": "74a0d9734648",
+   "chars": 3235,
+   "hash": "3de81734458b",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "ゆうゆうきっず横浜（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "1flqit5": {
    "added": "2026-11-29",
-   "chars": 2956,
-   "hash": "773befc35aa4",
+   "chars": 2965,
+   "hash": "ea21316dc0ca",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "清水ケ丘公園 体育館棟（南区）",
    "type": "Park"
   },
@@ -11750,10 +11760,10 @@
   },
   "1friqp8": {
    "added": "2026-12-04",
-   "chars": 3019,
-   "hash": "b69d28221649",
+   "chars": 3028,
+   "hash": "3c182a3c8638",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "泉公会堂",
    "type": "Place"
   },
@@ -11813,10 +11823,10 @@
   },
   "1gcenob": {
    "added": "2026-11-30",
-   "chars": 2895,
-   "hash": "1f9c3923853e",
+   "chars": 2904,
+   "hash": "994b9db5d7f8",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 鶴ケ峰駅",
    "type": "Place"
   },
@@ -11858,19 +11868,19 @@
   },
   "1gzkwsb": {
    "added": "2026-12-05",
-   "chars": 2851,
-   "hash": "7bd98acd4277",
+   "chars": 2860,
+   "hash": "dafa7c6a73e5",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "福澤保育センター（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
   "1h4bl5g": {
    "added": "2026-12-05",
-   "chars": 3123,
-   "hash": "434b029edd28",
+   "chars": 3132,
+   "hash": "bad4f4c44a36",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "白幡フレール保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -11894,10 +11904,10 @@
   },
   "1hf2qkq": {
    "added": "2026-11-30",
-   "chars": 3144,
-   "hash": "e387906a662a",
+   "chars": 3153,
+   "hash": "3af4c0a31746",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "市営地下鉄 三ッ沢下町駅",
    "type": "Place"
   },
@@ -11957,10 +11967,10 @@
   },
   "1i48zn": {
    "added": "2026-12-04",
-   "chars": 3563,
-   "hash": "983d94b0b9ea",
+   "chars": 3572,
+   "hash": "0f509184b4f6",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "緑区役所",
    "type": "GovernmentBuilding"
   },
@@ -12002,19 +12012,19 @@
   },
   "1iqrmsn": {
    "added": "2026-11-13",
-   "chars": 2989,
-   "hash": "fa30849c85aa",
+   "chars": 2998,
+   "hash": "13da656e9484",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "横浜市電保存館",
    "type": "Museum"
   },
   "1ircegm": {
    "added": "2026-12-05",
-   "chars": 2859,
-   "hash": "56423cb013cc",
+   "chars": 2868,
+   "hash": "72cafd7e5086",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "ハッピーシーズりんご園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -12038,37 +12048,37 @@
   },
   "1j4rerq": {
    "added": "2026-11-30",
-   "chars": 2972,
-   "hash": "8c9652f9e846",
+   "chars": 2981,
+   "hash": "9f156b3ccbb4",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 天王町駅",
    "type": "Place"
   },
   "1j6mqiw": {
    "added": "2026-11-30",
-   "chars": 2921,
-   "hash": "4af6226e0665",
+   "chars": 2930,
+   "hash": "1c16009274fc",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 弥生台駅",
    "type": "Place"
   },
   "1ja0wse": {
    "added": "2026-11-13",
-   "chars": 2780,
-   "hash": "7d30d7eef46e",
+   "chars": 2789,
+   "hash": "b6bbfbc68594",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "キリンビール横浜工場",
    "type": "TouristAttraction"
   },
   "1jagi47": {
    "added": "2026-12-05",
-   "chars": 2855,
-   "hash": "85b9ce8eed87",
+   "chars": 2864,
+   "hash": "1047655fdd3a",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "わらべうた中山保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -12083,19 +12093,19 @@
   },
   "1jcimmh": {
    "added": "2026-12-05",
-   "chars": 3407,
-   "hash": "ae4e63c2a925",
+   "chars": 3416,
+   "hash": "1f4251dc9df1",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "キッズパートナー東白楽（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "1jkecaq": {
    "added": "2026-11-29",
-   "chars": 2940,
-   "hash": "2510cdffad59",
+   "chars": 2949,
+   "hash": "c587f1052375",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "栄区役所",
    "type": "GovernmentBuilding"
   },
@@ -12128,19 +12138,19 @@
   },
   "1jz8j87": {
    "added": "2026-12-05",
-   "chars": 3092,
-   "hash": "2393b3fd70af",
+   "chars": 3101,
+   "hash": "a42b9bdd517d",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "三ツ沢保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "1k4e0xv": {
    "added": "2026-11-30",
-   "chars": 3270,
-   "hash": "514539a928dd",
+   "chars": 3279,
+   "hash": "996b5cf5c5ac",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "東急 菊名駅",
    "type": "Place"
   },
@@ -12155,19 +12165,19 @@
   },
   "1kbp2t7": {
    "added": "2026-11-30",
-   "chars": 2928,
-   "hash": "9b1b4adab9ee",
+   "chars": 2937,
+   "hash": "538dba94dfff",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "JR根岸駅",
    "type": "Place"
   },
   "1kea86t": {
    "added": "2026-12-04",
-   "chars": 3192,
-   "hash": "a6d7804ca10b",
+   "chars": 3201,
+   "hash": "c1a6f9bd8e7f",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "緑図書館",
    "type": "Library"
   },
@@ -12182,10 +12192,10 @@
   },
   "1kgtwm8": {
    "added": "2026-12-05",
-   "chars": 2855,
-   "hash": "c695d6c745d1",
+   "chars": 2864,
+   "hash": "bdcaac5e25ed",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "十日市場こども園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -12218,10 +12228,10 @@
   },
   "1l0axvu": {
    "added": "2026-12-05",
-   "chars": 2857,
-   "hash": "2a4c42c0ab0f",
+   "chars": 2866,
+   "hash": "20cdbe584da5",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "みどりさくら保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -12245,37 +12255,37 @@
   },
   "1l9s71o": {
    "added": "2026-11-29",
-   "chars": 3135,
-   "hash": "c3a919b9ce9b",
+   "chars": 3144,
+   "hash": "26ff67252d8b",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 西谷駅",
    "type": "Place"
   },
   "1lap2td": {
    "added": "2026-11-30",
-   "chars": 3129,
-   "hash": "a9fb8389c72f",
+   "chars": 3138,
+   "hash": "d5736dc041ea",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "JR鴨居駅",
    "type": "Place"
   },
   "1lgxqb5": {
    "added": "2026-11-30",
-   "chars": 3172,
-   "hash": "cd3da24ead87",
+   "chars": 3181,
+   "hash": "51832d9ab32a",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "市営地下鉄 片倉町駅",
    "type": "Place"
   },
   "1lhgf73": {
    "added": "2026-12-05",
-   "chars": 2871,
-   "hash": "71ba7ab1733a",
+   "chars": 2880,
+   "hash": "0ce5288999bd",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "緑子育て支援W.Coほっぺ（十日市場）",
    "type": "Place"
   },
@@ -12290,28 +12300,28 @@
   },
   "1ln566i": {
    "added": "2026-12-04",
-   "chars": 3196,
-   "hash": "1aba7e737837",
+   "chars": 3205,
+   "hash": "9d0794524847",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "港南区役所",
    "type": "GovernmentBuilding"
   },
   "1lpwna5": {
    "added": "2026-12-05",
-   "chars": 2850,
-   "hash": "c2f2f1deb0cb",
+   "chars": 2859,
+   "hash": "609718900e1d",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "山下地域ケアプラザ（緑区）",
    "type": "CivicStructure"
   },
   "1lr3ixz": {
    "added": "2026-12-05",
-   "chars": 3161,
-   "hash": "fd74cbc826f3",
+   "chars": 3170,
+   "hash": "5467d504fc16",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "いっぽサテライト（緑区の地域子育て支援拠点・長津田）",
    "type": "CivicStructure"
   },
@@ -12344,10 +12354,10 @@
   },
   "1m8igbx": {
    "added": "2026-11-30",
-   "chars": 3359,
-   "hash": "97b31bf466aa",
+   "chars": 3368,
+   "hash": "fe71056e5038",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "東急 反町駅",
    "type": "Place"
   },
@@ -12362,10 +12372,10 @@
   },
   "1m969is": {
    "added": "2026-11-30",
-   "chars": 3167,
-   "hash": "1b4b0c4d701a",
+   "chars": 3176,
+   "hash": "31c235d1846e",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "JR保土ケ谷駅",
    "type": "Place"
   },
@@ -12380,10 +12390,10 @@
   },
   "1mgck7j": {
    "added": "2026-12-05",
-   "chars": 3063,
-   "hash": "ec24976b1fc5",
+   "chars": 3072,
+   "hash": "0ab73550e97c",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "聖徳保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -12443,10 +12453,10 @@
   },
   "1n6bvh0": {
    "added": "2026-12-05",
-   "chars": 2850,
-   "hash": "8bcc6edd32fb",
+   "chars": 2859,
+   "hash": "59ae996046c1",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "緑公会堂",
    "type": "Place"
   },
@@ -12515,19 +12525,19 @@
   },
   "1o30f3e": {
    "added": "2026-12-05",
-   "chars": 3587,
-   "hash": "250df29156d6",
+   "chars": 3596,
+   "hash": "7b5e55bbafd0",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "白山地区センター（緑区）",
    "type": "CivicStructure"
   },
   "1o48bp2": {
    "added": "2026-12-05",
-   "chars": 3444,
-   "hash": "8791c42e7cc4",
+   "chars": 3453,
+   "hash": "b60f832c9aaa",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "エンゼル保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -12542,28 +12552,28 @@
   },
   "1oewgu6": {
    "added": "2026-12-05",
-   "chars": 3088,
-   "hash": "c3f4ec7455e1",
+   "chars": 3097,
+   "hash": "569066e7da1c",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "こころキッズ（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "1og3825": {
    "added": "2026-12-05",
-   "chars": 3142,
-   "hash": "9f714111de97",
+   "chars": 3151,
+   "hash": "d29a52230d42",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "SUNNYKID保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "1op45z8": {
    "added": "2026-11-29",
-   "chars": 3182,
-   "hash": "3c817b0dc058",
+   "chars": 3191,
+   "hash": "ab1508d5dea3",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "京急新子安駅",
    "type": "Place"
   },
@@ -12596,19 +12606,19 @@
   },
   "1p1iv3v": {
    "added": "2026-11-29",
-   "chars": 2944,
-   "hash": "cbb376b76b53",
+   "chars": 2953,
+   "hash": "4351029049bc",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "星川杉山神社",
    "type": "Place"
   },
   "1p8203z": {
    "added": "2026-12-05",
-   "chars": 3112,
-   "hash": "b24c42944eec",
+   "chars": 3121,
+   "hash": "746cfe3c0ca7",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "スターチャイルド三ツ沢上町ナーサリー（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -12650,10 +12660,10 @@
   },
   "1poj79o": {
    "added": "2026-12-05",
-   "chars": 2961,
-   "hash": "11939aa6fb4a",
+   "chars": 2970,
+   "hash": "5ec83478c3d2",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "長津田地区センター",
    "type": "CivicStructure"
   },
@@ -12758,10 +12768,10 @@
   },
   "1r91o2o": {
    "added": "2026-12-04",
-   "chars": 3299,
-   "hash": "80b510057a3b",
+   "chars": 3308,
+   "hash": "2e03f23e0a4c",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "栄図書館",
    "type": "Library"
   },
@@ -12785,19 +12795,19 @@
   },
   "1rmotcl": {
    "added": "2026-11-29",
-   "chars": 3118,
-   "hash": "96f6c6e4cd73",
+   "chars": 3127,
+   "hash": "40550ed20b8f",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄ライフいずみ中央",
    "type": "Place"
   },
   "1rnx1lo": {
    "added": "2026-12-04",
-   "chars": 3275,
-   "hash": "9372e8f41ea1",
+   "chars": 3284,
+   "hash": "967fde7a9fbc",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "リリス（栄区民文化センター）",
    "type": "Place"
   },
@@ -12893,10 +12903,10 @@
   },
   "1tdgu3r": {
    "added": "2026-12-05",
-   "chars": 2853,
-   "hash": "a1efe0a3584e",
+   "chars": 2862,
+   "hash": "e373e91df67b",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "やまゆり中山保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -12920,37 +12930,37 @@
   },
   "1tw9aiq": {
    "added": "2026-12-05",
-   "chars": 2853,
-   "hash": "3bdccdd03b5d",
+   "chars": 2862,
+   "hash": "68aafce51384",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "中山こども園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
   "1u136pm": {
    "added": "2026-11-30",
-   "chars": 2833,
-   "hash": "dbf60b2e98e4",
+   "chars": 2842,
+   "hash": "a4141009ada1",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 緑園都市駅",
    "type": "Place"
   },
   "1u75zub": {
    "added": "2026-11-30",
-   "chars": 3046,
-   "hash": "653d359bc1be",
+   "chars": 3055,
+   "hash": "07d7b1d2db5f",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "JR新子安駅",
    "type": "Place"
   },
   "1u8rr98": {
    "added": "2026-12-05",
-   "chars": 2935,
-   "hash": "3c87c4cebaea",
+   "chars": 2944,
+   "hash": "92b7f29dcd69",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "スターチャイルド白楽ナーサリー（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -12974,19 +12984,19 @@
   },
   "1uk5dxv": {
    "added": "2026-12-05",
-   "chars": 3094,
-   "hash": "821aabfc670b",
+   "chars": 3103,
+   "hash": "02dc9ec33fe9",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "保育ルーム岸根公園前（神奈川区・あかちゃんの駅）",
    "type": "Park"
   },
   "1uolz3q": {
    "added": "2026-12-05",
-   "chars": 3114,
-   "hash": "a04c128da444",
+   "chars": 3123,
+   "hash": "ce79590f3723",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "十日市場地区センター",
    "type": "CivicStructure"
   },
@@ -13028,10 +13038,10 @@
   },
   "1v5gcnu": {
    "added": "2026-12-05",
-   "chars": 3113,
-   "hash": "e7bf0106614e",
+   "chars": 3122,
+   "hash": "3d03ceab783f",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "白百合乳児保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -13091,10 +13101,10 @@
   },
   "1w3ehpt": {
    "added": "2026-12-05",
-   "chars": 3156,
-   "hash": "ba55f160452c",
+   "chars": 3165,
+   "hash": "24c1158c1bfe",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "スターチャイルド岸根公園ナーサリー（神奈川区・あかちゃんの駅）",
    "type": "Park"
   },
@@ -13181,19 +13191,19 @@
   },
   "1wyi05m": {
    "added": "2026-11-30",
-   "chars": 3327,
-   "hash": "1e3185e7ab8d",
+   "chars": 3336,
+   "hash": "2c54c71e118b",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "相鉄線 上星川駅",
    "type": "Place"
   },
   "1x0ptdu": {
    "added": "2026-11-30",
-   "chars": 3465,
-   "hash": "233bc9d362df",
+   "chars": 3474,
+   "hash": "ed0ccc953bfe",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "JR中山駅",
    "type": "Place"
   },
@@ -13217,10 +13227,10 @@
   },
   "1xck4nh": {
    "added": "2026-11-29",
-   "chars": 2950,
-   "hash": "d09c399a46ef",
+   "chars": 2959,
+   "hash": "4d2ba6543278",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "YOXO BOX（関内）",
    "type": "Place"
   },
@@ -13244,19 +13254,19 @@
   },
   "1y3lzya": {
    "added": "2026-12-05",
-   "chars": 3042,
-   "hash": "e201c879ec7b",
+   "chars": 3051,
+   "hash": "1b62881e566c",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "浦島保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "1yde7g5": {
    "added": "2026-12-04",
-   "chars": 3295,
-   "hash": "60c159529dc2",
+   "chars": 3304,
+   "hash": "31286b417b6d",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "栄公会堂",
    "type": "Place"
   },
@@ -13289,19 +13299,19 @@
   },
   "1ytie71": {
    "added": "2026-12-05",
-   "chars": 3210,
-   "hash": "93c2197a9e38",
+   "chars": 3219,
+   "hash": "84af6f4ef8b5",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "あおぞら保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "20jxu4": {
    "added": "2026-11-13",
-   "chars": 2737,
-   "hash": "d52756b70db2",
+   "chars": 2746,
+   "hash": "8ae76a9baf42",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "ニッパツ三ツ沢球技場",
    "type": "StadiumOrArena"
   },
@@ -13343,10 +13353,10 @@
   },
   "2nriht": {
    "added": "2026-12-05",
-   "chars": 2853,
-   "hash": "394557a8bd8d",
+   "chars": 2862,
+   "hash": "7df565f43e5f",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "たけやまの森保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -13433,10 +13443,10 @@
   },
   "3f28va": {
    "added": "2026-12-05",
-   "chars": 3400,
-   "hash": "c4d7fd33da38",
+   "chars": 3409,
+   "hash": "f202345ece9c",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "かながわ保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -13460,10 +13470,10 @@
   },
   "3jp5ht": {
    "added": "2026-11-29",
-   "chars": 3210,
-   "hash": "83b26774eca5",
+   "chars": 3219,
+   "hash": "3202647ba75f",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "磯子区役所",
    "type": "GovernmentBuilding"
   },
@@ -13514,10 +13524,10 @@
   },
   "4bk9af": {
    "added": "2026-12-05",
-   "chars": 2845,
-   "hash": "678514239795",
+   "chars": 2854,
+   "hash": "f5789d60ec62",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "倉山保育室（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -13532,37 +13542,37 @@
   },
   "4gezdk": {
    "added": "2026-12-04",
-   "chars": 3040,
-   "hash": "0eb3113a3ddf",
+   "chars": 3049,
+   "hash": "99f6b503c600",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "テアトルフォンテ（泉区民文化センター）",
    "type": "Place"
   },
   "4gl7bf": {
    "added": "2026-11-30",
-   "chars": 3236,
-   "hash": "39af4bb16aae",
+   "chars": 3245,
+   "hash": "52c5377147dd",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "市営地下鉄 弘明寺駅",
    "type": "Place"
   },
   "4gql38": {
    "added": "2026-11-30",
-   "chars": 2899,
-   "hash": "777446920407",
+   "chars": 2908,
+   "hash": "0617c2b909f4",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "JR鶴見小野駅",
    "type": "Place"
   },
   "4pgbry": {
    "added": "2026-12-05",
-   "chars": 2861,
-   "hash": "95665757366b",
+   "chars": 2870,
+   "hash": "f7851d357005",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "ヴィラ十日市場こども園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -13577,10 +13587,10 @@
   },
   "4ykpqt": {
    "added": "2026-12-05",
-   "chars": 2865,
-   "hash": "92453e7a281e",
+   "chars": 2874,
+   "hash": "91245dc1cc98",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "認可保育園どうぞのひろば分園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -13595,10 +13605,10 @@
   },
   "5iuelc": {
    "added": "2026-11-30",
-   "chars": 2930,
-   "hash": "af5ddea4b59d",
+   "chars": 2939,
+   "hash": "4a9598fe40c2",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 いずみ中央駅",
    "type": "Place"
   },
@@ -13613,10 +13623,10 @@
   },
   "5mra0z": {
    "added": "2026-12-05",
-   "chars": 2879,
-   "hash": "9378658041ea",
+   "chars": 2888,
+   "hash": "31c5e346a95a",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "みどり地域活動ホームあおぞら おもちゃ文庫（中山）",
    "type": "Museum"
   },
@@ -13640,10 +13650,10 @@
   },
   "62p6h1": {
    "added": "2026-12-04",
-   "chars": 3211,
-   "hash": "9ee880561cc6",
+   "chars": 3220,
+   "hash": "f903b5a1d0ce",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "南区役所",
    "type": "GovernmentBuilding"
   },
@@ -13712,10 +13722,10 @@
   },
   "7gdd7c": {
    "added": "2026-12-05",
-   "chars": 2853,
-   "hash": "12cd90655a9d",
+   "chars": 2862,
+   "hash": "382bf1463eed",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "青砥どんぐり保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -13865,10 +13875,10 @@
   },
   "8rxdhe": {
    "added": "2026-12-05",
-   "chars": 2919,
-   "hash": "b23f8139286a",
+   "chars": 2928,
+   "hash": "53e928a599bc",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "保育園こりす（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -13901,10 +13911,10 @@
   },
   "90m5si": {
    "added": "2026-12-05",
-   "chars": 2866,
-   "hash": "59a779bee898",
+   "chars": 2875,
+   "hash": "14e7fefa717f",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "霧が丘地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -13937,19 +13947,19 @@
   },
   "9mohbc": {
    "added": "2026-11-13",
-   "chars": 3209,
-   "hash": "eedacab58950",
+   "chars": 3218,
+   "hash": "a085d7f3a253",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "フォレストアドベンチャー・よこはま",
    "type": "TouristAttraction"
   },
   "9nb807": {
    "added": "2026-11-30",
-   "chars": 3027,
-   "hash": "795505cda575",
+   "chars": 3036,
+   "hash": "dcddb67574ac",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "東急 妙蓮寺駅",
    "type": "Place"
   },
@@ -13973,10 +13983,10 @@
   },
   "9xjq5n": {
    "added": "2026-11-30",
-   "chars": 2907,
-   "hash": "0ade550b9087",
+   "chars": 2916,
+   "hash": "bd2dcfd8155c",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 南万騎が原駅",
    "type": "Place"
   },
@@ -14000,10 +14010,10 @@
   },
   "aes18v": {
    "added": "2026-12-05",
-   "chars": 2853,
-   "hash": "fed1d4b18bde",
+   "chars": 2862,
+   "hash": "c466a5adffd8",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "シャルール保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -14036,10 +14046,10 @@
   },
   "b4fwb7": {
    "added": "2026-12-05",
-   "chars": 3144,
-   "hash": "fcbeb5c92b64",
+   "chars": 3153,
+   "hash": "9cd3d4eac7a6",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "グローバルキッズ大口園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14054,10 +14064,10 @@
   },
   "b80iyn": {
    "added": "2026-12-05",
-   "chars": 2914,
-   "hash": "cd56f938c43a",
+   "chars": 2923,
+   "hash": "031d44450510",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "羽沢保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14081,19 +14091,19 @@
   },
   "bj4j9z": {
    "added": "2026-11-30",
-   "chars": 3246,
-   "hash": "edb28f9de55d",
+   "chars": 3255,
+   "hash": "6325d3893296",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "JR菊名駅",
    "type": "Place"
   },
   "bj8x7d": {
    "added": "2026-12-05",
-   "chars": 3063,
-   "hash": "d0e5db6207b4",
+   "chars": 3072,
+   "hash": "881edd4d8381",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "いずみ松本町保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14108,10 +14118,10 @@
   },
   "brftup": {
    "added": "2026-11-30",
-   "chars": 3361,
-   "hash": "0cbbfa867850",
+   "chars": 3370,
+   "hash": "d9a7b2f1bae8",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "JR新杉田駅",
    "type": "Place"
   },
@@ -14126,19 +14136,19 @@
   },
   "c1lfgt": {
    "added": "2026-12-05",
-   "chars": 3153,
-   "hash": "34928e0c581c",
+   "chars": 3162,
+   "hash": "72b6ed0f5e3f",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "新町あいりす保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "c1nysv": {
    "added": "2026-12-05",
-   "chars": 2863,
-   "hash": "111b9dbc378c",
+   "chars": 2872,
+   "hash": "4a8a7dc6092a",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "明日葉保育園長津田園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -14234,10 +14244,10 @@
   },
   "d5poe": {
    "added": "2026-11-29",
-   "chars": 3323,
-   "hash": "8e453f4863d0",
+   "chars": 3332,
+   "hash": "40ea9684a459",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "杉田劇場（磯子区民文化センター・らびすた新杉田4階）",
    "type": "Place"
   },
@@ -14324,10 +14334,10 @@
   },
   "eeqaa0": {
    "added": "2026-12-05",
-   "chars": 2926,
-   "hash": "4ab73f7801e1",
+   "chars": 2935,
+   "hash": "45e42571d0d1",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "キッズパートナー六角橋（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14351,10 +14361,10 @@
   },
   "eoiyli": {
    "added": "2026-11-13",
-   "chars": 3132,
-   "hash": "8a5dfce21ddd",
+   "chars": 3141,
+   "hash": "6480366cebee",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "あーすぷらざ（本郷台）",
    "type": "CivicStructure"
   },
@@ -14369,10 +14379,10 @@
   },
   "f2ilhw": {
    "added": "2026-11-29",
-   "chars": 3426,
-   "hash": "4cedac673de1",
+   "chars": 3435,
+   "hash": "c2864cf7bf3d",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "京急 井土ヶ谷駅",
    "type": "Place"
   },
@@ -14387,19 +14397,19 @@
   },
   "f9co6r": {
    "added": "2026-11-30",
-   "chars": 3142,
-   "hash": "b707f6fde384",
+   "chars": 3151,
+   "hash": "f5da7e5cf4de",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "JR本郷台駅",
    "type": "Place"
   },
   "fa45lk": {
    "added": "2026-11-30",
-   "chars": 2929,
-   "hash": "02c4c6aac25a",
+   "chars": 2938,
+   "hash": "9ab8ec497a56",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "JR海芝浦駅",
    "type": "Place"
   },
@@ -14432,19 +14442,19 @@
   },
   "fh0k42": {
    "added": "2026-11-30",
-   "chars": 3344,
-   "hash": "434443626dce",
+   "chars": 3353,
+   "hash": "0c3679aa066f",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "相鉄線 星川駅",
    "type": "Place"
   },
   "fif182": {
    "added": "2026-12-05",
-   "chars": 3194,
-   "hash": "c27dfe100888",
+   "chars": 3203,
+   "hash": "b6528fc2444f",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "ひびき保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14459,28 +14469,28 @@
   },
   "fkk0rk": {
    "added": "2026-11-29",
-   "chars": 2963,
-   "hash": "24d74abd03ef",
+   "chars": 2972,
+   "hash": "c0bf900799dc",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "境川遊水地公園（泉区・戸塚区）",
    "type": "Park"
   },
   "flese0": {
    "added": "2026-11-13",
-   "chars": 2773,
-   "hash": "a5d8b4859e81",
+   "chars": 2782,
+   "hash": "a044b28048d6",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "横浜ストロベリーパーク",
    "type": "TouristAttraction"
   },
   "fm1cou": {
    "added": "2026-11-12",
-   "chars": 3035,
-   "hash": "3c18879eaca6",
+   "chars": 3044,
+   "hash": "d8e4304700f0",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "市営地下鉄 仲町台駅のベビーケアスペース",
    "type": "TrainStation"
   },
@@ -14495,10 +14505,10 @@
   },
   "fpjy4v": {
    "added": "2026-12-05",
-   "chars": 3002,
-   "hash": "578041434fc7",
+   "chars": 3011,
+   "hash": "c7f018c0475e",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "GENKIDSバイリンガル保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14522,10 +14532,10 @@
   },
   "g0fi1j": {
    "added": "2026-11-30",
-   "chars": 2773,
-   "hash": "5cc9b2c82496",
+   "chars": 2782,
+   "hash": "c5292ca16262",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "JR安善駅",
    "type": "Place"
   },
@@ -14540,10 +14550,10 @@
   },
   "gbzker": {
    "added": "2026-11-30",
-   "chars": 3043,
-   "hash": "405fb88e908d",
+   "chars": 3052,
+   "hash": "15f51233693d",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "JR小机駅",
    "type": "Place"
   },
@@ -14558,10 +14568,10 @@
   },
   "gh124z": {
    "added": "2026-12-05",
-   "chars": 2868,
-   "hash": "6bf5cbaeae10",
+   "chars": 2877,
+   "hash": "c5d63f42efb4",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "十日市場地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -14585,10 +14595,10 @@
   },
   "go9g4k": {
    "added": "2026-11-30",
-   "chars": 3132,
-   "hash": "428c5aaede37",
+   "chars": 3141,
+   "hash": "dfcbc410fe57",
    "lastmod": "2026-12-05",
-   "links": 202,
+   "links": 203,
    "name": "JR国道駅",
    "type": "Place"
   },
@@ -14621,10 +14631,10 @@
   },
   "h6h4qf": {
    "added": "2026-11-30",
-   "chars": 2898,
-   "hash": "1e663e3a0462",
+   "chars": 2907,
+   "hash": "e3faa0385b72",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "JR新芝浦駅",
    "type": "Place"
   },
@@ -14666,10 +14676,10 @@
   },
   "hmla7w": {
    "added": "2026-11-30",
-   "chars": 3384,
-   "hash": "e9d93de1bcb0",
+   "chars": 3393,
+   "hash": "8b11c6a5a874",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "市営地下鉄 中田駅",
    "type": "Place"
   },
@@ -14694,10 +14704,10 @@
   },
   "hsevq6": {
    "added": "2026-12-05",
-   "chars": 2863,
-   "hash": "d0b5a24b0899",
+   "chars": 2872,
+   "hash": "1f3cc3b12375",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "といろきっず中山保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -14712,10 +14722,10 @@
   },
   "i17lv4": {
    "added": "2026-12-05",
-   "chars": 3137,
-   "hash": "09c4644d32ac",
+   "chars": 3146,
+   "hash": "59292d6a1683",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "神ノ木保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14775,10 +14785,10 @@
   },
   "ifzkji": {
    "added": "2026-12-05",
-   "chars": 3186,
-   "hash": "297d4965dfde",
+   "chars": 3195,
+   "hash": "c11d1d6553bb",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "キッズラボ白楽園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14820,10 +14830,10 @@
   },
   "j5yh87": {
    "added": "2026-11-29",
-   "chars": 4044,
-   "hash": "44e09bcfa05a",
+   "chars": 4053,
+   "hash": "5371837bf5e1",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "中区役所",
    "type": "GovernmentBuilding"
   },
@@ -14838,19 +14848,19 @@
   },
   "jdnq21": {
    "added": "2026-12-04",
-   "chars": 2971,
-   "hash": "9967450c703a",
+   "chars": 2980,
+   "hash": "3d6385855aef",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "横浜市上郷・森の家",
    "type": "Place"
   },
   "jg92tf": {
    "added": "2026-12-04",
-   "chars": 3219,
-   "hash": "2cf388b39114",
+   "chars": 3228,
+   "hash": "db13d43da100",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "磯子図書館",
    "type": "Library"
   },
@@ -14883,28 +14893,28 @@
   },
   "jttg3y": {
    "added": "2026-11-29",
-   "chars": 3412,
-   "hash": "37c3f6baa97d",
+   "chars": 3421,
+   "hash": "a3f47e8c3c1f",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "京急 杉田駅",
    "type": "Place"
   },
   "ju921n": {
    "added": "2026-12-05",
-   "chars": 3167,
-   "hash": "ed09564aa799",
+   "chars": 3176,
+   "hash": "1211c1e6838c",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "いっぽ（緑区の地域子育て支援拠点・十日市場）",
    "type": "CivicStructure"
   },
   "jxoqcs": {
    "added": "2026-12-05",
-   "chars": 3119,
-   "hash": "096457a96cf6",
+   "chars": 3128,
+   "hash": "3fbc5d76ae5d",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "ブライト保育園 横浜松見町（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14919,28 +14929,28 @@
   },
   "k6tzy4": {
    "added": "2026-12-04",
-   "chars": 3213,
-   "hash": "78840841af2e",
+   "chars": 3222,
+   "hash": "4c014d347431",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "瀬谷公会堂",
    "type": "Place"
   },
   "k7uolx": {
    "added": "2026-11-30",
-   "chars": 2924,
-   "hash": "89dffcdcd850",
+   "chars": 2933,
+   "hash": "3988e12c434e",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "JR浅野駅",
    "type": "Place"
   },
   "kcaqxf": {
    "added": "2026-12-05",
-   "chars": 3121,
-   "hash": "8f975b06b2c0",
+   "chars": 3130,
+   "hash": "1f460c99b8ad",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "あおぞら第2保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -14964,37 +14974,37 @@
   },
   "klc7i3": {
    "added": "2026-12-05",
-   "chars": 2863,
-   "hash": "2957d6bbcc80",
+   "chars": 2872,
+   "hash": "1c3498910f26",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "みどりアートパーク（緑区民文化センター・長津田）",
    "type": "Place"
   },
   "kob0j7": {
    "added": "2026-12-05",
-   "chars": 2843,
-   "hash": "6f659141e014",
+   "chars": 2852,
+   "hash": "666063b0bd4b",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "東幼稚園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
   "kpdzl7": {
    "added": "2026-12-04",
-   "chars": 3160,
-   "hash": "a33e8e1822b1",
+   "chars": 3169,
+   "hash": "39abf17cec37",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "青葉区役所",
    "type": "GovernmentBuilding"
   },
   "kqx0r1": {
    "added": "2026-12-05",
-   "chars": 3185,
-   "hash": "72e34809cc7c",
+   "chars": 3194,
+   "hash": "80b075954f88",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "横浜大口雲母保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -15018,10 +15028,10 @@
   },
   "ky9jpd": {
    "added": "2026-12-05",
-   "chars": 3139,
-   "hash": "b9f22d8f2e29",
+   "chars": 3148,
+   "hash": "be3c6a118f15",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "横浜市松見保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -15036,10 +15046,10 @@
   },
   "l655y3": {
    "added": "2026-12-05",
-   "chars": 2862,
-   "hash": "2d821b44a4a0",
+   "chars": 2871,
+   "hash": "0460ac29883f",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "東本郷地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -15063,19 +15073,19 @@
   },
   "lj2w9": {
    "added": "2026-12-05",
-   "chars": 2859,
-   "hash": "693a5eeb8638",
+   "chars": 2868,
+   "hash": "31e6eb0836ea",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "横浜市十日市場保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
   "lpeajt": {
    "added": "2026-12-05",
-   "chars": 2852,
-   "hash": "401b2391c324",
+   "chars": 2861,
+   "hash": "97bad2165514",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "玄海田公園（長津田）",
    "type": "Park"
   },
@@ -15127,10 +15137,10 @@
   },
   "m77lq8": {
    "added": "2026-11-30",
-   "chars": 2825,
-   "hash": "7d51e3e7a432",
+   "chars": 2834,
+   "hash": "43b141a3959f",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "JR十日市場駅",
    "type": "Place"
   },
@@ -15172,10 +15182,10 @@
   },
   "mq17jr": {
    "added": "2026-12-05",
-   "chars": 3142,
-   "hash": "1775d03b47bc",
+   "chars": 3151,
+   "hash": "d139d99a9571",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "キッズパートナー新子安（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -15190,19 +15200,19 @@
   },
   "nh3y7p": {
    "added": "2026-11-30",
-   "chars": 3063,
-   "hash": "86db63f1e45c",
+   "chars": 3072,
+   "hash": "5e262fd1a93b",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "JR磯子駅",
    "type": "Place"
   },
   "nmrig6": {
    "added": "2026-12-05",
-   "chars": 2857,
-   "hash": "10324e77eb97",
+   "chars": 2866,
+   "hash": "d2cac9b6cadb",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "おひさますまいる保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -15262,10 +15272,10 @@
   },
   "o7lt1y": {
    "added": "2026-12-05",
-   "chars": 2860,
-   "hash": "6c2e4eb1725e",
+   "chars": 2869,
+   "hash": "cc2441c781da",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "鴨居地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -15289,10 +15299,10 @@
   },
   "of6f3n": {
    "added": "2026-11-30",
-   "chars": 2917,
-   "hash": "046b9290caaf",
+   "chars": 2926,
+   "hash": "8ef5cd112069",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "JR弁天橋駅",
    "type": "Place"
   },
@@ -15334,46 +15344,46 @@
   },
   "oskd4z": {
    "added": "2026-11-13",
-   "chars": 3116,
-   "hash": "a2c467702406",
+   "chars": 3125,
+   "hash": "4a08fe3168ee",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "横浜市大倉山記念館",
    "type": "LandmarksOrHistoricalBuildings"
   },
   "p21ndi": {
    "added": "2026-11-30",
-   "chars": 2822,
-   "hash": "ff94973549b3",
+   "chars": 2831,
+   "hash": "c42526a0379a",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "JR大口駅",
    "type": "Place"
   },
   "p60mkn": {
    "added": "2026-12-05",
-   "chars": 2860,
-   "hash": "47fe868fb5ec",
+   "chars": 2869,
+   "hash": "901642f2398d",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "緑スポーツセンター",
    "type": "SportsActivityLocation"
   },
   "p9ezj5": {
    "added": "2026-11-30",
-   "chars": 3440,
-   "hash": "b7450ed113d3",
+   "chars": 3449,
+   "hash": "690e89555148",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "市営地下鉄 中山駅",
    "type": "Place"
   },
   "pfy8fu": {
    "added": "2026-12-05",
-   "chars": 2876,
-   "hash": "96d46afa84de",
+   "chars": 2885,
+   "hash": "b33c2b303a71",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "にいはる里山交流センター（十日市場）",
    "type": "Place"
   },
@@ -15460,10 +15470,10 @@
   },
   "qfyuz1": {
    "added": "2026-12-04",
-   "chars": 2945,
-   "hash": "a20b51955edc",
+   "chars": 2954,
+   "hash": "90283567b3da",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "泉図書館",
    "type": "Library"
   },
@@ -15496,10 +15506,10 @@
   },
   "qqyw96": {
    "added": "2026-11-29",
-   "chars": 3678,
-   "hash": "ea9826a72eb9",
+   "chars": 3687,
+   "hash": "67446b00f6bb",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "港北区役所",
    "type": "GovernmentBuilding"
   },
@@ -15523,10 +15533,10 @@
   },
   "r1r0k1": {
    "added": "2026-11-30",
-   "chars": 3025,
-   "hash": "ae8c996b5d17",
+   "chars": 3034,
+   "hash": "4ca81f614f95",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "市営地下鉄 三ッ沢上町駅",
    "type": "Place"
   },
@@ -15550,10 +15560,10 @@
   },
   "r9xh0x": {
    "added": "2026-11-19",
-   "chars": 3048,
-   "hash": "8b1b1087b1d1",
+   "chars": 3057,
+   "hash": "1ae27af8a9ec",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "カエデウォーク長津田（緑区長津田みなみ台）",
    "type": "ShoppingCenter"
   },
@@ -15586,10 +15596,10 @@
   },
   "rtpue4": {
    "added": "2026-12-05",
-   "chars": 3062,
-   "hash": "64a33bf4f673",
+   "chars": 3071,
+   "hash": "ad7a31e2c92d",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "アイン三枚町保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -15712,10 +15722,10 @@
   },
   "trxomz": {
    "added": "2026-11-29",
-   "chars": 3039,
-   "hash": "84fae24b8b9c",
+   "chars": 3048,
+   "hash": "bff4de635a02",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "泉区役所",
    "type": "GovernmentBuilding"
   },
@@ -15748,10 +15758,10 @@
   },
   "tz8mi4": {
    "added": "2026-12-05",
-   "chars": 3181,
-   "hash": "c9cc0d79747a",
+   "chars": 3190,
+   "hash": "fc3f72e0f44f",
    "lastmod": "2026-12-05",
-   "links": 204,
+   "links": 205,
    "name": "白幡保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -15784,19 +15794,19 @@
   },
   "uiszqc": {
    "added": "2026-12-05",
-   "chars": 3659,
-   "hash": "059aabb37268",
+   "chars": 3668,
+   "hash": "7215e671b891",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "Gakkenほいくえん反町（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
   "umd5qs": {
    "added": "2026-11-29",
-   "chars": 2956,
-   "hash": "969c9b1f9b63",
+   "chars": 2965,
+   "hash": "752c93fa78f3",
    "lastmod": "2026-12-05",
-   "links": 199,
+   "links": 200,
    "name": "京急 子安駅",
    "type": "Place"
   },
@@ -15820,10 +15830,10 @@
   },
   "ux37bn": {
    "added": "2026-12-05",
-   "chars": 2865,
-   "hash": "8ce98c18072e",
+   "chars": 2874,
+   "hash": "bafdd3f6f4ea",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "認可保育園どうぞのひろば本園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -15874,10 +15884,10 @@
   },
   "vuy38f": {
    "added": "2026-11-30",
-   "chars": 3371,
-   "hash": "bf160d030521",
+   "chars": 3380,
+   "hash": "948b468fe6d7",
    "lastmod": "2026-12-05",
-   "links": 200,
+   "links": 201,
    "name": "JR鶴見駅",
    "type": "Place"
   },
@@ -15892,10 +15902,10 @@
   },
   "w8w43c": {
    "added": "2026-11-29",
-   "chars": 3822,
-   "hash": "f29b28b1656a",
+   "chars": 3831,
+   "hash": "300d6dd0d44a",
    "lastmod": "2026-12-05",
-   "links": 206,
+   "links": 207,
    "name": "保土ケ谷区役所",
    "type": "GovernmentBuilding"
   },
@@ -15928,10 +15938,10 @@
   },
   "wmpnv4": {
    "added": "2026-12-05",
-   "chars": 2859,
-   "hash": "c10fd988250c",
+   "chars": 2868,
+   "hash": "de06f43a7254",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "ハッピーシーズくるみ園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
@@ -16064,19 +16074,19 @@
   },
   "y6ptim": {
    "added": "2026-12-04",
-   "chars": 3189,
-   "hash": "47a4ec151b81",
+   "chars": 3198,
+   "hash": "543bb4cef34b",
    "lastmod": "2026-12-05",
-   "links": 203,
+   "links": 204,
    "name": "磯子公会堂",
    "type": "Place"
   },
   "y88gdq": {
    "added": "2026-11-30",
-   "chars": 2880,
-   "hash": "baf3a3986171",
+   "chars": 2889,
+   "hash": "bafa392b8c4a",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "相鉄線 和田町駅",
    "type": "Place"
   },
@@ -16109,10 +16119,10 @@
   },
   "yh2peo": {
    "added": "2026-11-29",
-   "chars": 3208,
-   "hash": "23639e0403d2",
+   "chars": 3217,
+   "hash": "4b22df162c33",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "京急 神奈川新町駅",
    "type": "Place"
   },
@@ -16127,19 +16137,19 @@
   },
   "ymcx84": {
    "added": "2026-11-29",
-   "chars": 3266,
-   "hash": "e6185e4fab4c",
+   "chars": 3275,
+   "hash": "835f54c15ce1",
    "lastmod": "2026-12-05",
-   "links": 201,
+   "links": 202,
    "name": "京急 南太田駅",
    "type": "Place"
   },
   "yp4kga": {
    "added": "2026-12-05",
-   "chars": 2873,
-   "hash": "a2aae507967b",
+   "chars": 2882,
+   "hash": "2ce104ccb4c0",
    "lastmod": "2026-12-05",
-   "links": 198,
+   "links": 199,
    "name": "緑区市民活動支援センター みどりーむ（中山）",
    "type": "Place"
   },
