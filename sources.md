@@ -62,7 +62,7 @@
 
 ## 商店街（利用者の希望、2026年12月5日。地元の個人店・商店街とつながるため）
 - まず見る：横浜市経済局「ようこそ、ハマの商店街！！」の商店街イベント情報（4か月ごとのページ。市内の商店街のイベントを名前・主催・日時・場所・チラシで載せている。2026年8〜11月は77件で、縁日・ハロウィン・こども歌舞伎など親子向けもある）。入口：https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/ichiran.html 、いまの期間：https://www.city.yokohama.lg.jp/business/kigyoshien/syogyo/eventinfo/r8/r8012_r9003.html （2026年12月〜2027年3月。12月5日に歳末の福引・抽選会6件を載せた。週に1回見直す）。載せるときは、各商店街の公式（ホームページ・Instagram）かチラシPDFで中身を確かめる。福引・抽選会も載せてよい（利用者の方針、2026年12月5日。セールだけのものは載せない）。
-- 各商店街の公式（分かったものから足す）：藤棚一番街（上の「季節ごとに見る先」）、元町ショッピングストリート（元町トゥインクルクリスマス・元町ハロウィン）、六角橋商店街（神奈川区。Instagramでお知らせ）、中山商店街（緑区）https://hot-nakayama.info/ 、藤が丘商店会（青葉区）https://fujigaoka.yokohama/ 、鴨居商栄会（緑区）https://kamoi.yokohama/ 。洪福寺松原・横浜橋通・伊勢佐木モール・弘明寺は公式のイベントページをまだ見つけていない。
+- 各商店街の公式（分かったものから足す）：藤棚一番街（上の「季節ごとに見る先」）、元町ショッピングストリート（元町トゥインクルクリスマス・元町ハロウィン）、六角橋商店街（神奈川区。Instagramでお知らせ）、中山商店街（緑区）https://hot-nakayama.info/ 、藤が丘商店会（青葉区）https://fujigaoka.yokohama/ 、鴨居商栄会（緑区）https://kamoi.yokohama/ 。洪福寺松原商店街（保土ケ谷区。天王町駅から歩いて6分）https://kofukuji-matsubara.com/ （毎日12:00〜18:00は歩行者天国。福引などのチラシは画像で読めないので、Facebook https://www.facebook.com/yokohama.matsubara ・X https://twitter.com/Matsubara_PR で見る。利用者が送ったURL、2026年12月5日）、横浜橋通商店街（南区高根町）https://yokohama-bashi.com/ （お知らせはあるが親子向けは少ない。2026年12月は利き酒大会だけで載せない。利用者が送ったURL、2026年12月5日）。伊勢佐木モール・弘明寺は公式のイベントページをまだ見つけていない。
 ## ショッピングモールの子連れ設備（毎日1〜3か所ずつ足す）
 - **見つける用（出典には使わない）**：ママパパマップなど、授乳室・おむつ替えの場所をまとめたアプリ・サイト。まだ載っていないモール・施設を見つけたり、「授乳室がありそう」と当たりをつけたりするのに使う。中身（場所・お湯・電子レンジ・パパ）は必ず施設の公式ページで確かめ、出典には公式を書く。まとめの文章や一覧をそのまま写さない（利用者の方針、2026年11月）。
 `BABY`（授乳室・おむつ替え・お湯・キッズトイレ・ベビーカー貸出）と、無料のキッズスペースは `EVENTS` の ongoing に。各モールの公式「フロアガイド」「サービス」「ベビー休憩室」のページで確かめる。
@@ -135,3 +135,5 @@
 - 区のページの例（西区：学童8か所・キッズクラブ9校の名前・住所・電話、一覧PDFあり）：https://www.city.yokohama.lg.jp/nishi/kosodate_kyoiku/hokago/syoutyuu.html
 - 集めたもの：`tools/gakudo.json`・`tools/gakudo.csv`（2026年11月20日、18区の区ページから。キッズクラブ336・放課後児童クラブ215・はまっ子1）。緑区の学童は区ページにPDFしかなく未取得（gakudoukurabu.files/0031_20260924.pdf を利用者に送ってもらうか検索から開く）。住所がないキッズクラブは学校の住所で埋める。
 - 時間・料金・空きは各クラブで違うので、クラブの公式ページで確かめる。分からないものは「公式ページに記載なし」。
+- 市の「放課後児童育成」の入口：https://www.city.yokohama.lg.jp/kosodate-kyoiku/hokago/ （利用者が送ったURL、2026年12月5日）。ここから：長期休業（夏・冬・春休み）の昼食提供（全キッズクラブ・児童クラブ560か所、1食440円、利用日の6日前の9時まで注文、年末年始12/29〜1/3は除く。https://www.city.yokohama.lg.jp/kosodate-kyoiku/hokago/houkago-lunch.html ）、小学生の朝の居場所づくりモデル事業、プレイパーク23団体の一覧（https://www.city.yokohama.lg.jp/kosodate-kyoiku/hokago/houkago-playpark.html 、2026年10月19日更新。令和8年度からの「出張プレイパーク」8か所も）。2026年12月5日時点で EVENTS にないプレイパーク：まかどの森（中区・間門小学校）、あざみ野西公園（青葉区）、桂山公園（栄区）。開く日は横浜にプレイパークを創ろうネットワーク https://www.yokohama-playpark.net/yokohamaplayparklist で確かめて足す。
+- 地域のこどもの居場所（こども食堂など）：市の一覧 https://www.city.yokohama.lg.jp/kosodate-kyoiku/ibasyo/find-shien.html （PDF・エクセル、令和8年10月掲載、約200か所。区・団体名・名称・開催場所・住所・電話・メール・URL。開く日・対象・料金はない）。支援事業のページ https://www.city.yokohama.lg.jp/kosodate-kyoiku/ibasyo/seiriseiton20021019.html （利用者が送ったURL、2026年12月5日）。サイトに載せるかは利用者と相談中。
