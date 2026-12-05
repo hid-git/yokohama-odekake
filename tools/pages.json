@@ -4685,6 +4685,15 @@
    "name": "おさるんリトミック3期（仲町台地区センター）",
    "type": "Event"
   },
+  "52sniq": {
+   "added": "2026-12-05",
+   "chars": 1954,
+   "hash": "4fd455ed6def",
+   "lastmod": "2026-12-05",
+   "links": 14,
+   "name": "元町トゥインクルクリスマス2026（キャロリング・週末の音楽ライブ・抽選会）",
+   "type": "TouristAttraction"
+  },
   "5hocv2": {
    "added": "2026-11-14",
    "chars": 652,
@@ -8644,7 +8653,7 @@
  "gakudo": {
   "area/": {
    "chars": 2636,
-   "hash": "cd54a9b8da32",
+   "hash": "891015b33e14",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8739,10 +8748,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 18427,
-   "hash": "6feeb156c62c",
+   "chars": 18542,
+   "hash": "237f5c0e9611",
    "lastmod": "2026-12-05",
-   "links": 75,
+   "links": 76,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -8987,10 +8996,10 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 23552,
-   "hash": "3941c58ae7c2",
+   "chars": 23775,
+   "hash": "a8374b57456e",
    "lastmod": "2026-12-05",
-   "links": 138,
+   "links": 139,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
@@ -9664,6 +9673,7 @@
   "4re57u": "02f0c09564a2",
   "4sl3lj": "1b79acf075f4",
   "4znxed": "577a94b64cb0",
+  "52sniq": "589d2cd6c2e9",
   "5hocv2": "9ae6f26993b6",
   "5iy5bg": "4f4e2603d904",
   "5l30nq": "33932782e7e5",
@@ -10791,9 +10801,9 @@
   },
   "11yqwmv": {
    "added": "2026-11-13",
-   "chars": 2297,
-   "hash": "7e17ee3769b0",
-   "lastmod": "2026-12-04",
+   "chars": 2316,
+   "hash": "1e002d228a34",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "元町ショッピングストリート",
    "type": "ShoppingCenter"
@@ -10872,9 +10882,9 @@
   },
   "12pvzvc": {
    "added": "2026-11-13",
-   "chars": 1876,
-   "hash": "93912fecc448",
-   "lastmod": "2026-12-04",
+   "chars": 1895,
+   "hash": "b02f4b86e9eb",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "横浜博覧館（中華街）",
    "type": "TouristAttraction"
@@ -11575,10 +11585,10 @@
   },
   "1acjo35": {
    "added": "2026-11-23",
-   "chars": 1358,
-   "hash": "c8906d5c3bdf",
+   "chars": 1410,
+   "hash": "199fb0729c0d",
    "lastmod": "2026-12-05",
-   "links": 30,
+   "links": 31,
    "name": "横浜市中スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -11836,8 +11846,8 @@
   },
   "1dfz5m": {
    "added": "2026-12-04",
-   "chars": 2108,
-   "hash": "a0266dd9cb22",
+   "chars": 2118,
+   "hash": "4f3d859636d3",
    "lastmod": "2026-12-05",
    "links": 54,
    "name": "港の見える丘公園",
@@ -12250,9 +12260,9 @@
   },
   "1hsv2a5": {
    "added": "2026-11-23",
-   "chars": 2206,
-   "hash": "7b9ef66ac0a3",
-   "lastmod": "2026-12-04",
+   "chars": 2225,
+   "hash": "3f340fd4695e",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "ヘアサロン イランイラン（元町・石川町）",
    "type": "HairSalon"
@@ -13321,9 +13331,9 @@
   },
   "1uq4uv4": {
    "added": "2026-11-23",
-   "chars": 1976,
-   "hash": "5643776bc632",
-   "lastmod": "2026-12-04",
+   "chars": 1983,
+   "hash": "03ec1abe42e7",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "元町スカイビル（元町5丁目）",
    "type": "ShoppingCenter"
@@ -13591,9 +13601,9 @@
   },
   "1yijbwh": {
    "added": "2026-11-13",
-   "chars": 1936,
-   "hash": "e2a33ba6c836",
-   "lastmod": "2026-12-04",
+   "chars": 1955,
+   "hash": "af0da1c00168",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "外交官の家（山手イタリア山庭園）",
    "type": "LandmarksOrHistoricalBuildings"
@@ -13681,9 +13691,9 @@
   },
   "2wui6t": {
    "added": "2026-11-23",
-   "chars": 1788,
-   "hash": "5eaf71e0900e",
-   "lastmod": "2026-12-04",
+   "chars": 1797,
+   "hash": "7af88069c97a",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "エコロジーショップ エッセンス（麦田町の自然食品店）",
    "type": "Store"
@@ -14005,9 +14015,9 @@
   },
   "6xpari": {
    "added": "2026-11-23",
-   "chars": 1977,
-   "hash": "799a1d24f333",
-   "lastmod": "2026-12-04",
+   "chars": 1996,
+   "hash": "ea295f3f0a77",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "Lily チャイナドレス・漢服レンタル（中華街）",
    "type": "Store"
@@ -14194,9 +14204,9 @@
   },
   "8spscs": {
    "added": "2026-11-23",
-   "chars": 2122,
-   "hash": "060b8b01e0d1",
-   "lastmod": "2026-12-04",
+   "chars": 2141,
+   "hash": "824c4cc4e416",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "セブン-イレブン 横浜山下町店",
    "type": "ConvenienceStore"
@@ -14500,9 +14510,9 @@
   },
   "co5mie": {
    "added": "2026-11-13",
-   "chars": 2040,
-   "hash": "89d3008b0e4e",
-   "lastmod": "2026-12-04",
+   "chars": 2059,
+   "hash": "85f8277bbd56",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "横浜大世界（中華街）",
    "type": "TouristAttraction"
@@ -15050,9 +15060,9 @@
   },
   "i9e75y": {
    "added": "2026-11-23",
-   "chars": 2047,
-   "hash": "4dea7263fbb9",
-   "lastmod": "2026-12-04",
+   "chars": 2066,
+   "hash": "28ecaff20bb2",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "鍼灸指圧マッサージ レスト（中華街）",
    "type": "HealthAndBeautyBusiness"
@@ -15465,9 +15475,9 @@
   },
   "m91q3x": {
    "added": "2026-11-23",
-   "chars": 1838,
-   "hash": "beab1c4d31c6",
-   "lastmod": "2026-12-04",
+   "chars": 1857,
+   "hash": "502d368200fb",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "麦田地域ケアプラザ",
    "type": "CivicStructure"
@@ -15636,9 +15646,9 @@
   },
   "omd360": {
    "added": "2026-11-12",
-   "chars": 1872,
-   "hash": "98b6d087747b",
-   "lastmod": "2026-12-04",
+   "chars": 1891,
+   "hash": "ecea750c2e57",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "横浜中華街",
    "type": "TouristAttraction"
@@ -15726,9 +15736,9 @@
   },
   "psvb7o": {
    "added": "2026-11-23",
-   "chars": 2104,
-   "hash": "4272fe165413",
-   "lastmod": "2026-12-04",
+   "chars": 2111,
+   "hash": "436dbe3362e2",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "aimable（元町の子連れで通える美容室）",
    "type": "HairSalon"
@@ -15807,9 +15817,9 @@
   },
   "qqq9yf": {
    "added": "2026-11-23",
-   "chars": 1931,
-   "hash": "fcf3e032435f",
-   "lastmod": "2026-12-04",
+   "chars": 1932,
+   "hash": "aab68bfcc975",
+   "lastmod": "2026-12-05",
    "links": 54,
    "name": "kiruto（麦田町の美容室）",
    "type": "HairSalon"
@@ -16311,10 +16321,10 @@
   },
   "xdq4pb": {
    "added": "2026-11-23",
-   "chars": 1337,
-   "hash": "711d7d44d15b",
+   "chars": 1389,
+   "hash": "667d6b749807",
    "lastmod": "2026-12-05",
-   "links": 32,
+   "links": 33,
    "name": "ファーマライズ薬局 新山下店",
    "type": "Pharmacy"
   },
@@ -16510,8 +16520,8 @@
   },
   "zfl31k": {
    "added": "2026-11-30",
-   "chars": 1732,
-   "hash": "0e337b3949ea",
+   "chars": 1739,
+   "hash": "5ba069e56a72",
    "lastmod": "2026-12-05",
    "links": 54,
    "name": "JR石川町駅",
