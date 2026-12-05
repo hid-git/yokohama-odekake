@@ -570,8 +570,8 @@
   },
   "14a80q2": {
    "added": "2026-11-17",
-   "chars": 1272,
-   "hash": "3418205adc0d",
+   "chars": 1296,
+   "hash": "083396f587d4",
    "lastmod": "2026-12-05",
    "links": 19,
    "name": "瀬谷南台こどものもりプレイパーク（瀬谷区）",
@@ -1409,8 +1409,8 @@
   },
   "1bv7b42": {
    "added": "2026-11-17",
-   "chars": 1005,
-   "hash": "c8882002d60e",
+   "chars": 1039,
+   "hash": "09be1586ba91",
    "lastmod": "2026-12-05",
    "links": 18,
    "name": "出張！奈良幼稚園〜ならたまぴよひろば〜（奈良地区センター）",
@@ -4296,10 +4296,10 @@
   },
   "3ljuqs": {
    "added": "2026-11-16",
-   "chars": 1276,
-   "hash": "3802eeba9ad4",
+   "chars": 1344,
+   "hash": "7cc5fcecb6bb",
    "lastmod": "2026-12-05",
-   "links": 22,
+   "links": 23,
    "name": "親子リトミック教室（今井地区センター）",
    "type": "Event"
   },
@@ -6163,8 +6163,8 @@
   },
   "hyblin": {
    "added": "2026-11-17",
-   "chars": 1301,
-   "hash": "cddd5596a843",
+   "chars": 1330,
+   "hash": "9c4ffb135975",
    "lastmod": "2026-12-05",
    "links": 24,
    "name": "すくすく子育て応援クラブ（竹之丸地区センター）",
@@ -6445,10 +6445,10 @@
   },
   "jkp7kp": {
    "added": "2026-11-17",
-   "chars": 1290,
-   "hash": "8ae14ad4f96e",
+   "chars": 1358,
+   "hash": "b1930aa5f798",
    "lastmod": "2026-12-05",
-   "links": 22,
+   "links": 23,
    "name": "太尾公園つちのこプレイパーク（港北区）",
    "type": "Event"
   },
@@ -6537,9 +6537,9 @@
   },
   "k6dnmm": {
    "added": "2026-12-02",
-   "chars": 1924,
-   "hash": "b8e472e4b27e",
-   "lastmod": "2026-12-03",
+   "chars": 1935,
+   "hash": "fef5b4d69089",
+   "lastmod": "2026-12-05",
    "links": 24,
    "name": "赤ちゃん学級（神奈川区・0歳の第1子と保護者）",
    "type": "Event"
@@ -7030,8 +7030,8 @@
   },
   "oob9np": {
    "added": "2026-11-16",
-   "chars": 1340,
-   "hash": "9b1ad1ddaab9",
+   "chars": 1376,
+   "hash": "ce9c5844a220",
    "lastmod": "2026-12-05",
    "links": 25,
    "name": "プレイルームでお話会（藤棚地区センター）",
@@ -7231,8 +7231,8 @@
   },
   "q2lbwz": {
    "added": "2026-12-02",
-   "chars": 1733,
-   "hash": "9e54efb9e847",
+   "chars": 1767,
+   "hash": "fb189f493c24",
    "lastmod": "2026-12-05",
    "links": 21,
    "name": "あかちゃん教室（栄区・0歳の第1子と保護者）",
@@ -7517,6 +7517,15 @@
    "name": "抱っこdeシネマ（赤ちゃん連れで見られる映画の回・MARK IS 5F）",
    "type": "Event"
   },
+  "sly695": {
+   "added": "2026-12-05",
+   "chars": 2132,
+   "hash": "1265b428ea9b",
+   "lastmod": "2026-12-05",
+   "links": 27,
+   "name": "ホリデーアカペラコンサート（ホライゾン・ジャパン・インターナショナルスクールの生徒・横浜ベイクォーター）",
+   "type": "Event"
+  },
   "snh40y": {
    "added": "2026-11-16",
    "chars": 1036,
@@ -7745,8 +7754,8 @@
   },
   "uu5r1h": {
    "added": "2026-12-05",
-   "chars": 1610,
-   "hash": "f6ed58172eed",
+   "chars": 1639,
+   "hash": "79afc5b5900c",
    "lastmod": "2026-12-05",
    "links": 24,
    "name": "大通り公園で、あそんでみよう。（公園と道路を使う2日間の社会実験・ワークショップ）",
@@ -8347,7 +8356,7 @@
  "gakudo": {
   "area/": {
    "chars": 2636,
-   "hash": "04c085d5c3d7",
+   "hash": "35aae7d0b842",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8394,8 +8403,8 @@
    "type": "CollectionPage"
   },
   "area/kanagawa/": {
-   "chars": 7184,
-   "hash": "b7c8bd0c0842",
+   "chars": 7236,
+   "hash": "1b5b8863ab36",
    "lastmod": "2026-12-05",
    "links": 35,
    "name": "神奈川区の子連れで行ける施設・遊び場",
@@ -8514,10 +8523,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 17060,
-   "hash": "44ed472b63e5",
+   "chars": 17128,
+   "hash": "fed5313ac6bc",
    "lastmod": "2026-12-05",
-   "links": 368,
+   "links": 369,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -8675,7 +8684,7 @@
   },
   "matome/": {
    "chars": 936,
-   "hash": "9a00f23110d3",
+   "hash": "c98cf89961e7",
    "lastmod": "2026-12-05",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -8690,18 +8699,18 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 21857,
-   "hash": "aa1234e7b29d",
+   "chars": 22026,
+   "hash": "abd7c0b71003",
    "lastmod": "2026-12-05",
-   "links": 126,
+   "links": 127,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 26178,
-   "hash": "c1f99f29cab2",
+   "chars": 26347,
+   "hash": "f8ee48701995",
    "lastmod": "2026-12-05",
-   "links": 177,
+   "links": 178,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -9614,6 +9623,7 @@
   "sca7fi": "d0f77ba3cdf7",
   "sdpfh0": "833697a26b8e",
   "seejmk": "54aeafd38592",
+  "sly695": "dfe0ca6ff40b",
   "snh40y": "73840eb84946",
   "sozy7g": "e808b9b76159",
   "t32krz": "ce558fad42ea",
@@ -10685,8 +10695,8 @@
   },
   "14h7ps5": {
    "added": "2026-12-03",
-   "chars": 3133,
-   "hash": "ee22de5429f3",
+   "chars": 3108,
+   "hash": "fb79cf728ae3",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "リッチモンドホテル横浜駅前",
@@ -10775,8 +10785,8 @@
   },
   "14xdm7p": {
    "added": "2026-11-13",
-   "chars": 2613,
-   "hash": "bf3d1e157e3d",
+   "chars": 2639,
+   "hash": "ae49011242ad",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "横浜モアーズ（横浜駅西口）",
@@ -12324,8 +12334,8 @@
   },
   "1m8igbx": {
    "added": "2026-11-30",
-   "chars": 3330,
-   "hash": "3a79ccfabd9f",
+   "chars": 3359,
+   "hash": "97b31bf466aa",
    "lastmod": "2026-12-05",
    "links": 206,
    "name": "東急 反町駅",
@@ -12639,8 +12649,8 @@
   },
   "1pro1d7": {
    "added": "2026-11-29",
-   "chars": 2654,
-   "hash": "2b1bcedffd9a",
+   "chars": 2650,
+   "hash": "4bfdd5510f09",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "かながわ県民センター（横浜駅西口）",
@@ -13989,8 +13999,8 @@
   },
   "ajwjzq": {
    "added": "2026-12-05",
-   "chars": 2423,
-   "hash": "17e4bbcb6948",
+   "chars": 2436,
+   "hash": "d12b2a5c0259",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "ひびき金港町保育園（神奈川区・あかちゃんの駅）",
@@ -14980,8 +14990,8 @@
   },
   "kr6z0u": {
    "added": "2026-11-29",
-   "chars": 2224,
-   "hash": "8b3c997ff077",
+   "chars": 2244,
+   "hash": "aad43b41d88d",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "京急 神奈川駅",
@@ -15025,8 +15035,8 @@
   },
   "lg4yuc": {
    "added": "2026-11-12",
-   "chars": 3268,
-   "hash": "6099b94f5ad1",
+   "chars": 3243,
+   "hash": "e3ff59bb2959",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "ニュウマン横浜",
@@ -15188,8 +15198,8 @@
   },
   "npxufp": {
    "added": "2026-11-12",
-   "chars": 2963,
-   "hash": "9fa0905509df",
+   "chars": 2938,
+   "hash": "4e527842ce15",
    "lastmod": "2026-12-05",
    "links": 71,
    "name": "横浜ベイクォーター",
@@ -15764,10 +15774,10 @@
   },
   "uiszqc": {
    "added": "2026-12-05",
-   "chars": 3600,
-   "hash": "13c4ac6bf5d5",
+   "chars": 3663,
+   "hash": "c07f845c1278",
    "lastmod": "2026-12-05",
-   "links": 205,
+   "links": 206,
    "name": "Gakkenほいくえん反町（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
