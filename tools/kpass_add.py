@@ -35,7 +35,7 @@ for line in open(sys.argv[1]):
     if f: parts.append("授乳・調乳スペース")
     if d: parts.append("おむつ替えスペース")
     where = "／".join(parts) + "（場所は公式ページに記載なし）"
-    ex = [x for x in ["キッズコーナー", "子ども用トイレ・ベビーキープ", "ベビーカーの貸し出し", "ベビーチェアあり", "離乳食・お子様メニューあり", "離乳食・幼児食の持込可", "ベビーカーのままでの入店配慮"] if x in sv]
+    ex = [x for x in ["キッズコーナー", "子ども用トイレ・ベビーキープ", "粉ミルク用のお湯の提供", "ベビーカーの貸し出し", "ベビーカーのままでの入店配慮", "荷物一時預かり", "離乳食の温め", "離乳食・幼児食の持込可", "離乳食・お子様メニューあり", "ベビーチェアあり", "宅配無料・割引"] if x in sv]
     short = addr.replace("横浜市", "")
     note = f"{short}。{kind}。かながわ子育て応援パスポートの協力施設で、{'、'.join(parts + ex)}があると登録されている（場所・使い方は店で確かめて）。"
     ent = f'    {{ n:"{n}", where:"{where}", d:{str(d).lower() if d else "null"}, f:{str(f).lower() if f else "null"}, w:{"true" if w else "null"}, ex:{json.dumps(ex, ensure_ascii=False)},\n      note:"{note}", {URL}, {SRC} }},\n'
