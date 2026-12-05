@@ -29,6 +29,13 @@ for line in open(sys.argv[1]):
     if not line or line.startswith("#"): continue
     area, n, addr, kind, sv = line.split("\t")
     if f'n:"{n}"' in s:
+        # すでにある施設：お湯の提供が登録されていて、w が null なら true にする
+        if "粉ミルク用のお湯" in sv:
+            i = s.index(f'n:"{n}"'); j = s.index("\n", i)
+            row = s[i:j]
+            if "w:null" in row:
+                s = s[:i] + row.replace("w:null", "w:true", 1) + s[j:]
+                print("お湯を○に:", n); continue
         print("すでにある:", n); continue
     f = "授乳・調乳スペース" in sv; d = "おむつ替えスペース" in sv; w = "粉ミルク用のお湯" in sv
     parts = []
