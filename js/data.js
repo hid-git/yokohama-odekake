@@ -2621,6 +2621,14 @@ const VENUE_GEO = [
 // 番地まで揃ったときだけ書く（「みなとみらい2-3」のような途中までの住所は入れない）。名前で自動に突き合わせない（1件ずつ目で確かめる）。郵便番号も公式にあるものだけ。
 // ward＝区、st＝区より後ろ（番地・建物名）、zip＝郵便番号、src＝確かめたページ、checked＝確かめた日、via＝利用者が送ってくれた内容のときに書く
 const SPOT_ADDR = {
+  "横浜アンパンマンこどもミュージアム": { zip:"220-0012", ward:"西区", st:"みなとみらい6-2-9", src:"https://www.yokohama-anpanman.jp/access/", checked:"2026-12-05" },
+  "カップヌードルミュージアム 横浜": { zip:"231-0001", ward:"中区", st:"新港2-3-4", src:"https://www.cupnoodles-museum.jp/en/yokohama/guide/access/", checked:"2026-12-05" },
+  "野毛山動物園": { zip:"220-0032", ward:"西区", st:"老松町63-10", src:"https://www.hama-midorinokyokai.or.jp/zoo/nogeyama/", checked:"2026-12-05" },
+  "横浜美術館": { zip:"220-0012", ward:"西区", st:"みなとみらい3-4-1", src:"https://yokohama.art.museum/wp-content/uploads/2026/08/20260331_web-guide_JA.pdf", checked:"2026-12-05" },
+  "トレッサ横浜": { zip:"222-0002", ward:"港北区", st:"師岡町700", src:"https://www.tressa-yokohama.jp/guide/access.jsp", checked:"2026-12-05" },
+  "ジョイナス（横浜駅西口）": { zip:"220-0005", ward:"西区", st:"南幸1-5-1", src:"https://www.sotetsu-joinus.com/access", checked:"2026-12-05" },
+  "よこはま動物園ズーラシア": { zip:"241-0001", ward:"旭区", st:"上白根町1175-1", src:"https://www.hama-midorinokyokai.or.jp/zoo/zoorasia/about/outline.php", checked:"2026-12-05" },
+  "ノースポート・モール": { zip:"224-0003", ward:"都筑区", st:"中川中央1-25-1", src:"https://northport.jp/event/detail/1456", via:"公式ページのフッター（利用者が送った本文、2026年12月5日）", checked:"2026-12-05" },
   "にこてらす（瀬谷区の地域子育て支援拠点・せやまる・ふれあい館1F）": { zip:"246-0021", ward:"瀬谷区", st:"二ツ橋町469", sub:"せやまる・ふれあい館1階", src:"https://www.nico-t.jp/pages/41/", checked:"2026-12-05" },
   "横浜市西菅田保育園（神奈川区・あかちゃんの駅）": { ward:"神奈川区", st:"菅田町488", src:"https://www.city.yokohama.lg.jp/kanagawa/kosodate_kyoiku/kosodateshien/akachannoeki.html", checked:"2026-12-05" },
   "あおぞら菅田保育園（神奈川区・あかちゃんの駅）": { ward:"神奈川区", st:"菅田町1799", src:"https://www.city.yokohama.lg.jp/kanagawa/kosodate_kyoiku/kosodateshien/akachannoeki.html", checked:"2026-12-05" },
