@@ -2585,10 +2585,10 @@
   },
   "1lris4u": {
    "added": "2026-12-05",
-   "chars": 2259,
-   "hash": "6b0eda5270bc",
+   "chars": 2273,
+   "hash": "82f4481aa590",
    "lastmod": "2026-12-05",
-   "links": 25,
+   "links": 26,
    "name": "クリスマスゴスペルコンサート（トレッサ横浜）",
    "type": "Event"
   },
@@ -3195,10 +3195,10 @@
   },
   "1pzmydy": {
    "added": "2026-11-12",
-   "chars": 1638,
-   "hash": "797bf0566498",
-   "lastmod": "2026-12-04",
-   "links": 11,
+   "chars": 1652,
+   "hash": "5ff7f757ae83",
+   "lastmod": "2026-12-05",
+   "links": 12,
    "name": "トレッサ横浜 無料キッズスペース（駐車場も無料）",
    "type": "TouristAttraction"
   },
@@ -4039,10 +4039,10 @@
   },
   "1x66rjl": {
    "added": "2026-11-27",
-   "chars": 2368,
-   "hash": "b8b2cc9738ff",
+   "chars": 2382,
+   "hash": "c9ecb8de6e86",
    "lastmod": "2026-12-05",
-   "links": 25,
+   "links": 26,
    "name": "小塚崇彦presents キッズスケーターパフォーマンス＆スケート教室（トレッサ横浜）",
    "type": "Event"
   },
@@ -5268,10 +5268,10 @@
   },
   "9twgz2": {
    "added": "2026-11-12",
-   "chars": 1580,
-   "hash": "a31468b6e132",
-   "lastmod": "2026-12-04",
-   "links": 10,
+   "chars": 1594,
+   "hash": "f4643e565626",
+   "lastmod": "2026-12-05",
+   "links": 11,
    "name": "トレッサ横浜 遊Kids愛ランド／キンダープラッツ",
    "type": "TouristAttraction"
   },
@@ -5472,10 +5472,10 @@
   },
   "b9avlg": {
    "added": "2026-11-12",
-   "chars": 1713,
-   "hash": "a95e627a9117",
-   "lastmod": "2026-12-04",
-   "links": 10,
+   "chars": 1727,
+   "hash": "69fd3b2f1632",
+   "lastmod": "2026-12-05",
+   "links": 11,
    "name": "わくわくアイスワールド（トレッサ横浜の屋内スケートリンク）",
    "type": "TouristAttraction"
   },
@@ -9072,10 +9072,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 11109,
-   "hash": "0842b0fe5a97",
+   "chars": 11137,
+   "hash": "c73d585e5add",
    "lastmod": "2026-12-05",
-   "links": 686,
+   "links": 688,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -10346,6 +10346,7 @@
   "1pe1vea": "472877eff24e",
   "1pfhd5i": "83b76a7c7e41",
   "1pgq843": "ef6063bad963",
+  "1pje8zn": "be53df5c3541",
   "1pm9yz6": "8b71ab1206a6",
   "1poj79o": "ef26255e4f58",
   "1pro1d7": "73e346b0a1e6",
@@ -10547,6 +10548,7 @@
   "dnf1tc": "48033e183280",
   "dnwegr": "af5518f211cd",
   "dp7jbe": "c73db0208539",
+  "e8h33s": "9df24c9aedf2",
   "eeqaa0": "67fcff583716",
   "eizyq4": "30d60a639e8e",
   "ejdb6e": "0fe98f4d39e8",
@@ -11418,10 +11420,10 @@
   },
   "16y1gb7": {
    "added": "2026-11-12",
-   "chars": 687,
-   "hash": "de8977e4c0c0",
-   "lastmod": "2026-12-03",
-   "links": 2,
+   "chars": 701,
+   "hash": "44ffbc871af0",
+   "lastmod": "2026-12-05",
+   "links": 3,
    "name": "市営地下鉄 立場駅のベビーケアスペース",
    "type": "TrainStation"
   },
@@ -11913,10 +11915,10 @@
   },
   "1c0pdqx": {
    "added": "2026-11-30",
-   "chars": 661,
-   "hash": "526214b71471",
-   "lastmod": "2026-12-04",
-   "links": 2,
+   "chars": 675,
+   "hash": "7253f750b660",
+   "lastmod": "2026-12-05",
+   "links": 3,
    "name": "相鉄線 ゆめが丘駅",
    "type": "Place"
   },
@@ -12849,10 +12851,10 @@
   },
   "1m4z3z8": {
    "added": "2026-11-12",
-   "chars": 1138,
-   "hash": "264bc9c9cfef",
-   "lastmod": "2026-12-03",
-   "links": 5,
+   "chars": 1152,
+   "hash": "fcfb3d5bed23",
+   "lastmod": "2026-12-05",
+   "links": 6,
    "name": "ゆめが丘ソラトス（ゆめが丘駅直結）",
    "type": "ShoppingCenter"
   },
@@ -13173,12 +13175,21 @@
   },
   "1pgq843": {
    "added": "2026-11-13",
-   "chars": 1030,
-   "hash": "4c7005aa5286",
+   "chars": 1100,
+   "hash": "8f4677446f34",
    "lastmod": "2026-12-05",
    "links": 15,
    "name": "マリーンルージュ（レストラン船）",
    "type": "TouristAttraction"
+  },
+  "1pje8zn": {
+   "added": "2026-12-05",
+   "chars": 595,
+   "hash": "5fd6ef75c590",
+   "lastmod": "2026-12-05",
+   "links": 3,
+   "name": "ドコモショップ 立場店（泉区）",
+   "type": "Place"
   },
   "1pm9yz6": {
    "added": "2026-12-05",
@@ -14379,10 +14390,10 @@
   },
   "86ef0f": {
    "added": "2026-11-12",
-   "chars": 2265,
-   "hash": "f00faca6a8cc",
+   "chars": 2327,
+   "hash": "bc6951484996",
    "lastmod": "2026-12-05",
-   "links": 6,
+   "links": 7,
    "name": "トレッサ横浜",
    "type": "ShoppingCenter"
   },
@@ -14988,6 +14999,15 @@
    "links": 71,
    "name": "ノエビア ビューティ・スタジオ 横浜",
    "type": "HealthAndBeautyBusiness"
+  },
+  "e8h33s": {
+   "added": "2026-12-05",
+   "chars": 1616,
+   "hash": "6636d55b238e",
+   "lastmod": "2026-12-05",
+   "links": 7,
+   "name": "石川こどもクリニック（トレッサ横浜 南棟1F・小児科）",
+   "type": "MedicalClinic"
   },
   "eeqaa0": {
    "added": "2026-12-05",
