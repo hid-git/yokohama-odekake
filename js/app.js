@@ -303,7 +303,7 @@ function renderFoodAll(){
   const chipBtn = a => `<button type="button" class="achip${pick === a.k ? " on" : ""}" data-k="${a.k}">${esc(a.name.split("（")[0].split("・").slice(0, 2).join("・"))}</button>`;
   const main = FOOD_MAIN.map(k => areas.find(a => a.k === k)).filter(Boolean), rest = areas.filter(a => !FOOD_MAIN.includes(a.k));
   const more = FOOD_MORE || rest.some(a => a.k === pick);
-  const chips = `<div class="areabar" role="group" aria-label="エリアを選ぶ"><button type="button" class="achip${pick === "all" ? " on" : ""}" data-k="all">すべて</button>${main.map(chipBtn).join("")}${rest.length ? `<button type="button" class="achip amore" aria-expanded="${more}">${more ? "－ ほかの地域をとじる" : `＋ ほかの地域（${rest.length}）`}</button>` : ""}${more ? rest.map(chipBtn).join("") : ""}</div>`;
+  const chips = `<div class="areabar" role="group" aria-label="エリアを選ぶ">${pick === "all" ? "" : `<button type="button" class="achip areset" data-k="all">✕ すべての地域に戻す</button>`}${main.map(chipBtn).join("")}${rest.length ? `<button type="button" class="achip amore" aria-expanded="${more}">${more ? "－ ほかの地域をとじる" : `＋ ほかの地域（${rest.length}）`}</button>` : ""}${more ? rest.map(chipBtn).join("") : ""}</div>`;
   const li = (n, sub) => `<li><b>${esc(n)}</b>${sub ? `<br><span class="m">${sub}</span>` : ""}</li>`;
   const html = areas.filter(a => pick === "all" || a.k === pick).map(a => {
     const evs = EVENTS.filter(e => FOOD_OF[e.t] === a.k).length;
@@ -339,7 +339,7 @@ function renderFoodAll(){
   const sp = el.querySelector(".points.static"), spHtml = sp ? sp.outerHTML : "";
   el.innerHTML = `<h2>エリア別 赤ちゃん設備とごはん</h2>${spHtml}${mwListHtml()}${clothesListHtml()}${chips}
     <details class="fold"><summary>この一覧の見方（点線の印・情報の時点）</summary><div class="fbody"><p class="lead">おむつ替え・授乳室・調乳用のお湯がある場所と、フードコート、ベビーカーOK・キッズメニューなどが確認できたお店です。印が点線のものは、調べた範囲では確認できなかった設備です。それぞれに「情報の時点」を書いていて、1年以上前の情報や時点が分からないものは黄色で示しています。混み具合や設備は変わることがあるので、行く前に各リンク先を確認してください。</p></div></details>${html}`;
-  el.querySelectorAll(".achip").forEach(btn => btn.addEventListener("click", () => { if (btn.classList.contains("amore")) { FOOD_MORE = btn.getAttribute("aria-expanded") !== "true"; if (!FOOD_MORE && !FOOD_MAIN.includes(FOOD_PICK)) FOOD_PICK = "all"; renderFoodAll(); if (FOOD_MORE && typeof track === "function") track("filter", "ごはん・おむつ：ほかの地域を開く", ""); return; } FOOD_PICK = btn.dataset.k; renderFoodAll(); }));
+  el.querySelectorAll(".achip").forEach(btn => btn.addEventListener("click", () => { if (btn.classList.contains("amore")) { FOOD_MORE = btn.getAttribute("aria-expanded") !== "true"; if (!FOOD_MORE && !FOOD_MAIN.includes(FOOD_PICK)) FOOD_PICK = "all"; renderFoodAll(); if (FOOD_MORE && typeof track === "function") track("filter", "ごはん・おむつ：ほかの地域を開く", ""); return; } FOOD_PICK = FOOD_PICK === btn.dataset.k ? "all" : btn.dataset.k; renderFoodAll(); }));
 }
 function bi(label, v){ const c = v === true ? "y" : v === false ? "n" : "u"; const t = v === null ? label + "？" : label; return `<li class="bi ${c}">${t}</li>`; }
 function venueGeo(e){ const s = e.venue + " " + e.t; for (const [re, g] of VENUE_GEO) if (re.test(s)) return g; return null; }
@@ -1556,9 +1556,9 @@ function fcMatch(r, skip){
 function renderFc(){
   const rows = FC.rows; if (!rows) return;
   const opt = (k, v, label, n) => `<button type="button" class="opt" data-fc="${k}" data-v="${esc(v)}" aria-pressed="${FC[k] === v}">${esc(label)}${n === undefined ? "" : ` <small>${n}</small>`}</button>`;
-  document.getElementById("fc-ward").innerHTML = opt("ward", "", "すべての区") + WARD_ORDER.map(w => { const n = rows.filter(r => r.ward === w && fcMatch(r, "ward")).length; return n ? opt("ward", w, w.replace(/区$/, ""), n) : ""; }).join("");
+  document.getElementById("fc-ward").innerHTML = (FC.ward ? opt("ward", "", "✕ すべての区に戻す").replace('aria-pressed="true"', 'aria-pressed="false"') : "") + WARD_ORDER.map(w => { const n = rows.filter(r => r.ward === w && fcMatch(r, "ward")).length; return n ? opt("ward", w, w.replace(/区$/, ""), n) : ""; }).join("");
   document.getElementById("fc-feat").innerHTML = FC_FEAT.map(([k, label]) => opt("feat", k, label, rows.filter(r => r.feat && r.feat[k]).length)).join("");
-  document.getElementById("fc-type").innerHTML = opt("type", "", "すべての種類") + Object.keys(FC_TYPE).map(t => { const n = rows.filter(r => r.type === t && fcMatch(r, "type")).length; return n ? opt("type", t, FC_TYPE[t], n) : ""; }).join("");
+  document.getElementById("fc-type").innerHTML = (FC.type ? opt("type", "", "✕ すべての種類に戻す").replace('aria-pressed="true"', 'aria-pressed="false"') : "") + Object.keys(FC_TYPE).map(t => { const n = rows.filter(r => r.type === t && fcMatch(r, "type")).length; return n ? opt("type", t, FC_TYPE[t], n) : ""; }).join("");
   { document.getElementById("fc-type").insertAdjacentHTML("beforeend", (FC.type === "park" || FC.toilet) ? `<button type="button" class="opt" data-fctoilet="1" aria-pressed="${FC.toilet}">🚻 トイレがある所だけ</button>` : ""); }
   const out = document.getElementById("fc-out"), nEl = document.getElementById("fc-n");
   if (!FC.ward && !FC.q && !FC.type && !FC.toilet && !FC.feat) { nEl.textContent = `全${rows.length}か所`; out.innerHTML = `<p class="note">区か種類を選ぶか、名前で探してください。区ごとの一覧は<a href="/area/">区ごとの施設・遊び場</a>でも見られます。</p>`; return; }
