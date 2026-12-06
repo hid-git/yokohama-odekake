@@ -14,6 +14,7 @@
 <meta property="og:image:alt" content="KidsTrip logo with an illustrated family of four cheering in front of a Ferris wheel and a castle">
 <meta name="twitter:image:alt" content="KidsTrip logo with an illustrated family of four cheering in front of a Ferris wheel and a castle">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@KidsTrip_Y">
 <meta name="description" content="A family travel guide to Yokohama, Japan: kid-friendly spots, seasonal events, nursing rooms, diaper-changing spots, stroller access and kids' menus. Updated regularly from official sources.">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidsTrip", "alternateName": "Yokohama with Kids", "url": "https://kidstrip.jp/en/", "inLanguage": "en", "description": "A family guide for visitors to Yokohama: kid-friendly spots, seasonal events, nursing rooms, diaper changing and strollers.", "publisher": {"@type": "Organization", "name": "KidsTrip", "url": "https://kidstrip.jp/", "logo": "https://kidstrip.jp/img/logo.webp"}}</script>
 <link rel="canonical" href="https://kidstrip.jp/en/">
@@ -203,6 +204,7 @@ details.fold > summary .fsum::before { content:"▸ "; font-size:.7em; color:var
 </main>
 <footer>
   <p>Summaries are written by this site based on official pages; always check the official link for the latest hours and prices. Japanese version (more local events): <a href="../" hreflang="ja">KidsTrip 横浜の子連れおでかけ・イベント一覧</a>.</p>
+  <p>Follow KidsTrip (Japanese): <a href="https://www.instagram.com/kidstrip_yokohama/" target="_blank" rel="noopener" data-act="sns" data-lab="instagram">Instagram (@kidstrip_yokohama)</a>　<a href="https://x.com/KidsTrip_Y" target="_blank" rel="noopener" data-act="sns" data-lab="x">X (@KidsTrip_Y)</a>　<a href="https://line.me/R/ti/p/@402izwka" target="_blank" rel="noopener" data-act="sns" data-lab="line">LINE (weekend picks every Friday)</a></p>
   <p>To improve the site, we count which filters, links and buttons are used, without names or other personal information. No cookies; only a random number is kept in your browser so repeat visits can be counted together.</p>
 </footer>
 <script>
@@ -374,6 +376,7 @@ document.addEventListener("click", ev => {
   const chip = ev.target.closest(".chips .chip");
   if (chip) { const box = chip.closest(".chips"); return track("filter", "EN " + (box.id === "area-chips" ? "area" : "type") + ":" + chip.textContent.trim()); }
   const a = ev.target.closest("a"); if (!a) return;
+  if (a.dataset.act === "sns") return track("sns", a.dataset.lab || a.href, "en");
   const where = ev.target.closest("[data-ev]"), name = where ? where.dataset.ev : "";
   const href = a.getAttribute("href") || "";
   if (/^tel:/.test(href)) return track("tel", href.slice(4), name || "EN help");

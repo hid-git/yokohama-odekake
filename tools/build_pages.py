@@ -133,7 +133,7 @@ h1{font-size:22px;line-height:1.4;margin:0 0 6px}h2{font-size:17px;margin:22px 0
 table.info{width:100%;border-collapse:collapse;font-size:14.5px}table.info th{width:6.5em;text-align:left;color:var(--muted);font-weight:700;vertical-align:top;padding:6px 8px 6px 0}table.info td{padding:6px 0;border-bottom:1px solid var(--line)}
 .sum{margin:10px 0}.tip{background:var(--accent-soft);border-radius:10px;padding:8px 10px;font-size:14px}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.btn{display:inline-block;padding:7px 14px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);background:var(--card);text-decoration:none;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
-.btn.main{background:var(--accent);color:#fff}.btn.line{background:#06c755;border-color:#06c755;color:#fff}
+.btn.main{background:var(--accent);color:#fff}.btn.line{background:#06c755;border-color:#06c755;color:#fff}.btn.xbtn{background:#000;border-color:#000;color:#fff}
 table.bm{width:100%;border-collapse:collapse;font-size:13.5px;background:var(--card)}table.bm th,table.bm td{border-bottom:1px solid var(--line);padding:6px 4px}table.bm thead th{font-size:12px;color:var(--muted);text-align:center}table.bm thead th:first-child,table.bm tbody th{text-align:left}
 td.y{color:var(--ok);text-align:center;font-weight:700}td.n{color:var(--bad);text-align:center;font-weight:700}td.u{color:var(--muted);text-align:center}
 .legend,.small{font-size:12px;color:var(--muted)}ul.food .tag{font-size:11.5px;margin-left:6px;padding:1px 7px;border-radius:999px;background:#f1f4f7;color:#3b5266}ul.links{padding-left:1.2em}ul.links li{margin:4px 0}
@@ -212,6 +212,7 @@ def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="{E(og_alt) if og_alt else "KidsTrip（キッズトリップ）のロゴ。観覧車やお城を背景に、両手を広げて喜ぶ4人家族のイラスト"}">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@KidsTrip_Y">
 <link rel="icon" type="image/png" sizes="192x192" href="{up}img/favicon-192.png">
 <link rel="icon" type="image/png" sizes="48x48" href="{up}img/favicon-48.png">
 <link rel="icon" href="{up}img/favicon.png">
@@ -231,6 +232,12 @@ def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=
 </body>
 </html>
 """
+
+
+def x_url(text, url):
+    # Xで送る（intent。料金はかからない）。本文はイベント名・日にち・区だけで短く、via で @KidsTrip_Y を付ける
+    from urllib.parse import urlencode
+    return "https://x.com/intent/tweet?" + urlencode({"text": text, "url": url, "via": "KidsTrip_Y"})
 
 
 def line_url(text):
@@ -488,6 +495,9 @@ def event_page(e, d, spot_ids, track_url):
     resv = f'<a class="btn" data-act="resv" href="{E(e["resvUrl"])}" target="_blank" rel="noopener">予約ページへ</a>' if e.get("resvUrl") else ""
     url = SITE + path
     share_text = f"【{e['t']}】\n{when_text(e)}　{e['time']}\n場所：{e['ward']}・{e['venue']}" + (f"\n対象：{e['ageText']}" if e.get('ageText') else "") + (f"\n料金：{e['priceText']}" if e.get('priceText') else "") + f"\n{url}?ref=share"
+    x_text = f"{e['t']}（{when_text(e)}・{e['ward']}）"
+    if len(x_text) > 90:
+        x_text = x_text[:89] + "…"
     others = [x for x in d["events"] if x.get("area") == area and area and x["id"] != e["id"]][:8]
     ex = d["extra"]["ev"].get(e["id"], {})
     spot_rows = [b for nm in [x["n"] for x in ex.get("spots", [])] for b in [d["_spot_by_name"].get(nm)] if b]
@@ -545,7 +555,7 @@ def event_page(e, d, spot_ids, track_url):
 <p class="small">{("情報の時点：" + E(e["asof"]) + "　") if e.get("asof") else ""}出典：{E(e['src'])}</p>
 <div class="btns"><a class="btn main" data-act="official" href="{E(e['url'])}" target="_blank" rel="noopener">公式ページで確認</a>{resv}{route_btn}
 <a class="btn" href="/?e={E(e['id'])}">一覧で見る（行き方・近くのごはん）</a>
-{'' if e.get('noShare') else '<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>\n<a class="btn line" href="' + E(line_url(share_text)) + '" target="_blank" rel="noopener">LINEで送る</a>'}</div>
+{'' if e.get('noShare') else '<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>\n<a class="btn line" href="' + E(line_url(share_text)) + '" target="_blank" rel="noopener">LINEで送る</a>\n<a class="btn xbtn" data-act="x_share" href="' + E(x_url(x_text, url + "?ref=share")) + '" target="_blank" rel="noopener">𝕏 Xで送る</a>'}</div>
 </article>
 {related_html(e, d, rel)}
 {same_spot}
@@ -839,6 +849,7 @@ def ended_page(kind, pid, name, d=None):
         card = re.sub(r'<a class="btn"[^>]*href="/\?e=[^"]*"[^>]*>.*?</a>', "", card)
         card = re.sub(r'(?s)<button[^>]*data-share[^>]*>.*?</button>', "", card)
         card = re.sub(r'(?s)<a class="btn line"[^>]*>.*?</a>', "", card)
+        card = re.sub(r'(?s)<a class="btn xbtn"[^>]*>.*?</a>', "", card)
         card = card.replace("公式ページで確認", "公式ページ（次の開催のお知らせもここで）")
         past = f'<h2>開催していたときの情報</h2><p class="small">ここから下は、掲載していたときの内容です（{E(last)}）。次の開催の日にちや料金は変わることがあるので、公式ページで確かめてください。</p>{card}'
     rel = ""
