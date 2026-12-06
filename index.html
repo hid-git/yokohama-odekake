@@ -153,6 +153,8 @@ h1 { font-family: var(--font-display); font-size: 26px; line-height: 1.3; margin
 }
 .opt:hover { border-color: var(--accent); }
 .opt[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.fcfeat { margin-bottom: 6px; }
+.fcfeat .opt { font-weight: 700; }
 :root[data-theme="dark"] .opt[aria-pressed="true"] { color: #0c1a22; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt[aria-pressed="true"] { color: #0c1a22; } }
 .opt:focus-visible, .search:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -784,10 +786,11 @@ details.ledemore .lede { margin-top: 4px; }
   </section>
   <section class="near shisetsu" id="shisetsu" aria-label="施設をさがす" data-src="/tools/facilities.json?v=063d2e2550">
     <h2>施設をさがす</h2>
-    <ul class="points"><li><span class="pi">🏛</span><span>横浜市内の公園・図書館・地区センター・コミュニティハウス・子育て支援拠点・スポーツセンター・プール・地域ケアプラザなどを、区や名前・町名で探せます。</span></li>
-      <li><span class="pi">📍</span><span>住所・電話・地図のリンクを出します。開館日や時間は施設ごとに違うので、出かける前に各施設に確かめてください。</span></li>
-      <li><span class="pi">🗺</span><span>区ごとの一覧は<a href="/area/">区ごとの施設・遊び場</a>のページでも見られます。</span></li></ul>
-    <div class="nctl"><input class="search" id="fc-q" type="search" placeholder="例：公園の名前、図書館、町名" aria-label="施設を探す"></div>
+    <ul class="points"><li><span class="pi">🚼</span><span>いちばん上のボタンで、おむつ交換台・授乳室・調乳のお湯・電子レンジのある施設・お店をすぐに出せます。</span></li>
+      <li><span class="pi">🏛</span><span>横浜市内の公園・図書館・地区センター・コミュニティハウス・子育て支援拠点・スポーツセンター・プール・地域ケアプラザなどを、区や名前・町名で探せます。</span></li>
+      <li><span class="pi">📍</span><span>住所・電話・地図のリンクを出します。開館日や時間は施設ごとに違うので、出かける前に各施設に確かめてください。</span></li></ul>
+    <div class="nctl"><input class="search" id="fc-q" type="search" placeholder="例：モールの名前、公園、図書館、町名" aria-label="施設を探す"></div>
+    <div class="opts fcfeat" id="fc-feat" role="group" aria-label="赤ちゃん設備で探す"><button type="button" class="opt" disabled>🚼 おむつ交換台</button><button type="button" class="opt" disabled>🍼 授乳室</button><button type="button" class="opt" disabled>♨️ 調乳のお湯</button><button type="button" class="opt" disabled>🍲 電子レンジ</button></div>
     <div class="opts" id="fc-ward" role="group" aria-label="区で絞る"></div>
     <div class="opts" id="fc-type" role="group" aria-label="種類で絞る"></div>
     <p class="note" id="fc-n"></p>
@@ -1040,6 +1043,6 @@ details.ledemore .lede { margin-top: 4px; }
 </div>
 
 <script src="js/data.js?v=da0f8ecd96" defer></script>
-<script src="js/app.js?v=e56eb42a3e" defer></script>
+<script src="js/app.js?v=c4ad9730a6" defer></script>
 </body>
 </html>

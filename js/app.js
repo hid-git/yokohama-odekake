@@ -1515,8 +1515,10 @@ function renderGkQuiz(){
 }
 
 // ---- 施設をさがす（タブ「🏛 施設をさがす」）。tools/facilities.json（市の公園・図書館など）と、EVENTS の通年施設（地区センター・子育て支援拠点など）をまとめて探す ----
-var FC = { rows: null, q: "", ward: "", type: "", toilet: false };
-const FC_TYPE = { park: "公園", chiku: "地区センター", kyoten: "子育て支援拠点・親子の広場", hiroba: "子育てひろば（保育園の園庭開放）", log: "こどもログハウス", library: "図書館", community: "コミュニティハウス", sports: "スポーツセンター", pool: "屋内プール", outdoor: "野外活動センター", careplaza: "地域ケアプラザ", spot: "博物館・動物園など", baby: "授乳室・おむつ替えのある施設・お店", pool_summer: "屋外プール（夏）" };
+var FC = { rows: null, q: "", ward: "", type: "", toilet: false, feat: "" };
+// 赤ちゃん設備で探すボタン（種類の列の先頭に出す。サイトのはじまりの「おむつ替え・授乳室・お湯・レンジ」を真っ先に。利用者の希望、2026年12月6日）
+const FC_FEAT = [["d", "🚼 おむつ交換台"], ["f", "🍼 授乳室"], ["w", "♨️ 調乳のお湯"], ["mw", "🍲 電子レンジ"]];
+const FC_TYPE = { baby: "授乳室・おむつ替えのある施設・お店", park: "公園", chiku: "地区センター", kyoten: "子育て支援拠点・親子の広場", hiroba: "子育てひろば（保育園の園庭開放）", log: "こどもログハウス", library: "図書館", community: "コミュニティハウス", sports: "スポーツセンター", pool: "屋内プール", outdoor: "野外活動センター", careplaza: "地域ケアプラザ", spot: "博物館・動物園など", pool_summer: "屋外プール（夏）" };
 function fcEvType(e){ const t = e.t; if (/地区センター/.test(t)) return "chiku"; if (/子育て支援拠点|つどいの広場|親子の広場|おやこの広場|子育てひろば/.test(t)) return "kyoten"; if (/ログハウス/.test(t)) return "log"; if (/公園|プレイパーク/.test(t)) return "park"; return "spot"; }
 function fcLoad(){
   const sec = document.getElementById("shisetsu"); if (!sec || !FC || FC.rows || FC.loading) return;
@@ -1532,7 +1534,7 @@ function fcLoad(){
     const seen = new Set(all.map(r => r.name));
     if (typeof BABY !== "undefined") Object.entries(BABY).forEach(([k, list]) => list.forEach(x => { if (seen.has(x.n)) return; seen.add(x.n);
       const has = [x.d && "おむつ替え", x.f && "授乳室", x.w && "お湯", x.mw && "電子レンジ"].filter(Boolean).join("・");
-      all.push({ type: "baby", ward: "", area: areaName(k), name: x.n, addr: "", tel: "", hours: "", closed: "", kids: has ? has + "あり" : "", note: x.where || "", spot: hashId(x.n), src: x.url || "" }); }));
+      all.push({ type: "baby", ward: "", area: areaName(k), feat: { d: !!x.d, f: !!x.f, w: !!x.w, mw: x.mw === true }, name: x.n, addr: "", tel: "", hours: "", closed: "", kids: has ? has + "あり" : "", note: x.where || "", spot: hashId(x.n), src: x.url || "" }); }));
     FC.rows = all;
     renderFc();
   }).catch(() => { document.getElementById("fc-out").innerHTML = '<p class="note">読み込めませんでした。<a href="/area/">区ごとの施設・遊び場</a>をご覧ください。</p>'; });
@@ -1541,6 +1543,7 @@ function fcMatch(r, skip){
   if (skip !== "ward" && FC.ward && r.ward !== FC.ward) return false;
   if (skip !== "type" && FC.type && r.type !== FC.type) return false;
   if (FC.toilet && r.toilet !== true) return false;
+  if (skip !== "feat" && FC.feat && !(r.feat && r.feat[FC.feat])) return false;
   if (FC.q) { const q = gkNorm(FC.q); if (q && !gkNorm([r.name, r.addr, r.ward, r.area, FC_TYPE[r.type], r.kind].join(" ")).includes(q)) return false; }
   return true;
 }
@@ -1548,10 +1551,11 @@ function renderFc(){
   const rows = FC.rows; if (!rows) return;
   const opt = (k, v, label, n) => `<button type="button" class="opt" data-fc="${k}" data-v="${esc(v)}" aria-pressed="${FC[k] === v}">${esc(label)}${n === undefined ? "" : ` <small>${n}</small>`}</button>`;
   document.getElementById("fc-ward").innerHTML = opt("ward", "", "すべての区") + WARD_ORDER.map(w => { const n = rows.filter(r => r.ward === w && fcMatch(r, "ward")).length; return n ? opt("ward", w, w.replace(/区$/, ""), n) : ""; }).join("");
+  document.getElementById("fc-feat").innerHTML = FC_FEAT.map(([k, label]) => opt("feat", k, label, rows.filter(r => r.feat && r.feat[k]).length)).join("");
   document.getElementById("fc-type").innerHTML = opt("type", "", "すべての種類") + Object.keys(FC_TYPE).map(t => { const n = rows.filter(r => r.type === t && fcMatch(r, "type")).length; return n ? opt("type", t, FC_TYPE[t], n) : ""; }).join("");
   { document.getElementById("fc-type").insertAdjacentHTML("beforeend", (FC.type === "park" || FC.toilet) ? `<button type="button" class="opt" data-fctoilet="1" aria-pressed="${FC.toilet}">🚻 トイレがある所だけ</button>` : ""); }
   const out = document.getElementById("fc-out"), nEl = document.getElementById("fc-n");
-  if (!FC.ward && !FC.q && !FC.type && !FC.toilet) { nEl.textContent = `全${rows.length}か所`; out.innerHTML = `<p class="note">区か種類を選ぶか、名前で探してください。区ごとの一覧は<a href="/area/">区ごとの施設・遊び場</a>でも見られます。</p>`; return; }
+  if (!FC.ward && !FC.q && !FC.type && !FC.toilet && !FC.feat) { nEl.textContent = `全${rows.length}か所`; out.innerHTML = `<p class="note">区か種類を選ぶか、名前で探してください。区ごとの一覧は<a href="/area/">区ごとの施設・遊び場</a>でも見られます。</p>`; return; }
   const hit = rows.filter(r => fcMatch(r)); nEl.textContent = `${hit.length}か所`;
   const show = hit.slice(0, 120);
   const card = r => { const mq = encodeURIComponent(r.addr ? `横浜市${r.ward}${r.addr}` : `横浜市${r.ward} ${r.name.replace(/（.*$/, "")}`);
@@ -1566,7 +1570,7 @@ function renderFc(){
     let tq = null;
     sec.addEventListener("click", ev => {
       const tb = ev.target.closest("button.opt[data-fctoilet]"); if (tb) { FC.toilet = !FC.toilet; renderFc(); if (FC.toilet) track("shisetsu", "トイレあり", document.getElementById("fc-n").textContent); return; }
-      const b = ev.target.closest("button.opt[data-fc]"); if (b) { const k = b.dataset.fc, v = b.dataset.v; FC[k] = FC[k] === v ? "" : v; renderFc(); if (v) track("shisetsu", k + "：" + v, document.getElementById("fc-n").textContent); return; }
+      const b = ev.target.closest("button.opt[data-fc]"); if (b) { const k = b.dataset.fc, v = b.dataset.v; FC[k] = FC[k] === v ? "" : v; if (k === "feat" && FC.feat) { FC.ward = ""; FC.type = ""; FC.toilet = false; } else if (k !== "feat" && FC[k] && FC.feat && (k === "ward" || (k === "type" && v !== "baby"))) FC.feat = ""; renderFc(); if (v) track("shisetsu", k + "：" + v, document.getElementById("fc-n").textContent); return; }
       const a = ev.target.closest("a[data-fc-out]"); if (a) track("shisetsu_open", a.dataset.fcOut);
     });
     const q = document.getElementById("fc-q");
