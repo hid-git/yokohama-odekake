@@ -6737,6 +6737,15 @@
    "name": "海上保安資料館 横浜館（本物の工作船の展示・入館無料）",
    "type": "TouristAttraction"
   },
+  "isryt9": {
+   "added": "2026-12-06",
+   "chars": 1336,
+   "hash": "5d8f4215e78e",
+   "lastmod": "2026-12-06",
+   "links": 9,
+   "name": "かがやきおもちゃ館（泉区・平日のおもちゃの部屋）",
+   "type": "TouristAttraction"
+  },
   "itv7nb": {
    "added": "2026-11-17",
    "chars": 1387,
@@ -8899,7 +8908,7 @@
  "gakudo": {
   "area/": {
    "chars": 2622,
-   "hash": "9d78cd08db91",
+   "hash": "5150f01f48e2",
    "lastmod": "2026-12-06",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -8938,10 +8947,10 @@
    "type": "CollectionPage"
   },
   "area/izumi/": {
-   "chars": 8504,
-   "hash": "93d909707a36",
+   "chars": 8609,
+   "hash": "c3fbebafd7d8",
    "lastmod": "2026-12-06",
-   "links": 26,
+   "links": 27,
    "name": "泉区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -9227,7 +9236,7 @@
   },
   "matome/": {
    "chars": 924,
-   "hash": "72c3564f7bb7",
+   "hash": "77598ac2cc23",
    "lastmod": "2026-12-06",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -9266,10 +9275,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 61926,
-   "hash": "e7aa7923d0a0",
+   "chars": 62097,
+   "hash": "0fe5b197eed0",
    "lastmod": "2026-12-06",
-   "links": 404,
+   "links": 405,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -10095,6 +10104,7 @@
   "igsi7k": "765fbe60f5a3",
   "ikx95a": "d80dd0cf97fa",
   "ipp5sb": "2f4d722bcd29",
+  "isryt9": "860a7d39e855",
   "itv7nb": "fa371157df92",
   "iu258k": "d4d9a2b9b6f6",
   "izfork": "4b16fd2c18fb",
@@ -13138,10 +13148,10 @@
   },
   "1m4z3z8": {
    "added": "2026-11-12",
-   "chars": 1205,
-   "hash": "99838fce892d",
+   "chars": 1251,
+   "hash": "d1e43de4c158",
    "lastmod": "2026-12-06",
-   "links": 7,
+   "links": 8,
    "name": "ゆめが丘ソラトス（ゆめが丘駅直結）",
    "type": "ShoppingCenter"
   },
@@ -15703,10 +15713,10 @@
   },
   "hmla7w": {
    "added": "2026-11-30",
-   "chars": 3872,
-   "hash": "70ec262898ce",
+   "chars": 3918,
+   "hash": "ec4a907a9d77",
    "lastmod": "2026-12-06",
-   "links": 231,
+   "links": 232,
    "name": "市営地下鉄 中田駅",
    "type": "Place"
   },
