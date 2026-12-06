@@ -5,7 +5,8 @@
   python3 tools/x_post.py stop    … 中止の速報（EVENTS の stop に新しく足された日を投稿）
   python3 tools/x_post.py seed    … いまある stop を「投稿済み」にするだけ（最初の1回・大量投稿を防ぐ）
 
-鍵（X_API_KEY・X_API_SECRET・X_ACCESS_TOKEN・X_ACCESS_SECRET）が環境変数にないとき、
+鍵（OAuth 2.0：X_CLIENT_ID・X_CLIENT_SECRET・X_REFRESH_TOKEN。2026年12月以降に作ったアプリはこちら。
+古いアプリの OAuth 1.0a：X_API_KEY・X_API_SECRET・X_ACCESS_TOKEN・X_ACCESS_SECRET）が環境変数にないとき、
 または X_DRY_RUN=1 のときは、投稿せずに文を表示するだけ（tools/x_posted.json も変えない）。
 投稿したものは tools/x_posted.json に残し、同じものを二度投稿しない。
 文はデータ（js/data.js）にあることだけで作る（推測しない）。
@@ -119,15 +120,58 @@ def oauth_header(method, url, keys):
     return "OAuth " + ", ".join(f'{q(k)}="{q(v)}"' for k, v in sorted(p.items()))
 
 
+_BEARER = None
+
+
+def oauth2_bearer():
+    """OAuth 2.0（ユーザー認証）のアクセストークンを、保存してあるリフレッシュトークンから作る。
+    2026年12月1日以降に作ったXのアプリは OAuth 1.0a が使えないため（Developer Console の表示）。
+    リフレッシュトークンは使うたびに新しいものに替わる（古いものは使えなくなる）ので、
+    受け取った新しいものをすぐ GitHub の Secrets（X_REFRESH_TOKEN）に入れ直す（GH_TOKEN＝GH_PAT が要る）。"""
+    global _BEARER
+    if _BEARER:
+        return _BEARER
+    cid, sec, rt = (os.environ.get(k, "") for k in ("X_CLIENT_ID", "X_CLIENT_SECRET", "X_REFRESH_TOKEN"))
+    body = urllib.parse.urlencode({"grant_type": "refresh_token", "refresh_token": rt, "client_id": cid}).encode()
+    auth = base64.b64encode(f"{cid}:{sec}".encode()).decode()
+    req = urllib.request.Request("https://api.x.com/2/oauth2/token", data=body, method="POST",
+                                 headers={"Authorization": f"Basic {auth}", "Content-Type": "application/x-www-form-urlencoded"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            j = json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"Xのトークンの更新に失敗 {e.code}: {e.read().decode()[:300]}（tools/x-oauth-apps-script.gs でもう一度許可して X_REFRESH_TOKEN を入れ直す）")
+    new_rt = j.get("refresh_token")
+    if new_rt and new_rt != rt:
+        repo = os.environ.get("GITHUB_REPOSITORY", "hid-git/yokohama-odekake")
+        r = subprocess.run(["gh", "secret", "set", "X_REFRESH_TOKEN", "--repo", repo], input=new_rt, text=True, capture_output=True)
+        if r.returncode != 0:
+            print("注意：新しい X_REFRESH_TOKEN を Secrets に保存できなかった（GH_PAT を確かめる）。次の回は許可のやり直しが要る:", r.stderr[:300], file=sys.stderr)
+        else:
+            print("X_REFRESH_TOKEN を新しいものに入れ直した")
+    _BEARER = j["access_token"]
+    return _BEARER
+
+
+def has_keys():
+    o2 = all(os.environ.get(k) for k in ("X_CLIENT_ID", "X_CLIENT_SECRET", "X_REFRESH_TOKEN"))
+    o1 = all(os.environ.get(k) for k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"))
+    return "oauth2" if o2 else ("oauth1" if o1 else None)
+
+
 def post(text):
-    names = ["X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"]
-    keys = {k: os.environ.get(k, "") for k in names}
-    if os.environ.get("X_DRY_RUN") == "1" or not all(keys.values()):
+    mode = has_keys()
+    if os.environ.get("X_DRY_RUN") == "1" or not mode:
         print("---- 投稿しない（DRY RUN／鍵なし）----\n" + text + f"\n（{weighted_len(text)}/280）")
         return False
     url = "https://api.x.com/2/tweets"
+    if mode == "oauth2":
+        authz = f"Bearer {oauth2_bearer()}"
+    else:
+        keys = {k: os.environ[k] for k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET")}
+        authz = oauth_header("POST", url, keys)
     req = urllib.request.Request(url, data=json.dumps({"text": text}).encode(), method="POST",
-                                 headers={"Authorization": oauth_header("POST", url, keys), "Content-Type": "application/json"})
+                                 headers={"Authorization": authz, "Content-Type": "application/json"})
     try:
         with urllib.request.urlopen(req, timeout=30) as r:
             print("投稿しました:", r.read().decode()[:300])

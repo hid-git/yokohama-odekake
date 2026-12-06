@@ -5,7 +5,9 @@
 #   金曜 18:30            Instagram：social/weekly/金曜の日付/reel.mp4 と ig_caption.txt でリール
 #   月曜 10:00            Instagram のアクセストークンを延ばして Secrets に入れ直す
 # 鍵（Settings → Secrets and variables → Actions → Secrets）：
-#   X_API_KEY / X_API_SECRET / X_ACCESS_TOKEN / X_ACCESS_SECRET、IG_TOKEN、LINE_TOKEN、GH_PAT（IG_TOKEN を入れ直す用）
+#   X は X_CLIENT_ID / X_CLIENT_SECRET / X_REFRESH_TOKEN（OAuth 2.0。2026年12月以降のアプリ。最初の許可は tools/x-oauth-apps-script.gs）
+#   （古いアプリなら X_API_KEY / X_API_SECRET / X_ACCESS_TOKEN / X_ACCESS_SECRET）、IG_TOKEN、LINE_TOKEN、
+#   GH_PAT（X_REFRESH_TOKEN・IG_TOKEN を入れ直す用。Fine-grained token、このリポジトリの Secrets: Read and write）
 # 鍵がないものは投稿せず、文をログに出すだけ。止めたいときは Variables に X_PAUSE=1 / IG_PAUSE=1 / LINE_PAUSE=1。
 # その金曜だけ止めたいときは social/weekly/金曜の日付/HOLD というファイルを置く。
 name: SNS auto post
@@ -45,6 +47,9 @@ jobs:
       X_API_SECRET: ${{ secrets.X_API_SECRET }}
       X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
       X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+      X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+      X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
+      X_REFRESH_TOKEN: ${{ secrets.X_REFRESH_TOKEN }}
       IG_TOKEN: ${{ secrets.IG_TOKEN }}
       LINE_TOKEN: ${{ secrets.LINE_TOKEN }}
       HAS_GH_PAT: ${{ secrets.GH_PAT != '' }}
@@ -76,6 +81,8 @@ jobs:
           python3 -m pip install -q pillow
       - name: X
         if: vars.X_PAUSE != '1' && contains(fromJSON('["daily","stop","seed"]'), steps.t.outputs.task)
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}   # X_REFRESH_TOKEN を入れ直すため
         run: python3 tools/x_post.py ${{ steps.t.outputs.task }}
       - name: Instagram stories
         if: vars.IG_PAUSE != '1' && env.IG_TOKEN != '' && contains(fromJSON('["daily","stop","seed"]'), steps.t.outputs.task)
@@ -100,7 +107,7 @@ jobs:
         run: |
           b() { [ -n "$1" ] && echo true || echo false; }
           printf '{\n "x": %s,\n "ig": %s,\n "line": %s,\n "ig_refresh": %s\n}\n' \
-            "$(b "$X_ACCESS_SECRET")" "$(b "$IG_TOKEN")" "$(b "$LINE_TOKEN")" "$HAS_GH_PAT" > tools/social_status.json
+            "$(b "$X_ACCESS_SECRET$X_REFRESH_TOKEN")" "$(b "$IG_TOKEN")" "$(b "$LINE_TOKEN")" "$HAS_GH_PAT" > tools/social_status.json
       - name: Save what was posted
         if: always()
         run: |
