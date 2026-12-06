@@ -1,0 +1,230 @@
+#!/usr/bin/env python3
+"""KidsTrip の X（旧Twitter）自動投稿。GitHub Actions（.github/workflows/x-post.yml）から動く。
+
+  python3 tools/x_post.py daily   … 1日1回のイベント紹介（近い日のイベントから1件を選ぶ）
+  python3 tools/x_post.py stop    … 中止の速報（EVENTS の stop に新しく足された日を投稿）
+  python3 tools/x_post.py seed    … いまある stop を「投稿済み」にするだけ（最初の1回・大量投稿を防ぐ）
+
+鍵（X_API_KEY・X_API_SECRET・X_ACCESS_TOKEN・X_ACCESS_SECRET）が環境変数にないとき、
+または X_DRY_RUN=1 のときは、投稿せずに文を表示するだけ（tools/x_posted.json も変えない）。
+投稿したものは tools/x_posted.json に残し、同じものを二度投稿しない。
+文はデータ（js/data.js）にあることだけで作る（推測しない）。
+"""
+import base64, datetime as dt, hashlib, hmac, json, os, random, subprocess, sys, time, urllib.parse, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+STATE = ROOT / "tools" / "x_posted.json"
+SITE = "https://kidstrip.jp"
+JST = dt.timezone(dt.timedelta(hours=9))
+WEEK = "月火水木金土日"
+TAGS = "#横浜イベント #子連れおでかけ"
+
+
+def load_events():
+    js = (r"const fs=require('fs'),vm=require('vm');const c={};vm.createContext(c);"
+          r"vm.runInContext(fs.readFileSync('js/data.js','utf8')+';globalThis.E=EVENTS',c);"
+          r"process.stdout.write(JSON.stringify(c.E))")
+    out = subprocess.run(["node", "-e", js], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+    return json.loads(out)
+
+
+def event_ids():
+    pages = json.loads((ROOT / "tools" / "pages.json").read_text(encoding="utf-8"))
+    ids = {}
+    for pid, v in pages.get("event", {}).items():
+        ids.setdefault(v.get("name"), pid)
+    return ids
+
+
+def to_date(md, today):
+    m, d = map(int, md.split("/"))
+    x = dt.date(today.year, m, d)
+    if x < today - dt.timedelta(days=180):
+        x = dt.date(today.year + 1, m, d)
+    return x
+
+
+def label(x):
+    return f"{x.month}/{x.day}({WEEK[x.weekday()]})"
+
+
+def weighted_len(s):
+    # X の文字数：URL は23字、全角などは2として数える（上限280）
+    import re
+    n = 0
+    parts = re.split(r"(https?://\S+)", s)
+    for p in parts:
+        if p.startswith("http"):
+            n += 23
+        else:
+            for ch in p:
+                o = ord(ch)
+                n += 1 if (o <= 0x10FF or 0x2000 <= o <= 0x200D or 0x2010 <= o <= 0x201F or 0x2032 <= o <= 0x2037) else 2
+    return n
+
+
+def fit(lines, url, limit=280):
+    """lines を上から入るだけ入れ、最後に URL とタグ。入らない行は短くする。"""
+    tail = f"\n{url}\n{TAGS}"
+    out = []
+    for ln in lines:
+        trial = "\n".join(out + [ln]) + tail
+        if weighted_len(trial) <= limit:
+            out.append(ln)
+            continue
+        # 短くして入れられるなら入れる
+        room = limit - weighted_len("\n".join(out + [""]) + tail) - 2
+        cut = ""
+        for ch in ln:
+            if weighted_len(cut + ch) > room:
+                break
+            cut += ch
+        if len(cut) >= 8:
+            out.append(cut + "…")
+        break
+    return "\n".join(out) + tail
+
+
+def url_for(ev, ids, campaign):
+    pid = ev.get("id") or ids.get(ev["t"])
+    path = f"/event/{pid}/" if pid else "/"
+    return f"{SITE}{path}?utm_source=x&utm_campaign={campaign}"
+
+
+def short(s, n=60):
+    s = (s or "").strip()
+    return s if len(s) <= n else s[:n] + "…"
+
+
+# ---- X API（OAuth 1.0a ユーザー認証で POST /2/tweets） ----
+def oauth_header(method, url, keys):
+    p = {
+        "oauth_consumer_key": keys["X_API_KEY"], "oauth_nonce": base64.b16encode(os.urandom(16)).decode(),
+        "oauth_signature_method": "HMAC-SHA1", "oauth_timestamp": str(int(time.time())),
+        "oauth_token": keys["X_ACCESS_TOKEN"], "oauth_version": "1.0",
+    }
+    q = lambda s: urllib.parse.quote(s, safe="~")
+    base = "&".join([method, q(url), q("&".join(f"{q(k)}={q(v)}" for k, v in sorted(p.items())))])
+    key = f"{q(keys['X_API_SECRET'])}&{q(keys['X_ACCESS_SECRET'])}"
+    p["oauth_signature"] = base64.b64encode(hmac.new(key.encode(), base.encode(), hashlib.sha1).digest()).decode()
+    return "OAuth " + ", ".join(f'{q(k)}="{q(v)}"' for k, v in sorted(p.items()))
+
+
+def post(text):
+    names = ["X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET"]
+    keys = {k: os.environ.get(k, "") for k in names}
+    if os.environ.get("X_DRY_RUN") == "1" or not all(keys.values()):
+        print("---- 投稿しない（DRY RUN／鍵なし）----\n" + text + f"\n（{weighted_len(text)}/280）")
+        return False
+    url = "https://api.x.com/2/tweets"
+    req = urllib.request.Request(url, data=json.dumps({"text": text}).encode(), method="POST",
+                                 headers={"Authorization": oauth_header("POST", url, keys), "Content-Type": "application/json"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            print("投稿しました:", r.read().decode()[:300])
+            return True
+    except urllib.error.HTTPError as e:
+        print("投稿に失敗:", e.code, e.read().decode()[:500], file=sys.stderr)
+        raise
+
+
+def load_state():
+    if STATE.exists():
+        return json.loads(STATE.read_text(encoding="utf-8"))
+    return {"daily": {}, "stop": []}
+
+
+def save_state(st):
+    STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
+
+
+def pick_daily(events, ids, today, posted_ids):
+    cands = []
+    for e in events:
+        if e.get("kind") != "limited" or e.get("officialOnly") or e.get("noShare"):
+            continue
+        if e["t"] in posted_ids or (ids.get(e["t"]) in posted_ids):
+            continue
+        for md in e.get("days", []):
+            x = to_date(md, today)
+            gap = (x - today).days
+            if not 0 <= gap <= 6 or (e.get("stop") or {}).get(md):
+                continue
+            sc = 0
+            sc += 3 if x.weekday() >= 5 else 0          # 週末を優先
+            sc += 2 if gap <= 1 else (1 if gap <= 3 else 0)
+            sc += 2 if e.get("price") == "free" else 0
+            sc += 1 if e.get("resv") is False else 0
+            sc += 1 if (e.get("age") or [99])[0] <= 2 else 0
+            sc += 2 if (e.get("age") or [0, 99])[-1] <= 12 else 0   # 子ども向けのものを優先
+            sc += 1 if e.get("place", "").startswith("屋内") else 0
+            cands.append((sc, random.random(), x, md, e))
+            break
+    cands.sort(key=lambda c: (-c[0], c[1]))
+    return cands[0] if cands else None
+
+
+def daily(events, ids, st, today):
+    key = today.isoformat()
+    if key in st["daily"]:
+        print("今日はもう投稿済み:", st["daily"][key])
+        return False
+    posted = set(st["daily"].values())
+    c = pick_daily(events, ids, today, posted)
+    if not c:
+        print("投稿できるイベントがない")
+        return False
+    _, _, x, md, e = c
+    when = "今日" if x == today else ("あした" if (x - today).days == 1 else "")
+    head = f"📅 {when}{label(x)} {e['t']}"
+    price = "無料" if e.get("price") == "free" else short(e.get("priceText"), 14)
+    info = "・".join(filter(None, [e.get("ward"), price, short(e.get("ageText"), 14)]))
+    lines = [head, info, short(e.get("sum"), 70)]
+    text = fit(lines, url_for(e, ids, "daily"))
+    if post(text):
+        st["daily"][key] = ids.get(e["t"]) or e["t"]
+        return True
+    return False
+
+
+def stops(events, ids, st, today, seed=False):
+    done = set(st["stop"])
+    changed = False
+    for e in events:
+        for md, why in (e.get("stop") or {}).items():
+            k = f"{ids.get(e['t']) or e['t']}|{md}"
+            if k in done:
+                continue
+            x = to_date(md, today)
+            if seed or x < today:
+                st["stop"].append(k); done.add(k); changed = True
+                continue
+            lines = [f"⛔ 速報：{label(x)}の「{e['t']}」は{why}", "（主催・会場の公式の発表より）"]
+            text = fit(lines, url_for(e, ids, "stop"))
+            if post(text):
+                st["stop"].append(k); done.add(k); changed = True
+    return changed
+
+
+def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else "daily"
+    today = dt.datetime.now(JST).date()
+    events, ids, st = load_events(), event_ids(), load_state()
+    if mode == "daily":
+        ch = daily(events, ids, st, today)
+    elif mode == "stop":
+        ch = stops(events, ids, st, today)
+    elif mode == "seed":
+        ch = stops(events, ids, st, today, seed=True) or not STATE.exists()
+    else:
+        sys.exit("mode は daily / stop / seed")
+    # 古い記録は60日で消す
+    lim = (today - dt.timedelta(days=60)).isoformat()
+    st["daily"] = {k: v for k, v in st["daily"].items() if k >= lim}
+    if ch:
+        save_state(st)
+
+
+if __name__ == "__main__":
+    main()
