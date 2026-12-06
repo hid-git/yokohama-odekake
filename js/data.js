@@ -2742,6 +2742,7 @@ const VENUE_GEO = [
 // 番地まで揃ったときだけ書く（「みなとみらい2-3」のような途中までの住所は入れない）。名前で自動に突き合わせない（1件ずつ目で確かめる）。郵便番号も公式にあるものだけ。
 // ward＝区、st＝区より後ろ（番地・建物名）、zip＝郵便番号、src＝確かめたページ、checked＝確かめた日、via＝利用者が送ってくれた内容のときに書く
 const SPOT_ADDR = {
+  "市営地下鉄 舞岡駅": { zip:"244-0813", ward:"戸塚区", st:"舞岡町771", src:"https://www.ecomo-rakuraku.jp/ja/station/%E8%88%9E%E5%B2%A1/", via:"らくらくおでかけネットの駅のページの所在地（舞岡町771）と、利用者が送った郵便番号つきの住所（2026年12月6日）", checked:"2026-12-06" },
   "BOOKOFF SUPER BAZAAR 綱島樽町店": { zip:"222-0001", ward:"港北区", st:"樽町3-12-25", src:"https://www.bookoff.co.jp/shop/shop20467.html", via:"BOOKOFF公式の店舗ページ（利用者が送った本文とURL）", checked:"2026-12-06" },
   "イオンスタイル東戸塚（3F キッズとベビーのフロア「KIDS REPUBLIC」）": { zip:"244-8528", ward:"戸塚区", st:"品濃町535-1", src:"https://www.aeon.com/store/イオン/イオンスタイル東戸塚/", via:"イオンスタイル東戸塚 公式の店舗ページの下の住所（利用者が送った本文）", checked:"2026-12-06" },
   "アピタテラス横浜綱島": { zip:"223-0052", ward:"港北区", st:"綱島東4-3-17", src:"https://apita-terrace.com/guide/", via:"アピタテラス横浜綱島 公式の施設案内・交通アクセスのページの住所（利用者が送った本文）", checked:"2026-12-06" },
