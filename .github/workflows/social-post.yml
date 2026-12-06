@@ -1,0 +1,111 @@
+# KidsTrip の SNS 自動投稿（X・Instagram・LINE）。くわしくは CLAUDE.md の「SNSの自動投稿」。
+#   毎朝 7:30（日本時間）  X：イベント紹介1件 → Instagram：同じイベントのストーリーズ
+#   js/data.js の push     X・Instagram：新しく足された中止（stop）の速報
+#   金曜 17:30            LINE：social/weekly/金曜の日付/line.txt を友だち全員に配信
+#   金曜 18:30            Instagram：social/weekly/金曜の日付/reel.mp4 と ig_caption.txt でリール
+#   月曜 10:00            Instagram のアクセストークンを延ばして Secrets に入れ直す
+# 鍵（Settings → Secrets and variables → Actions → Secrets）：
+#   X_API_KEY / X_API_SECRET / X_ACCESS_TOKEN / X_ACCESS_SECRET、IG_TOKEN、LINE_TOKEN、GH_PAT（IG_TOKEN を入れ直す用）
+# 鍵がないものは投稿せず、文をログに出すだけ。止めたいときは Variables に X_PAUSE=1 / IG_PAUSE=1 / LINE_PAUSE=1。
+# その金曜だけ止めたいときは social/weekly/金曜の日付/HOLD というファイルを置く。
+name: SNS auto post
+
+on:
+  schedule:
+    - cron: "30 22 * * *"   # 7:30 JST 毎日
+    - cron: "30 8 * * 5"    # 17:30 JST 金曜
+    - cron: "30 9 * * 5"    # 18:30 JST 金曜
+    - cron: "0 1 * * 1"     # 10:00 JST 月曜
+  push:
+    branches: [main]
+    paths: ["js/data.js"]
+  workflow_dispatch:
+    inputs:
+      task:
+        description: "daily / stop / line / reel / refresh / seed"
+        default: "daily"
+        required: true
+      dry_run:
+        description: "1 なら投稿せずに文を表示するだけ"
+        default: "1"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sns-post
+  cancel-in-progress: false
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    env:
+      X_API_KEY: ${{ secrets.X_API_KEY }}
+      X_API_SECRET: ${{ secrets.X_API_SECRET }}
+      X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+      X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
+      IG_TOKEN: ${{ secrets.IG_TOKEN }}
+      LINE_TOKEN: ${{ secrets.LINE_TOKEN }}
+      HAS_GH_PAT: ${{ secrets.GH_PAT != '' }}
+      DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || '0' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Decide task
+        id: t
+        run: |
+          case "${{ github.event_name }}:${{ github.event.schedule }}" in
+            workflow_dispatch:*) T="${{ inputs.task }}" ;;
+            push:*) T=stop ;;
+            *"30 22 * * *") T=daily ;;
+            *"30 8 * * 5") T=line ;;
+            *"30 9 * * 5") T=reel ;;
+            *"0 1 * * 1") T=refresh ;;
+            *) T=none ;;
+          esac
+          echo "task=$T" >> "$GITHUB_OUTPUT"
+          echo "X_DRY_RUN=$DRY" >> "$GITHUB_ENV"; echo "IG_DRY_RUN=$DRY" >> "$GITHUB_ENV"; echo "LINE_DRY_RUN=$DRY" >> "$GITHUB_ENV"
+          echo "やること：$T（dry_run=$DRY）"
+      - name: Fonts for Instagram images
+        if: env.IG_TOKEN != '' && contains(fromJSON('["daily","stop","seed"]'), steps.t.outputs.task)
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-cjk >/dev/null
+          python3 -m pip install -q pillow
+      - name: X
+        if: vars.X_PAUSE != '1' && contains(fromJSON('["daily","stop","seed"]'), steps.t.outputs.task)
+        run: python3 tools/x_post.py ${{ steps.t.outputs.task }}
+      - name: Instagram stories
+        if: vars.IG_PAUSE != '1' && env.IG_TOKEN != '' && contains(fromJSON('["daily","stop","seed"]'), steps.t.outputs.task)
+        run: python3 tools/ig_post.py ${{ steps.t.outputs.task }}
+      - name: LINE weekly
+        if: vars.LINE_PAUSE != '1' && steps.t.outputs.task == 'line'
+        run: python3 tools/line_post.py weekly
+      - name: Instagram reel
+        if: vars.IG_PAUSE != '1' && steps.t.outputs.task == 'reel'
+        run: python3 tools/ig_post.py reel
+      - name: Refresh Instagram token
+        if: steps.t.outputs.task == 'refresh' && env.IG_TOKEN != ''
+        env:
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then echo "GH_PAT がないので延ばせない（IG_TOKEN は60日で切れる）"; exit 1; fi
+          NEW=$(python3 tools/ig_post.py refresh)
+          echo "::add-mask::$NEW"
+          printf '%s' "$NEW" | gh secret set IG_TOKEN --repo "$GITHUB_REPOSITORY"
+      - name: Status (which keys are set)
+        if: always()
+        run: |
+          b() { [ -n "$1" ] && echo true || echo false; }
+          printf '{\n "x": %s,\n "ig": %s,\n "line": %s,\n "ig_refresh": %s\n}\n' \
+            "$(b "$X_ACCESS_SECRET")" "$(b "$IG_TOKEN")" "$(b "$LINE_TOKEN")" "$HAS_GH_PAT" > tools/social_status.json
+      - name: Save what was posted
+        if: always()
+        run: |
+          for f in tools/x_posted.json tools/ig_posted.json tools/line_sent.json tools/social_status.json; do [ -f "$f" ] && git add "$f"; done
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name=kidstrip-bot -c user.email=info@kidstrip.jp commit -q -m "SNSに投稿した記録を更新（自動）"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
+          exit 1

@@ -730,3 +730,4 @@
 | 2026-12-06 | 利用者との作業 | 朝 | いずみ苗場の会（かがやきおもちゃ館）を sources.md に追加。12月のカレンダーは画像で読めず |
 | 2026-12-06 | 利用者との作業 | 朝 | かがやきおもちゃ館（泉区、平日10〜15時）を12月の開館予定カレンダー（利用者が送った画面）から追加。土日祝は開いていないので週末の一覧には出さない |
 | 2026-12-06 | 利用者との作業 | 朝 | Xの自動投稿（毎朝のイベント紹介1件・中止の速報）を GitHub Actions で用意（tools/x_post.py・.github/workflows/x-post.yml）。鍵が入るまでは投稿しない。CLAUDE.md に記録 |
+| 2026-12-06 | 利用者との作業 | 朝 | SNSの自動投稿を Instagram（毎朝のストーリーズ・中止の速報・金曜のリール）と LINE（金曜の配信）にも広げた（tools/ig_post.py・tools/line_post.py・.github/workflows/social-post.yml。x-post.yml はこれにまとめた）。鍵が入るまでは投稿しない。CLAUDE.md・social/weekly/README.md に記録 |
