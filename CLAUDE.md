@@ -68,7 +68,7 @@
   - **金曜18:30**：Instagram（`tools/ig_post.py reel`）が `social/weekly/その金曜の日付/reel.mp4` と `ig_caption.txt` でリールを投稿（動画は https://kidstrip.jp/social/weekly/…/reel.mp4 から渡す）。
   - **月曜10:00**：Instagram のアクセストークン（60日で切れる）を延ばして Secrets に入れ直す（GH_PAT が要る）。
 - **金曜の朝の作業**：「今週末のまとめ」の動画・キャプション・LINEの配信文を作ったら、`social/weekly/その金曜の日付/` に `reel.mp4`・`ig_caption.txt`・`line.txt` として入れて commit・push する（`social/weekly/README.md`）。利用者には今までどおり送り、`tools/social_status.json` で鍵が入っているもの（`true`）は「夕方に自動で投稿されるので手で載せなくてよい。止めるならこのフォルダに HOLD を置くか、この会話で止めてと言ってもらえれば置く」と添える。`false` のものは今までどおり手で載せてもらう。LINE VOOM の投稿は自動にできないので、いつもどおり文を送る。
-- 文はデータの題名・区・料金・対象・概要だけで作る（推測しない）。リンクは `?utm_source=x&utm_campaign=daily`（速報は `stop`）。
+- 文はデータの題名・区・料金・対象・概要だけで作る（推測しない）。XのAPIは使った分だけ払う仕組みで、リンク付きの投稿は1回0.20ドル、リンクなしは0.015ドル（2026年12月、docs.x.com の料金）。だから**Xの毎朝の紹介はリンクなし**（最後は「くわしくはプロフィールのリンクから」。文の中のドメインも消す）、**中止の速報だけリンク付き**（`?utm_source=x&utm_campaign=stop`）にしている（利用者の方針、2026年12月6日。まず10ドルのクレジットで試す）。Instagram・LINE には料金はかからない。
 - Xのアカウントは @KidsTrip_Y（KidsTrip｜横浜の子連れおでかけ。Yは横浜。2026年12月6日に開設）。Xのプロフィールのサイトのリンクは https://kidstrip.jp/x/（`x/index.html`。`/?utm_source=x` へすぐ移るページ・noindex。消さない）。プロフィール画像・ヘッダー画像は `social/x/icon.jpg`（400x400）・`social/x/header.jpg`（1500x500）。
 - 投稿した記録は `tools/x_posted.json`・`tools/ig_posted.json`・`tools/line_sent.json`、鍵が入っているかは `tools/social_status.json` に残る（ワークフローが自動で commit する。手で消さない）。毎朝の更新の push の前の `git pull --rebase` で取り込まれる。
 - 鍵はリポジトリの Secrets：`X_API_KEY`・`X_API_SECRET`・`X_ACCESS_TOKEN`・`X_ACCESS_SECRET`、`IG_TOKEN`、`LINE_TOKEN`、`GH_PAT`。鍵がないものは投稿せず、ログに文を出すだけ。止めたいときは Variables に `X_PAUSE=1`・`IG_PAUSE=1`・`LINE_PAUSE=1`。手で試すときは Actions の「SNS auto post」→ Run workflow（dry_run=1 で文だけ確認）。

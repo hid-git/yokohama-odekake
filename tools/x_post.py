@@ -64,9 +64,17 @@ def weighted_len(s):
     return n
 
 
+NOLINK = "くわしくはプロフィールのリンクから"
+
+
 def fit(lines, url, limit=280):
-    """lines を上から入るだけ入れ、最後に URL とタグ。入らない行は短くする。"""
-    tail = f"\n{url}\n{TAGS}"
+    """lines を上から入るだけ入れ、最後に URL（なければ NOLINK の一言）とタグ。入らない行は短くする。
+    X の API はリンク付きの投稿が1回0.20ドル、リンクなしが0.015ドルなので、ふだんの紹介はリンクなし、
+    中止の速報だけリンク付きにしている（利用者の方針、2026年12月6日）。本文に kidstrip.jp などのドメインも書かない（リンクとみなされるため）。"""
+    tail = f"\n{url or NOLINK}\n{TAGS}"
+    if not url:  # リンクなしの投稿では、文の中のドメイン（例：xxx.com・xxx.jp）も消す
+        import re
+        lines = [re.sub(r"(https?://)?[A-Za-z0-9.-]+\.(jp|com|net|org|info|io|me|tv|co)(/\S*)?", "", ln).strip() for ln in lines]
     out = []
     for ln in lines:
         trial = "\n".join(out + [ln]) + tail
@@ -181,7 +189,7 @@ def daily(events, ids, st, today):
     price = "無料" if e.get("price") == "free" else short(e.get("priceText"), 14)
     info = "・".join(filter(None, [e.get("ward"), price, short(e.get("ageText"), 14)]))
     lines = [head, info, short(e.get("sum"), 70)]
-    text = fit(lines, url_for(e, ids, "daily"))
+    text = fit(lines, None)  # ふだんの紹介はリンクなし（料金を抑えるため）
     if post(text):
         st["daily"][key] = ids.get(e["t"]) or e["t"]
         return True
