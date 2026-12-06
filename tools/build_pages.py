@@ -225,7 +225,7 @@ def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=
 <aside class="linebox"><p>毎週金曜に、横浜の今週末の子連れおでかけ情報をLINEでお届けします（無料）。</p><a class="linebtn" href="https://line.me/R/ti/p/@402izwka" target="_blank" rel="noopener" data-act="line" data-lab="ページ下">LINEで友だち追加して受け取る</a></aside>
 <footer><p>KidsTrip（キッズトリップ）横浜の子連れおでかけ・イベント一覧。施設・主催者の公式情報などをもとに要約しています。内容は変わることがあるので、出かける前に必ず公式ページで確認してください。</p>
 <p>サイトをよくするため、押されたボタン・リンクの回数を、名前などの個人情報なしで記録しています。</p>
-<p class="small"><a href="/event/">イベント一覧</a>　<a href="/area/">区ごとの施設・遊び場</a>　<a href="/spot/">授乳室・おむつ替えのある施設</a>　<a href="/eki/">駅のおむつ替え</a>　<a href="/matome/">特集・まとめ</a><br><a href="/about/">このサイトについて</a>　<a href="/contact/">お問い合わせ</a>　<a href="/privacy/">プライバシーポリシー</a>　<a href="https://www.instagram.com/kidstrip_yokohama/" target="_blank" rel="noopener" data-act="sns" data-lab="instagram">Instagram</a>　<a href="https://line.me/R/ti/p/@402izwka" target="_blank" rel="noopener" data-act="sns" data-lab="line">LINE（毎週金曜に週末のおでかけ情報）</a></p></footer>
+<p class="small"><a href="/event/">イベント一覧</a>　<a href="/area/">区ごとの施設・遊び場</a>　<a href="/spot/">授乳室・おむつ替えのある施設</a>　<a href="/eki/">駅のおむつ替え</a>　<a href="/matome/">特集・まとめ</a><br><a href="/about/">このサイトについて</a>　<a href="/contact/">お問い合わせ</a>　<a href="/privacy/">プライバシーポリシー</a>　<a href="https://www.instagram.com/kidstrip_yokohama/" target="_blank" rel="noopener" data-act="sns" data-lab="instagram">Instagram</a>　<a href="https://x.com/KidsTrip_Y" target="_blank" rel="noopener" data-act="sns" data-lab="x">X</a>　<a href="https://line.me/R/ti/p/@402izwka" target="_blank" rel="noopener" data-act="sns" data-lab="line">LINE（毎週金曜に週末のおでかけ情報）</a></p></footer>
 </div>
 <script>{SHARE_JS}{track_js(track_url, tpage)}</script>
 </body>
@@ -1780,7 +1780,7 @@ def main():
              + "".join(f'<li><a href="{u}">{E(t)}</a></li>' for u, t in hubs) + "</ul>"
              '<h3 class="fsum-static">特集・まとめ</h3><ul class="plinks">' + "".join(f'<li><a href="/{mp}">{E(mt)}</a></li>' for mp, mt in MATOME_LINKS) + "</ul>"
              '<h3 class="fsum-static">区ごとの施設・遊び場</h3><ul class="plinks">' + "".join(f'<li><a href="/area/{sl}/">{w}</a></li>' for w, sl in WARD_SLUG.items() if os.path.exists(os.path.join(ROOT, "area", sl))) + "</ul></div></details>")
-    org = {"@context": "https://schema.org", "@type": "Organization", "name": "KidsTrip", "alternateName": "キッズトリップ", "url": SITE, "logo": SITE + "img/logo.webp", "sameAs": ["https://www.instagram.com/kidstrip_yokohama/"]}
+    org = {"@context": "https://schema.org", "@type": "Organization", "name": "KidsTrip", "alternateName": "キッズトリップ", "url": SITE, "logo": SITE + "img/logo.webp", "sameAs": ["https://www.instagram.com/kidstrip_yokohama/", "https://x.com/KidsTrip_Y"]}
     # 新着イベント（載せた日が新しい順に20件）：トップから個別ページへの静的リンク
     def dlabel(e):
         ds = e.get("days") or []
