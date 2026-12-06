@@ -4316,10 +4316,10 @@ EVENTS.push(
     sum:"わらべうたと絵本の読み聞かせ。小さな子と保護者向けの日曜の回。",
     tip:"先着10組なので少し早めに", url:"https://www.city.yokohama.lg.jp/kohoku/event-bosyu/sonota/donguriohanashikai.html", src:"港北区役所（港北図書館）公式", asof:"2026年11月16日" },
   { t:"2026クリスマスキャロルコンサート（ハマのJACK・横浜少年少女合唱団）", days:["12/19"], time:"14:00〜16:00（開場13:30）。子どものハンドベル体験は12:00〜（11:45受付）", ward:"中区", venue:"横浜市開港記念会館",
-    price:"paid", priceText:"一般1,980円・高校生1,000円・中学生以下無料", place:"屋内", rain:"ok", rainText:"屋内なので雨でもOK",
-    resv:true, resvText:"要事前申込（先着、チケット申込ページから）。ハンドベル体験も事前申込・先着20名", age:[0,99], ageText:"赤ちゃんから大人まで", kind:"limited", start:840,
+    price:"paid", priceText:"一般1,980円・高校生1,000円・中学生以下と障害者・介助者は無料", place:"屋内", rain:"ok", rainText:"屋内なので雨でもOK",
+    resv:true, resvText:"要事前申込（先着、チケット申込ページから。中学生以下も申込が要る）。ハンドベル体験も事前申込・先着20名", age:[0,99], ageText:"赤ちゃんから大人まで", kind:"limited", start:840,
     sum:"赤ちゃんも入れるファミリー向けのクリスマスコンサート。開演前に3歳〜中学生向けの無料ハンドベル体験があり、練習した曲をアンコールで披露できる。",
-    tip:"ハンドベル体験は演奏会に来る子が対象（保護者同伴）", url:"https://www.city.yokohama.lg.jp/naka/event-bosyu/kanko/hamajack.html", src:"中区役所公式（主催：NPO法人ハマのJACK）", asof:"2026年11月16日" }
+    tip:"ハンドベル体験は演奏会に来る子が対象（保護者同伴・音楽の経験がなくてもよい）。ハマのJACKはNHK交響楽団のメンバーが中心の音楽団体。問い合わせはハマのJACK（045-567-2353）", url:"https://www.city.yokohama.lg.jp/naka/event-bosyu/kanko/hamajack.html", src:"中区役所公式（主催：NPO法人ハマのJACK。2026年12月6日に利用者が送った公式ページの本文でも確認）", asof:"2026年12月6日" }
 );
 const RANGE = {
   "放送30周年記念「名探偵コナン」展":{}, "横浜・みなとみらい Winter Holiday 2026（DQ×FF）":{}, "アンパンマンたちと楽しむクリスマス":{},
