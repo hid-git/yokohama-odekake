@@ -1,6 +1,6 @@
 {
- "x": false,
+ "x": true,
  "ig": false,
  "line": false,
- "ig_refresh": false
+ "ig_refresh": true
 }
