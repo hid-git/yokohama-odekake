@@ -65,6 +65,9 @@ def load_data():
                 courts: foodCourtNear(e).slice(0, 3).map(x => ({ n: x.c.n, min: x.min })),
                 clothes: g ? CLOTHES.filter(c => c.g).map(c => ({ n: c.n, url: c.url, hours: c.hours, kinds: c.kinds || [], min: mins(g, c.g) })).filter(x => x.min <= 15).sort((p, q) => p.min - q.min).slice(0, 5) : [],
                 spots: g ? Object.entries(SPOT_GEO_ALL).map(([n, sg]) => ({ n, min: mins(g, sg) })).filter(x => x.min <= 10).sort((p, q) => p.min - q.min).slice(0, 6) : [],
+                // 歩いて10分以内に1つもないとき（郊外の会場）は、いちばん近いものを距離つきで出す（2026年12月6日。下位の薄いページを厚くするため）
+                farSpots: g ? Object.entries(SPOT_GEO_ALL).map(([n, sg]) => ({ n, km: Math.round(distM(g, sg) / 100) / 10 })).filter(x => x.km <= 5).sort((p, q) => p.km - q.km).slice(0, 4) : [],
+                farFood: g ? KIDS_SHOPS.filter(sh => sh.g).map(sh => ({ n: sh.n, gen: sh.gen || "", km: Math.round(distM(g, sh.g) / 100) / 10, tags: sh.tags.slice(0, 2) })).filter(x => x.km <= 5).sort((p, q) => p.km - q.km).slice(0, 4) : [],
               };
             });
             const seen = new Set();
@@ -79,6 +82,8 @@ def load_data():
                 papa: p ? { label: PAPA_LABEL[p.v] || "", t: p.t || "" } : null,
                 food: g ? KIDS_SHOPS.filter(sh => sh.g).map(sh => ({ n: sh.n, gen: sh.gen || "", min: mins(g, sh.g), tags: sh.tags.slice().sort((p, q) => (/離乳食|温め/.test(q) ? 1 : 0) - (/離乳食|温め/.test(p) ? 1 : 0)).slice(0, 3) })).filter(x => x.min <= 10).sort((p, q) => p.min - q.min).slice(0, 8) : [],
                 courts: g ? FOOD_COURTS.map(c => ({ n: c.n, min: mins(g, c.g) })).filter(x => x.min <= 10).sort((p, q) => p.min - q.min).slice(0, 3) : [],
+                farFood: g ? KIDS_SHOPS.filter(sh => sh.g).map(sh => ({ n: sh.n, gen: sh.gen || "", km: Math.round(distM(g, sh.g) / 100) / 10, tags: sh.tags.slice(0, 2) })).filter(x => x.km <= 5).sort((p, q) => p.km - q.km).slice(0, 4) : [],
+                farSpots: g ? Object.entries(SPOT_GEO_ALL).filter(([n]) => n !== b.n).map(([n, sg]) => ({ n, km: Math.round(distM(g, sg) / 100) / 10 })).filter(x => x.km > 0.7 && x.km <= 5).sort((p, q) => p.km - q.km).slice(0, 3) : [],
                 clothes: g ? CLOTHES.filter(c => c.g).map(c => ({ n: c.n, url: c.url, hours: c.hours, kinds: c.kinds || [], min: mins(g, c.g) })).filter(x => x.min <= 15).sort((p, q) => p.min - q.min).slice(0, 5) : [],
                 events: g ? EVENTS.map(e => ({ e, g2: venueGeo(e) })).filter(x => x.g2 && mins(g, x.g2) <= 15).map(x => ({ id: x.e.id, min: mins(g, x.g2) })).sort((p, q) => p.min - q.min).slice(0, 10) : [],
               };
@@ -357,6 +362,24 @@ def food_list(food, courts):
             '<p class="small">時間はベビーカーで歩いたときのめやす（直線距離から計算）。メニューや営業時間は行く前にお店で確かめてください。</p>')
 
 
+def far_food_html(far):
+    """歩いて10分以内にお店がないとき、5km以内のいちばん近いお店を距離つきで出す。"""
+    if not far:
+        return ""
+    li = "".join(f'<li><b>{E(f["n"])}</b>' + (f'（{E(f["gen"])}）' if f.get("gen") else "") + f'　約{f["km"]}km' +
+                 "".join(f'<span class="tag">{E(t)}</span>' for t in f.get("tags") or []) + "</li>" for f in far)
+    return (f'<h2>いちばん近い子連れで入りやすいごはん（歩いて10分より先）</h2><ul class="links food">{li}</ul>'
+            '<p class="small">歩いて10分以内に、このサイトに載せているお店がないため、近い順に出しています。距離は直線のめやす（車・バスで行く距離のこともあります）。営業時間はお店で確かめてください。</p>')
+
+
+def far_spots_html(far, spot_ids, title="いちばん近いおむつ替え・授乳室（歩いて10分より先）"):
+    if not far:
+        return ""
+    li = "".join((f'<li><a href="/spot/{spot_ids[f["n"]]}/">{E(f["n"])}</a>' if f["n"] in spot_ids else f'<li>{E(f["n"])}') + f'　約{f["km"]}km</li>' for f in far)
+    return (f'<h2>{E(title)}</h2><ul class="links">{li}</ul>'
+            '<p class="small">距離は直線のめやす。場所（何階のどこか）・お湯・パパも使えるかは、それぞれのページで。</p>')
+
+
 def clothes_list(cl):
     if not cl:
         return ""
@@ -482,6 +505,10 @@ def event_page(e, d, spot_ids, track_url):
         baby_sec = near_spots_html
     acc_html = ('<h2>行き方のめやす</h2><ul class="links">' + "".join(f"<li>{E(x)}</li>" for x in ex["acc"]) + "</ul>") if ex.get("acc") else ""
     food_html = food_list(ex.get("food", []), ex.get("courts", []))
+    if not ex.get("food") and not ex.get("courts"):
+        food_html = far_food_html(ex.get("farFood", []))
+    if not babies and not spot_rows:
+        baby_sec = far_spots_html(ex.get("farSpots", []), spot_ids)
     w1 = (e.get("ward") or "").split("・")[0]
     plays = [x for x in d["events"] if play_ok(x) and x["id"] != e["id"] and w1 and w1 in (x.get("ward") or "")]
     plays.sort(key=lambda x: (not str(x.get("place", "")).startswith("屋内"), x["t"]))
@@ -643,7 +670,8 @@ def spot_page(b, area, d, spot_ids, track_url):
 {stay_html(b.get("stay"))}
 {same_ev}
 {papa_html}
-{food_list(sx.get("food", []), sx.get("courts", []))}
+{food_list(sx.get("food", []), sx.get("courts", [])) or far_food_html(sx.get("farFood", []))}
+{far_spots_html(sx.get("farSpots", []), spot_ids, "近くのほかのおむつ替え・授乳室（約1〜5km）")}
 {clothes_list(sx.get("clothes", []))}
 {('<h2>同じエリアのほかの赤ちゃん設備</h2>' + matrix(near, spot_ids)) if near else ''}
 {near_ev_html}
