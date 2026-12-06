@@ -8,11 +8,13 @@
  *  1. script.google.com で新しいプロジェクトを作り、このファイルの中身を貼る。
  *  2. 左の「プロジェクトの設定」→「スクリプト プロパティ」に X_CLIENT_ID と X_CLIENT_SECRET を入れる
  *     （X の Developer Console のアプリ → Keys & Tokens → OAuth 2.0 のクライアントID・シークレット）。
- *  3. 「デプロイ」→「新しいデプロイ」→ 種類「ウェブアプリ」、実行ユーザー「自分」、アクセス「自分のみ」でデプロイし、
+ *  3. 「デプロイ」→「新しいデプロイ」→ 種類「ウェブアプリ」、実行ユーザー「自分」、アクセス「全員」でデプロイし
+ *     （「自分のみ」だと、Googleアカウントが複数ログインしたブラウザで開けないことがある。2026年12月6日）、
  *     出てきたウェブアプリのURL（…/exec）を、X のアプリの「ユーザー認証設定」のコールバックURLに入れる。
  *  4. そのURLを開いて「Xで許可する」を押し、@KidsTrip_Y で許可する。戻ってきた画面のリフレッシュトークンを
  *     GitHub の Secrets に X_REFRESH_TOKEN として入れる（この画面は閉じたら二度と出ない。人に見せない）。
- *  5. 許可がやり直しになったとき（X_REFRESH_TOKEN が切れたとき）は、4をもう一度やる。
+ *  5. 許可が済んだら「デプロイを管理」でこのデプロイをアーカイブして止めておく（開いた人が許可の手続きを始められないように）。
+ *     許可がやり直しになったとき（X_REFRESH_TOKEN が切れたとき）は、新しくデプロイして4をもう一度やる。
  */
 var SCOPES = 'tweet.read tweet.write users.read offline.access';
 
@@ -23,7 +25,7 @@ function doGet(e) {
   if (!cid || !sec) return page('スクリプト プロパティに X_CLIENT_ID と X_CLIENT_SECRET を入れてください。');
 
   if (e && e.parameter && e.parameter.code) {
-    var cache = CacheService.getUserCache();
+    var cache = CacheService.getScriptCache();
     var verifier = cache.get('v_' + e.parameter.state);
     if (!verifier) return page('許可の手続きが古くなりました。このページを開き直して、もう一度「Xで許可する」を押してください。');
     var res = UrlFetchApp.fetch('https://api.x.com/2/oauth2/token', {
@@ -42,7 +44,7 @@ function doGet(e) {
   }
 
   var verifier = rand(64), state = rand(24);
-  CacheService.getUserCache().put('v_' + state, verifier, 600);
+  CacheService.getScriptCache().put('v_' + state, verifier, 600);
   var challenge = Utilities.base64EncodeWebSafe(
     Utilities.computeDigest(Utilities.DigestAlgorithm.SHA_256, verifier, Utilities.Charset.US_ASCII)).replace(/=+$/, '');
   var url = 'https://x.com/i/oauth2/authorize?response_type=code' +
