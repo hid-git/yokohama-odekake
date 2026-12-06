@@ -967,7 +967,7 @@
   "176lgn1": {
    "added": "2026-12-01",
    "chars": 2213,
-   "hash": "86687c3d9f12",
+   "hash": "0c1a50087d9d",
    "lastmod": "2026-12-06",
    "links": 30,
    "name": "三溪園「夜奏 -夜間式 回遊庭園-」（夜の庭園の光と音の演出）",
@@ -3477,7 +3477,7 @@
   "1r4vuw7": {
    "added": "2026-12-01",
    "chars": 2125,
-   "hash": "07a1d8c38991",
+   "hash": "fde6db635d18",
    "lastmod": "2026-12-06",
    "links": 30,
    "name": "三溪園の猿まわし（12月）",
@@ -9318,10 +9318,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 11389,
-   "hash": "d8c6871cfcad",
+   "chars": 11376,
+   "hash": "044e12a7f4a8",
    "lastmod": "2026-12-06",
-   "links": 704,
+   "links": 703,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -10674,7 +10674,6 @@
   "1v3hrg4": "8b52f9bc1c10",
   "1v5gcnu": "d83570b3f8a8",
   "1v5txfz": "6a813091c29a",
-  "1v5w7xi": "275b65fb3791",
   "1vcco8d": "26518d4d02e1",
   "1vhefma": "a531b7f57c3b",
   "1vsp8cm": "dc81fee450ec",
@@ -11166,10 +11165,10 @@
   },
   "11hk0oh": {
    "added": "2026-11-23",
-   "chars": 1209,
-   "hash": "54bcf9e5ed6c",
+   "chars": 1196,
+   "hash": "73cfb359e780",
    "lastmod": "2026-12-06",
-   "links": 27,
+   "links": 26,
    "name": "セブン-イレブン 横浜根岸3丁目店",
    "type": "ConvenienceStore"
   },
@@ -11265,10 +11264,10 @@
   },
   "12lvdp1": {
    "added": "2026-11-29",
-   "chars": 1495,
-   "hash": "c9186504245d",
+   "chars": 1482,
+   "hash": "b928b18350c1",
    "lastmod": "2026-12-06",
-   "links": 29,
+   "links": 28,
    "name": "根岸森林公園",
    "type": "Park"
   },
@@ -11463,10 +11462,10 @@
   },
   "14kb91d": {
    "added": "2026-11-23",
-   "chars": 1201,
-   "hash": "9277f21a921b",
+   "chars": 1188,
+   "hash": "5e1f19cec356",
    "lastmod": "2026-12-06",
-   "links": 29,
+   "links": 28,
    "name": "セブン-イレブン 横浜本牧三渓園店",
    "type": "ConvenienceStore"
   },
@@ -11932,10 +11931,10 @@
   },
   "18oli3m": {
    "added": "2026-11-23",
-   "chars": 1633,
-   "hash": "f142a77dd643",
+   "chars": 1620,
+   "hash": "7edc0f59892a",
    "lastmod": "2026-12-06",
-   "links": 34,
+   "links": 33,
    "name": "イオン本牧店",
    "type": "ShoppingCenter"
   },
@@ -12067,10 +12066,10 @@
   },
   "1acjo35": {
    "added": "2026-11-23",
-   "chars": 1830,
-   "hash": "f8e3165c7ed0",
+   "chars": 1817,
+   "hash": "bad65aae032b",
    "lastmod": "2026-12-06",
-   "links": 35,
+   "links": 34,
    "name": "横浜市中スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -12409,10 +12408,10 @@
   },
   "1e00jkn": {
    "added": "2026-11-23",
-   "chars": 1464,
-   "hash": "60f1185f7a6e",
+   "chars": 1451,
+   "hash": "2cbed621b6c3",
    "lastmod": "2026-12-06",
-   "links": 34,
+   "links": 33,
    "name": "本牧原地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -12508,10 +12507,10 @@
   },
   "1eytbpp": {
    "added": "2026-11-23",
-   "chars": 1317,
-   "hash": "4646e172673e",
+   "chars": 1304,
+   "hash": "a2045aac070c",
    "lastmod": "2026-12-06",
-   "links": 34,
+   "links": 33,
    "name": "杉本家（山手駅前・着物のお手入れ）",
    "type": "Store"
   },
@@ -12598,10 +12597,10 @@
   },
   "1foghqo": {
    "added": "2026-11-23",
-   "chars": 1328,
-   "hash": "cdf5c8441a52",
+   "chars": 1315,
+   "hash": "599033b2efaf",
    "lastmod": "2026-12-06",
-   "links": 31,
+   "links": 30,
    "name": "セブン-イレブン 横浜本牧2丁目店",
    "type": "ConvenienceStore"
   },
@@ -12661,10 +12660,10 @@
   },
   "1g6k9vu": {
    "added": "2026-11-23",
-   "chars": 1470,
-   "hash": "753260f42499",
+   "chars": 1457,
+   "hash": "60422023a154",
    "lastmod": "2026-12-06",
-   "links": 33,
+   "links": 32,
    "name": "簑沢地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -13246,10 +13245,10 @@
   },
   "1menr45": {
    "added": "2026-11-23",
-   "chars": 1412,
-   "hash": "064b0bf4e4a4",
+   "chars": 1399,
+   "hash": "ae0c4b1ecd7a",
    "lastmod": "2026-12-06",
-   "links": 30,
+   "links": 29,
    "name": "ノジマ本牧店（家電）",
    "type": "Store"
   },
@@ -13678,10 +13677,10 @@
   },
   "1retrjv": {
    "added": "2026-11-23",
-   "chars": 1615,
-   "hash": "718e5e55590e",
+   "chars": 1602,
+   "hash": "3bbf30d3b3e7",
    "lastmod": "2026-12-06",
-   "links": 34,
+   "links": 33,
    "name": "本牧プラウド（美容院）",
    "type": "HairSalon"
   },
@@ -13831,10 +13830,10 @@
   },
   "1tu0i12": {
    "added": "2026-11-23",
-   "chars": 1307,
-   "hash": "9ce83278842d",
+   "chars": 1294,
+   "hash": "979d8674dfdc",
    "lastmod": "2026-12-06",
-   "links": 32,
+   "links": 31,
    "name": "セブン-イレブン 横浜山手駅前店",
    "type": "ConvenienceStore"
   },
@@ -13985,6 +13984,7 @@
   "1v5w7xi": {
    "added": "2026-12-05",
    "chars": 973,
+   "ended": true,
    "hash": "7c59511f5e6b",
    "lastmod": "2026-12-06",
    "links": 26,
@@ -14146,10 +14146,10 @@
   },
   "1x4hjij": {
    "added": "2026-11-23",
-   "chars": 1608,
-   "hash": "8a166e04368a",
+   "chars": 1595,
+   "hash": "2be4f25d98db",
    "lastmod": "2026-12-06",
-   "links": 34,
+   "links": 33,
    "name": "横浜市中図書館（本牧）",
    "type": "Library"
   },
@@ -14740,10 +14740,10 @@
   },
   "7qg9t0": {
    "added": "2026-11-23",
-   "chars": 1509,
-   "hash": "3317a7d29892",
+   "chars": 1496,
+   "hash": "7b2f9dde7bd4",
    "lastmod": "2026-12-06",
-   "links": 31,
+   "links": 30,
    "name": "中本牧コミュニティハウス",
    "type": "CivicStructure"
   },
@@ -14848,10 +14848,10 @@
   },
   "8kk2m5": {
    "added": "2026-11-23",
-   "chars": 1307,
-   "hash": "3dd39e31a0b8",
+   "chars": 1294,
+   "hash": "40e7a81c6627",
    "lastmod": "2026-12-06",
-   "links": 34,
+   "links": 33,
    "name": "さゆり堂（山手駅前・タオルと印刷）",
    "type": "Store"
   },
@@ -15091,10 +15091,10 @@
   },
   "atkn95": {
    "added": "2026-11-13",
-   "chars": 1044,
-   "hash": "13b34a01b0b7",
+   "chars": 1031,
+   "hash": "ff2addf54849",
    "lastmod": "2026-12-06",
-   "links": 27,
+   "links": 26,
    "name": "本牧市民・臨海公園",
    "type": "Park"
   },
@@ -15325,10 +15325,10 @@
   },
   "d5u06k": {
    "added": "2026-11-23",
-   "chars": 1351,
-   "hash": "8fa4cf0aa781",
+   "chars": 1338,
+   "hash": "ed58f87b9436",
    "lastmod": "2026-12-06",
-   "links": 33,
+   "links": 32,
    "name": "トップ パルケ 山手店（スーパー）",
    "type": "GroceryStore"
   },
@@ -15613,10 +15613,10 @@
   },
   "ftuevt": {
    "added": "2026-11-23",
-   "chars": 1468,
-   "hash": "b70f15d910fd",
+   "chars": 1455,
+   "hash": "2de9e34c949b",
    "lastmod": "2026-12-06",
-   "links": 33,
+   "links": 32,
    "name": "大鳥中学校コミュニティハウス（本牧原）",
    "type": "CivicStructure"
   },
@@ -16155,10 +16155,10 @@
   },
   "kxot6k": {
    "added": "2026-11-23",
-   "chars": 1216,
-   "hash": "740efbf1f7d3",
+   "chars": 1203,
+   "hash": "b0db7843ab2c",
    "lastmod": "2026-12-06",
-   "links": 30,
+   "links": 29,
    "name": "POLA 本牧",
    "type": "HealthAndBeautyBusiness"
   },
@@ -16741,19 +16741,19 @@
   },
   "ri7qax": {
    "added": "2026-11-23",
-   "chars": 1413,
-   "hash": "d29c9338e73b",
+   "chars": 1400,
+   "hash": "56dd305dfa64",
    "lastmod": "2026-12-06",
-   "links": 33,
+   "links": 32,
    "name": "タッチまいはぁと（伊勢佐木町のアロマのお店）",
    "type": "HealthAndBeautyBusiness"
   },
   "rlczi9": {
    "added": "2026-11-23",
-   "chars": 1639,
-   "hash": "770d925f8497",
+   "chars": 1626,
+   "hash": "75454c34cea9",
    "lastmod": "2026-12-06",
-   "links": 34,
+   "links": 33,
    "name": "Ash 本牧店（美容室）",
    "type": "HairSalon"
   },
@@ -17200,10 +17200,10 @@
   },
   "xdq4pb": {
    "added": "2026-11-23",
-   "chars": 1871,
-   "hash": "18f199a9309c",
+   "chars": 1858,
+   "hash": "514f899cd5bb",
    "lastmod": "2026-12-06",
-   "links": 37,
+   "links": 36,
    "name": "ファーマライズ薬局 新山下店",
    "type": "Pharmacy"
   },
@@ -17291,10 +17291,10 @@
   },
   "yabbyg": {
    "added": "2026-11-12",
-   "chars": 1729,
-   "hash": "45c76517cc27",
+   "chars": 1716,
+   "hash": "bbdeddd30dbe",
    "lastmod": "2026-12-06",
-   "links": 34,
+   "links": 33,
    "name": "三溪園",
    "type": "Park"
   },
@@ -17309,10 +17309,10 @@
   },
   "yghspw": {
    "added": "2026-11-23",
-   "chars": 1440,
-   "hash": "7a32461f6b70",
+   "chars": 1427,
+   "hash": "12ba82161a85",
    "lastmod": "2026-12-06",
-   "links": 33,
+   "links": 32,
    "name": "本牧和田地域ケアプラザ",
    "type": "CivicStructure"
   },
