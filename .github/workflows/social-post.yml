@@ -55,8 +55,8 @@ jobs:
       HAS_GH_PAT: ${{ secrets.GH_PAT != '' }}
       DRY: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run || '0' }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: "20"
       - name: Decide task
