@@ -287,6 +287,8 @@ function nearestArea(g){
   return best;
 }
 let FOOD_PICK = "all";
+const FOOD_MAIN = ["mm", "yokohama", "akarenga", "centerkita", "lalaport", "shinyokohama", "totsuka"];
+let FOOD_MORE = false;
 function renderFoodAll(){
   const areas = FOOD_AREAS.map(A => {
     const f = FOOD[A.k] || {};
@@ -297,7 +299,11 @@ function renderFoodAll(){
     return { k:A.k, name: f.name || A.name, note: f.note || A.note || "", clothes: mallSort(clothes, A.c), shops: mallSort(f.shops || [], A.c), baby: mallSort(BABY[A.k] || [], A.c), kids: mallSort(kids, A.c), courts: mallSort(courts, A.c), free: mallSort(free, A.c) };
   }).filter(a => a.shops.length || a.baby.length || a.kids.length || a.courts.length || a.free.length || a.clothes.length);
   const pick = areas.some(a => a.k === FOOD_PICK) ? FOOD_PICK : "all";
-  const chips = `<div class="areabar" role="group" aria-label="エリアを選ぶ"><button type="button" class="achip${pick === "all" ? " on" : ""}" data-k="all">すべて</button>${areas.map(a => `<button type="button" class="achip${pick === a.k ? " on" : ""}" data-k="${a.k}">${esc(a.name.split("（")[0].split("・").slice(0, 2).join("・"))}</button>`).join("")}</div>`;
+  // エリアのボタン：よく探されるエリアだけ先に並べ、ほかは「＋ ほかの地域」で開く（利用者の希望、2026年12月6日。Search Console で「○○ 授乳室」と検索の多い施設のエリア）
+  const chipBtn = a => `<button type="button" class="achip${pick === a.k ? " on" : ""}" data-k="${a.k}">${esc(a.name.split("（")[0].split("・").slice(0, 2).join("・"))}</button>`;
+  const main = FOOD_MAIN.map(k => areas.find(a => a.k === k)).filter(Boolean), rest = areas.filter(a => !FOOD_MAIN.includes(a.k));
+  const more = FOOD_MORE || rest.some(a => a.k === pick);
+  const chips = `<div class="areabar" role="group" aria-label="エリアを選ぶ"><button type="button" class="achip${pick === "all" ? " on" : ""}" data-k="all">すべて</button>${main.map(chipBtn).join("")}${rest.length ? `<button type="button" class="achip amore" aria-expanded="${more}">${more ? "－ ほかの地域をとじる" : `＋ ほかの地域（${rest.length}）`}</button>` : ""}${more ? rest.map(chipBtn).join("") : ""}</div>`;
   const li = (n, sub) => `<li><b>${esc(n)}</b>${sub ? `<br><span class="m">${sub}</span>` : ""}</li>`;
   const html = areas.filter(a => pick === "all" || a.k === pick).map(a => {
     const evs = EVENTS.filter(e => FOOD_OF[e.t] === a.k).length;
@@ -333,7 +339,7 @@ function renderFoodAll(){
   const sp = el.querySelector(".points.static"), spHtml = sp ? sp.outerHTML : "";
   el.innerHTML = `<h2>エリア別 赤ちゃん設備とごはん</h2>${spHtml}${mwListHtml()}${clothesListHtml()}${chips}
     <details class="fold"><summary>この一覧の見方（点線の印・情報の時点）</summary><div class="fbody"><p class="lead">おむつ替え・授乳室・調乳用のお湯がある場所と、フードコート、ベビーカーOK・キッズメニューなどが確認できたお店です。印が点線のものは、調べた範囲では確認できなかった設備です。それぞれに「情報の時点」を書いていて、1年以上前の情報や時点が分からないものは黄色で示しています。混み具合や設備は変わることがあるので、行く前に各リンク先を確認してください。</p></div></details>${html}`;
-  el.querySelectorAll(".achip").forEach(btn => btn.addEventListener("click", () => { FOOD_PICK = btn.dataset.k; renderFoodAll(); }));
+  el.querySelectorAll(".achip").forEach(btn => btn.addEventListener("click", () => { if (btn.classList.contains("amore")) { FOOD_MORE = btn.getAttribute("aria-expanded") !== "true"; if (!FOOD_MORE && !FOOD_MAIN.includes(FOOD_PICK)) FOOD_PICK = "all"; renderFoodAll(); if (FOOD_MORE && typeof track === "function") track("filter", "ごはん・おむつ：ほかの地域を開く", ""); return; } FOOD_PICK = btn.dataset.k; renderFoodAll(); }));
 }
 function bi(label, v){ const c = v === true ? "y" : v === false ? "n" : "u"; const t = v === null ? label + "？" : label; return `<li class="bi ${c}">${t}</li>`; }
 function venueGeo(e){ const s = e.venue + " " + e.t; for (const [re, g] of VENUE_GEO) if (re.test(s)) return g; return null; }
