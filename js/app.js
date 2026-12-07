@@ -1363,6 +1363,7 @@ function showTab(name, scroll){
   document.querySelectorAll("#tabs a").forEach(a => { const on = a.dataset.tab === name; a.classList.toggle("on", on); if (on) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
   if (name === "gakudo" && typeof gkLoad === "function") gkLoad();
   if (name === "shisetsu" && typeof fcLoad === "function") fcLoad();
+  if (name === "niwa" && typeof nwLoad === "function") nwLoad();
   if (name === "near" && typeof renderNear === "function" && near && near.c) renderNear();
   if (scroll) { const nav = document.getElementById("tabs"); const y = nav.getBoundingClientRect().top + window.scrollY; if (window.scrollY > y) window.scrollTo({ top: y }); }
 }
@@ -1583,6 +1584,53 @@ function renderFc(){
     q.addEventListener("input", () => { FC.q = q.value.trim(); renderFc(); clearTimeout(tq); tq = setTimeout(() => { if (FC.q) track("shisetsu", "検索：" + FC.q, document.getElementById("fc-n").textContent); }, 1500); });
     q.addEventListener("focus", fcLoad);
     if (/^#shisetsu/.test(location.hash)) fcLoad();
+  }
+}
+
+// ---- 保育園の園庭開放・子育てひろば（タブ「🌳 保育園の園庭開放」）----
+// tools/facilities.json の type:"hiroba"（市の「子育てひろば」100か所）を区ごとに。open（園庭開放の曜日・時間）が分かった園を先に出す（利用者の希望、2026年12月7日）
+var NW = { rows: null, loading: false, q: "", ward: "" };
+function nwLoad(){
+  const sec = document.getElementById("niwa"); if (!sec || !NW || NW.rows || NW.loading) return;
+  NW.loading = true;
+  fetch(sec.dataset.src).then(r => r.json()).then(rows => {
+    NW.rows = rows.filter(r => r.type === "hiroba").sort((a, b) => (b.open ? 1 : 0) - (a.open ? 1 : 0) || WARD_ORDER.indexOf(a.ward) - WARD_ORDER.indexOf(b.ward));
+    renderNw();
+  }).catch(() => { document.getElementById("nw-out").innerHTML = '<p class="note">読み込めませんでした。<a href="/area/">区ごとの施設・遊び場</a>をご覧ください。</p>'; });
+}
+function nwMatch(r, skip){
+  if (skip !== "ward" && NW.ward && r.ward !== NW.ward) return false;
+  if (NW.q) { const q = gkNorm(NW.q); if (q && !gkNorm([r.name, r.addr, r.ward, r.open, r.open_more].join(" ")).includes(q)) return false; }
+  return true;
+}
+function renderNw(){
+  const rows = NW.rows; if (!rows) return;
+  const opt = (v, label, n) => `<button type="button" class="opt" data-nw="${esc(v)}" aria-pressed="${NW.ward === v}">${esc(label)}${n === undefined ? "" : ` <small>${n}</small>`}</button>`;
+  document.getElementById("nw-ward").innerHTML = (NW.ward ? opt("", "✕ すべての区に戻す").replace('aria-pressed="true"', 'aria-pressed="false"') : "") + WARD_ORDER.map(w => { const n = rows.filter(r => r.ward === w && nwMatch(r, "ward")).length; return n ? opt(w, w.replace(/区$/, ""), n) : ""; }).join("");
+  const hit = rows.filter(r => nwMatch(r)), known = hit.filter(r => r.open);
+  document.getElementById("nw-n").textContent = `${hit.length}か所（開いている日・時間が分かっている園 ${known.length}か所）`;
+  const card = (r, open) => { const mq = encodeURIComponent(r.addr ? `横浜市${r.ward}${r.addr}` : `横浜市${r.ward} ${r.name}`);
+    return `<li><details${open ? " open" : ""}><summary><b>${esc(r.name)}</b><span class="chip">${esc(r.ward)}</span>${r.open ? '<span class="chip free">日時あり</span>' : ""}</summary>
+    <div class="pld">${r.open ? `<div>🕘 ${esc(r.open)}</div>` : `<div>🕘 開いている日・時間は園に確かめてください</div>`}${r.open_more ? `<div>📚 ${esc(r.open_more)}</div>` : ""}${r.open_closed ? `<div>休み：${esc(r.open_closed)}</div>` : ""}${r.addr ? `<div>📍 ${esc(r.addr)}</div>` : ""}${r.tel ? `<div>☎ <a href="tel:${esc(r.tel)}" data-nw-out="tel">${esc(r.tel)}</a></div>` : ""}${r.kind ? `<div>🏫 ${esc(r.kind)}</div>` : ""}
+    <div class="lk"><a href="https://www.google.com/maps/search/?api=1&query=${mq}" target="_blank" rel="noopener" data-nw-out="map">地図</a>${r.open_url ? `<a href="${esc(r.open_url)}" target="_blank" rel="noopener" data-nw-out="src">園の案内 ↗</a>` : ""}<a href="${esc(r.src)}" target="_blank" rel="noopener" data-nw-out="src">市の一覧 ↗</a></div>
+    ${srcTag(r.open ? `${r.open_src || ""}（${r.open_asof || ""}確認）。園の一覧は横浜市「子育てひろば」実施施設` : `横浜市「子育てひろば」実施施設（${r.asof || ""}）`)}</div></details></li>`; };
+  const out = document.getElementById("nw-out");
+  if (!hit.length) { out.innerHTML = '<p class="note">見つかりませんでした。園の名前の一部や町名でも探せます。</p>'; return; }
+  const rest = hit.filter(r => !r.open);
+  out.innerHTML = (known.length ? `<h3>開いている日・時間が分かっている園</h3><ul class="pl">${known.map(r => card(r, true)).join("")}</ul>` : "")
+    + (rest.length ? `<h3>そのほかの子育てひろば（日時は園へ）</h3><ul class="pl">${rest.map(r => card(r, false)).join("")}</ul>` : "");
+}
+{ const sec = document.getElementById("niwa");
+  if (sec) {
+    let tq = null;
+    sec.addEventListener("click", ev => {
+      const b = ev.target.closest("button.opt[data-nw]"); if (b) { const v = b.dataset.nw; NW.ward = NW.ward === v ? "" : v; renderNw(); if (v) track("niwa", "区：" + v, document.getElementById("nw-n").textContent); return; }
+      const a = ev.target.closest("a[data-nw-out]"); if (a) track("niwa_open", a.dataset.nwOut);
+    });
+    const q = document.getElementById("nw-q");
+    q.addEventListener("input", () => { NW.q = q.value.trim(); renderNw(); clearTimeout(tq); tq = setTimeout(() => { if (NW.q) track("niwa", "検索：" + NW.q, document.getElementById("nw-n").textContent); }, 1500); });
+    q.addEventListener("focus", nwLoad);
+    if (/^#niwa/.test(location.hash)) nwLoad();
   }
 }
 
