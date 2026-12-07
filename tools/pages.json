@@ -4324,6 +4324,15 @@
    "name": "ぷれひっぷほっぷだんす 全4回（白根地区センター）",
    "type": "Event"
   },
+  "1pqop13": {
+   "added": "2026-12-07",
+   "chars": 1361,
+   "hash": "2abc27b26d1c",
+   "lastmod": "2026-12-07",
+   "links": 14,
+   "name": "子どものためのプログラム「太陽の光で写真をとろう」（横浜市民ギャラリーあざみ野）",
+   "type": "Event"
+  },
   "1ptdeth": {
    "added": "2026-11-13",
    "chars": 1119,
@@ -11736,7 +11745,7 @@
  "gakudo": {
   "area/": {
    "chars": 2722,
-   "hash": "f88c3a752d0e",
+   "hash": "8e06ae2f46b3",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -11744,7 +11753,7 @@
   },
   "area/aoba/": {
    "chars": 22667,
-   "hash": "61e632d84dff",
+   "hash": "70a2cbb82007",
    "lastmod": "2026-12-07",
    "links": 45,
    "name": "青葉区の子連れで行ける施設・遊び場",
@@ -11903,10 +11912,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 29303,
-   "hash": "a7e442ea34de",
+   "chars": 29356,
+   "hash": "c66bd759dd27",
    "lastmod": "2026-12-07",
-   "links": 651,
+   "links": 652,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -12754,6 +12763,7 @@
   "1pmpxxu": "73000743873d",
   "1pn1jbf": "fe18ad6ecc40",
   "1pnvbu9": "846cf92b19ce",
+  "1pqop13": "922fc034e1e0",
   "1ptdeth": "6fbe4adbf420",
   "1pwhjhj": "069aa90c4a98",
   "1pxznnx": "e6f846b08002",
@@ -14639,10 +14649,10 @@
   },
   "1583v6": {
    "added": "2026-12-06",
-   "chars": 1256,
-   "hash": "08393f59f1e0",
+   "chars": 1305,
+   "hash": "53358fe68b0a",
    "lastmod": "2026-12-07",
-   "links": 12,
+   "links": 13,
    "name": "モスバーガー あざみ野店",
    "type": "Place"
   },
@@ -15486,10 +15496,10 @@
   },
   "1e0i10s": {
    "added": "2026-12-06",
-   "chars": 3876,
-   "hash": "ad5135cf2906",
-   "lastmod": "2026-12-06",
-   "links": 231,
+   "chars": 3925,
+   "hash": "c0db655b855c",
+   "lastmod": "2026-12-07",
+   "links": 232,
    "name": "江田駅前薬局",
    "type": "Pharmacy"
   },
@@ -15621,10 +15631,10 @@
   },
   "1fhvb8h": {
    "added": "2026-11-30",
-   "chars": 1032,
-   "hash": "d26a45819b95",
-   "lastmod": "2026-12-06",
-   "links": 13,
+   "chars": 1081,
+   "hash": "2b109ac72352",
+   "lastmod": "2026-12-07",
+   "links": 14,
    "name": "東急 江田駅",
    "type": "Place"
   },
@@ -17801,10 +17811,10 @@
   },
   "7oj2ts": {
    "added": "2026-11-30",
-   "chars": 1207,
-   "hash": "0e325be82ad9",
+   "chars": 1256,
+   "hash": "8994e631b87b",
    "lastmod": "2026-12-07",
-   "links": 12,
+   "links": 13,
    "name": "市営地下鉄 あざみ野駅",
    "type": "Place"
   },
@@ -18152,10 +18162,10 @@
   },
   "asshgs": {
    "added": "2026-12-06",
-   "chars": 3995,
-   "hash": "4bc402562675",
+   "chars": 4044,
+   "hash": "eef5edca5d8b",
    "lastmod": "2026-12-07",
-   "links": 234,
+   "links": 235,
    "name": "横浜調剤薬局 荏田店",
    "type": "Pharmacy"
   },
@@ -18883,10 +18893,10 @@
   },
   "hzcpvr": {
    "added": "2026-11-30",
-   "chars": 1179,
-   "hash": "025d951f28e6",
+   "chars": 1228,
+   "hash": "228925e0e1b6",
    "lastmod": "2026-12-07",
-   "links": 11,
+   "links": 12,
    "name": "東急 あざみ野駅",
    "type": "Place"
   },
@@ -18955,10 +18965,10 @@
   },
   "idzcjc": {
    "added": "2026-12-04",
-   "chars": 1378,
-   "hash": "0cf7dd82481c",
+   "chars": 1427,
+   "hash": "09cbbb6c4f43",
    "lastmod": "2026-12-07",
-   "links": 17,
+   "links": 18,
    "name": "山内図書館",
    "type": "Library"
   },
@@ -18982,10 +18992,10 @@
   },
   "inmm1g": {
    "added": "2026-12-05",
-   "chars": 1124,
-   "hash": "dce4f2db706e",
+   "chars": 1173,
+   "hash": "c12ce848ae4b",
    "lastmod": "2026-12-07",
-   "links": 7,
+   "links": 8,
    "name": "シティホール江田（葬祭ホール）",
    "type": "PerformingArtsTheater"
   },
@@ -19748,10 +19758,10 @@
   },
   "qv6f7j": {
    "added": "2026-12-04",
-   "chars": 1426,
-   "hash": "8d8b1e663c58",
+   "chars": 1475,
+   "hash": "c0b82211a259",
    "lastmod": "2026-12-07",
-   "links": 17,
+   "links": 18,
    "name": "男女共同参画センター横浜北アートフォーラムあざみ野",
    "type": "Place"
   },
