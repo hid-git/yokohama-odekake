@@ -504,6 +504,35 @@ def event_page(e, d, spot_ids, track_url):
         x_text = x_text[:89] + "…"
     others = [x for x in d["events"] if x.get("area") == area and area and x["id"] != e["id"]][:8]
     ex = d["extra"]["ev"].get(e["id"], {})
+    # 通年の会場（子育て支援者の会場など）：同じ愛称のほかの会場と、歩いて15分くらいで行けるこれからのイベント（2026年12月7日。1会場ずつに分けたページを厚くするため。年度内（3月末まで）にためた分も出る）
+    sib_html = near_lim_html = ""
+    if e["kind"] == "ongoing":
+        lab = e["t"].split("（")[0]
+        sibs = [x for x in d["events"] if x["id"] != e["id"] and x.get("kind") == "ongoing" and x["t"].split("（")[0] == lab and x.get("ward") == e.get("ward")] if "（" in e["t"] else []
+        if sibs:
+            sib_html = f'<h2>{E(e["ward"])}の「{E(lab)}」ほかの会場</h2><ul class="links">' + "".join(f'<li><a href="/event/{x["id"]}/">{E(x["t"])}</a>（{E(x.get("time", "")[:30])}）</li>' for x in sorted(sibs, key=lambda x: x.get("time", ""))) + "</ul>"
+        g0 = ex.get("geo")
+        if g0:
+            import math
+            def _min(a, b):
+                dy = (a[0] - b[0]) * 111000; dx = (a[1] - b[1]) * 111000 * math.cos(math.radians(a[0]))
+                return max(1, round(math.hypot(dx, dy) * 1.3 / 70))
+            near = []
+            for x in d["events"]:
+                if x.get("kind") != "limited" or not x.get("days"):
+                    continue
+                g2 = (d["extra"]["ev"].get(x["id"]) or {}).get("geo")
+                if not g2:
+                    continue
+                fut = [k for k in x["days"] if iso(k) >= TODAY]
+                if not fut:
+                    continue
+                m = _min(g0, g2)
+                if m <= 15:
+                    near.append((iso(fut[0]), m, x))
+            near.sort(key=lambda t: (t[0], t[1]))
+            if near:
+                near_lim_html = '<h2>歩いて15分くらいで行ける、これからのイベント</h2><ul class="links">' + "".join(f'<li><a href="/event/{x["id"]}/">{E(x["t"])}</a>（{E(when_text(x)[:30])}・歩いて約{m}分）</li>' for _, m, x in near[:10]) + "</ul>"
     spot_rows = [b for nm in [x["n"] for x in ex.get("spots", [])] for b in [d["_spot_by_name"].get(nm)] if b]
     near_spots_html = ('<h2>歩いて10分以内のおむつ替え・授乳室・お湯</h2>' + matrix(spot_rows, spot_ids)) if spot_rows else ""
     # 経路のボタン（Googleマップの乗換案内。会場が1か所に決まっているときだけ。js/app.js の routable と同じ決まり）
@@ -569,6 +598,8 @@ def event_page(e, d, spot_ids, track_url):
 {clothes_list(ex.get("clothes", []))}
 {circles_html(e)}
 {play_html}
+{sib_html}
+{near_lim_html}
 {sameday_html}
 {('<h2>近くのほかのイベント</h2><ul class="links">' + ''.join(f'<li><a href="/event/{x["id"]}/">{E(x["t"])}</a>（{E(when_text(x)[:30])}）</li>' for x in others) + '</ul>') if others else ''}
 """
