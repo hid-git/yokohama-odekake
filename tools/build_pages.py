@@ -484,6 +484,10 @@ def event_page(e, d, spot_ids, track_url):
         extra = "・".join(x for x in [re.sub(r"（.*?）", "", e.get("priceText") or "")[:30], "対象：" + e["ageText"] if e.get("ageText") else "", (e.get("rainText") or "")[:25]] if x)
         if extra:
             desc = f"{desc.rstrip('。')}。{extra}。"[:120]
+    if len(desc) < 60:  # それでも短いときは、データにある区・会場・時間・予約を足す（2026年12月7日、説明60字未満が18件と指摘されたため）
+        more = "・".join(x for x in [f"{e['ward']}の{e['venue']}" if e.get("venue") and e["venue"] not in desc else "", ("時間：" + e["time"][:25]) if e.get("time") and e["time"][:10] not in desc else "", (e.get("resvText") or "")[:25]] if x)
+        if more:
+            desc = f"{desc.rstrip('。')}。{more}。"[:120]
     area = e.get("area") or ""
     babies = d["baby"].get(area, [])
     if e["kind"] == "ongoing" and ward1 in WARD_SLUG:
@@ -955,7 +959,7 @@ def about_page(track_url, form_url):
     path = "about/"
     ld = {"@context": "https://schema.org", "@type": "AboutPage", "name": "KidsTrip について", "url": SITE + path, "inLanguage": "ja",
           "publisher": {"@type": "Organization", "name": "KidsTrip", "url": SITE, "logo": SITE + "img/logo.webp"}}
-    return path, page("このサイトについて｜KidsTrip（キッズトリップ）", "KidsTrip（キッズトリップ）の運営方針。情報の集め方と出典、内容の扱い、使われ方の記録、お問い合わせについて。",
+    return path, page("このサイトについて｜KidsTrip（キッズトリップ）", "KidsTrip（キッズトリップ）の運営方針。情報の集め方と出典、内容の扱い、使われ方の記録、お問い合わせの窓口について。",
                       path, ABOUT_BODY.replace("FORM_URL", E(form_url)), [ld], track_url=track_url, tpage=path)
 
 # ---- 学童・放課後（tools/gakudo.json から gakudo/ と gakudo/区/ のページを作る）----
@@ -1377,7 +1381,7 @@ def matome_pages(d, track_url):
     lead = (f"<p>参加費のいらない、横浜市内の親子向けイベントを{len(fr)}件、日にち順にまとめました。区の地区センター・図書館のおはなし会、モールのワークショップ、公園のイベントなど。雨でも開かれるものは{sum(1 for e in fr if e.get('rain') == 'ok')}件です。</p>"
             "<p>無料でも、事前の申込み・整理券がいるものや、材料がなくなりしだい終わるものがあります。名前を押して、予約の欄を確かめてください。</p>")
     emit("free", "無料で参加できる 横浜の子連れイベントまとめ", f"無料の横浜 子連れイベントまとめ（{len(fr)}件）｜KidsTrip",
-         f"参加無料の横浜市内の親子向けイベント{len(fr)}件。おはなし会、モールの工作、公園のイベントなどを日にち順に。", lead, _by_first(fr), fr)
+         f"参加無料の横浜市内の親子向けイベント{len(fr)}件。おはなし会、モールの工作、公園のイベントなどを日にち順に。区・予約の要不要も。", lead, _by_first(fr), fr)
 
     # 5) 赤ちゃん（0〜2歳）
     def baby_ok(e):
@@ -1387,7 +1391,7 @@ def matome_pages(d, track_url):
     lead = (f"<p>0歳〜2歳くらいの赤ちゃん・小さな子と行ける、横浜市内の親子向けイベントを{len(bb)}件まとめました（対象が0歳から3歳くらいまでのものと、赤ちゃん向けと書いてあるもの）。わらべうた・リトミック・おはなし会・親子の広場など。{count_line(bb)}</p>"
             '<p>授乳室・おむつ替えの場所は、各イベントのページの「近くのおむつ替え」や、<a href="/spot/">授乳室・おむつ替えのある施設一覧</a>で確かめられます。</p>')
     emit("baby", "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ", f"赤ちゃん・0〜2歳と行ける横浜の親子イベント（{len(bb)}件）｜KidsTrip",
-         f"0〜2歳の赤ちゃんと行ける横浜市内の親子イベント{len(bb)}件。わらべうた、リトミック、おはなし会など。近くの授乳室も。", lead, _by_first(bb), bb)
+         f"0〜2歳の赤ちゃんと行ける横浜市内の親子イベント{len(bb)}件。わらべうた、リトミック、おはなし会など。近くの授乳室・おむつ替えも。", lead, _by_first(bb), bb)
 
     # 6) 年末年始・お正月
     ny = [e for e in lim if kw(e, r"お正月|正月|書き初め|書初|餅つき|もちつき|初詣|凧|たこあげ|門松|しめ縄|干支|新春|新年|年末|カウントダウン")]
@@ -1791,7 +1795,7 @@ def main():
              + "".join(f'<li><a href="{u}">{E(t)}</a></li>' for u, t in hubs) + "</ul>"
              '<h3 class="fsum-static">特集・まとめ</h3><ul class="plinks">' + "".join(f'<li><a href="/{mp}">{E(mt)}</a></li>' for mp, mt in MATOME_LINKS) + "</ul>"
              '<h3 class="fsum-static">区ごとの施設・遊び場</h3><ul class="plinks">' + "".join(f'<li><a href="/area/{sl}/">{w}</a></li>' for w, sl in WARD_SLUG.items() if os.path.exists(os.path.join(ROOT, "area", sl))) + "</ul></div></details>")
-    org = {"@context": "https://schema.org", "@type": "Organization", "name": "KidsTrip", "alternateName": "キッズトリップ", "url": SITE, "logo": SITE + "img/logo.webp", "sameAs": ["https://www.instagram.com/kidstrip_yokohama/", "https://x.com/KidsTrip_Y"]}
+    org = {"@context": "https://schema.org", "@type": "Organization", "name": "KidsTrip", "alternateName": "キッズトリップ", "url": SITE, "logo": SITE + "img/logo.webp", "sameAs": ["https://www.instagram.com/kidstrip_yokohama/", "https://x.com/KidsTrip_Y", "https://line.me/R/ti/p/@402izwka"]}
     # 新着イベント（載せた日が新しい順に20件）：トップから個別ページへの静的リンク
     def dlabel(e):
         ds = e.get("days") or []
