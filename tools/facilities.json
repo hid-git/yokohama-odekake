@@ -39051,9 +39051,11 @@
   "src": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/kosodateshien/asobiba/kosodate-hiroba/kosodatehiroba.html",
   "asof": "2026年12月2日",
   "note": "横浜市の「子育てひろば」（保育所・認定こども園の子育て支援）の実施施設（令和8年4月現在、市のページの最終更新2026年5月29日）。対象は就学前の子と保護者（その園に通っている子を除く）。費用・予約は市のページに記載なし",
-  "open": "園庭開放：月〜金 9:30〜12:00",
+  "open": "園庭開放：月〜金 9:30〜12:00（予約不要・無料）",
   "open_src": "パマトコ（横浜市子育て応援アプリ）のイベントページ。利用者が送った本文（2026年12月7日）",
-  "open_asof": "2026年12月7日"
+  "open_asof": "2026年12月7日",
+  "open_more": "JR鶴見駅・京急鶴見駅から歩いて8分",
+  "open_url": "https://www.city.yokohama.lg.jp/tsurumi/kosodate_kyoiku/kosodateshien/enteikaihou.html"
  },
  {
   "type": "hiroba",
