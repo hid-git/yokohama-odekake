@@ -143,8 +143,8 @@
   },
   "111mmkz": {
    "added": "2026-11-12",
-   "chars": 1702,
-   "hash": "78cd4160f6d6",
+   "chars": 1829,
+   "hash": "27bc16851442",
    "lastmod": "2026-12-07",
    "links": 30,
    "name": "0歳からのクリスマスコンサート「星の音楽絵本」",
@@ -907,10 +907,10 @@
   },
   "152j8zt": {
    "added": "2026-11-21",
-   "chars": 1189,
-   "hash": "7a17fa3fa872",
+   "chars": 1239,
+   "hash": "3f5dc63ffbfd",
    "lastmod": "2026-12-07",
-   "links": 19,
+   "links": 20,
    "name": "マジカルおじさんの冬休みマジック教室（かながわアートホール）",
    "type": "Event"
   },
@@ -1201,8 +1201,8 @@
   },
   "173g27v": {
    "added": "2026-11-28",
-   "chars": 1379,
-   "hash": "543440a60bf0",
+   "chars": 1386,
+   "hash": "d9d7c185226c",
    "lastmod": "2026-12-07",
    "links": 19,
    "name": "新春 百人一首 こども遊び（天王森泉公園）",
@@ -1636,10 +1636,10 @@
   },
   "19ish9u": {
    "added": "2026-11-13",
-   "chars": 2990,
-   "hash": "183e2e562165",
+   "chars": 3040,
+   "hash": "13d07595659b",
    "lastmod": "2026-12-07",
-   "links": 29,
+   "links": 30,
    "name": "横浜消防出初式2027（パウパトロールのステージ・消防車の展示）",
    "type": "Event"
   },
@@ -3558,8 +3558,8 @@
   },
   "1lamo7s": {
    "added": "2026-11-12",
-   "chars": 1617,
-   "hash": "9970cb9f6219",
+   "chars": 1635,
+   "hash": "85f3f35a6447",
    "lastmod": "2026-12-07",
    "links": 23,
    "name": "こどもの国 どんど焼き",
@@ -7234,8 +7234,8 @@
   },
   "9vae6f": {
    "added": "2026-12-07",
-   "chars": 1424,
-   "hash": "0444b24efce3",
+   "chars": 1433,
+   "hash": "cc9a7b5aba5d",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "凧づくり・凧あげ大会（岸根公園）",
@@ -8539,8 +8539,8 @@
   },
   "gybh6f": {
    "added": "2026-12-07",
-   "chars": 1371,
-   "hash": "d74481c049f7",
+   "chars": 1387,
+   "hash": "e880574a408e",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "お正月遊びと餅つき（都筑中央公園）",
@@ -8937,10 +8937,10 @@
   },
   "j1b7gl": {
    "added": "2026-12-07",
-   "chars": 1488,
-   "hash": "34b3f2965043",
+   "chars": 1538,
+   "hash": "e1e74674543d",
    "lastmod": "2026-12-07",
-   "links": 23,
+   "links": 24,
    "name": "お正月あそび【こども】（永田みなみ台公園こどもログハウス）",
    "type": "Event"
   },
@@ -9492,6 +9492,15 @@
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "おはなしの会【こども】（永田台コミュニティハウス）",
+   "type": "Event"
+  },
+  "m24u9v": {
+   "added": "2026-12-07",
+   "chars": 2817,
+   "hash": "246876a66860",
+   "lastmod": "2026-12-07",
+   "links": 28,
+   "name": "0歳からのわくわく音楽コンサート「ニューイヤー★パーティ2」（横浜美術館）",
    "type": "Event"
   },
   "m2aibh": {
@@ -10090,8 +10099,8 @@
   },
   "px9o9g": {
    "added": "2026-11-23",
-   "chars": 1267,
-   "hash": "b7396521ec53",
+   "chars": 1274,
+   "hash": "ce9553996de1",
    "lastmod": "2026-12-07",
    "links": 18,
    "name": "休日おはなし会（瀬谷図書館）",
@@ -11532,8 +11541,8 @@
   },
   "ypufma": {
    "added": "2026-12-07",
-   "chars": 1305,
-   "hash": "3327d245a6c6",
+   "chars": 1309,
+   "hash": "15a4a58eb175",
    "lastmod": "2026-12-07",
    "links": 17,
    "name": "ロビーdeコンサート〜獅子舞がやって来る〜（根岸地区センター）",
@@ -11745,7 +11754,7 @@
  "gakudo": {
   "area/": {
    "chars": 2722,
-   "hash": "8e06ae2f46b3",
+   "hash": "2bfb3e5bec0c",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -11849,7 +11858,7 @@
   },
   "area/nishi/": {
    "chars": 13392,
-   "hash": "b6dbfdde3ee4",
+   "hash": "a3c27b032feb",
    "lastmod": "2026-12-07",
    "links": 83,
    "name": "西区の子連れで行ける施設・遊び場",
@@ -11912,10 +11921,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 29356,
-   "hash": "c66bd759dd27",
+   "chars": 29406,
+   "hash": "d189d25f575f",
    "lastmod": "2026-12-07",
-   "links": 652,
+   "links": 653,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -12073,17 +12082,17 @@
   },
   "matome/": {
    "chars": 946,
-   "hash": "9f5d9bd2b21c",
+   "hash": "76862c0af227",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 15868,
-   "hash": "59f5463529ea",
+   "chars": 16043,
+   "hash": "9f06effff544",
    "lastmod": "2026-12-07",
-   "links": 112,
+   "links": 113,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
@@ -12104,18 +12113,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 25649,
-   "hash": "0ec65a59895c",
+   "chars": 25824,
+   "hash": "b22b4bbb68b9",
    "lastmod": "2026-12-07",
-   "links": 327,
+   "links": 328,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 88507,
-   "hash": "2f98db8670f8",
+   "chars": 88683,
+   "hash": "df1755e33d0b",
    "lastmod": "2026-12-07",
-   "links": 642,
+   "links": 643,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -13227,6 +13236,7 @@
   "lxl6kh": "1f63ff421d33",
   "lyeuup": "b790d1a38e72",
   "lyza9g": "918b19fcbae7",
+  "m24u9v": "762bf645a879",
   "m2aibh": "4486db35d8dd",
   "m319tl": "3c98ec5c546e",
   "m4bdug": "8dded8c33305",
