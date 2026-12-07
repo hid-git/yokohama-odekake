@@ -6732,6 +6732,15 @@
    "name": "ブルーイ・イルミネーション in Yamashita Park（巨大バルーン・スタンプラリー）",
    "type": "TouristAttraction"
   },
+  "87j7gk": {
+   "added": "2026-12-07",
+   "chars": 2509,
+   "hash": "07dae964afab",
+   "lastmod": "2026-12-07",
+   "links": 14,
+   "name": "アンパンマンこどもミュージアムの新しいステージ「すすめ！ぼくらのアンパンマンごう！」（12/26から）",
+   "type": "TouristAttraction"
+  },
   "895ntd": {
    "added": "2026-12-02",
    "chars": 2460,
@@ -11383,7 +11392,7 @@
  "gakudo": {
   "area/": {
    "chars": 2690,
-   "hash": "50835d7ea1ed",
+   "hash": "6ee27d65dc60",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -11486,10 +11495,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 13264,
-   "hash": "f9f03055bc38",
+   "chars": 13392,
+   "hash": "b6dbfdde3ee4",
    "lastmod": "2026-12-07",
-   "links": 82,
+   "links": 83,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -11711,7 +11720,7 @@
   },
   "matome/": {
    "chars": 946,
-   "hash": "60372dfe0db3",
+   "hash": "4c42df8ca88b",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -11726,10 +11735,10 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 24435,
-   "hash": "0e073b3b9089",
+   "chars": 24731,
+   "hash": "a834ccebc18c",
    "lastmod": "2026-12-07",
-   "links": 154,
+   "links": 155,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
@@ -11742,18 +11751,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 25144,
-   "hash": "3b6c3240617d",
+   "chars": 25222,
+   "hash": "fb4f23c12f27",
    "lastmod": "2026-12-07",
-   "links": 321,
+   "links": 322,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 84984,
-   "hash": "255c1464a6d0",
+   "chars": 85280,
+   "hash": "b1327c503931",
    "lastmod": "2026-12-07",
-   "links": 615,
+   "links": 616,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -12609,6 +12618,7 @@
   "84f4xs": "b52031d9e031",
   "866l4c": "9565d5bf7072",
   "86jjj": "37a26bc21b7c",
+  "87j7gk": "2f1815153272",
   "8b24hd": "17ffb92d1d60",
   "8bmrhi": "2e75cf7ed340",
   "8dwea": "8b67b87900fb",
@@ -14574,8 +14584,8 @@
   },
   "18kwe75": {
    "added": "2026-11-22",
-   "chars": 3989,
-   "hash": "4e752072e85c",
+   "chars": 4012,
+   "hash": "7d944f65464b",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "Kアリーナ横浜（公演の来場者向け）",
@@ -16609,8 +16619,8 @@
   },
   "1uq0gt": {
    "added": "2026-12-03",
-   "chars": 4209,
-   "hash": "646bda9afbde",
+   "chars": 4211,
+   "hash": "2bfffc821a62",
    "lastmod": "2026-12-07",
    "links": 82,
    "name": "ヒルトン・ガーデン・イン横浜みなとみらい",
@@ -17366,8 +17376,8 @@
   },
   "76uq3r": {
    "added": "2026-12-04",
-   "chars": 4021,
-   "hash": "18d227632aef",
+   "chars": 4044,
+   "hash": "af3c421c067d",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "ヒルトン横浜（Kアリーナ横浜となり）",
@@ -17978,8 +17988,8 @@
   },
   "cydgfi": {
    "added": "2026-11-22",
-   "chars": 3814,
-   "hash": "2262e09bdc28",
+   "chars": 3815,
+   "hash": "6ab13f1e6894",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "三井ホーム Visual Presentation Center 横浜（横浜三井ビルディング27階）",
@@ -18185,8 +18195,8 @@
   },
   "fe7673": {
    "added": "2026-11-25",
-   "chars": 3472,
-   "hash": "959f4ea7a1a6",
+   "chars": 3473,
+   "hash": "f82862a6380d",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "オーケー みなとみらい店（スーパー）",
@@ -18673,8 +18683,8 @@
   },
   "jlzno5": {
    "added": "2026-11-12",
-   "chars": 4367,
-   "hash": "33f61e7439fe",
+   "chars": 4392,
+   "hash": "da7130aa348c",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "横浜アンパンマンこどもミュージアム",
