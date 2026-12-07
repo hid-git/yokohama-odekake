@@ -431,7 +431,7 @@ function chkHtml(e){
   const m = /(\d{4})年(\d+)月(\d+)日/.exec(e.asof || "");
   if (!m) return "";
   const days = Math.floor((Date.now() - new Date(+m[1], m[2] - 1, +m[3])) / 864e5);
-  const old = days > (e.kind === "limited" ? 14 : 60);  // イベントは2週間、通年施設は2か月を過ぎたら色を変える
+  const old = days > (e.kind === "limited" ? 14 : 30);  // イベントは2週間、通年施設は30日を過ぎたら色を変える
   return `<p class="chk${old ? " old" : ""}">✓ ${+m[2]}/${+m[3]} に公式で確認${old ? "（少し前の情報です）" : ""}</p>`;
 }
 function asofHtml(name){
