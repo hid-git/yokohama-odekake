@@ -907,8 +907,8 @@
   },
   "152j8zt": {
    "added": "2026-11-21",
-   "chars": 1244,
-   "hash": "31413144d120",
+   "chars": 1243,
+   "hash": "4f06d9ed63c3",
    "lastmod": "2026-12-07",
    "links": 20,
    "name": "マジカルおじさんの冬休みマジック教室（かながわアートホール）",
@@ -1210,8 +1210,8 @@
   },
   "173g27v": {
    "added": "2026-11-28",
-   "chars": 1400,
-   "hash": "b70c4c14bf34",
+   "chars": 1409,
+   "hash": "10f02d3fbd1c",
    "lastmod": "2026-12-07",
    "links": 19,
    "name": "新春 百人一首 こども遊び（天王森泉公園）",
@@ -1645,10 +1645,10 @@
   },
   "19ish9u": {
    "added": "2026-11-13",
-   "chars": 3090,
-   "hash": "ab9f020e36f4",
+   "chars": 3132,
+   "hash": "3bff94f8806e",
    "lastmod": "2026-12-07",
-   "links": 31,
+   "links": 32,
    "name": "横浜消防出初式2027（パウパトロールのステージ・消防車の展示）",
    "type": "Event"
   },
@@ -3494,10 +3494,10 @@
   },
   "1kpr2zu": {
    "added": "2026-12-07",
-   "chars": 1391,
-   "hash": "2d992fa8fe89",
+   "chars": 1433,
+   "hash": "6cff04978c6f",
    "lastmod": "2026-12-07",
-   "links": 17,
+   "links": 18,
    "name": "Disney Magic vol.3（ディズニー音楽のコンサート・杉田劇場）",
    "type": "Event"
   },
@@ -3585,8 +3585,8 @@
   },
   "1lamo7s": {
    "added": "2026-11-12",
-   "chars": 1655,
-   "hash": "e372d78fbd5f",
+   "chars": 1669,
+   "hash": "0dbfe809bf7c",
    "lastmod": "2026-12-07",
    "links": 23,
    "name": "こどもの国 どんど焼き",
@@ -7288,8 +7288,8 @@
   },
   "9vae6f": {
    "added": "2026-12-07",
-   "chars": 1440,
-   "hash": "12c7a60ff8c2",
+   "chars": 1446,
+   "hash": "8fdbd4210e2f",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "凧づくり・凧あげ大会（岸根公園）",
@@ -8602,8 +8602,8 @@
   },
   "gybh6f": {
    "added": "2026-12-07",
-   "chars": 1405,
-   "hash": "266cf2c55bd8",
+   "chars": 1419,
+   "hash": "d01c0101aa3c",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "お正月遊びと餅つき（都筑中央公園）",
@@ -9000,10 +9000,10 @@
   },
   "j1b7gl": {
    "added": "2026-12-07",
-   "chars": 1588,
-   "hash": "e1fffab0c626",
+   "chars": 1630,
+   "hash": "df00c7b604d2",
    "lastmod": "2026-12-07",
-   "links": 25,
+   "links": 26,
    "name": "お正月あそび【こども】（永田みなみ台公園こどもログハウス）",
    "type": "Event"
   },
@@ -9559,10 +9559,10 @@
   },
   "m24u9v": {
    "added": "2026-12-07",
-   "chars": 3142,
-   "hash": "4ecb91458b3f",
+   "chars": 3184,
+   "hash": "d12bf0da7faf",
    "lastmod": "2026-12-07",
-   "links": 28,
+   "links": 29,
    "name": "0歳からのわくわく音楽コンサート「ニューイヤー★パーティ2」（横浜美術館）",
    "type": "Event"
   },
@@ -10171,8 +10171,8 @@
   },
   "px9o9g": {
    "added": "2026-11-23",
-   "chars": 1288,
-   "hash": "42da6d5b8c33",
+   "chars": 1297,
+   "hash": "7a1f73be46d1",
    "lastmod": "2026-12-07",
    "links": 18,
    "name": "休日おはなし会（瀬谷図書館）",
@@ -11613,10 +11613,10 @@
   },
   "ypufma": {
    "added": "2026-12-07",
-   "chars": 1359,
-   "hash": "1c68e7eb5941",
+   "chars": 1401,
+   "hash": "36c06856a909",
    "lastmod": "2026-12-07",
-   "links": 18,
+   "links": 19,
    "name": "ロビーdeコンサート〜獅子舞がやって来る〜（根岸地区センター）",
    "type": "Event"
   },
@@ -11673,6 +11673,15 @@
    "lastmod": "2026-11-21",
    "links": 8,
    "name": "親子であそぼう！（豊田地区センター）",
+   "type": "Event"
+  },
+  "z3useu": {
+   "added": "2026-12-07",
+   "chars": 2497,
+   "hash": "1c290ca695b7",
+   "lastmod": "2026-12-07",
+   "links": 29,
+   "name": "THEこども寄席 2027 新春特別公演 in 横浜（関内ホール）",
    "type": "Event"
   },
   "z45dln": {
@@ -11826,7 +11835,7 @@
  "gakudo": {
   "area/": {
    "chars": 2722,
-   "hash": "bd434e9718c9",
+   "hash": "9ce6cfd5ed83",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -11922,7 +11931,7 @@
   },
   "area/naka/": {
    "chars": 18701,
-   "hash": "e10fd618675d",
+   "hash": "02c40dfee036",
    "lastmod": "2026-12-07",
    "links": 77,
    "name": "中区の子連れで行ける施設・遊び場",
@@ -11993,10 +12002,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 29795,
-   "hash": "3d23bca0221e",
+   "chars": 29837,
+   "hash": "1298e971cbfc",
    "lastmod": "2026-12-07",
-   "links": 660,
+   "links": 661,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -12154,7 +12163,7 @@
   },
   "matome/": {
    "chars": 946,
-   "hash": "ed416c3b6312",
+   "hash": "475b0044b4ca",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -12185,18 +12194,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 25870,
-   "hash": "b42f17d0ef90",
+   "chars": 26007,
+   "hash": "f46262b77a21",
    "lastmod": "2026-12-07",
-   "links": 329,
+   "links": 330,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 89867,
-   "hash": "1db9a6a909dd",
+   "chars": 90004,
+   "hash": "2443778a7c91",
    "lastmod": "2026-12-07",
-   "links": 651,
+   "links": 652,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -13505,6 +13514,7 @@
   "yrn7wf": "414159bb9949",
   "ytr2el": "4f37fc236e49",
   "yvfmsq": "f6c5beca231a",
+  "z3useu": "a72a67d30c72",
   "z45dln": "a35f833a7df7",
   "z8b7og": "afd3ada06d82",
   "z99p54": "11fa722ba32e",
@@ -14622,8 +14632,8 @@
   },
   "14ivco7": {
    "added": "2026-11-23",
-   "chars": 3407,
-   "hash": "836e4b324dfd",
+   "chars": 3372,
+   "hash": "76ae5c0d33ed",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "POLA THE BEAUTY 馬車道",
@@ -15271,8 +15281,8 @@
   },
   "1as3aor": {
    "added": "2026-11-23",
-   "chars": 2183,
-   "hash": "35f4ff905844",
+   "chars": 2165,
+   "hash": "7a4fcbea138a",
    "lastmod": "2026-12-07",
    "links": 60,
    "name": "コート・ダジュール 横浜関内店（カラオケ）",
@@ -16469,8 +16479,8 @@
   },
   "1n3zykx": {
    "added": "2026-11-23",
-   "chars": 2769,
-   "hash": "d90e5ea4881a",
+   "chars": 2734,
+   "hash": "a0adb2f72aee",
    "lastmod": "2026-12-07",
    "links": 60,
    "name": "和ぎ整体院（産前産後ケア専門・関内）",
@@ -16901,8 +16911,8 @@
   },
   "1sptgqk": {
    "added": "2026-11-13",
-   "chars": 2500,
-   "hash": "ff4e8e54460c",
+   "chars": 2491,
+   "hash": "4c8f159c1f3d",
    "lastmod": "2026-12-07",
    "links": 60,
    "name": "神奈川県立歴史博物館",
@@ -16973,8 +16983,8 @@
   },
   "1taz5rj": {
    "added": "2026-11-23",
-   "chars": 2743,
-   "hash": "2892b1eebaad",
+   "chars": 2726,
+   "hash": "47cee6d9775c",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "デイリーヤマザキ 関内仲通り店",
@@ -17532,8 +17542,8 @@
   },
   "3aphg4": {
    "added": "2026-12-05",
-   "chars": 2574,
-   "hash": "0d05bc4c0f9b",
+   "chars": 2567,
+   "hash": "c02ff175060f",
    "lastmod": "2026-12-07",
    "links": 60,
    "name": "横浜平和プラザホテル（関内）",
@@ -18072,8 +18082,8 @@
   },
   "8xe02h": {
    "added": "2026-11-23",
-   "chars": 3019,
-   "hash": "a45dc9929290",
+   "chars": 3006,
+   "hash": "e434666644d0",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "ナチュラルローソン 横浜住吉町四丁目店",
@@ -18504,8 +18514,8 @@
   },
   "d63d8s": {
    "added": "2026-11-20",
-   "chars": 2424,
-   "hash": "5ee63c7c8aff",
+   "chars": 2406,
+   "hash": "1bb867e074c2",
    "lastmod": "2026-12-07",
    "links": 60,
    "name": "のんびりんこ（中区の地域子育て支援拠点・belle横浜3F）",
@@ -19812,8 +19822,8 @@
   },
   "qgpiht": {
    "added": "2026-11-23",
-   "chars": 3612,
-   "hash": "cf04b5244d61",
+   "chars": 3606,
+   "hash": "9aaacacb78be",
    "lastmod": "2026-12-07",
    "links": 81,
    "name": "関内ホール（横浜市市民文化会館）",
@@ -20497,8 +20507,8 @@
   },
   "ylb1xk": {
    "added": "2026-11-30",
-   "chars": 2684,
-   "hash": "16f6bb02dcb9",
+   "chars": 2681,
+   "hash": "cd5ab58291ef",
    "lastmod": "2026-12-07",
    "links": 60,
    "name": "みなとみらい線 馬車道駅",
