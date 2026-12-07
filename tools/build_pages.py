@@ -554,7 +554,7 @@ def event_page(e, d, spot_ids, track_url):
 {f'<p class="tip">💡 {E(e["tip"])}</p>' if e.get('tip') else ''}
 <p class="small">{("情報の時点：" + E(e["asof"]) + "　") if e.get("asof") else ""}出典：{E(e['src'])}</p>
 <div class="btns"><a class="btn main" data-act="official" href="{E(e['url'])}" target="_blank" rel="noopener">公式ページで確認</a>{resv}{route_btn}
-<a class="btn" href="/?e={E(e['id'])}">一覧で見る（行き方・近くのごはん）</a>
+<a class="btn" href="/?e={E(e['id'])}" rel="nofollow">一覧で見る（行き方・近くのごはん）</a>
 {'' if e.get('noShare') else '<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>\n<a class="btn line" href="' + E(line_url(share_text)) + '" target="_blank" rel="noopener">LINEで送る</a>\n<a class="btn xbtn" data-act="x_share" href="' + E(x_url(x_text, url + "?ref=share")) + '" target="_blank" rel="noopener">𝕏 Xで送る</a>'}</div>
 </article>
 {related_html(e, d, rel)}
