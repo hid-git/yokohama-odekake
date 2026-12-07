@@ -170,10 +170,10 @@
   },
   "115011g": {
    "added": "2026-12-07",
-   "chars": 994,
-   "hash": "b0ec6f7ad4ce",
+   "chars": 1016,
+   "hash": "b38fe803e8c1",
    "lastmod": "2026-12-07",
-   "links": 16,
+   "links": 17,
    "name": "交流保育「節分」（原宿保育園）",
    "type": "Event"
   },
@@ -388,8 +388,8 @@
   },
   "126yqaq": {
    "added": "2026-12-07",
-   "chars": 1518,
-   "hash": "b09a0cd253c8",
+   "chars": 1505,
+   "hash": "96854bf14d19",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "ペンギンアトリエ展（泉区役所・保育園・幼稚園の子どもたちのペンギンの絵）",
@@ -1462,8 +1462,8 @@
   },
   "18mzbfa": {
    "added": "2026-12-07",
-   "chars": 1809,
-   "hash": "761e78ad4b48",
+   "chars": 1807,
+   "hash": "fe6c9136b4f8",
    "lastmod": "2026-12-07",
    "links": 25,
    "name": "本の福袋2026（磯子図書館）",
@@ -2471,10 +2471,10 @@
   },
   "1faqvgc": {
    "added": "2026-12-05",
-   "chars": 1194,
-   "hash": "588725f129a7",
+   "chars": 1152,
+   "hash": "94de5b3dd55d",
    "lastmod": "2026-12-07",
-   "links": 20,
+   "links": 19,
    "name": "「ゆうスリー」のあそび場 クリスマス〜サンタさんが来るよ（せやまる・ふれあい館）",
    "type": "Event"
   },
@@ -3990,8 +3990,8 @@
   },
   "1o0j54w": {
    "added": "2026-12-02",
-   "chars": 1987,
-   "hash": "0bfa8e259a80",
+   "chars": 1985,
+   "hash": "0602049e1c45",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "0歳児赤ちゃん教室（港南区・初めての子育て）",
@@ -4557,8 +4557,8 @@
   },
   "1r4vuw7": {
    "added": "2026-12-01",
-   "chars": 1977,
-   "hash": "65d0d624bdcb",
+   "chars": 1974,
+   "hash": "376bf863a238",
    "lastmod": "2026-12-07",
    "links": 30,
    "name": "三溪園の猿まわし（12月）",
@@ -4685,8 +4685,8 @@
   },
   "1s6rde2": {
    "added": "2026-11-17",
-   "chars": 1389,
-   "hash": "641ee2a07e3a",
+   "chars": 1382,
+   "hash": "d06c0e11a082",
    "lastmod": "2026-12-07",
    "links": 21,
    "name": "えほんのへや（磯子地区センター）",
@@ -5406,8 +5406,8 @@
   },
   "1wleufo": {
    "added": "2026-11-17",
-   "chars": 1833,
-   "hash": "367914b95e16",
+   "chars": 1830,
+   "hash": "88f89fd73102",
    "lastmod": "2026-12-07",
    "links": 28,
    "name": "都筑冒険遊び場まんまるプレイパーク（都筑区）",
@@ -6033,8 +6033,8 @@
   },
   "39k79t": {
    "added": "2026-11-17",
-   "chars": 1491,
-   "hash": "4dbd3991b94b",
+   "chars": 1488,
+   "hash": "3eff826ca930",
    "lastmod": "2026-12-07",
    "links": 22,
    "name": "おはなし会（藤が丘地区センター）",
@@ -6416,10 +6416,10 @@
   },
   "5knhke": {
    "added": "2026-12-07",
-   "chars": 703,
-   "hash": "20807794fac8",
+   "chars": 747,
+   "hash": "e260a1b7cfa5",
    "lastmod": "2026-12-07",
-   "links": 8,
+   "links": 9,
    "name": "交流保育「おはなし会」（原宿保育園）",
    "type": "Event"
   },
@@ -7377,8 +7377,8 @@
   },
   "aymvrc": {
    "added": "2026-11-17",
-   "chars": 1451,
-   "hash": "60aada91102b",
+   "chars": 1449,
+   "hash": "aedd6d1235ea",
    "lastmod": "2026-12-07",
    "links": 22,
    "name": "おひざの上のお話会（釜利谷地区センター）",
@@ -8356,10 +8356,10 @@
   },
   "g58d7u": {
    "added": "2026-12-07",
-   "chars": 1374,
-   "hash": "55b4e21fe466",
+   "chars": 1396,
+   "hash": "0f45f3de220e",
    "lastmod": "2026-12-07",
-   "links": 20,
+   "links": 21,
    "name": "交流保育「節分」（汲沢保育園）",
    "type": "Event"
   },
@@ -9684,8 +9684,8 @@
   },
   "nnk2m9": {
    "added": "2026-12-01",
-   "chars": 1495,
-   "hash": "7c627059e910",
+   "chars": 1486,
+   "hash": "5929f30d0c0a",
    "lastmod": "2026-12-07",
    "links": 23,
    "name": "親子でぎゅーっ！とスキンシップ（瀬谷区合同育児講座）",
@@ -9936,6 +9936,7 @@
   "pauojd": {
    "added": "2026-12-07",
    "chars": 1215,
+   "ended": true,
    "hash": "d59aec8991cd",
    "lastmod": "2026-12-07",
    "links": 20,
@@ -10355,8 +10356,8 @@
   },
   "rs06j": {
    "added": "2026-12-05",
-   "chars": 1594,
-   "hash": "49184f8019c8",
+   "chars": 1592,
+   "hash": "5204a649ecea",
    "lastmod": "2026-12-07",
    "links": 27,
    "name": "デッキで一緒に遊ぼう（保育室「ネスト」・毎週月曜）",
@@ -10364,10 +10365,10 @@
   },
   "ruixa6": {
    "added": "2026-12-01",
-   "chars": 1197,
-   "hash": "62e28690c7d3",
+   "chars": 1155,
+   "hash": "a1f427d13fac",
    "lastmod": "2026-12-07",
-   "links": 20,
+   "links": 19,
    "name": "放課後児童・キッズクラブ 活動写真・作品展（瀬谷区）",
    "type": "Event"
   },
@@ -10607,8 +10608,8 @@
   },
   "tf02h0": {
    "added": "2026-11-17",
-   "chars": 1467,
-   "hash": "27b7ee019950",
+   "chars": 1464,
+   "hash": "3844e4685f78",
    "lastmod": "2026-12-07",
    "links": 22,
    "name": "おはなしのゆりかご（藤が丘地区センター）",
@@ -10749,10 +10750,10 @@
   },
   "u9pned": {
    "added": "2026-12-06",
-   "chars": 1653,
-   "hash": "3bda00ca93cc",
+   "chars": 1683,
+   "hash": "90b9a31de356",
    "lastmod": "2026-12-07",
-   "links": 27,
+   "links": 28,
    "name": "おひざにだっこのおはなし会（金沢図書館・0〜2歳）",
    "type": "Event"
   },
@@ -11200,10 +11201,10 @@
   },
   "x137l": {
    "added": "2026-12-07",
-   "chars": 962,
-   "hash": "ec1ff0babe03",
+   "chars": 984,
+   "hash": "a668e8fb13b2",
    "lastmod": "2026-12-07",
-   "links": 16,
+   "links": 17,
    "name": "豆まき（川上保育園）",
    "type": "Event"
   },
@@ -11452,8 +11453,8 @@
   },
   "ydrhtt": {
    "added": "2026-12-02",
-   "chars": 1835,
-   "hash": "6c5029f416aa",
+   "chars": 2272,
+   "hash": "273ef15ac722",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "赤ちゃん教室（金沢区・0歳の親子）",
@@ -11690,7 +11691,7 @@
  "gakudo": {
   "area/": {
    "chars": 2718,
-   "hash": "0a1ba4e4a4e3",
+   "hash": "7b8da33bef8c",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -11809,8 +11810,8 @@
    "type": "CollectionPage"
   },
   "area/seya/": {
-   "chars": 7638,
-   "hash": "bdf8064f4536",
+   "chars": 7663,
+   "hash": "7387f797a392",
    "lastmod": "2026-12-07",
    "links": 31,
    "name": "瀬谷区の子連れで行ける施設・遊び場",
@@ -11857,10 +11858,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 29094,
-   "hash": "7eeeec06f3d6",
+   "chars": 29052,
+   "hash": "e954a03ff93f",
    "lastmod": "2026-12-07",
-   "links": 647,
+   "links": 646,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -12018,15 +12019,15 @@
   },
   "matome/": {
    "chars": 946,
-   "hash": "bc42b52ddaa0",
+   "hash": "ed1626926aa2",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 15433,
-   "hash": "6b127aac5728",
+   "chars": 15429,
+   "hash": "cdec256de8e2",
    "lastmod": "2026-12-07",
    "links": 110,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
@@ -12041,8 +12042,8 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 42401,
-   "hash": "667387b6fbb8",
+   "chars": 42461,
+   "hash": "34a52decf4be",
    "lastmod": "2026-12-07",
    "links": 331,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
@@ -12057,10 +12058,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 87876,
-   "hash": "600fdf97ecb8",
+   "chars": 87728,
+   "hash": "4b45e2f1a0c2",
    "lastmod": "2026-12-07",
-   "links": 639,
+   "links": 638,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -13210,7 +13211,6 @@
   "oonbxf": "69152688d73d",
   "opnnov": "c5d213cd979e",
   "p6vqs7": "5cd8b3132f78",
-  "pauojd": "a946ada9442d",
   "pceh6i": "abd8b7a70781",
   "pejk8i": "d7c346655659",
   "pgj1nw": "0e2579ea1020",
@@ -13347,7 +13347,7 @@
   "y6e0qf": "58376ecc83b8",
   "y7soyy": "5ca8becd7f2d",
   "yax16u": "46531820b6df",
-  "ydrhtt": "82f231c033d7",
+  "ydrhtt": "d4ac4218b6ad",
   "yjuoa9": "910468f2c142",
   "yp07v1": "be1845a38869",
   "ypufma": "44739601c4ef",
