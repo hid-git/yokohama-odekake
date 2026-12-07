@@ -679,7 +679,9 @@ def spot_page(b, area, d, spot_ids, track_url):
 <p class="small">出典：{E(b.get('src'))}</p>
 <div class="btns"><a class="btn main" data-act="official" href="{E(b.get('url'))}" target="_blank" rel="noopener">公式ページで確認</a>
 <a class="btn" data-act="route" href="{E(map_url)}" target="_blank" rel="noopener">地図で見る</a>
-<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button></div>
+<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>
+<a class="btn line" href="{E(line_url(f"【{b['n']}】授乳室・おむつ替え" + chr(10) + SITE + path + "?ref=share"))}" target="_blank" rel="noopener">LINEで送る</a>
+<a class="btn xbtn" data-act="x_share" href="{E(x_url(f"{b['n']}の授乳室・おむつ替え"[:90], SITE + path + "?ref=share"))}" target="_blank" rel="noopener">𝕏 Xで送る</a></div>
 </article>
 {stay_html(b.get("stay"))}
 {same_ev}
