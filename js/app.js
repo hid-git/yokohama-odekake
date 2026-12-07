@@ -426,6 +426,14 @@ function babyHtml(e){
     <p class="note">横浜市内のハマハグ協賛店・かながわ子育て応援パスポートの協力施設では、登録証を見せるとお湯の提供や割引などのサービスが受けられることがあります（<a href="https://www.city.yokohama.lg.jp/kurashi/kosodate-kyoiku/kosodateshien/default2020091.html" target="_blank" rel="noopener">ハマハグについて</a>）。</p></details>`;
 }
 function hasHotWater(e){ const k = FOOD_OF[e.t]; return !!(k && BABY[k] && BABY[k].some(b => b.w === true)); }
+// 公式で最後に確かめた日（カードに小さく出す。2026年12月7日、利用者の希望）
+function chkHtml(e){
+  const m = /(\d{4})年(\d+)月(\d+)日/.exec(e.asof || "");
+  if (!m) return "";
+  const days = Math.floor((Date.now() - new Date(+m[1], m[2] - 1, +m[3])) / 864e5);
+  const old = days > (e.kind === "limited" ? 14 : 60);  // イベントは2週間、通年施設は2か月を過ぎたら色を変える
+  return `<p class="chk${old ? " old" : ""}">✓ ${+m[2]}/${+m[3]} に公式で確認${old ? "（少し前の情報です）" : ""}</p>`;
+}
 function asofHtml(name){
   const a = ASOF[name];
   if (a === undefined) return "";
@@ -832,6 +840,7 @@ function card(e, ctx){
     <p class="rain ${e.rain}">${RAIN_ICON[e.rain]}<span><b>${RAIN_LABEL[e.rain]}</b>${rainRest(e)}</span></p>
     <p class="sum">${esc(e.sum)}</p>
     <p class="where">料金：${esc(e.priceText)}／予約：${telify(esc(e.resvText))}</p>
+    ${chkHtml(e)}
     <details class="evmore"><summary>くわしく見る（公式・行き方・おむつ・ごはん）</summary><div class="evbody">
     <p class="tip" style="display:${e.tip ? "block" : "none"}">${telify(esc(e.tip || ""))}</p>
     <p class="asof">情報の時点：${esc(e.asof || "2026年11月9日")}</p>${srcTag(e.src)}
