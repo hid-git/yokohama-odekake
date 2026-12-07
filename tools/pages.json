@@ -2552,6 +2552,15 @@
    "name": "ステキなステッキをつくろう（横浜市民ギャラリー）",
    "type": "Event"
   },
+  "1ftcyfh": {
+   "added": "2026-12-07",
+   "chars": 1407,
+   "hash": "8dd471e3a49e",
+   "lastmod": "2026-12-07",
+   "links": 22,
+   "name": "給食体験（すすき野保育園・離乳食を親子で）",
+   "type": "Event"
+  },
   "1fvr5lv": {
    "added": "2026-11-17",
    "chars": 2440,
@@ -4713,8 +4722,8 @@
   },
   "1s7o8xm": {
    "added": "2026-11-28",
-   "chars": 2520,
-   "hash": "0a6f593cb63a",
+   "chars": 2510,
+   "hash": "b80cd3919a89",
    "lastmod": "2026-12-07",
    "links": 30,
    "name": "助産師さんに相談しよう！赤ちゃん保健室（ノースポート・モール）",
@@ -4778,10 +4787,10 @@
   },
   "1snx6ku": {
    "added": "2026-11-28",
-   "chars": 2381,
-   "hash": "55dbc9eb703b",
+   "chars": 2416,
+   "hash": "a8f501dd0ba1",
    "lastmod": "2026-12-07",
-   "links": 28,
+   "links": 29,
    "name": "てあそびうた＆お誕生日会＆パネルシアター（ノースポート・モール 12月）",
    "type": "Event"
   },
@@ -8982,8 +8991,8 @@
   },
   "jbhzbn": {
    "added": "2026-12-02",
-   "chars": 1927,
-   "hash": "7134a8d4b2dc",
+   "chars": 1911,
+   "hash": "aa1cbf771ec3",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "赤ちゃん教室（青葉区・0歳の第1子と保護者）",
@@ -9944,8 +9953,8 @@
   },
   "p6vqs7": {
    "added": "2026-11-21",
-   "chars": 1739,
-   "hash": "43cf93c4dc56",
+   "chars": 1736,
+   "hash": "3f4d956acf26",
    "lastmod": "2026-12-07",
    "links": 28,
    "name": "親子のおはなし会（浅間コミュニティハウス）",
@@ -11718,15 +11727,15 @@
  "gakudo": {
   "area/": {
    "chars": 2722,
-   "hash": "4cd205b78bdf",
+   "hash": "29e92cab3e42",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
   "area/aoba/": {
-   "chars": 22675,
-   "hash": "b4697b220f99",
+   "chars": 22667,
+   "hash": "61e632d84dff",
    "lastmod": "2026-12-07",
    "links": 45,
    "name": "青葉区の子連れで行ける施設・遊び場",
@@ -11885,10 +11894,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 29183,
-   "hash": "f8b17d849e91",
+   "chars": 29235,
+   "hash": "0d53652087bd",
    "lastmod": "2026-12-07",
-   "links": 649,
+   "links": 650,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -12046,17 +12055,17 @@
   },
   "matome/": {
    "chars": 946,
-   "hash": "48f751911787",
+   "hash": "a10adb9620e8",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 15588,
-   "hash": "b1e5c68a0e3d",
+   "chars": 15731,
+   "hash": "8cb409ea8284",
    "lastmod": "2026-12-07",
-   "links": 111,
+   "links": 112,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
@@ -12085,10 +12094,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 88066,
-   "hash": "87a66635596a",
+   "chars": 88209,
+   "hash": "b10cd78f87f7",
    "lastmod": "2026-12-07",
-   "links": 640,
+   "links": 641,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -12585,6 +12594,7 @@
   "1fiacin": "8b7a9cd59b6f",
   "1fp5viv": "d3190fed5ad7",
   "1fqr8rz": "22b917668fff",
+  "1ftcyfh": "cf3f68fd6039",
   "1fvr5lv": "ba7d0caf2bb5",
   "1fyuuph": "b4fde3bdb323",
   "1g1kko4": "53d1358abe45",
