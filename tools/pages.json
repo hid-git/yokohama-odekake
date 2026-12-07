@@ -233,8 +233,8 @@
   },
   "11ka8v": {
    "added": "2026-11-24",
-   "chars": 1961,
-   "hash": "107c955c1bdd",
+   "chars": 1989,
+   "hash": "43d14e9de248",
    "lastmod": "2026-12-07",
    "links": 27,
    "name": "土曜日のおはなし会（保土ケ谷図書館）",
@@ -6442,6 +6442,15 @@
    "name": "神之木地区センターのプレイルーム（神奈川区）",
    "type": "TouristAttraction"
   },
+  "78sdln": {
+   "added": "2026-12-07",
+   "chars": 2211,
+   "hash": "9aa854fae9bf",
+   "lastmod": "2026-12-07",
+   "links": 30,
+   "name": "放課後児童クラブ（学童保育）合同入所説明会（保土ケ谷公会堂・保育あり）",
+   "type": "Event"
+  },
   "79hr1v": {
    "added": "2026-12-07",
    "chars": 1593,
@@ -7604,8 +7613,8 @@
   },
   "ee06ed": {
    "added": "2026-12-07",
-   "chars": 1639,
-   "hash": "4c079af5f13c",
+   "chars": 1667,
+   "hash": "52f9d07b7f5a",
    "lastmod": "2026-12-07",
    "links": 25,
    "name": "親子リトミック教室（西谷地区センター）",
@@ -8132,8 +8141,8 @@
   },
   "hhgj92": {
    "added": "2026-12-06",
-   "chars": 1467,
-   "hash": "8a15b4f07d82",
+   "chars": 1495,
+   "hash": "c8227d71024a",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "はぴふぁみ「はじめての野遊び」（保土ケ谷区の子育て支援拠点サテライト）",
@@ -11067,7 +11076,7 @@
  "gakudo": {
   "area/": {
    "chars": 2688,
-   "hash": "9cba2ef74235",
+   "hash": "f22d06d8dd0e",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -11090,8 +11099,8 @@
    "type": "CollectionPage"
   },
   "area/hodogaya/": {
-   "chars": 9798,
-   "hash": "bc427540d9cd",
+   "chars": 9817,
+   "hash": "f97e3c7bb73f",
    "lastmod": "2026-12-07",
    "links": 33,
    "name": "保土ケ谷区の子連れで行ける施設・遊び場",
@@ -11234,10 +11243,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 26379,
-   "hash": "a4d3acea9070",
+   "chars": 26431,
+   "hash": "cb40afc8a0d4",
    "lastmod": "2026-12-07",
-   "links": 587,
+   "links": 588,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -11395,7 +11404,7 @@
   },
   "matome/": {
    "chars": 946,
-   "hash": "f08d675b9120",
+   "hash": "1df286e8b8ab",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -11418,10 +11427,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 37363,
-   "hash": "73c70696e733",
+   "chars": 37524,
+   "hash": "8c571784874a",
    "lastmod": "2026-12-07",
-   "links": 288,
+   "links": 289,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -11434,10 +11443,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 80810,
-   "hash": "f33e4532ef44",
+   "chars": 80971,
+   "hash": "1ee7b27f4e7c",
    "lastmod": "2026-12-07",
-   "links": 587,
+   "links": 588,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -12266,6 +12275,7 @@
   "754cg4": "a187eda3d957",
   "774zm6": "316437dd8368",
   "77dtdb": "1519c009b80b",
+  "78sdln": "5853d3bfd459",
   "79hr1v": "f57f27f4534b",
   "7wcs82": "4dab2dc6c915",
   "816jo": "ce9a7484da79",
@@ -13701,8 +13711,8 @@
   },
   "13km38m": {
    "added": "2026-12-04",
-   "chars": 1603,
-   "hash": "2a2c65fee3c1",
+   "chars": 1608,
+   "hash": "ab766dd2aa23",
    "lastmod": "2026-12-07",
    "links": 16,
    "name": "保土ケ谷図書館",
@@ -13809,8 +13819,8 @@
   },
   "14n2571": {
    "added": "2026-11-29",
-   "chars": 1599,
-   "hash": "3368cdd32a3a",
+   "chars": 1605,
+   "hash": "ec1372713adf",
    "lastmod": "2026-12-07",
    "links": 16,
    "name": "横浜ビジネスパーク（天王町）",
@@ -16304,8 +16314,8 @@
   },
   "1v5txfz": {
    "added": "2026-12-04",
-   "chars": 1526,
-   "hash": "f16c61dc83e7",
+   "chars": 1531,
+   "hash": "f935286bd0c6",
    "lastmod": "2026-12-07",
    "links": 16,
    "name": "保土ケ谷公会堂",
@@ -16458,10 +16468,10 @@
   },
   "1wyi05m": {
    "added": "2026-11-30",
-   "chars": 4186,
-   "hash": "3cc69a3d471b",
-   "lastmod": "2026-12-06",
-   "links": 237,
+   "chars": 4232,
+   "hash": "cb663b4d3b49",
+   "lastmod": "2026-12-07",
+   "links": 238,
    "name": "相鉄線 上星川駅",
    "type": "Place"
   },
@@ -16485,8 +16495,8 @@
   },
   "1xb9td9": {
    "added": "2026-11-13",
-   "chars": 1469,
-   "hash": "41c4e27af4ca",
+   "chars": 1479,
+   "hash": "d6bdb15214a5",
    "lastmod": "2026-12-07",
    "links": 16,
    "name": "イオン天王町ショッピングセンター",
@@ -17862,10 +17872,10 @@
   },
   "fh0k42": {
    "added": "2026-11-30",
-   "chars": 4203,
-   "hash": "455607b69958",
-   "lastmod": "2026-12-06",
-   "links": 237,
+   "chars": 4249,
+   "hash": "649ecdcada7c",
+   "lastmod": "2026-12-07",
+   "links": 238,
    "name": "相鉄線 星川駅",
    "type": "Place"
   },
@@ -19161,8 +19171,8 @@
   },
   "sdz85y": {
    "added": "2026-12-05",
-   "chars": 1504,
-   "hash": "3d2a14a11b00",
+   "chars": 1499,
+   "hash": "3630f22dfc33",
    "lastmod": "2026-12-07",
    "links": 16,
    "name": "日本調剤 星川薬局（保土ケ谷区）",
@@ -19431,8 +19441,8 @@
   },
   "w8w43c": {
    "added": "2026-11-29",
-   "chars": 4374,
-   "hash": "53a0d7645436",
+   "chars": 4388,
+   "hash": "935a454a3432",
    "lastmod": "2026-12-07",
    "links": 237,
    "name": "保土ケ谷区役所",
