@@ -1897,6 +1897,11 @@ def main():
         for k, v in m.items():
             if len(v) > 1: print(f"注意：{kind}が同じページ →", " / ".join(v), "|", k[:50])
     print(f"og {og_made}  event {len(built['event'])}  spot {len(built['spot'])}  ended {sum(1 for k in ('event','spot') for v in new_man[k].values() if v.get('ended'))}  sitemap {len(urls)}")
+    try:  # サイトの大きさを tools/stats.csv に1日1行で残す（tools/stats.py）
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import stats; stats.main()
+    except Exception as ex:
+        print("stats: 失敗", ex)
 
 
 if __name__ == "__main__":
