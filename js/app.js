@@ -1634,6 +1634,32 @@ function renderNw(){
   }
 }
 
+// ---- 小・中学生の学習支援（タブ「📚 学習支援（小・中）」。データは js/data.js の STUDY）----
+var ST = { ward: "" };
+function renderStudy(){
+  if (typeof STUDY === "undefined" || !document.getElementById("st-out")) return;
+  const rows = STUDY.slice().sort((a, b) => WARD_ORDER.indexOf(a.ward) - WARD_ORDER.indexOf(b.ward));
+  const opt = (v, label, n) => `<button type="button" class="opt" data-st="${esc(v)}" aria-pressed="${ST.ward === v}">${esc(label)}${n === undefined ? "" : ` <small>${n}</small>`}</button>`;
+  document.getElementById("st-ward").innerHTML = (ST.ward ? opt("", "✕ すべての区に戻す").replace('aria-pressed="true"', 'aria-pressed="false"') : "") + WARD_ORDER.map(w => { const n = rows.filter(r => r.ward === w).length; return n ? opt(w, w.replace(/区$/, ""), n) : ""; }).join("");
+  const hit = rows.filter(r => !ST.ward || r.ward === ST.ward);
+  document.getElementById("st-n").textContent = `${hit.length}か所`;
+  const card = r => { const mq = encodeURIComponent(r.addr ? `横浜市${r.ward}${r.addr}` : `横浜市${r.ward} ${r.venue}`);
+    return `<li><details open><summary><b>${esc(r.n)}</b><span class="chip">${esc(r.ward)}</span>${/無料/.test(r.price) ? '<span class="chip free">無料</span>' : ""}</summary>
+    <div class="pld"><div>🕘 ${esc(r.when)}</div>${r.closed ? `<div>休み：${esc(r.closed)}</div>` : ""}<div>🎒 ${esc(r.age)}${r.cap ? `・定員${esc(r.cap)}` : ""}</div><div>💴 ${esc(r.price)}・${esc(r.resv)}</div>${r.what ? `<div>✏️ ${esc(r.what)}</div>` : ""}<div>📍 ${esc(r.venue)}${r.addr ? `（${esc(r.ward)}${esc(r.addr)}）` : ""}</div>${r.tel ? `<div>☎ <a href="tel:${esc(r.tel)}" data-st-out="tel">${esc(r.tel)}</a></div>` : ""}
+    <div class="lk"><a href="https://www.google.com/maps/search/?api=1&query=${mq}" target="_blank" rel="noopener" data-st-out="map">地図</a>${r.url ? `<a href="${esc(r.url)}" target="_blank" rel="noopener" data-st-out="src">案内 ↗</a>` : ""}</div>
+    ${srcTag(`${r.src}（${r.asof}確認）`)}</div></details></li>`; };
+  document.getElementById("st-out").innerHTML = hit.length ? `<ul class="pl">${hit.map(card).join("")}</ul>` : '<p class="note">まだ載っていません。</p>';
+}
+{ const sec = document.getElementById("study");
+  if (sec) {
+    renderStudy();
+    sec.addEventListener("click", ev => {
+      const b = ev.target.closest("button.opt[data-st]"); if (b) { const v = b.dataset.st; ST.ward = ST.ward === v ? "" : v; renderStudy(); if (v) track("study", "区：" + v, document.getElementById("st-n").textContent); return; }
+      const a = ev.target.closest("a[data-st-out]"); if (a) track("study_open", a.dataset.stOut);
+    });
+  }
+}
+
 // 離乳食を温められる電子レンジがある施設（エリアをまたいで一覧）
 function mwListHtml(){
   const all = Object.values(BABY).flat(), yes = all.filter(b => b.mw === true), no = all.filter(b => b.mw === false);
