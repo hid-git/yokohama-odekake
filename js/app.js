@@ -474,6 +474,12 @@ for (const e of EVENTS) {
     if (!e.period) e.period = r.to ? `〜${r.to}` : "対象期間の週末・祝日はすべて";
   }
 }
+// 対象期間（今日から2か月先まで）より先の日付は、トップの一覧に出さない。データ（days）には残してあり、期間に入ると自動で出る（利用者の方針、2026年12月8日）
+const RANGE_END = (() => { const t = new Date(); t.setMonth(t.getMonth() + 2); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); })();
+for (const e of EVENTS) if (e.kind === "limited" && e.days && e.days.length) {
+  const keep = e.days.filter(d => dnum(d) <= RANGE_END);
+  if (keep.length < e.days.length) { e.laterDays = e.days.filter(d => dnum(d) > RANGE_END); e.days = keep; }
+}
 Object.assign(FOOD_OF, {
   "ヨコハマミライト2026（横浜駅東口〜みなとみらいのイルミネーション）":"mm", "本は港（日本大通りのブックマーケット・絵本の朗読会も）":"kannai",
   "子ども縁日（ワールドポーターズ屋上）":"akarenga", "チョコクロ キッズ手作り体験教室（ワールドポーターズ）":"akarenga", "クリスマスリースづくり（ワールドポーターズ）":"akarenga", "防災フェス（消防車の展示・子ども防火服）":"yamashita",
@@ -539,7 +545,8 @@ function openFromLink(){
     setTimeout(() => track("open_link", "掲載終了", id), 0);
     return;
   }
-  const c = document.querySelector(`#results .card[data-eid="${e.id}"]`); if (!c) return;
+  const c = document.querySelector(`#results .card[data-eid="${e.id}"]`);
+  if (!c) { if (e.laterDays && !e.days.length && box) box.insertAdjacentHTML("afterbegin", `<p class="linknote">送られたイベント「${esc(e.t)}」は ${e.laterDays.map(dlabel).join("・")} の開催です。日にちが近づくと、この一覧に出ます。くわしくは<a href="${esc(evLink(e))}">イベントのページ</a>へ。</p>`); return; }
   c.classList.remove("more-hidden"); c.classList.add("linked");
   const dm = c.querySelector("details.evmore"); if (dm) dm.open = true;
   c.insertAdjacentHTML("afterbegin", `<p class="linkflag">🔗 送られたイベント</p>`);
