@@ -907,8 +907,8 @@
   },
   "152j8zt": {
    "added": "2026-11-21",
-   "chars": 1239,
-   "hash": "3f5dc63ffbfd",
+   "chars": 1244,
+   "hash": "31413144d120",
    "lastmod": "2026-12-07",
    "links": 20,
    "name": "マジカルおじさんの冬休みマジック教室（かながわアートホール）",
@@ -1210,8 +1210,8 @@
   },
   "173g27v": {
    "added": "2026-11-28",
-   "chars": 1386,
-   "hash": "d9d7c185226c",
+   "chars": 1400,
+   "hash": "b70c4c14bf34",
    "lastmod": "2026-12-07",
    "links": 19,
    "name": "新春 百人一首 こども遊び（天王森泉公園）",
@@ -1645,10 +1645,10 @@
   },
   "19ish9u": {
    "added": "2026-11-13",
-   "chars": 3040,
-   "hash": "13d07595659b",
+   "chars": 3090,
+   "hash": "ab9f020e36f4",
    "lastmod": "2026-12-07",
-   "links": 30,
+   "links": 31,
    "name": "横浜消防出初式2027（パウパトロールのステージ・消防車の展示）",
    "type": "Event"
   },
@@ -3492,6 +3492,15 @@
    "name": "PiCNiC KiDS FES（たまプラーザ テラス）",
    "type": "Event"
   },
+  "1kpr2zu": {
+   "added": "2026-12-07",
+   "chars": 1391,
+   "hash": "2d992fa8fe89",
+   "lastmod": "2026-12-07",
+   "links": 17,
+   "name": "Disney Magic vol.3（ディズニー音楽のコンサート・杉田劇場）",
+   "type": "Event"
+  },
   "1kqgz5k": {
    "added": "2026-11-17",
    "chars": 1775,
@@ -3576,8 +3585,8 @@
   },
   "1lamo7s": {
    "added": "2026-11-12",
-   "chars": 1635,
-   "hash": "85f3f35a6447",
+   "chars": 1655,
+   "hash": "e372d78fbd5f",
    "lastmod": "2026-12-07",
    "links": 23,
    "name": "こどもの国 どんど焼き",
@@ -7279,8 +7288,8 @@
   },
   "9vae6f": {
    "added": "2026-12-07",
-   "chars": 1433,
-   "hash": "cc9a7b5aba5d",
+   "chars": 1440,
+   "hash": "12c7a60ff8c2",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "凧づくり・凧あげ大会（岸根公園）",
@@ -8260,6 +8269,15 @@
    "name": "パンどろぼう展（横浜赤レンガ倉庫）",
    "type": "TouristAttraction"
   },
+  "f559rq-2": {
+   "added": "2026-12-07",
+   "chars": 2158,
+   "hash": "d1f04f33ca07",
+   "lastmod": "2026-12-07",
+   "links": 14,
+   "name": "パンどろぼう展（横浜赤レンガ倉庫1号館）",
+   "type": "TouristAttraction"
+  },
   "f55t17": {
    "added": "2026-12-07",
    "chars": 1504,
@@ -8584,8 +8602,8 @@
   },
   "gybh6f": {
    "added": "2026-12-07",
-   "chars": 1387,
-   "hash": "e880574a408e",
+   "chars": 1405,
+   "hash": "266cf2c55bd8",
    "lastmod": "2026-12-07",
    "links": 24,
    "name": "お正月遊びと餅つき（都筑中央公園）",
@@ -8982,10 +9000,10 @@
   },
   "j1b7gl": {
    "added": "2026-12-07",
-   "chars": 1538,
-   "hash": "e1e74674543d",
+   "chars": 1588,
+   "hash": "e1fffab0c626",
    "lastmod": "2026-12-07",
-   "links": 24,
+   "links": 25,
    "name": "お正月あそび【こども】（永田みなみ台公園こどもログハウス）",
    "type": "Event"
   },
@@ -9541,8 +9559,8 @@
   },
   "m24u9v": {
    "added": "2026-12-07",
-   "chars": 3120,
-   "hash": "86b37c2dd5da",
+   "chars": 3142,
+   "hash": "4ecb91458b3f",
    "lastmod": "2026-12-07",
    "links": 28,
    "name": "0歳からのわくわく音楽コンサート「ニューイヤー★パーティ2」（横浜美術館）",
@@ -10153,8 +10171,8 @@
   },
   "px9o9g": {
    "added": "2026-11-23",
-   "chars": 1274,
-   "hash": "ce9553996de1",
+   "chars": 1288,
+   "hash": "42da6d5b8c33",
    "lastmod": "2026-12-07",
    "links": 18,
    "name": "休日おはなし会（瀬谷図書館）",
@@ -11595,10 +11613,10 @@
   },
   "ypufma": {
    "added": "2026-12-07",
-   "chars": 1309,
-   "hash": "15a4a58eb175",
+   "chars": 1359,
+   "hash": "1c68e7eb5941",
    "lastmod": "2026-12-07",
-   "links": 17,
+   "links": 18,
    "name": "ロビーdeコンサート〜獅子舞がやって来る〜（根岸地区センター）",
    "type": "Event"
   },
@@ -11808,7 +11826,7 @@
  "gakudo": {
   "area/": {
    "chars": 2722,
-   "hash": "4515765e8905",
+   "hash": "bd434e9718c9",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -11840,7 +11858,7 @@
   },
   "area/isogo/": {
    "chars": 5648,
-   "hash": "4b0f951a7d55",
+   "hash": "5cf480bd729b",
    "lastmod": "2026-12-07",
    "links": 32,
    "name": "磯子区の子連れで行ける施設・遊び場",
@@ -11903,10 +11921,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 18604,
-   "hash": "5bbfa89543fb",
+   "chars": 18701,
+   "hash": "e10fd618675d",
    "lastmod": "2026-12-07",
-   "links": 76,
+   "links": 77,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -11975,10 +11993,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 29745,
-   "hash": "cd37340076f6",
+   "chars": 29795,
+   "hash": "3d23bca0221e",
    "lastmod": "2026-12-07",
-   "links": 659,
+   "links": 660,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -12136,7 +12154,7 @@
   },
   "matome/": {
    "chars": 946,
-   "hash": "4b274f40f845",
+   "hash": "ed416c3b6312",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -12167,18 +12185,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 25824,
-   "hash": "b22b4bbb68b9",
+   "chars": 25870,
+   "hash": "b42f17d0ef90",
    "lastmod": "2026-12-07",
-   "links": 328,
+   "links": 329,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 89505,
-   "hash": "5d31f807fe73",
+   "chars": 89867,
+   "hash": "1db9a6a909dd",
    "lastmod": "2026-12-07",
-   "links": 649,
+   "links": 651,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -12753,6 +12771,7 @@
   "1ka3aos": "0f3b30b76de7",
   "1kizng3": "07cd68589905",
   "1kkk95g": "e4bcf0df873c",
+  "1kpr2zu": "fbd1c1561515",
   "1kqgz5k": "8d4e3a1711bd",
   "1kwtkmc": "89dfdbc82c29",
   "1kyvg17": "8eb390c01c43",
@@ -13176,6 +13195,7 @@
   "f1durf": "18c9abfd6b03",
   "f3rco8": "982570e7466c",
   "f559rq": "dd641bd1813e",
+  "f559rq-2": "fe33c668b133",
   "f55t17": "3608bf04614a",
   "f58i8k": "e792eb394dae",
   "f5n1ze": "c2429b0ec9cb",
@@ -16674,8 +16694,8 @@
   },
   "1pgq843": {
    "added": "2026-11-13",
-   "chars": 2449,
-   "hash": "6a3e699f0dd0",
+   "chars": 2448,
+   "hash": "e2cbdce2986c",
    "lastmod": "2026-12-07",
    "links": 22,
    "name": "マリーンルージュ（レストラン船）",
@@ -18583,8 +18603,8 @@
   },
   "eizyq4": {
    "added": "2026-11-12",
-   "chars": 2594,
-   "hash": "b27f9c98c692",
+   "chars": 2599,
+   "hash": "30c4799ecd9f",
    "lastmod": "2026-12-07",
    "links": 23,
    "name": "横浜赤レンガ倉庫",
@@ -18917,8 +18937,8 @@
   },
   "hilv0a": {
    "added": "2026-11-13",
-   "chars": 2502,
-   "hash": "fcdb505da3c5",
+   "chars": 2501,
+   "hash": "ae734e3ffc1f",
    "lastmod": "2026-12-07",
    "links": 21,
    "name": "横浜港 大さん橋国際客船ターミナル",
