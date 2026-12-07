@@ -1007,8 +1007,8 @@
   },
   "15ui6hr": {
    "added": "2026-12-02",
-   "chars": 1872,
-   "hash": "349ec18e188d",
+   "chars": 1877,
+   "hash": "46a6383f4da0",
    "lastmod": "2026-12-07",
    "links": 27,
    "name": "子どもおはなし会（保土ケ谷図書館・水曜の夕方）",
@@ -1471,8 +1471,8 @@
   },
   "18ol764": {
    "added": "2026-11-23",
-   "chars": 1760,
-   "hash": "83408a567636",
+   "chars": 1753,
+   "hash": "ff610d2eda22",
    "lastmod": "2026-12-07",
    "links": 30,
    "name": "すいようびのおはなし会（中図書館）",
@@ -3201,6 +3201,15 @@
    "name": "第42回 小さな丘のメリークリスマス（大倉山記念館）",
    "type": "Event"
   },
+  "1j59d59": {
+   "added": "2026-12-07",
+   "chars": 1885,
+   "hash": "b67a8f45bcae",
+   "lastmod": "2026-12-07",
+   "links": 28,
+   "name": "冬休み親子陶芸体験（横浜市陶芸センター）",
+   "type": "Event"
+  },
   "1j5g0gn": {
    "added": "2026-12-07",
    "chars": 1084,
@@ -3769,8 +3778,8 @@
   },
   "1mx1u8s": {
    "added": "2026-11-17",
-   "chars": 1840,
-   "hash": "8dd83c641605",
+   "chars": 1842,
+   "hash": "f4e86acbd14e",
    "lastmod": "2026-12-07",
    "links": 27,
    "name": "わくわくポン！おはなしのとびら（竹之丸地区センター）",
@@ -10678,10 +10687,10 @@
   },
   "tpirrs": {
    "added": "2026-12-07",
-   "chars": 1003,
-   "hash": "c95607faf9e8",
+   "chars": 1035,
+   "hash": "a2df94af5b22",
    "lastmod": "2026-12-07",
-   "links": 17,
+   "links": 18,
    "name": "交流保育「新年こども会」（洋光台第二保育園）",
    "type": "Event"
   },
@@ -11462,10 +11471,10 @@
   },
   "y7soyy": {
    "added": "2026-12-07",
-   "chars": 798,
-   "hash": "e9f053c4fad2",
+   "chars": 822,
+   "hash": "0ce11578fc6c",
    "lastmod": "2026-12-07",
-   "links": 11,
+   "links": 12,
    "name": "かわぴよday（0歳の日のホール開放・川上保育園）",
    "type": "Event"
   },
@@ -11727,7 +11736,7 @@
  "gakudo": {
   "area/": {
    "chars": 2722,
-   "hash": "29e92cab3e42",
+   "hash": "f88c3a752d0e",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -11823,7 +11832,7 @@
   },
   "area/naka/": {
    "chars": 18604,
-   "hash": "9619d5967184",
+   "hash": "aa740774e658",
    "lastmod": "2026-12-07",
    "links": 76,
    "name": "中区の子連れで行ける施設・遊び場",
@@ -11894,10 +11903,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 29248,
-   "hash": "6f17c27dd86f",
+   "chars": 29303,
+   "hash": "a7e442ea34de",
    "lastmod": "2026-12-07",
-   "links": 650,
+   "links": 651,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -12055,7 +12064,7 @@
   },
   "matome/": {
    "chars": 946,
-   "hash": "0ea19dc4953c",
+   "hash": "9f5d9bd2b21c",
    "lastmod": "2026-12-07",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -12094,10 +12103,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 88308,
-   "hash": "1cdd0a807fed",
+   "chars": 88453,
+   "hash": "b6f08589b5ba",
    "lastmod": "2026-12-07",
-   "links": 641,
+   "links": 642,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -12646,6 +12655,7 @@
   "1j0vdh5": "c1aaea13ac88",
   "1j1pp09": "9345fc8397ea",
   "1j4dqco": "e6e8314f463b",
+  "1j59d59": "55797cbe89d2",
   "1j5g0gn": "9bbad5b5604f",
   "1j5st1u": "587a3c703c43",
   "1j6igk": "f519dcd09f06",
@@ -14521,10 +14531,10 @@
   },
   "14kb91d": {
    "added": "2026-11-23",
-   "chars": 1309,
-   "hash": "4c6c7209645c",
+   "chars": 1361,
+   "hash": "a4a44976c6f8",
    "lastmod": "2026-12-07",
-   "links": 31,
+   "links": 32,
    "name": "セブン-イレブン 横浜本牧三渓園店",
    "type": "ConvenienceStore"
   },
@@ -18151,10 +18161,10 @@
   },
   "atkn95": {
    "added": "2026-11-13",
-   "chars": 1080,
-   "hash": "a66c54f8b904",
+   "chars": 1132,
+   "hash": "5e407076e997",
    "lastmod": "2026-12-07",
-   "links": 27,
+   "links": 28,
    "name": "本牧市民・臨海公園",
    "type": "Park"
   },
@@ -18673,8 +18683,8 @@
   },
   "ftuevt": {
    "added": "2026-11-23",
-   "chars": 1535,
-   "hash": "8e8bdfb3e831",
+   "chars": 1537,
+   "hash": "8e5175f104c9",
    "lastmod": "2026-12-07",
    "links": 34,
    "name": "大鳥中学校コミュニティハウス（本牧原）",
@@ -20351,8 +20361,8 @@
   },
   "yabbyg": {
    "added": "2026-11-12",
-   "chars": 1746,
-   "hash": "8fcaa8db2e47",
+   "chars": 1748,
+   "hash": "81d6ca8e89ac",
    "lastmod": "2026-12-07",
    "links": 34,
    "name": "三溪園",
