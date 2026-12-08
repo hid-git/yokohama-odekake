@@ -12,13 +12,14 @@ def bell(m,t0,vol,pan=0,dec=2.6):
     t=np.arange(int(1.6*sr))/sr; fr=f(m)
     s=np.sin(2*np.pi*fr*t)+0.35*np.sin(2*np.pi*fr*2*t)*np.exp(-t*6)+0.15*np.sin(2*np.pi*fr*3.01*t)*np.exp(-t*9)
     add(s*np.exp(-t*dec)*np.minimum(1,t/0.004)*vol,t0,pan)
-def sleigh(t0,vol):  # 鈴：高い音の短いノイズを何粒か重ねる
-    t=np.arange(int(0.18*sr))/sr; s=np.zeros(len(t))
-    for k in range(5):
-        fr=rng.uniform(5000,9000); d=int(rng.uniform(0,0.02)*sr)
-        g=np.sin(2*np.pi*fr*t)*np.exp(-t*30); s[d:]+=g[:len(t)-d]
-    s+=rng.normal(0,1,len(t))*np.exp(-t*40)*0.3
-    add(s*vol,t0,0.35)
+def sleigh(t0,vol):  # 鈴：小さな鈴をいくつも振った音（鈴ごとに少しずらし、鈴らしい倍音で余韻を残す）
+    t=np.arange(int(0.45*sr))/sr; s=np.zeros(len(t))
+    for k in range(7):
+        fr=rng.uniform(2400,4200); d=int(rng.uniform(0,0.045)*sr); dec=rng.uniform(9,14)
+        g=(np.sin(2*np.pi*fr*t)+0.6*np.sin(2*np.pi*fr*1.52*t)+0.45*np.sin(2*np.pi*fr*2.31*t)*np.exp(-t*8)
+           +0.25*np.sin(2*np.pi*fr*3.17*t)*np.exp(-t*14))*np.exp(-t*dec)*np.minimum(1,t/0.002)*rng.uniform(0.6,1)
+        s[d:]+=g[:len(t)-d]
+    add(s*vol/2.5,t0,0.35)
 def pad(ms,t0,len_,vol):
     t=np.arange(int(len_*sr))/sr; s=0
     for m in ms: s=s+np.sin(2*np.pi*f(m)*t)+0.2*np.sin(2*np.pi*f(m)*2*t)
