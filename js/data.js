@@ -3018,7 +3018,7 @@ const SPOT_ADDR = {
   "相鉄線 希望ケ丘駅": { ward:"旭区", st:"中希望が丘265", src:"https://www.ecomo-rakuraku.jp/ja/station/%E5%B8%8C%E6%9C%9B%E3%83%B6%E4%B8%98/", via:"公式・公的なページで確認（2026年12月9日）", checked:"2026-12-09" },
   "相鉄線 三ツ境駅": { zip:"246-0022", ward:"瀬谷区", st:"三ツ境4", src:"https://www.ecomo-rakuraku.jp/ja/station/%E4%B8%89%E3%83%84%E5%A2%83/", via:"郵便番号は利用者が送ったGoogleマップの画面（〒246-0022 瀬谷区三ツ境4、2026年12月9日）。公式・公的なページで確認（2026年12月9日）", checked:"2026-12-09" },
   "相鉄線 瀬谷駅": { ward:"瀬谷区", st:"瀬谷4-1-1", src:"https://www.ecomo-rakuraku.jp/ja/station/%E7%80%AC%E8%B0%B7/", via:"公式・公的なページで確認（2026年12月9日）", checked:"2026-12-09" },
-  "相鉄線 和田町駅": { ward:"保土ケ谷区", st:"仏向町4", src:"https://www.ecomo-rakuraku.jp/ja/station/%E5%92%8C%E7%94%B0%E7%94%BA/", via:"公式・公的なページで確認（2026年12月9日）", checked:"2026-12-09" },
+  "相鉄線 和田町駅": { zip:"240-0044", ward:"保土ケ谷区", st:"仏向町4", src:"https://www.ecomo-rakuraku.jp/ja/station/%E5%92%8C%E7%94%B0%E7%94%BA/", via:"郵便番号は利用者が送ったGoogleマップのリンク（〒240-0044 保土ケ谷区仏向町4、2026年12月9日）。公式・公的なページで確認（2026年12月9日）", checked:"2026-12-09" },
   "相鉄線 上星川駅": { ward:"保土ケ谷区", st:"上星川1-1-1", src:"https://www.ecomo-rakuraku.jp/ja/station/%E4%B8%8A%E6%98%9F%E5%B7%9D/", via:"公式・公的なページで確認（2026年12月9日）", checked:"2026-12-09" },
   "相鉄線 鶴ケ峰駅": { ward:"旭区", st:"鶴ケ峰2-78", src:"https://www.ecomo-rakuraku.jp/ja/station/%E9%B6%B4%E3%83%B6%E5%B3%B0/", via:"公式・公的なページで確認（2026年12月9日）", checked:"2026-12-09" },
   "相鉄線 天王町駅": { ward:"保土ケ谷区", st:"天王町2-45-5", src:"https://www.ecomo-rakuraku.jp/ja/station/%E5%A4%A9%E7%8E%8B%E7%94%BA/", via:"公式・公的なページで確認（2026年12月9日）", checked:"2026-12-09" },
