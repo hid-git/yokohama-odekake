@@ -42,7 +42,8 @@ def load_data():
         pg.goto("file://" + os.path.join(ROOT, "index.html"))
         pg.wait_for_timeout(800)
         d = pg.evaluate("""() => ({
-          events: EVENTS.map(e => Object.assign({}, e, { area: FOOD_OF[e.t] || "" })),
+          // 2か月より先の日（js/app.js の RANGE_END で laterDays に分けたもの）も個別ページ・構造化データには戻す（2026年12月9日。先の日だけのイベントが通年施設あつかいになっていたため）
+          events: EVENTS.map(e => Object.assign({}, e, { area: FOOD_OF[e.t] || "", days: (e.days || []).concat(e.laterDays || []) })),
           baby: BABY,
           areas: Object.assign(Object.fromEntries(FOOD_AREAS.map(a => [a.k, (FOOD[a.k] && FOOD[a.k].name) || a.name || ""])), { hoji: "法事・お葬式のとき（葬祭ホール）" }),
           rain: RAIN_LABEL,
@@ -405,12 +406,16 @@ def circles_html(x):
             f'<p class="small">活動日は団体の登録時の情報で、変わっていることがあります。入会・見学は施設に問い合わせてください（{link}・{E(x.get("circlesAsof", ""))}）。</p>')
 
 
+YOKOHAMA_WARDS = ["鶴見区", "神奈川区", "西区", "中区", "南区", "港南区", "保土ケ谷区", "旭区", "磯子区", "金沢区", "港北区", "緑区", "青葉区", "都筑区", "戸塚区", "栄区", "泉区", "瀬谷区"]
+
+
 def split_venue(venue):
     """会場の文字列から、施設名と住所を分ける（例：「立場地区センター（泉区中田北1-9-14）」→ 名前・区・番地）。住所がなければ番地は空。"""
-    m = re.search(r"（([^（）]*?・)?(?:横浜市)?([^（）・]{1,6}区)([^（）]*?\d[^（）]*)）", venue or "")
+    # 区は横浜市の18区の名前だけを拾う（「野毛地区センター」の「地区」や「南公会堂、南区」を区と取りちがえないように。2026年12月9日）
+    m = re.search(r"（([^（）]*?[・、])?(?:横浜市)?(" + "|".join(YOKOHAMA_WARDS) + r")([^（）]*?\d[^（）]*)）", venue or "")
     if not m:
         return (venue or "").strip(), "", ""
-    keep = f"（{m.group(1).rstrip('・')}）" if m.group(1) else ""
+    keep = f"（{m.group(1).rstrip('・、')}）" if m.group(1) else ""
     name = re.sub(r"\s+", " ", (venue[:m.start()] + keep + venue[m.end():])).strip(" ・") or venue
     return name, m.group(2), m.group(3).strip()
 
