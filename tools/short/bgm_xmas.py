@@ -17,13 +17,13 @@ _bb,_ba=butter(4,[5500/(sr/2),13000/(sr/2)],btype="band")
 def sleigh(t0,vol):  # クリスマスの鈴（スレイベル）の「シャン」：たくさんの小さな鈴がぶつかる細かい粒を、高い音だけ残して重ねる
     L_=int(0.28*sr); t=np.arange(L_)/sr; s=np.zeros(L_)
     for k in range(40):  # 鈴の粒（はじめに多く、だんだん減る）
-        d=int(abs(rng.normal(0,0.05))*sr)
+        d=int(rng.uniform(0,0.12)*sr)
         if d>=L_: continue
         fr=rng.uniform(6000,11000); m=L_-d
         g=np.sin(2*np.pi*fr*t[:m])*np.exp(-t[:m]*rng.uniform(40,80))*rng.uniform(0.3,1)
         s[d:]+=g
-    nz=lfilter(_bb,_ba,rng.normal(0,1,L_))*np.exp(-t*14)*np.minimum(1,t/0.003)*1.5
-    s=s/8+nz
+    nz=lfilter(_bb,_ba,rng.normal(0,1,L_))*np.exp(-t*10)*0.4
+    s=(s/8+nz)*np.minimum(1,t/0.03)
     add(s*vol,t0,0.15)
 def pad(ms,t0,len_,vol):
     t=np.arange(int(len_*sr))/sr; s=0
@@ -54,8 +54,8 @@ while t0<dur:
     t0=(t0+start if t0==0 else t0)+song
 # 鈴は最初から最後まで8分で
 k=0
-while k*beat<dur:
-    sleigh(k*beat,0.05 if k%2 else 0.03); k+=1
+while k*2*beat<dur:
+    sleigh(k*2*beat,0.025); k+=1
 for b in range(1):  # 前奏の伴奏
     pad([60,64,67],0,bar,0.04)
     for q in range(4): bell(48+(7 if q%2 else 0),q*beat,0.09,-0.25,3.5)
