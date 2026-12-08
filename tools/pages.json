@@ -116,9 +116,9 @@
   },
   "10p59da": {
    "added": "2026-12-07",
-   "chars": 1680,
-   "hash": "d8839d4267dd",
-   "lastmod": "2026-12-07",
+   "chars": 1687,
+   "hash": "b42b8de7288c",
+   "lastmod": "2026-12-09",
    "links": 28,
    "name": "冬休みスペシャル！はじめての子ども将棋体験（港南区民活動支援センター）",
    "type": "Event"
@@ -233,9 +233,9 @@
   },
   "11erbzx": {
    "added": "2026-12-07",
-   "chars": 1483,
-   "hash": "745f54350fe4",
-   "lastmod": "2026-12-07",
+   "chars": 1488,
+   "hash": "5344b3a22ee7",
+   "lastmod": "2026-12-09",
    "links": 25,
    "name": "キッズ卓球教室！（踊場地区センター）",
    "type": "Event"
@@ -302,6 +302,15 @@
    "links": 24,
    "name": "モザイクモール港北「センターパーク」",
    "type": "TouristAttraction"
+  },
+  "11qj06s": {
+   "added": "2026-12-09",
+   "chars": 2025,
+   "hash": "3d2aa151c34c",
+   "lastmod": "2026-12-09",
+   "links": 25,
+   "name": "キッズスペース（下永谷地域ケアプラザ・小学生以下のフリースペース）",
+   "type": "Event"
   },
   "11r4wif": {
    "added": "2026-11-12",
@@ -1427,9 +1436,9 @@
   },
   "17j0850": {
    "added": "2026-12-07",
-   "chars": 1693,
-   "hash": "5753f3ad4ca7",
-   "lastmod": "2026-12-08",
+   "chars": 1708,
+   "hash": "356bc259cac6",
+   "lastmod": "2026-12-09",
    "links": 25,
    "name": "こどもクラシックコンサート（桂台げんき食堂・桂台地域ケアプラザ）",
    "type": "Event"
@@ -2530,9 +2539,9 @@
   },
   "1e5arzs": {
    "added": "2026-12-07",
-   "chars": 1913,
-   "hash": "4d4e0c9af5c9",
-   "lastmod": "2026-12-08",
+   "chars": 1928,
+   "hash": "c324c100907a",
+   "lastmod": "2026-12-09",
    "links": 26,
    "name": "クリスマススペシャルお楽しみ人形劇（港南台コミュニティハウス）",
    "type": "Event"
@@ -2851,9 +2860,9 @@
   },
   "1fvr5lv": {
    "added": "2026-11-17",
-   "chars": 2451,
-   "hash": "009bc694a565",
-   "lastmod": "2026-12-08",
+   "chars": 2453,
+   "hash": "3dc1d75a4e6d",
+   "lastmod": "2026-12-09",
    "links": 30,
    "name": "京急百貨店 クリスマススタンプラリー＆エコキャップアート（上大岡）",
    "type": "Event"
@@ -4230,9 +4239,9 @@
   },
   "1n3cxjn": {
    "added": "2026-11-28",
-   "chars": 1599,
-   "hash": "cc1642420d22",
-   "lastmod": "2026-12-07",
+   "chars": 1607,
+   "hash": "a8fa4293fc72",
+   "lastmod": "2026-12-09",
    "links": 22,
    "name": "日産ウォーターパーク 日産デー（入場料が安くなる日）",
    "type": "Event"
@@ -4249,9 +4258,9 @@
   },
   "1n5vv7m": {
    "added": "2026-11-28",
-   "chars": 1693,
-   "hash": "a99d7737a2f8",
-   "lastmod": "2026-12-08",
+   "chars": 1702,
+   "hash": "cde7855466d6",
+   "lastmod": "2026-12-09",
    "links": 24,
    "name": "紙芝居の会（栄図書館）",
    "type": "Event"
@@ -4440,9 +4449,9 @@
   },
   "1o1it6t": {
    "added": "2026-12-05",
-   "chars": 1668,
-   "hash": "ba816d72480d",
-   "lastmod": "2026-12-07",
+   "chars": 1676,
+   "hash": "5acd2aeb4be4",
+   "lastmod": "2026-12-09",
    "links": 23,
    "name": "うきうき冬の紙芝居まつり（鶴見図書館）",
    "type": "Event"
@@ -5007,9 +5016,9 @@
   },
   "1qu4zs4": {
    "added": "2026-11-18",
-   "chars": 1670,
-   "hash": "29df086c2768",
-   "lastmod": "2026-12-08",
+   "chars": 1685,
+   "hash": "4429d1f82ee3",
+   "lastmod": "2026-12-09",
    "links": 28,
    "name": "い草で作る正月飾り（日野中央公園）",
    "type": "Event"
@@ -5593,9 +5602,9 @@
   },
   "1tn4ow1": {
    "added": "2026-12-07",
-   "chars": 1572,
-   "hash": "3094d0a33476",
-   "lastmod": "2026-12-07",
+   "chars": 1570,
+   "hash": "0cb208993c9b",
+   "lastmod": "2026-12-09",
    "links": 25,
    "name": "こども書初め大会（桂台地域ケアプラザ）",
    "type": "Event"
@@ -6138,10 +6147,10 @@
   },
   "1x9zdq4": {
    "added": "2026-12-01",
-   "chars": 1563,
-   "hash": "3538280520ca",
-   "lastmod": "2026-12-07",
-   "links": 24,
+   "chars": 1609,
+   "hash": "372adf8011d9",
+   "lastmod": "2026-12-09",
+   "links": 25,
    "name": "栄区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
   },
@@ -6184,9 +6193,9 @@
   },
   "1xe62r3": {
    "added": "2026-12-05",
-   "chars": 1902,
-   "hash": "63374b0b6321",
-   "lastmod": "2026-12-08",
+   "chars": 1899,
+   "hash": "c30de13dcd43",
+   "lastmod": "2026-12-09",
    "links": 27,
    "name": "横浜弘明寺商店街 歳末セール福引大抽選会（南区）",
    "type": "Event"
@@ -6293,9 +6302,9 @@
   },
   "1y8f3vb": {
    "added": "2026-12-07",
-   "chars": 1683,
-   "hash": "a140a65279ff",
-   "lastmod": "2026-12-08",
+   "chars": 1698,
+   "hash": "7e581b0737fd",
+   "lastmod": "2026-12-09",
    "links": 25,
    "name": "栄区制40周年記念 クリスマスお話会（上郷矢沢コミュニティハウス）",
    "type": "Event"
@@ -6431,9 +6440,9 @@
   },
   "1yyt23a": {
    "added": "2026-12-07",
-   "chars": 1711,
-   "hash": "9d2e78121ae2",
-   "lastmod": "2026-12-07",
+   "chars": 1727,
+   "hash": "dde2c34488d7",
+   "lastmod": "2026-12-09",
    "links": 28,
    "name": "第10回 磯子音楽祭〜ファンファーレオルケストの祭典〜（杉田劇場）",
    "type": "Event"
@@ -6513,9 +6522,9 @@
   },
   "2a78ch": {
    "added": "2026-11-17",
-   "chars": 2100,
-   "hash": "c5ea21c0086f",
-   "lastmod": "2026-12-08",
+   "chars": 2108,
+   "hash": "82d58fbfa41b",
+   "lastmod": "2026-12-09",
    "links": 30,
    "name": "クリスマス・ケーキ教室（富岡並木地区センター）",
    "type": "Event"
@@ -7357,9 +7366,9 @@
   },
   "6fvx38": {
    "added": "2026-12-01",
-   "chars": 1706,
-   "hash": "66330896053b",
-   "lastmod": "2026-12-07",
+   "chars": 1717,
+   "hash": "0f59adc9e97d",
+   "lastmod": "2026-12-09",
    "links": 28,
    "name": "港南区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
@@ -7448,10 +7457,10 @@
   },
   "6r1dp": {
    "added": "2026-12-07",
-   "chars": 1619,
-   "hash": "d81382424ee1",
-   "lastmod": "2026-12-07",
-   "links": 19,
+   "chars": 1666,
+   "hash": "1f6c9308d83b",
+   "lastmod": "2026-12-09",
+   "links": 20,
    "name": "Adamサクソフォンカルテット コンサート（長浜ホール Sound Space NAGAHAMA）",
    "type": "Event"
   },
@@ -8256,9 +8265,9 @@
   },
   "b9d14d": {
    "added": "2026-12-01",
-   "chars": 1745,
-   "hash": "379214b9f529",
-   "lastmod": "2026-12-07",
+   "chars": 1754,
+   "hash": "6c7a0ff1c764",
+   "lastmod": "2026-12-09",
    "links": 28,
    "name": "磯子区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
@@ -8583,9 +8592,9 @@
   },
   "cuv4jk": {
    "added": "2026-12-01",
-   "chars": 2011,
-   "hash": "13009a98753d",
-   "lastmod": "2026-12-07",
+   "chars": 2024,
+   "hash": "0c0d6db8eb84",
+   "lastmod": "2026-12-09",
    "links": 30,
    "name": "戸塚区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
@@ -8731,9 +8740,9 @@
   },
   "dlcl7u": {
    "added": "2026-12-07",
-   "chars": 1515,
-   "hash": "73f165fe2ada",
-   "lastmod": "2026-12-07",
+   "chars": 1513,
+   "hash": "5708cb02b9e5",
+   "lastmod": "2026-12-09",
    "links": 27,
    "name": "書き初め教室（栄公会堂）",
    "type": "Event"
@@ -8839,8 +8848,8 @@
   "eae1s2": {
    "added": "2026-11-21",
    "chars": 1853,
-   "hash": "7951536daaee",
-   "lastmod": "2026-12-08",
+   "hash": "03f04f703ee3",
+   "lastmod": "2026-12-09",
    "links": 26,
    "name": "冬休み書初め教室（中村地区センター）",
    "type": "Event"
@@ -9046,9 +9055,9 @@
   },
   "f5n1ze": {
    "added": "2026-11-18",
-   "chars": 1599,
-   "hash": "4828828151cb",
-   "lastmod": "2026-12-07",
+   "chars": 1608,
+   "hash": "e666c8608f75",
+   "lastmod": "2026-12-09",
    "links": 27,
    "name": "こども科学捜査・体験教室（磯子センター）",
    "type": "Event"
@@ -9146,9 +9155,9 @@
   },
   "fouksd": {
    "added": "2026-11-24",
-   "chars": 1742,
-   "hash": "a6e04084d667",
-   "lastmod": "2026-12-08",
+   "chars": 1754,
+   "hash": "a9c5851f2f16",
+   "lastmod": "2026-12-09",
    "links": 28,
    "name": "こども植物園 絵本の読み聞かせと自然遊び",
    "type": "Event"
@@ -9648,9 +9657,9 @@
   },
   "ibbsld": {
    "added": "2026-11-17",
-   "chars": 1537,
-   "hash": "f1047143f181",
-   "lastmod": "2026-12-07",
+   "chars": 1551,
+   "hash": "ce3eca289c77",
+   "lastmod": "2026-12-09",
    "links": 27,
    "name": "おもちゃ病院（六浦地区センター）",
    "type": "Event"
@@ -9784,9 +9793,9 @@
   },
   "iu258k": {
    "added": "2026-11-16",
-   "chars": 2005,
-   "hash": "44a5e2aecda2",
-   "lastmod": "2026-12-08",
+   "chars": 2017,
+   "hash": "7cd3f1186a87",
+   "lastmod": "2026-12-09",
    "links": 25,
    "name": "大岡ウィンターフェスタ（大岡健康プラザ3館合同）",
    "type": "Event"
@@ -10391,9 +10400,9 @@
   },
   "lyza9g": {
    "added": "2026-12-07",
-   "chars": 1795,
-   "hash": "cbb9adc8545a",
-   "lastmod": "2026-12-08",
+   "chars": 1807,
+   "hash": "6582bdd9cbf3",
+   "lastmod": "2026-12-09",
    "links": 28,
    "name": "おはなしの会【こども】（永田台コミュニティハウス）",
    "type": "Event"
@@ -10562,9 +10571,9 @@
   },
   "n4a4tw": {
    "added": "2026-12-07",
-   "chars": 1600,
-   "hash": "3063be95c7cb",
-   "lastmod": "2026-12-07",
+   "chars": 1598,
+   "hash": "e4d98497637c",
+   "lastmod": "2026-12-09",
    "links": 27,
    "name": "映画上映会「ひつじのショーン UFOフィーバー！」（栄公会堂）",
    "type": "Event"
@@ -10590,10 +10599,10 @@
   },
   "ndoy5x": {
    "added": "2026-12-07",
-   "chars": 1879,
-   "hash": "c1580a334778",
-   "lastmod": "2026-12-07",
-   "links": 27,
+   "chars": 1925,
+   "hash": "29de913e35bb",
+   "lastmod": "2026-12-09",
+   "links": 28,
    "name": "迎春！お相撲さんがやって来る『南部市場場所』（ブランチ横浜南部市場）",
    "type": "Event"
   },
@@ -10688,9 +10697,9 @@
   },
   "nrp9x4": {
    "added": "2026-12-07",
-   "chars": 1643,
-   "hash": "6d3c7567d31b",
-   "lastmod": "2026-12-07",
+   "chars": 1650,
+   "hash": "a2d0fe93efa8",
+   "lastmod": "2026-12-09",
    "links": 25,
    "name": "レジンでキーホルダーをつくろう！（下永谷地域ケアプラザ）",
    "type": "Event"
@@ -10752,10 +10761,10 @@
   },
   "nzp3nn": {
    "added": "2026-12-07",
-   "chars": 1517,
-   "hash": "23ab16f24b14",
-   "lastmod": "2026-12-07",
-   "links": 22,
+   "chars": 1564,
+   "hash": "337c00a9962a",
+   "lastmod": "2026-12-09",
+   "links": 23,
    "name": "こどもの台所 チキンスティック＆のり塩れんこん（舞岡地区センター）",
    "type": "Event"
   },
@@ -11801,9 +11810,9 @@
   },
   "tunm2u": {
    "added": "2026-11-17",
-   "chars": 2074,
-   "hash": "27d606bb9d7e",
-   "lastmod": "2026-12-08",
+   "chars": 2086,
+   "hash": "8295deb2d86c",
+   "lastmod": "2026-12-09",
    "links": 27,
    "name": "ぐみょうじプレイパーク（南区）",
    "type": "Event"
@@ -11846,18 +11855,18 @@
   },
   "u8hiwx": {
    "added": "2026-11-16",
-   "chars": 1870,
-   "hash": "c7ffb404b053",
-   "lastmod": "2026-12-07",
+   "chars": 1877,
+   "hash": "0646600f3479",
+   "lastmod": "2026-12-09",
    "links": 25,
    "name": "子ども書初め教室（港南台地区センター）",
    "type": "Event"
   },
   "u8lwm6": {
    "added": "2026-12-01",
-   "chars": 1865,
-   "hash": "fa1c9f9ff074",
-   "lastmod": "2026-12-07",
+   "chars": 1880,
+   "hash": "71e7236ce45a",
+   "lastmod": "2026-12-09",
    "links": 30,
    "name": "保土ケ谷区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
@@ -12156,9 +12165,9 @@
   },
   "vy2g65": {
    "added": "2026-11-16",
-   "chars": 1789,
-   "hash": "258dde90fc01",
-   "lastmod": "2026-12-07",
+   "chars": 1787,
+   "hash": "72f9111a9e8b",
+   "lastmod": "2026-12-09",
    "links": 25,
    "name": "こども書道教室（豊田地区センター）",
    "type": "Event"
@@ -12969,7 +12978,7 @@
  "gakudo": {
   "area/": {
    "chars": 2742,
-   "hash": "b5fe9777b0b7",
+   "hash": "780faa13ebf7",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -13040,8 +13049,8 @@
    "type": "CollectionPage"
   },
   "area/konan/": {
-   "chars": 8658,
-   "hash": "971d383bda98",
+   "chars": 8690,
+   "hash": "2760c66b2d07",
    "lastmod": "2026-12-09",
    "links": 35,
    "name": "港南区の子連れで行ける施設・遊び場",
@@ -13136,10 +13145,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 30570,
-   "hash": "f4603a6f7afb",
+   "chars": 30639,
+   "hash": "3d019f3d2bd9",
    "lastmod": "2026-12-09",
-   "links": 681,
+   "links": 682,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -13297,7 +13306,7 @@
   },
   "matome/": {
    "chars": 962,
-   "hash": "288e17ce60d0",
+   "hash": "b333512e7233",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -13312,10 +13321,10 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 26690,
-   "hash": "edc52be3563c",
+   "chars": 26871,
+   "hash": "ecc23b181fdc",
    "lastmod": "2026-12-09",
-   "links": 165,
+   "links": 166,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
@@ -13336,18 +13345,18 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 91570,
-   "hash": "bd7f812258eb",
+   "chars": 91751,
+   "hash": "0072186421ae",
    "lastmod": "2026-12-09",
-   "links": 659,
+   "links": 660,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 26262,
-   "hash": "68a16bbba2ba",
+   "chars": 26406,
+   "hash": "f6017aa741f0",
    "lastmod": "2026-12-09",
-   "links": 148,
+   "links": 149,
    "name": "今週末（12月12日(土)・13日(日)）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -13641,6 +13650,7 @@
   "11nabwu": "fc9b9ac345a7",
   "11p982o": "ee193934e381",
   "11q8hw7": "c327467006c9",
+  "11qj06s": "493ab8a98356",
   "11r4wif": "f2bc87f03de4",
   "11szq4i": "e77d87a708b0",
   "11trfwv": "6efd2bd8fa98",
