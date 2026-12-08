@@ -49,7 +49,7 @@ while t0<dur:
 # 鈴は最初から最後まで8分で
 k=0
 while k*beat/2<dur:
-    sleigh(k*beat/2,0.05 if k%2 else 0.08); k+=1
+    sleigh(k*beat/2,0.025 if k%2 else 0.04); k+=1
 for b in range(1):  # 前奏の伴奏
     pad([60,64,67],0,bar,0.04)
     for q in range(4): bell(48+(7 if q%2 else 0),q*beat,0.09,-0.25,3.5)
