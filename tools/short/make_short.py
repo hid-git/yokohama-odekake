@@ -86,10 +86,12 @@ def build(spec, out):
 <div class="note">{E(it.get('note',''))}</div>
 <div class="foot">{E(spec['asof'])}時点の公式情報から。行く前に公式ページで確かめてね</div></div>"""))
     accent = THEMES[th][1]
+    # 外部の効果音を使うときのクレジット（CC BY 4.0。tools/short/se/README.md）
+    credit = '<div style="font-size:34px;color:#7a8794;margin-top:70px">効果音：OtoLogic（CC BY 4.0）</div>' if th == "xmas" and os.path.exists(os.path.join(HERE, "se", "otologic_sleigh_bells04-10_136bpm.mp3")) else ""
     pages.append(page(th, f"""<div class="wrap" style="top:420px"><img src="{LOGO}" style="height:150px;margin-bottom:70px">
 <div style="font-size:84px;font-weight:900;line-height:1.35">ほかにも<br>{E(spec.get('endline','今週末のイベント'))}<br>たくさん載ってます</div>
 <div style="margin-top:60px;font-size:92px;font-weight:900;color:{accent}">kidstrip.jp</div>
-<div style="font-size:46px;line-height:1.6;margin-top:50px">横浜の子連れおでかけ・イベント一覧<br>「KidsTrip」で検索</div></div>"""))
+<div style="font-size:46px;line-height:1.6;margin-top:50px">横浜の子連れおでかけ・イベント一覧<br>「KidsTrip」で検索</div>{credit}</div>"""))
 
     tmp = tempfile.mkdtemp(prefix="short_")
     durs = [DUR_INTRO] + [DUR_CARD] * k + [DUR_END]

@@ -54,12 +54,22 @@ while t0<dur:
     t0=(t0+start if t0==0 else t0)+song
 # 鈴は最初から最後まで8分で
 k=0
-while k*2*beat<dur:
-    sleigh(k*2*beat,0.025); k+=1
+import os, subprocess
+SE=os.path.join(os.path.dirname(os.path.abspath(__file__)),"se","otologic_sleigh_bells04-10_136bpm.mp3")
+if not os.path.exists(SE):  # 素材がないときは自作の鈴
+    while k*2*beat<dur:
+        sleigh(k*2*beat,0.025); k+=1
 for b in range(1):  # 前奏の伴奏
     pad([60,64,67],0,bar,0.04)
     for q in range(4): bell(48+(7 if q%2 else 0),q*beat,0.09,-0.25,3.5)
 x=np.stack([L,R],1); x/=np.abs(x).max()*1.12
+if os.path.exists(SE):  # OtoLogicのスレイベル（CC BY 4.0）を薄く重ねる。拍の頭（前奏の1拍目）にそろえる
+    raw=subprocess.run(["ffmpeg","-v","error","-i",SE,"-f","s16le","-ac","2","-ar",str(sr),"-"],capture_output=True,check=True).stdout
+    b=np.frombuffer(raw,np.int16).reshape(-1,2).astype(float)/32767
+    b=b[:n] if len(b)>=n else np.pad(b,((0,n-len(b)),(0,0)))
+    mus=np.sqrt((x**2).mean()); bel=np.sqrt((b**2).mean())+1e-9
+    x=x+b*(mus/bel)*float(os.environ.get("SLEIGH_LEVEL","0.22"))
+    x/=max(1,np.abs(x).max()/0.89)
 fi=int(0.3*sr); fo=int(2.0*sr)
 x[:fi]*=np.linspace(0,1,fi)[:,None]; x[-fo:]*=np.linspace(1,0,fo)[:,None]
 w.write(sys.argv[2] if len(sys.argv)>2 else "bgm_xmas.wav",sr,(x*32767).astype(np.int16))
