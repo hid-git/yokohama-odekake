@@ -616,21 +616,26 @@ def event_page(e, d, spot_ids, track_url):
     g = (ex or {}).get("geo")
     geo = {"@type": "GeoCoordinates", "latitude": g[0], "longitude": g[1]} if g else None
     if e["kind"] == "limited" and e["days"]:
-        days = sorted(iso(k) for k in e["days"])
-        start = days[0].isoformat()
-        if len(days) == 1 and isinstance(e.get("start"), int) and 0 < e["start"] < 1440 and re.search(r"\d", e["time"]):
-            start += "T%02d:%02d:00+09:00" % divmod(e["start"], 60)
-        ev = {"@context": "https://schema.org", "@type": "Event", "name": e["t"], "startDate": start, "endDate": days[-1].isoformat(),
-              "eventStatus": "https://schema.org/EventCancelled" if e.get("cancelled") else "https://schema.org/EventScheduled",
-              "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-              "location": {"@type": "Place", "name": vname, "address": addr, **({"geo": geo} if geo else {})},
-              "description": e["sum"], "image": [SITE + "img/ogp.jpg"], "url": url, "isAccessibleForFree": e["price"] == "free", "inLanguage": "ja"}
-        # 料金（offers）：無料は0円、有料は料金の欄にある「○円」のいちばん安い金額。分からないものは入れない
+        # 開催日ごとに Event を1つずつ出す（毎週・毎月の催しを「初日〜最終日の連続開催」と読まれないように。
+        # これからの日の近い順に最大12日。2026年12月9日、外部の点検で「Googleには1ページ1日しか伝わっていない」と指摘されたため）
+        days_all = sorted(iso(k) for k in e["days"])
+        days = [x for x in days_all if x >= TODAY] or days_all
+        timed = isinstance(e.get("start"), int) and 0 < e["start"] < 1440 and re.search(r"\d", e["time"]) and not re.search(r"／|・\d|、\d", e["time"])
         yen = [int(x.replace(",", "")) for x in re.findall(r"(\d[\d,]*)\s*円", e.get("priceText", ""))]
-        if e["price"] == "free" or yen:
-            ev["offers"] = {"@type": "Offer", "price": 0 if e["price"] == "free" else min(yen), "priceCurrency": "JPY", "url": e.get("resvUrl") or e.get("url") or url,
-                            "availability": "https://schema.org/InStock"}
-        ld.append(ev)
+        for dday in days[:12]:
+            start = dday.isoformat()
+            if timed:
+                start += "T%02d:%02d:00+09:00" % divmod(e["start"], 60)
+            ev = {"@context": "https://schema.org", "@type": "Event", "name": e["t"], "startDate": start, "endDate": dday.isoformat(),
+                  "eventStatus": "https://schema.org/EventCancelled" if (e.get("cancelled") or (e.get("stop") or {}).get(f"{dday.month}/{dday.day}")) else "https://schema.org/EventScheduled",
+                  "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+                  "location": {"@type": "Place", "name": vname, "address": addr, **({"geo": geo} if geo else {})},
+                  "description": e["sum"], "image": [SITE + "img/ogp.jpg"], "url": url, "isAccessibleForFree": e["price"] == "free", "inLanguage": "ja"}
+            # 料金（offers）：無料は0円、有料は料金の欄にある「○円」のいちばん安い金額。分からないものは入れない
+            if e["price"] == "free" or yen:
+                ev["offers"] = {"@type": "Offer", "price": 0 if e["price"] == "free" else min(yen), "priceCurrency": "JPY", "url": e.get("resvUrl") or e.get("url") or url,
+                                "availability": "https://schema.org/InStock"}
+            ld.append(ev)
     elif e["kind"] == "ongoing":
         # 通年の施設・遊び場・公園：Event ではなく場所として出す（公園は Park）
         typ = "Park" if re.search(r"公園|広場|ふるさと村", e["t"]) and e.get("place", "").startswith("屋外") else "TouristAttraction"
@@ -908,10 +913,12 @@ def ended_page(kind, pid, name, d=None):
         if play:
             rel += f'<h2>{E(ward)}の無料で遊べる場所</h2><ul class="links">' + "".join(
                 f'<li><a href="/event/{e["id"]}/">{E(e["t"])}</a></li>' for e in play) + "</ul>"
+    # 同じ区の「子連れで行ける施設・遊び場」へのボタン（2026年12月9日、外部の点検で掲載終了ページから区のページへの導線がないと指摘されたため）
+    area_btn = f'<a class="btn" href="/area/{WARD_SLUG[ward]}/">{E(ward)}の施設・遊び場・イベント</a>' if ward in WARD_SLUG else ""
     body = f"""<p class="crumb"><a href="/">トップ</a> ＞ <a href="/">イベント</a> ＞ {E(name)}（掲載終了）</p>
 <article class="card"><p class="ended">この{what}は終わりました。いまは一覧に出していません</p><h1>{E(name)}</h1>
 <p>開催が終わったか、情報を確かめられなくなったため、一覧から外しました。同じ{E(ward) if ward else "地域"}でこれから開かれるイベントや、無料で遊べる場所を下にまとめています。</p>
-<div class="btns"><a class="btn main" href="/">いまのイベントを見る</a><a class="btn" href="/#foodall">ごはん・おむつを見る</a></div></article>
+<div class="btns"><a class="btn main" href="/">いまのイベントを見る</a>{area_btn}<a class="btn" href="/#foodall">ごはん・おむつを見る</a></div></article>
 {rel}{past}"""
     og = f"og/{pid}.jpg" if kind == "event" and os.path.exists(os.path.join(ROOT, "og", f"{pid}.jpg")) else None
     return path, page(f"{name}（掲載終了）｜KidsTrip", f"{name}の掲載は終わりました。開催していたときの情報と、{ward or '横浜'}でこれから開かれる親子イベントをまとめています。", path, body, [], noindex=True, og=og)
