@@ -9,7 +9,7 @@ spec.json の形（例は tools/short/example.json）：
    "asof":"2026年12月3日",
    "items":[{"ward":"中区","days":"12/5(土)・6(日)","t":"題名\\n2行目","venue":"会場\\n2行目",
              "time":"11:00〜17:00","price":"参加無料","note":"ひとこと（データにあることだけ）"}, …]}  3〜6件
-文はすべて js/data.js の公式の内容から書く（推測しない）。BGMは tools/short/bgm.py で作る自作の曲。
+文はすべて js/data.js の公式の内容から書く（推測しない）。BGMは tools/short/bgm.py で作る自作の曲（theme が xmas のときは bgm_xmas.py：ジングルベル（パブリックドメイン）を鈴とオルゴールの音で）。
 """
 import html, json, os, random, subprocess, sys, tempfile
 from playwright.sync_api import sync_playwright
@@ -115,7 +115,7 @@ def build(spec, out):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", os.path.join(tmp, "list.txt"), "-c", "copy", silent], check=True)
     total = sum(durs)
     wav = os.path.join(tmp, "bgm.wav")
-    subprocess.run([sys.executable, os.path.join(HERE, "bgm.py"), str(total), wav], check=True)
+    subprocess.run([sys.executable, os.path.join(HERE, "bgm_xmas.py" if spec.get("theme") == "xmas" else "bgm.py"), str(total), wav], check=True)
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", silent, "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
                     "-c:a", "aac", "-b:a", "160k", "-af", "volume=0.8", "-shortest", out + ".tmp.mp4"], check=True)
     os.rename(out + ".tmp.mp4", out)
