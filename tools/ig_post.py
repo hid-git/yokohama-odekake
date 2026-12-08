@@ -93,7 +93,7 @@ def story_image(ev, ids, when_label, kind, reason=""):
         d.text((x0, y), ln, font=F(64), fill=(35, 48, 63)); y += 86
     y += 16
     price = "無料" if ev.get("price") == "free" else X.short(ev.get("priceText"), 18)
-    info = "・".join(filter(None, [ev.get("ward"), price, X.short(ev.get("ageText"), 16)]))
+    info = "・".join(filter(None, [ev.get("ward"), price, X.short(X.age_label(ev.get("ageText")), 16)]))
     for ln in wrap(d, info, F(42, False), tw, 2):
         d.text((x0, y), ln, font=F(42, False), fill=(70, 80, 95)); y += 62
     if kind != "stop":

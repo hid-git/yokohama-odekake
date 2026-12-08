@@ -101,6 +101,12 @@ def url_for(ev, ids, campaign):
     return f"{SITE}{path}?utm_source=x&utm_campaign={campaign}"
 
 
+def age_label(t):
+    """対象の文から「記載なし」の部分を外す（「対象は公式ページに記載なし」をSNSに出さない）。"""
+    import re as _re
+    t = _re.sub(r"[（(][^（）()]*記載なし[^（）()]*[）)]", "", t or "").strip()
+    return "" if (not t or "記載なし" in t) else t
+
 def short(s, n=60):
     s = (s or "").strip()
     return s if len(s) <= n else s[:n] + "…"
@@ -231,7 +237,7 @@ def daily(events, ids, st, today):
     when = "今日" if x == today else ("あした" if (x - today).days == 1 else "")
     head = f"📅 {when}{label(x)} {e['t']}"
     price = "無料" if e.get("price") == "free" else short(e.get("priceText"), 14)
-    info = "・".join(filter(None, [e.get("ward"), price, short(e.get("ageText"), 14)]))
+    info = "・".join(filter(None, [e.get("ward"), price, short(age_label(e.get("ageText")), 14)]))
     lines = [head, info, short(e.get("sum"), 70)]
     text = fit(lines, None)  # ふだんの紹介はリンクなし（料金を抑えるため）
     if post(text):
