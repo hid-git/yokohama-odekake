@@ -19,7 +19,7 @@ def sleigh(t0,vol):  # 鈴：小さな鈴をいくつも振った音（鈴ごと
         g=(np.sin(2*np.pi*fr*t)+0.6*np.sin(2*np.pi*fr*1.52*t)+0.45*np.sin(2*np.pi*fr*2.31*t)*np.exp(-t*8)
            +0.25*np.sin(2*np.pi*fr*3.17*t)*np.exp(-t*14))*np.exp(-t*dec)*np.minimum(1,t/0.002)*rng.uniform(0.6,1)
         s[d:]+=g[:len(t)-d]
-    add(s*vol/2.5,t0,0.35)
+    add(s*vol/5,t0,0.2)
 def pad(ms,t0,len_,vol):
     t=np.arange(int(len_*sr))/sr; s=0
     for m in ms: s=s+np.sin(2*np.pi*f(m)*t)+0.2*np.sin(2*np.pi*f(m)*2*t)
