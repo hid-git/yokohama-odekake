@@ -2774,10 +2774,10 @@
   },
   "1elz5pv": {
    "added": "2026-11-17",
-   "chars": 1214,
-   "hash": "1e88c229c9db",
+   "chars": 1257,
+   "hash": "927e440af27e",
    "lastmod": "2026-12-09",
-   "links": 15,
+   "links": 16,
    "name": "霧が丘公園こどもログハウス「きりっ子ランド」（緑区）",
    "type": "TouristAttraction"
   },
@@ -4527,6 +4527,15 @@
    "name": "こどもの国 あそび広場",
    "type": "Event"
   },
+  "1n3zlbk": {
+   "added": "2026-12-09",
+   "chars": 2016,
+   "hash": "60079ebd50ef",
+   "lastmod": "2026-12-09",
+   "links": 30,
+   "name": "台村・森の台ふれあいサロン（台村・森の台自治会館・地域の人だけ）",
+   "type": "Event"
+  },
   "1n430rc": {
    "added": "2026-12-09",
    "chars": 1616,
@@ -4928,8 +4937,8 @@
   },
   "1p207fd": {
    "added": "2026-12-09",
-   "chars": 1753,
-   "hash": "4a2b63f93c2f",
+   "chars": 1736,
+   "hash": "e9e1c45f62cd",
    "lastmod": "2026-12-09",
    "links": 25,
    "name": "移動図書館はまかぜ号（竹山中公園）",
@@ -7233,10 +7242,10 @@
   },
   "32ajup": {
    "added": "2026-12-07",
-   "chars": 1997,
-   "hash": "378f9e98e590",
+   "chars": 2041,
+   "hash": "4ef176245e79",
    "lastmod": "2026-12-09",
-   "links": 22,
+   "links": 23,
    "name": "ぐり〜んピース（長津田みなみ台プリマシティ）",
    "type": "TouristAttraction"
   },
@@ -7511,6 +7520,15 @@
    "lastmod": "2026-12-09",
    "links": 24,
    "name": "地域クリスマス会（あおぞら谷津保育園）",
+   "type": "Event"
+  },
+  "453801": {
+   "added": "2026-12-09",
+   "chars": 1624,
+   "hash": "f8a3199ee621",
+   "lastmod": "2026-12-09",
+   "links": 26,
+   "name": "もくもくプラス 親子リトミック（霧が丘地域ケアプラザ）",
    "type": "Event"
   },
   "45cc8q": {
@@ -14048,7 +14066,7 @@
  "gakudo": {
   "area/": {
    "chars": 2747,
-   "hash": "308270c77570",
+   "hash": "6c306c09fff8",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14128,7 +14146,7 @@
   },
   "area/midori/": {
    "chars": 12361,
-   "hash": "232d07a395e9",
+   "hash": "9ddc96024363",
    "lastmod": "2026-12-09",
    "links": 41,
    "name": "緑区の子連れで行ける施設・遊び場",
@@ -14215,10 +14233,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 37086,
-   "hash": "8270f00f40b5",
+   "chars": 37188,
+   "hash": "bd1351f84fb2",
    "lastmod": "2026-12-09",
-   "links": 810,
+   "links": 812,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14376,17 +14394,17 @@
   },
   "matome/": {
    "chars": 962,
-   "hash": "6716513bd02a",
+   "hash": "da1d4974b4dc",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 21014,
-   "hash": "6ba8e8456096",
+   "chars": 21313,
+   "hash": "e81103263e95",
    "lastmod": "2026-12-09",
-   "links": 148,
+   "links": 150,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
@@ -14399,10 +14417,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 56432,
-   "hash": "8af22f866ad4",
+   "chars": 56565,
+   "hash": "756b38d63a4c",
    "lastmod": "2026-12-09",
-   "links": 432,
+   "links": 433,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -14415,10 +14433,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 107574,
-   "hash": "60457e5d2aa3",
+   "chars": 107873,
+   "hash": "9fd496d6a5b2",
    "lastmod": "2026-12-09",
-   "links": 778,
+   "links": 780,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -15095,6 +15113,7 @@
   "1n1im9r": "908c7edd98a9",
   "1n25nb4": "2da675e04038",
   "1n3cxjn": "6612d636d7fc",
+  "1n3zlbk": "6030df688122",
   "1n430rc": "ae3f2d915128",
   "1n4cs31": "9fd27b01b45b",
   "1n5i19a": "25920ef937f1",
@@ -15368,6 +15387,7 @@
   "418wh8": "1bd0d594ee8d",
   "423p1f": "8f0679efedee",
   "44wpcs": "38aa1420d139",
+  "453801": "b179647a1c06",
   "45cc8q": "e0de5eeaf602",
   "45u9ex": "344f459d0dca",
   "4a1l3r": "eab850b32482",
@@ -17176,8 +17196,8 @@
   },
   "15463dt": {
    "added": "2026-12-05",
-   "chars": 4112,
-   "hash": "4c70edd6caaf",
+   "chars": 4137,
+   "hash": "8c18764cfdae",
    "lastmod": "2026-12-09",
    "links": 237,
    "name": "森の台保育園（緑区・赤ちゃんの駅）",
@@ -20356,10 +20376,10 @@
   },
   "7fe7pr": {
    "added": "2026-12-05",
-   "chars": 3993,
-   "hash": "0a30e2ad7a6b",
+   "chars": 4029,
+   "hash": "c597aa45fe37",
    "lastmod": "2026-12-09",
-   "links": 236,
+   "links": 237,
    "name": "パッパパスタ 霧が丘店",
    "type": "Place"
   },
@@ -20581,10 +20601,10 @@
   },
   "90m5si": {
    "added": "2026-12-05",
-   "chars": 3988,
-   "hash": "e85ef0e62aea",
+   "chars": 4024,
+   "hash": "d267b85f7e15",
    "lastmod": "2026-12-09",
-   "links": 236,
+   "links": 237,
    "name": "霧が丘地域ケアプラザ",
    "type": "CivicStructure"
   },
@@ -21538,7 +21558,7 @@
   "id62pv": {
    "added": "2026-12-05",
    "chars": 4167,
-   "hash": "b41a3b9096b9",
+   "hash": "1a0c43e8df7c",
    "lastmod": "2026-12-09",
    "links": 237,
    "name": "ぽっけキッズクリニック（緑区長津田みなみ台・小児科）",
