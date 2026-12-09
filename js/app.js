@@ -1267,9 +1267,14 @@ openFromLink();
 renderFoodAll();
 initPosts();
 // カードの「くわしく」（ごはん・おむつ・行き方など）を開いたとき
+// 人が summary を押して開いたときだけ数える（はじめから open で描いた details も toggle が出るため。学習支援の一覧が開くたびに「てらこやかみごう」が記録されていた。2026年12月10日）
+let SUM_AT = 0;
+document.addEventListener("click", ev => { if (ev.target.closest && ev.target.closest("summary")) SUM_AT = Date.now(); }, true);
+document.addEventListener("keydown", ev => { if ((ev.key === "Enter" || ev.key === " ") && ev.target.closest && ev.target.closest("summary")) SUM_AT = Date.now(); }, true);
 document.addEventListener("toggle", ev => {
   if (!TRACK_ON) return;
   const d = ev.target; if (!d || d.tagName !== "DETAILS" || !d.open) return;
+  if (Date.now() - SUM_AT > 1500) return;
   const sm = d.querySelector("summary"), label = sm ? sm.textContent.replace(/[（(].*$/, "").trim().slice(0, 40) : "";
   const where = d.closest("[data-ev]"); track("detail", label, where ? where.dataset.ev : "");
 }, true);
