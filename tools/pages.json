@@ -4908,6 +4908,15 @@
    "name": "かなーちえ（神奈川区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
+  "1p207fd": {
+   "added": "2026-12-09",
+   "chars": 1753,
+   "hash": "4a2b63f93c2f",
+   "lastmod": "2026-12-09",
+   "links": 25,
+   "name": "移動図書館はまかぜ号（竹山中公園）",
+   "type": "Event"
+  },
   "1p3adlz": {
    "added": "2026-11-17",
    "chars": 1733,
@@ -8226,10 +8235,10 @@
   },
   "879twa": {
    "added": "2026-12-07",
-   "chars": 1618,
-   "hash": "9d76f4b0fd6e",
-   "lastmod": "2026-12-07",
-   "links": 16,
+   "chars": 1685,
+   "hash": "c248b426b4ac",
+   "lastmod": "2026-12-09",
+   "links": 17,
    "name": "ほどっこひろば（上菅田地域ケアプラザ）",
    "type": "TouristAttraction"
   },
@@ -12946,8 +12955,8 @@
   },
   "uuzh8i": {
    "added": "2026-12-09",
-   "chars": 1748,
-   "hash": "142b984cf3f8",
+   "chars": 1745,
+   "hash": "805ef94d59f4",
    "lastmod": "2026-12-09",
    "links": 30,
    "name": "誕生日フォト撮影会（小学館アカデミーなかやま保育園・2月生まれ）",
@@ -13967,7 +13976,7 @@
  "gakudo": {
   "area/": {
    "chars": 2746,
-   "hash": "4d7f9d043c66",
+   "hash": "90584514184a",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14047,7 +14056,7 @@
   },
   "area/midori/": {
    "chars": 12359,
-   "hash": "ca2224c67a0c",
+   "hash": "dfd83872ef4f",
    "lastmod": "2026-12-09",
    "links": 41,
    "name": "緑区の子連れで行ける施設・遊び場",
@@ -14134,10 +14143,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 36662,
-   "hash": "a6933dbccc4b",
+   "chars": 36701,
+   "hash": "5fb29b38b0e5",
    "lastmod": "2026-12-09",
-   "links": 801,
+   "links": 802,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14295,7 +14304,7 @@
   },
   "matome/": {
    "chars": 962,
-   "hash": "90d6dc26ad04",
+   "hash": "bd648dd8d6c6",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14318,10 +14327,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 55378,
-   "hash": "0913895685c7",
+   "chars": 55500,
+   "hash": "099ad4ccd325",
    "lastmod": "2026-12-09",
-   "links": 425,
+   "links": 426,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -15053,6 +15062,7 @@
   "1ox38id": "7f5a854a6ad2",
   "1p005ta": "4bad7aec514e",
   "1p0xl4i": "52deea6d18c3",
+  "1p207fd": "c8477358c06e",
   "1p3adlz": "4ec816df51b4",
   "1p48qip": "1573283236e6",
   "1p6rpyk": "288702c8d7e4",
@@ -19870,10 +19880,10 @@
   },
   "2nriht": {
    "added": "2026-12-05",
-   "chars": 3827,
-   "hash": "9b578c641a8b",
+   "chars": 3863,
+   "hash": "2f5148fec0bb",
    "lastmod": "2026-12-09",
-   "links": 230,
+   "links": 231,
    "name": "たけやまの森保育園（緑区・赤ちゃんの駅）",
    "type": "Place"
   },
