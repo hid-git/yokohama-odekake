@@ -7250,6 +7250,15 @@
    "name": "戸塚地区センターのプレイルーム（戸塚区）",
    "type": "TouristAttraction"
   },
+  "3f04s": {
+   "added": "2026-12-09",
+   "chars": 2288,
+   "hash": "d1f415576312",
+   "lastmod": "2026-12-09",
+   "links": 15,
+   "name": "わくわくアイスワールド（トレッサ横浜のスケートリンク）",
+   "type": "TouristAttraction"
+  },
   "3f05d0": {
    "added": "2026-11-25",
    "chars": 2804,
@@ -8841,10 +8850,10 @@
   },
   "b9avlg": {
    "added": "2026-11-12",
-   "chars": 1963,
-   "hash": "44f1162e6534",
-   "lastmod": "2026-12-08",
-   "links": 15,
+   "chars": 2044,
+   "hash": "29ff5518a775",
+   "lastmod": "2026-12-09",
+   "links": 16,
    "name": "わくわくアイスワールド（トレッサ横浜の屋内スケートリンク）",
    "type": "TouristAttraction"
   },
@@ -13877,7 +13886,7 @@
  "gakudo": {
   "area/": {
    "chars": 2746,
-   "hash": "da0260d3a84f",
+   "hash": "b8c3f506cf4e",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -13940,10 +13949,10 @@
    "type": "CollectionPage"
   },
   "area/kohoku/": {
-   "chars": 13738,
-   "hash": "af69475c1196",
+   "chars": 13835,
+   "hash": "c0aba288d82e",
    "lastmod": "2026-12-09",
-   "links": 46,
+   "links": 47,
    "name": "港北区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -14205,7 +14214,7 @@
   },
   "matome/": {
    "chars": 962,
-   "hash": "573428c17b3e",
+   "hash": "6273eaafc3c1",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14236,18 +14245,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 30899,
-   "hash": "cd69d9e7f3af",
+   "chars": 30959,
+   "hash": "10ab16bfcfc6",
    "lastmod": "2026-12-09",
-   "links": 414,
+   "links": 415,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 105229,
-   "hash": "26cfa3b69b52",
+   "chars": 105459,
+   "hash": "bb979509a311",
    "lastmod": "2026-12-09",
-   "links": 762,
+   "links": 763,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -15170,6 +15179,7 @@
   "3b6siz": "8950aeff8dd0",
   "3c3l6k": "51bccb7b74e8",
   "3co2nr": "45c573d29ad4",
+  "3f04s": "2227b8e34bd1",
   "3f05d0": "3b6adfb7933e",
   "3fb4hq": "fb3fc147b7b5",
   "3hrmkj": "9686f76cfc25",
@@ -20256,10 +20266,10 @@
   },
   "86ef0f": {
    "added": "2026-11-12",
-   "chars": 2540,
-   "hash": "3f9a3a60ac2a",
-   "lastmod": "2026-12-08",
-   "links": 12,
+   "chars": 2585,
+   "hash": "50e77b85b7c3",
+   "lastmod": "2026-12-09",
+   "links": 13,
    "name": "トレッサ横浜",
    "type": "ShoppingCenter"
   },
@@ -20877,10 +20887,10 @@
   },
   "e8h33s": {
    "added": "2026-12-05",
-   "chars": 1833,
-   "hash": "8a09815a54f5",
-   "lastmod": "2026-12-08",
-   "links": 12,
+   "chars": 1878,
+   "hash": "a1d8324b979c",
+   "lastmod": "2026-12-09",
+   "links": 13,
    "name": "石川こどもクリニック（トレッサ横浜 南棟1F・小児科）",
    "type": "MedicalClinic"
   },
