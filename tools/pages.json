@@ -143,10 +143,10 @@
   },
   "10zdg5v": {
    "added": "2026-12-06",
-   "chars": 1671,
-   "hash": "7ccbed8057f2",
+   "chars": 1678,
+   "hash": "6f10ecb78eb2",
    "lastmod": "2026-12-09",
-   "links": 25,
+   "links": 26,
    "name": "鬼のお面づくりWEEK（天王町保育園）",
    "type": "Event"
   },
@@ -251,8 +251,8 @@
   },
   "11gsu9r": {
    "added": "2026-12-09",
-   "chars": 1634,
-   "hash": "f35f1f92a05a",
+   "chars": 1602,
+   "hash": "2a23854c7dfd",
    "lastmod": "2026-12-09",
    "links": 24,
    "name": "絵本とリトミック（森の台保育園）",
@@ -8289,8 +8289,8 @@
   },
   "892coz": {
    "added": "2026-12-09",
-   "chars": 1714,
-   "hash": "0a4f467102d6",
+   "chars": 1719,
+   "hash": "8bcf6878853d",
    "lastmod": "2026-12-09",
    "links": 26,
    "name": "キッズオアシスひがぽん（東本郷地域ケアプラザの子育てサロン）",
@@ -9266,8 +9266,8 @@
   },
   "crjdb0": {
    "added": "2026-12-09",
-   "chars": 1754,
-   "hash": "beb259e6b540",
+   "chars": 1747,
+   "hash": "c37b7c355b89",
    "lastmod": "2026-12-09",
    "links": 28,
    "name": "おにのお面を作りましょう（長津田保育園）",
@@ -11778,6 +11778,15 @@
    "name": "親と子のつどいの広場ぴよぴよ（青葉区）",
    "type": "TouristAttraction"
   },
+  "ojsm4v": {
+   "added": "2026-12-09",
+   "chars": 1539,
+   "hash": "16ce513a1743",
+   "lastmod": "2026-12-09",
+   "links": 25,
+   "name": "ゆるふわ親子体操（十日市場地域ケアプラザ）",
+   "type": "Event"
+  },
   "olckix": {
    "added": "2026-11-12",
    "chars": 1052,
@@ -12772,10 +12781,10 @@
   },
   "tsyvoz": {
    "added": "2026-12-07",
-   "chars": 1444,
-   "hash": "59584291041a",
+   "chars": 1469,
+   "hash": "65cb719dbc30",
    "lastmod": "2026-12-09",
-   "links": 21,
+   "links": 22,
    "name": "冬のベビーマッサージ体験（浅間コミュニティハウス）",
    "type": "Event"
   },
@@ -12799,8 +12808,8 @@
   },
   "tumgu1": {
    "added": "2026-12-09",
-   "chars": 1879,
-   "hash": "423c40396aad",
+   "chars": 1893,
+   "hash": "ee692a8941be",
    "lastmod": "2026-12-09",
    "links": 25,
    "name": "やました親子の広場 クリスマスイベント（山下みどり台小学校コミュニティハウス）",
@@ -14038,8 +14047,8 @@
  },
  "gakudo": {
   "area/": {
-   "chars": 2746,
-   "hash": "e5e2a19ebfec",
+   "chars": 2747,
+   "hash": "308270c77570",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14118,8 +14127,8 @@
    "type": "CollectionPage"
   },
   "area/midori/": {
-   "chars": 12359,
-   "hash": "29285435a4b7",
+   "chars": 12361,
+   "hash": "232d07a395e9",
    "lastmod": "2026-12-09",
    "links": 41,
    "name": "緑区の子連れで行ける施設・遊び場",
@@ -14206,10 +14215,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 37043,
-   "hash": "1b053f007361",
+   "chars": 37086,
+   "hash": "8270f00f40b5",
    "lastmod": "2026-12-09",
-   "links": 809,
+   "links": 810,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14367,31 +14376,31 @@
   },
   "matome/": {
    "chars": 962,
-   "hash": "e50c88243d17",
+   "hash": "6716513bd02a",
    "lastmod": "2026-12-09",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 20871,
-   "hash": "882e1f8b6869",
+   "chars": 21014,
+   "hash": "6ba8e8456096",
    "lastmod": "2026-12-09",
-   "links": 147,
+   "links": 148,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 29598,
-   "hash": "7100c4dc7eba",
+   "chars": 29601,
+   "hash": "0329e0f23db6",
    "lastmod": "2026-12-09",
    "links": 186,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 56429,
-   "hash": "42f0253390ed",
+   "chars": 56432,
+   "hash": "8af22f866ad4",
    "lastmod": "2026-12-09",
    "links": 432,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
@@ -14406,10 +14415,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 107431,
-   "hash": "9d1106274922",
+   "chars": 107574,
+   "hash": "60457e5d2aa3",
    "lastmod": "2026-12-09",
-   "links": 777,
+   "links": 778,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -15753,6 +15762,7 @@
   "ogy1u0": "4b8817b8ad63",
   "oj3z4j": "d14aa9f11a04",
   "ojrnr1": "5f8b583f2f48",
+  "ojsm4v": "0277b77da866",
   "om56p8": "c78bd4112832",
   "oob9np": "1a6e184d4ca2",
   "oonbxf": "69152688d73d",
@@ -18652,8 +18662,8 @@
   },
   "1kea86t": {
    "added": "2026-12-04",
-   "chars": 4039,
-   "hash": "81d2d1e3b484",
+   "chars": 4044,
+   "hash": "c0944afa9798",
    "lastmod": "2026-12-09",
    "links": 237,
    "name": "緑図書館",
@@ -21318,8 +21328,8 @@
   },
   "gh124z": {
    "added": "2026-12-05",
-   "chars": 4019,
-   "hash": "e265f6bff069",
+   "chars": 4024,
+   "hash": "4bce72cc1a83",
    "lastmod": "2026-12-09",
    "links": 237,
    "name": "十日市場地域ケアプラザ",
