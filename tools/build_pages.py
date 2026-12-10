@@ -214,6 +214,7 @@ def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=
 <meta property="og:image:alt" content="{E(og_alt) if og_alt else "KidsTrip（キッズトリップ）のロゴ。観覧車やお城を背景に、両手を広げて喜ぶ4人家族のイラスト"}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@KidsTrip_Y">
+<meta name="google-adsense-account" content="ca-pub-7209833957289637">
 <link rel="icon" type="image/png" sizes="192x192" href="{up}img/favicon-192.png">
 <link rel="icon" type="image/png" sizes="48x48" href="{up}img/favicon-48.png">
 <link rel="icon" href="{up}img/favicon.png">
