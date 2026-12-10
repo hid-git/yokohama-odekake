@@ -160,6 +160,12 @@ h1 { font-family: var(--font-display); font-size: 26px; line-height: 1.3; margin
 :root[data-theme="dark"] .opt[aria-pressed="true"] { color: #0c1a22; }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .opt[aria-pressed="true"] { color: #0c1a22; } }
 .opt:focus-visible, .search:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.spon { display: block; margin: 10px 0; padding: 8px 12px; border: 1px dashed var(--line); border-radius: 10px; background: var(--paper); font-size: 13px; }
+.spon .pr { display: inline-block; font-size: 11px; color: var(--muted); border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; margin-bottom: 4px; }
+.spon a { display: flex; align-items: center; gap: 10px; color: inherit; text-decoration: none; }
+.spon img { width: 48px; height: 48px; object-fit: contain; border-radius: 6px; background: #fff; flex: none; }
+.spon .spt { display: flex; flex-direction: column; }
+.spon .spt small { color: var(--muted); }
 .gsearch { margin: 10px 0 6px; }
 .gsearch label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 4px; }
 .gsearch .search { max-width: 520px; font-size: 16px; padding: 8px 12px; }
@@ -1082,7 +1088,7 @@ details.ledemore .lede { margin-top: 4px; }
   </footer>
 </div>
 
-<script src="js/data.js?v=1c14fcb3f8" defer></script>
-<script src="js/app.js?v=b69dab47ca" defer></script>
+<script src="js/data.js?v=a481f10c1c" defer></script>
+<script src="js/app.js?v=d9d5c4ab97" defer></script>
 </body>
 </html>

@@ -1020,7 +1020,33 @@ function render(){
     b.addEventListener("click", () => { cards.forEach(c => c.classList.remove("more-hidden")); g.classList.remove("far"); b.remove(); track("more", far ? "1週間より先を開く" : "残りを見る", (g.querySelector("h2") || {}).textContent || ""); });
     g.appendChild(b);
   });
+  placeAds();
 }
+// ---- イベントとイベントの間の広告（企業2社まで＋AdSense 1枠）----
+const AD_SEEN = new Set();
+function placeAds(){
+  const vis = [...document.querySelectorAll("#results .group:not(.far) .list > .card:not(.more-hidden)")];
+  const today = (() => { const t = new Date(); return `${t.getFullYear()}-${String(t.getMonth() + 1).padStart(2, "0")}-${String(t.getDate()).padStart(2, "0")}`; })();
+  const sp = (typeof SPONSORS !== "undefined" ? SPONSORS : []).filter(x => x && x.name && x.url && (!x.from || x.from <= today) && (!x.to || today <= x.to))
+    .sort((a, b) => (b.rank || 0) - (a.rank || 0)).slice(0, 2);
+  const slots = sp.map(x => ({ x }));
+  if (typeof ADSENSE_LIST_SLOT !== "undefined" && ADSENSE_LIST_SLOT) slots.push({ ads: ADSENSE_LIST_SLOT });
+  const AFTER = [5, 14, 24];
+  slots.forEach((s, i) => {
+    const c = vis[AFTER[i] - 1]; if (!c || c === vis[vis.length - 1]) return; // イベントとイベントの間だけ（最後のあとには出さない）
+    let html;
+    if (s.x) {
+      const x = s.x;
+      html = `<aside class="spon" data-sp="${esc(x.id || x.name)}" aria-label="広告"><span class="pr">PR</span><a href="${esc(x.url)}" target="_blank" rel="sponsored noopener">${x.logo ? `<img src="${esc(x.logo)}" alt="" width="48" height="48" loading="lazy">` : ""}<span class="spt"><b>${esc(x.name)}</b>${x.text ? `<small>${esc(x.text)}</small>` : ""}</span></a></aside>`;
+    } else {
+      html = `<aside class="spon adsl" aria-label="広告"><span class="pr">広告</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7209833957289637" data-ad-slot="${esc(s.ads)}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
+    }
+    c.insertAdjacentHTML("afterend", html);
+    if (s.ads) { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {} }
+    else { const id = s.x.id || s.x.name; if (!AD_SEEN.has(id)) { AD_SEEN.add(id); try { track("sponsor_view", id); } catch (_) {} } }
+  });
+}
+document.addEventListener("click", ev => { const a = ev.target.closest(".spon[data-sp] a"); if (a) { try { track("sponsor_click", a.closest(".spon").dataset.sp); } catch (_) {} } });
 
 function setupAreas(){
   // 「中区・西区」のように複数の区にまたがるイベントは、それぞれの区で出す
