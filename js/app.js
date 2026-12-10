@@ -1752,3 +1752,108 @@ function renderMeal(){
   box.addEventListener("click", ev => { const b = ev.target.closest(".opt[data-st]"); if (!b) return; mealSt = b.dataset.st; try { localStorage.setItem("mealAge", mealSt); } catch (_) {} renderMeal(); track("filter", "食事の目安:" + MEAL_LABEL[mealSt]); });
   renderMeal();
 })();
+
+// ---- サイト内をさがす（タブの上の検索欄。イベント・授乳室・ごはん・服のお店・施設をまとめて探す。利用者の希望、2026年12月10日）----
+{
+  const box = document.getElementById("gq"), out = document.getElementById("gs-res");
+  const norm = s => String(s || "").normalize("NFKC").toLowerCase().replace(/ヶ/g, "ケ").replace(/[\s　]+/g, "");
+  // 設備のことば → 授乳室の施設の条件
+  const EQUIP = [
+    { re: /^(電子)?レンジ$|^電子$|^温め$|^あたため$/, label: "電子レンジ", ok: b => b.mw === true },
+    { re: /^お湯$|^おゆ$|^調乳$|^給湯$/, label: "お湯", ok: b => b.w === true },
+    { re: /^授乳(室)?$|^ベビー休憩室$|^ベビールーム$/, label: "授乳室", ok: b => b.f === true },
+    { re: /^おむつ(替え|交換)?$|^オムツ(替え|交換)?$/, label: "おむつ替え", ok: b => b.d === true },
+    { re: /^パパ$|^男性$|^父親$/, label: "パパも使える", ok: b => { const p = PAPA[b.n]; return !!p && ["men", "multi", "room"].includes(p.v); } }
+  ];
+  const areaName = k => (typeof FOOD !== "undefined" && FOOD[k] && FOOD[k].name) || ((FOOD_AREAS.find(a => a.k === k) || {}).name) || "";
+  const tokMatch = (hay, t) => hay.includes(t) || (t.length > 2 && t.endsWith("駅") && hay.includes(t.slice(0, -1)));
+  const todayN = (() => { const t = new Date(); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); })();
+  let IDX = null, FCL = null, fcLoading = false;
+  function build(){
+    if (IDX) return IDX;
+    const baby = [];
+    for (const [k, list] of Object.entries(BABY)) {
+      if (k === "hoji") continue;
+      for (const b of list) {
+        const ad = SPOT_ADDR[b.n] || {};
+        baby.push({ b, an: areaName(k), hay: norm([b.n, b.where, b.note, (b.ex || []).join(" "), b.mwText, areaName(k), ad.ward, ad.st, ad.sub, (PAPA[b.n] || {}).t].join(" ")) });
+      }
+    }
+    const seen = new Set();
+    const babyU = baby.filter(x => !seen.has(x.b.n) && seen.add(x.b.n));
+    const ev = EVENTS.map(e => {
+      const nd = e.kind === "limited" ? (e.days || []).filter(d => dnum(d) >= todayN).sort((a, b) => dnum(a) - dnum(b)) : [];
+      return { e, nd, hay: norm([e.t, e.sum, e.venue, e.ward, e.tip, e.time].join(" ")) };
+    }).filter(x => x.e.kind !== "limited" || x.nd.length);
+    const shops = KIDS_SHOPS.map(s => ({ s, hay: norm([s.n, s.gen, s.k, (s.tags || []).join(" ")].join(" ")) }));
+    const clothes = CLOTHES.map(c => ({ c, hay: norm([c.n, c.chain, c.ward, c.addr, (c.kinds || []).join(" ")].join(" ")) }));
+    return IDX = { baby: babyU, ev, shops, clothes };
+  }
+  function fcLoadG(){
+    if (FCL || fcLoading) return; fcLoading = true;
+    const src = (document.getElementById("shisetsu") || {}).dataset ? document.getElementById("shisetsu").dataset.src : "/tools/facilities.json";
+    fetch(src).then(r => r.json()).then(list => { FCL = list.map(f => ({ f, hay: norm([f.name, f.ward, f.addr, FC_TYPE[f.type], f.kids].join(" ")) })); if (box.value.trim()) run(); }).catch(() => { FCL = []; });
+  }
+  const li = (html) => `<li>${html}</li>`;
+  function section(title, items, key){
+    if (!items.length) return "";
+    const SHOW = 6;
+    const head = items.slice(0, SHOW).map(li).join(""), rest = items.slice(SHOW, 40).map(li).join("");
+    return `<h3>${title}（${items.length}件）</h3><ul>${head}</ul>${rest ? `<details><summary class="gs-more">ほか${items.length - SHOW}件を見る</summary><ul>${rest}</ul></details>` : ""}`;
+  }
+  let tTimer = null;
+  function run(){
+    const raw = box.value.trim();
+    if (!raw) { out.hidden = true; out.innerHTML = ""; return; }
+    fcLoadG();
+    const I = build();
+    const toks = raw.normalize("NFKC").split(/[\s　、,]+/).filter(Boolean).map(norm).filter(Boolean);
+    const eq = [], words = [];
+    for (const t of toks) { const q = EQUIP.find(x => x.re.test(t)); if (q) eq.push(q); else words.push(t); }
+    const allW = toks;
+    // 授乳室・おむつ替え：設備のことばは条件として、ほかのことばは文字で
+    const bWords = I.baby.filter(x => words.every(t => tokMatch(x.hay, t)));
+    const bHit = bWords.filter(x => eq.every(q => q.ok(x.b)));
+    const bUnk = eq.length && words.length ? bWords.filter(x => !eq.every(q => q.ok(x.b))) : [];
+    const bItem = x => { const b = x.b; const marks = [b.d ? "おむつ替え" : "", b.f ? "授乳室" : "", b.w ? "お湯" : "", b.mw === true ? "電子レンジ" : ""].filter(Boolean).join("・");
+      return `<a href="/spot/${hashId(b.n)}/" data-gs="spot">${esc(b.n)}</a> <span class="gs-sub">${esc(x.an)}${marks ? "｜" + esc(marks) : ""}${b.mw === true && b.mwText ? "｜レンジ：" + esc(b.mwText) : ""}</span>`; };
+    let html = "";
+    if (eq.length) {
+      html += section(`🍼 ${esc(eq.map(q => q.label).join("・"))}がある施設`, bHit.map(bItem));
+      if (!bHit.length) html += `<p class="gs-note">${esc(words.join(" ") || "このあたり")}で「${esc(eq.map(q => q.label).join("・"))}」があると公式で確かめられた施設は、まだありません。</p>`;
+      if (bUnk.length) html += section(`🍼 ${esc(words.join(" ") || "")}の授乳室・おむつ替え（${esc(eq.map(q => q.label).join("・"))}は公式に記載なし・未確認）`, bUnk.map(bItem));
+    } else {
+      html += section("🍼 授乳室・おむつ替え", bHit.map(bItem));
+    }
+    // イベント・通年の施設
+    const evs = I.ev.filter(x => allW.every(t => tokMatch(x.hay, t)));
+    const lim = evs.filter(x => x.e.kind === "limited").sort((a, b) => dnum(a.nd[0]) - dnum(b.nd[0]));
+    const ong = evs.filter(x => x.e.kind !== "limited");
+    html += section("📅 イベント", lim.map(x => `<a href="/event/${esc(x.e.id)}/" data-gs="event">${esc(x.e.t)}</a> <span class="gs-sub">${esc(x.nd.slice(0, 3).join("・"))}${x.nd.length > 3 ? "ほか" : ""}｜${esc(x.e.ward)}</span>`));
+    html += section("🛝 遊び場・通年の施設", ong.map(x => `<a href="/event/${esc(x.e.id)}/" data-gs="place">${esc(x.e.t)}</a> <span class="gs-sub">${esc(x.e.ward)}</span>`));
+    // ごはん・服
+    const sh = I.shops.filter(x => allW.every(t => tokMatch(x.hay, t)));
+    html += section("🍽 ごはんのお店", sh.map(x => `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.s.n)}" target="_blank" rel="noopener" data-gs="shop">${esc(x.s.n)}</a> <span class="gs-sub">${esc(x.s.gen || "")}${(x.s.tags || []).length ? "｜" + esc(x.s.tags.slice(0, 3).join("・")) : ""}</span>`));
+    const cl = I.clothes.filter(x => allW.every(t => tokMatch(x.hay, t)));
+    html += section("👕 ベビー服・子ども服・靴のお店", cl.map(x => `<a href="${esc(x.c.url || "#")}" target="_blank" rel="noopener" data-gs="clothes">${esc(x.c.n)}</a> <span class="gs-sub">${esc(x.c.addr || "")}</span>`));
+    // 施設（公園・図書館・コミュニティハウスなど）
+    if (FCL) {
+      const fc = FCL.filter(x => allW.every(t => tokMatch(x.hay, t)));
+      html += section("🏛 公園・図書館・地域の施設", fc.map(x => { const f = x.f; const slug = GK_SLUG[f.ward];
+        return `${slug ? `<a href="/area/${slug}/" data-gs="facility">${esc(f.name)}</a>` : esc(f.name)} <span class="gs-sub">${esc(FC_TYPE[f.type] || "")}｜${esc(f.ward || "")}${f.addr ? " " + esc(f.addr) : ""}</span>`; }));
+    } else html += `<p class="gs-note">公園・図書館などの施設を読み込んでいます…</p>`;
+    if (!html.replace(/<p class="gs-note">[^<]*<\/p>/g, "")) html = `<p class="gs-note">「${esc(raw)}」に合うものが見つかりませんでした。ことばを短くするか、駅名・区の名前で試してみてください。</p>` + html;
+    out.innerHTML = html; out.hidden = false;
+    clearTimeout(tTimer);
+    const n = bHit.length + bUnk.length + evs.length + sh.length + cl.length;
+    tTimer = setTimeout(() => { try { track("gsearch", raw, n + "件"); } catch (_) {} }, 1500);
+  }
+  if (box && out) {
+    let deb = null;
+    box.addEventListener("input", () => { clearTimeout(deb); deb = setTimeout(run, 200); });
+    box.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); run(); box.blur(); } });
+    out.addEventListener("click", e => { const a = e.target.closest("a[data-gs]"); if (a) { try { track("gsearch_open", a.dataset.gs, a.textContent.slice(0, 60)); } catch (_) {} } });
+    // ?s=ことば で開いたときは検索した形で出す
+    try { const sq = new URLSearchParams(location.search).get("s"); if (sq) { box.value = sq; run(); } } catch (_) {}
+  }
+}
