@@ -1572,7 +1572,7 @@ function renderGkQuiz(){
 var FC = { rows: null, q: "", ward: "", type: "", toilet: false, feat: "" };
 // 赤ちゃん設備で探すボタン（種類の列の先頭に出す。サイトのはじまりの「おむつ替え・授乳室・お湯・レンジ」を真っ先に。利用者の希望、2026年12月6日）
 const FC_FEAT = [["d", "🚼 おむつ交換台"], ["f", "🍼 授乳室"], ["w", "♨️ 調乳のお湯"], ["mw", "🍲 電子レンジ"]];
-const FC_TYPE = { baby: "授乳室・おむつ替えのある施設・お店", park: "公園", chiku: "地区センター", kyoten: "子育て支援拠点・親子の広場", hiroba: "子育てひろば（保育園の園庭開放）", log: "こどもログハウス", library: "図書館", community: "コミュニティハウス", sports: "スポーツセンター", pool: "屋内プール", outdoor: "野外活動センター", careplaza: "地域ケアプラザ", spot: "博物館・動物園など", pool_summer: "屋外プール（夏）" };
+const FC_TYPE = { baby: "授乳室・おむつ替えのある施設・お店", park: "公園", chiku: "地区センター", kyoten: "子育て支援拠点・親子の広場", hiroba: "子育てひろば（保育園の園庭開放）", log: "こどもログハウス", library: "図書館", community: "コミュニティハウス", sports: "スポーツセンター", pool: "屋内プール", outdoor: "野外活動センター", careplaza: "地域ケアプラザ", spot: "博物館・動物園など", pool_summer: "屋外プール（夏）", chokubai: "農産物直売所（JA横浜）" };
 function fcEvType(e){ const t = e.t; if (/地区センター/.test(t)) return "chiku"; if (/子育て支援拠点|つどいの広場|親子の広場|おやこの広場|子育てひろば/.test(t)) return "kyoten"; if (/ログハウス/.test(t)) return "log"; if (/公園|プレイパーク/.test(t)) return "park"; return "spot"; }
 function fcLoad(){
   const sec = document.getElementById("shisetsu"); if (!sec || !FC || FC.rows || FC.loading) return;

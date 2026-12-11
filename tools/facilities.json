@@ -39581,5 +39581,170 @@
   "src": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/kosodateshien/asobiba/kosodate-hiroba/kosodatehiroba.html",
   "asof": "2026年12月2日",
   "note": "横浜市の「子育てひろば」（保育所・認定こども園の子育て支援）の実施施設（令和8年4月現在、市のページの最終更新2026年5月29日）。対象は就学前の子と保護者（その園に通っている子を除く）。費用・予約は市のページに記載なし"
+ },
+ {
+  "type": "chokubai",
+  "ward": "栄区",
+  "name": "JA横浜 ハマッ子 本郷店",
+  "addr": "桂町279-24",
+  "hours": "9:30〜17:00",
+  "closed": "第1火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "泉区",
+  "name": "JA横浜 ハマッ子 みなみ店",
+  "addr": "中田西2-1-1",
+  "hours": "9:00〜17:00",
+  "closed": "第3火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "瀬谷区",
+  "name": "JA横浜 ハマッ子 瀬谷店",
+  "addr": "本郷2-32-10",
+  "hours": "9:30〜17:00",
+  "closed": "第1火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "都筑区",
+  "name": "JA横浜 ハマッ子 センター北店",
+  "addr": "中川中央1-26-6",
+  "hours": "10:00〜17:30",
+  "closed": "第1火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "青葉区",
+  "name": "JA横浜 ハマッ子 たまプラーザ店",
+  "addr": "美しが丘2-15-1",
+  "hours": "10:00〜18:00",
+  "closed": "第3火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "青葉区",
+  "name": "JA横浜 ハマッ子 横浜青葉インター店",
+  "addr": "下谷本町40-2",
+  "hours": "9:30〜17:00",
+  "closed": "第2火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。JA横浜 中里支店と同じ住所（支店にATM・粉ミルクのお湯）。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "旭区",
+  "name": "JA横浜 ハマッ子 べジポケット",
+  "addr": "柏町131-2",
+  "hours": "9:30〜17:00",
+  "closed": "第2火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "青葉区",
+  "name": "JA横浜 ハマッ子 四季菜館",
+  "addr": "田奈町52-8",
+  "hours": "10:00〜17:00",
+  "closed": "第1火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。四季菜館とメルカート田奈は同じ住所。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "戸塚区",
+  "name": "JA横浜 ハマッ子 舞岡や",
+  "addr": "舞岡町4043",
+  "hours": "7:30〜12:00",
+  "closed": "毎週火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の農産物直売所。地元の野菜などが買える。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "都筑区",
+  "name": "JA横浜 メルカートきた",
+  "addr": "東方町1401",
+  "hours": "8:30〜17:00",
+  "closed": "第3火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の店（メルカート）。直売所の一覧に載っている。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "磯子区",
+  "name": "JA横浜 メルカートいそご",
+  "addr": "田中2-4-8",
+  "hours": "8:30〜17:00",
+  "closed": "第2火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の店（メルカート）。直売所の一覧に載っている。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "旭区",
+  "name": "JA横浜 メルカートつおか",
+  "addr": "今宿西町289",
+  "hours": "8:30〜17:00",
+  "closed": "第1火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の店（メルカート）。直売所の一覧に載っている。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "神奈川区",
+  "name": "JA横浜 メルカートかながわ",
+  "addr": "神大寺2-19-15",
+  "hours": "8:30〜17:00",
+  "closed": "第2火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の店（メルカート）。直売所の一覧に載っている。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "泉区",
+  "name": "JA横浜 メルカートみなみ",
+  "addr": "中田西2-2-4",
+  "hours": "8:30〜17:00",
+  "closed": "第3火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の店（メルカート）。直売所の一覧に載っている。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
+ },
+ {
+  "type": "chokubai",
+  "ward": "青葉区",
+  "name": "JA横浜 メルカート田奈",
+  "addr": "田奈町52-8",
+  "hours": "8:30〜17:00",
+  "closed": "第1火曜（祝日なら次の平日）。農業まつりなどで臨時休業あり",
+  "note": "JA横浜の店（メルカート）。直売所の一覧に載っている。四季菜館とメルカート田奈は同じ住所。",
+  "src": "https://ja-yokohama.or.jp/tenpo/hamakko",
+  "asof": "2026年12月12日"
  }
 ]
