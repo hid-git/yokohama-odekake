@@ -1583,6 +1583,15 @@
    "name": "ほしのひろば（神奈川区・親と子のつどいの広場）",
    "type": "TouristAttraction"
   },
+  "17u68rf": {
+   "added": "2026-12-11",
+   "chars": 1696,
+   "hash": "63ea17e5d855",
+   "lastmod": "2026-12-11",
+   "links": 24,
+   "name": "スマートタウンフェスタ2026 もちつき・お子様ゲームくじ大会（六ツ川一丁目公園）",
+   "type": "Event"
+  },
   "17urdbp": {
    "added": "2026-12-06",
    "chars": 2140,
@@ -6767,9 +6776,9 @@
   },
   "1xe62r3": {
    "added": "2026-12-05",
-   "chars": 1899,
-   "hash": "084110ad5557",
-   "lastmod": "2026-12-10",
+   "chars": 1888,
+   "hash": "b5edccf9c0c7",
+   "lastmod": "2026-12-11",
    "links": 27,
    "name": "横浜弘明寺商店街 歳末セール福引大抽選会（南区）",
    "type": "Event"
@@ -8270,9 +8279,9 @@
   },
   "72tcq3": {
    "added": "2026-11-24",
-   "chars": 1729,
-   "hash": "33b637d8ae9d",
-   "lastmod": "2026-12-10",
+   "chars": 1745,
+   "hash": "03e6377caa1c",
+   "lastmod": "2026-12-11",
    "links": 28,
    "name": "こども植物園 園内ガイド",
    "type": "Event"
@@ -14303,7 +14312,7 @@
  "gakudo": {
   "area/": {
    "chars": 2730,
-   "hash": "26a69b0a3804",
+   "hash": "27866d5d7210",
    "lastmod": "2026-12-11",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14390,8 +14399,8 @@
    "type": "CollectionPage"
   },
   "area/minami/": {
-   "chars": 13233,
-   "hash": "560381d1209a",
+   "chars": 13253,
+   "hash": "3ff73b1bd209",
    "lastmod": "2026-12-11",
    "links": 32,
    "name": "南区の子連れで行ける施設・遊び場",
@@ -14470,10 +14479,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 36879,
-   "hash": "acce918e383b",
+   "chars": 36933,
+   "hash": "e23a5fd3e44b",
    "lastmod": "2026-12-11",
-   "links": 805,
+   "links": 806,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14631,7 +14640,7 @@
   },
   "matome/": {
    "chars": 965,
-   "hash": "c086dca4916f",
+   "hash": "4f7b1fe7fca1",
    "lastmod": "2026-12-11",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14662,10 +14671,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 31987,
-   "hash": "805aa18b105b",
+   "chars": 32161,
+   "hash": "328b905840f1",
    "lastmod": "2026-12-11",
-   "links": 423,
+   "links": 424,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -14678,10 +14687,10 @@
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 27594,
-   "hash": "9b06ded1cf91",
+   "chars": 27758,
+   "hash": "1124c211f8a3",
    "lastmod": "2026-12-11",
-   "links": 158,
+   "links": 159,
    "name": "今週末（12月12日(土)・13日(日)）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -15093,6 +15102,7 @@
   "17ju7zp": "ec9506c76cfe",
   "17rxueb": "674ebdfb8b39",
   "17t37rl": "abe3ddebcb39",
+  "17u68rf": "c16580404fbb",
   "17urdbp": "c0f0b319a6c1",
   "17xelgt": "cd5777c7a4db",
   "187ew92": "1e24ff20657a",
