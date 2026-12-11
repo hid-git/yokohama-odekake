@@ -89,7 +89,11 @@ def fit(lines, url, limit=280):
             if weighted_len(cut + ch) > room:
                 break
             cut += ch
-        if len(cut) >= 8:
+        # 文の途中で切れないよう、入る範囲の最後の「。」までにする（なければ「…」で切る）
+        dot = cut.rfind("。")
+        if dot >= 7:
+            out.append(cut[:dot + 1])
+        elif len(cut) >= 8:
             out.append(cut + "…")
         break
     return "\n".join(out) + tail
@@ -110,6 +114,15 @@ def age_label(t):
 def short(s, n=60):
     s = (s or "").strip()
     return s if len(s) <= n else s[:n] + "…"
+
+
+def short_sent(s, n=70):
+    """概要を n 字までに。文の途中で切れないよう、入る範囲の最後の「。」で切る（なければ「…」）。"""
+    s = (s or "").strip()
+    if len(s) <= n:
+        return s
+    dot = s[:n].rfind("。")
+    return s[:dot + 1] if dot >= 10 else s[:n] + "…"
 
 
 # ---- X API（OAuth 1.0a ユーザー認証で POST /2/tweets） ----
@@ -238,7 +251,7 @@ def daily(events, ids, st, today):
     head = f"📅 {when}{label(x)} {e['t']}"
     price = "無料" if e.get("price") == "free" else short(e.get("priceText"), 14)
     info = "・".join(filter(None, [e.get("ward"), price, short(age_label(e.get("ageText")), 14)]))
-    lines = [head, info, short(e.get("sum"), 70)]
+    lines = [head, info, short_sent(e.get("sum"), 70)]
     text = fit(lines, None)  # ふだんの紹介はリンクなし（料金を抑えるため）
     if post(text):
         st["daily"][key] = ids.get(e["t"]) or e["t"]
