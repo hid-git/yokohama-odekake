@@ -57,8 +57,8 @@
   },
   "10gwlgo": {
    "added": "2026-11-17",
-   "chars": 1493,
-   "hash": "808e78cdc605",
+   "chars": 1503,
+   "hash": "ebfeb3432cfc",
    "lastmod": "2026-12-11",
    "links": 25,
    "name": "横浜七福神4か所めぐり（中川西地区センター）",
@@ -489,6 +489,15 @@
    "name": "横浜港フォトジェニックイルミネーション2026（大さん橋の屋上）",
    "type": "TouristAttraction"
   },
+  "12eaicr": {
+   "added": "2026-12-11",
+   "chars": 2252,
+   "hash": "abd971867a93",
+   "lastmod": "2026-12-11",
+   "links": 30,
+   "name": "野毛山動物園「1月の野毛之印（のげのいん）」（休園前の記念スタンプ）",
+   "type": "Event"
+  },
   "12eby3q": {
    "added": "2026-12-06",
    "chars": 2111,
@@ -600,10 +609,10 @@
   },
   "12upww1": {
    "added": "2026-12-01",
-   "chars": 2269,
-   "hash": "ff6cf7ca4c0e",
+   "chars": 2315,
+   "hash": "998d342419a1",
    "lastmod": "2026-12-11",
-   "links": 24,
+   "links": 25,
    "name": "西区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
   },
@@ -1311,10 +1320,10 @@
   },
   "16qgjei": {
    "added": "2026-12-07",
-   "chars": 1537,
-   "hash": "259109547ee5",
-   "lastmod": "2026-12-10",
-   "links": 24,
+   "chars": 1603,
+   "hash": "0bfc811d5a3d",
+   "lastmod": "2026-12-11",
+   "links": 25,
    "name": "0さい・1さいの為の子育てカフェ（片倉うさぎ山プレイパーク）",
    "type": "Event"
   },
@@ -1851,6 +1860,15 @@
    "lastmod": "2026-12-10",
    "links": 23,
    "name": "常盤台あそびの会 見学会「親子ふれあいあそび」（常盤台コミュニティハウス）",
+   "type": "Event"
+  },
+  "194bqyk": {
+   "added": "2026-12-11",
+   "chars": 2296,
+   "hash": "02ec1fa577f7",
+   "lastmod": "2026-12-11",
+   "links": 30,
+   "name": "野毛山動物園 開園最終日の感謝イベント（どうぶつリレーガイド・飼育員音楽隊）",
    "type": "Event"
   },
   "19775sv": {
@@ -2525,10 +2543,10 @@
   },
   "1cwk9wl": {
    "added": "2026-12-07",
-   "chars": 2086,
-   "hash": "364b1678fd55",
-   "lastmod": "2026-12-10",
-   "links": 25,
+   "chars": 2171,
+   "hash": "d6690975b9c9",
+   "lastmod": "2026-12-11",
+   "links": 27,
    "name": "野毛山動物園「しましま＆あみあみ ありがとうおめでとうイベント」（シマウマのお別れ・キリンのソラの誕生日会）",
    "type": "Event"
   },
@@ -2570,9 +2588,9 @@
   },
   "1d69tib": {
    "added": "2026-11-27",
-   "chars": 2289,
-   "hash": "48250759d96f",
-   "lastmod": "2026-12-10",
+   "chars": 2348,
+   "hash": "e74b5e2c77bf",
+   "lastmod": "2026-12-11",
    "links": 25,
    "name": "ドラえもん おなまえキーホルダーづくり（ららぽーと横浜）",
    "type": "Event"
@@ -2671,9 +2689,9 @@
   },
   "1duxkp4": {
    "added": "2026-11-30",
-   "chars": 2049,
-   "hash": "3aea7c728c99",
-   "lastmod": "2026-12-10",
+   "chars": 2059,
+   "hash": "040026a92bdd",
+   "lastmod": "2026-12-11",
    "links": 21,
    "name": "都筑太鼓 新春初打ち（たまプラーザ テラス）",
    "type": "Event"
@@ -2735,9 +2753,9 @@
   },
   "1eefcmb": {
    "added": "2026-11-17",
-   "chars": 1553,
-   "hash": "372b0514b075",
-   "lastmod": "2026-12-10",
+   "chars": 1536,
+   "hash": "1c85f497497a",
+   "lastmod": "2026-12-11",
    "links": 20,
    "name": "金沢はれはれプレイパーク（金沢区）",
    "type": "Event"
@@ -3531,10 +3549,10 @@
   },
   "1i0zit5": {
    "added": "2026-12-01",
-   "chars": 1486,
-   "hash": "9bbe285a563f",
+   "chars": 1532,
+   "hash": "a5f18916531c",
    "lastmod": "2026-12-11",
-   "links": 25,
+   "links": 26,
    "name": "南区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
   },
@@ -5516,10 +5534,10 @@
   },
   "1r3bspi": {
    "added": "2026-12-07",
-   "chars": 2125,
-   "hash": "9cf4ed71865d",
-   "lastmod": "2026-12-10",
-   "links": 26,
+   "chars": 2186,
+   "hash": "2176f7c8a9b6",
+   "lastmod": "2026-12-11",
+   "links": 27,
    "name": "にしっこひろば（戸部コミュニティハウス）",
    "type": "TouristAttraction"
   },
@@ -6155,6 +6173,15 @@
    "lastmod": "2026-11-15",
    "name": "みんなの庭 秋の収穫体験（東京ガスのキッチンで試食・MARK IS）"
   },
+  "1ty5ouq": {
+   "added": "2026-12-11",
+   "chars": 2011,
+   "hash": "956664092e08",
+   "lastmod": "2026-12-11",
+   "links": 27,
+   "name": "寄付して応援！野毛山動物園ミニマルシェ",
+   "type": "Event"
+  },
   "1u0x5mw": {
    "added": "2026-12-07",
    "chars": 1588,
@@ -6476,10 +6503,10 @@
   },
   "1w9sop": {
    "added": "2026-11-30",
-   "chars": 2009,
-   "hash": "e8a7a2d4c907",
-   "lastmod": "2026-12-10",
-   "links": 21,
+   "chars": 2047,
+   "hash": "967b893125eb",
+   "lastmod": "2026-12-11",
+   "links": 22,
    "name": "獅子舞披露（たまプラーザ テラス）",
    "type": "Event"
   },
@@ -8435,9 +8462,9 @@
   },
   "8bvz1b": {
    "added": "2026-12-07",
-   "chars": 1555,
-   "hash": "207c7c70c7cf",
-   "lastmod": "2026-12-10",
+   "chars": 1576,
+   "hash": "cd9d4bb92fef",
+   "lastmod": "2026-12-11",
    "links": 25,
    "name": "お正月をあそぼう（片倉うさぎ山プレイパーク）",
    "type": "Event"
@@ -8852,9 +8879,9 @@
   },
   "adgpgi": {
    "added": "2026-11-12",
-   "chars": 1614,
-   "hash": "9d36812cfa18",
-   "lastmod": "2026-12-10",
+   "chars": 1624,
+   "hash": "f1680d37b74f",
+   "lastmod": "2026-12-11",
    "links": 22,
    "name": "こどもの国 ジャンボカルタとり大会",
    "type": "Event"
@@ -11777,10 +11804,10 @@
   },
   "nsdjkf": {
    "added": "2026-12-07",
-   "chars": 1468,
-   "hash": "01e513868977",
-   "lastmod": "2026-12-10",
-   "links": 14,
+   "chars": 1553,
+   "hash": "5cdbec9b80ad",
+   "lastmod": "2026-12-11",
+   "links": 16,
    "name": "三溪園で過ごすお正月 〜鶴翔閣公開〜（2027年）",
    "type": "Event"
   },
@@ -11869,10 +11896,10 @@
   },
   "od9cm": {
    "added": "2026-11-17",
-   "chars": 1509,
-   "hash": "e2a379ea9ba7",
-   "lastmod": "2026-12-10",
-   "links": 15,
+   "chars": 1673,
+   "hash": "a3f85ed41d3d",
+   "lastmod": "2026-12-11",
+   "links": 18,
    "name": "ぐらんまのいえ（西区・親と子のつどいの広場）",
    "type": "TouristAttraction"
   },
@@ -14118,9 +14145,9 @@
   },
   "zfvbin": {
    "added": "2026-12-07",
-   "chars": 1432,
-   "hash": "8dfe3a2060a1",
-   "lastmod": "2026-12-10",
+   "chars": 1415,
+   "hash": "37c1b56ebf76",
+   "lastmod": "2026-12-11",
    "links": 19,
    "name": "動物園でお正月（金沢動物園）",
    "type": "Event"
@@ -14231,7 +14258,7 @@
  "gakudo": {
   "area/": {
    "chars": 2730,
-   "hash": "595cfa7c1314",
+   "hash": "c0969378c158",
    "lastmod": "2026-12-11",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14335,7 +14362,7 @@
   },
   "area/nishi/": {
    "chars": 13972,
-   "hash": "65dc2bfdad35",
+   "hash": "2efafd33c411",
    "lastmod": "2026-12-11",
    "links": 88,
    "name": "西区の子連れで行ける施設・遊び場",
@@ -14398,10 +14425,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 36525,
-   "hash": "065941e04cbd",
+   "chars": 36674,
+   "hash": "e977653ecb0b",
    "lastmod": "2026-12-11",
-   "links": 798,
+   "links": 801,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14559,7 +14586,7 @@
   },
   "matome/": {
    "chars": 963,
-   "hash": "f78d0ac94db3",
+   "hash": "217aec18f927",
    "lastmod": "2026-12-11",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14582,10 +14609,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 55118,
-   "hash": "d147ee8f3837",
+   "chars": 55553,
+   "hash": "70eca680cb46",
    "lastmod": "2026-12-11",
-   "links": 419,
+   "links": 422,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -14921,6 +14948,7 @@
   "128vb06": "d6b9af388e78",
   "12cjuz1": "bd84cfdc3b67",
   "12cqcou": "9e37918b374a",
+  "12eaicr": "cd1076090e36",
   "12eby3q": "b863b358ece9",
   "12eoa52": "961af74ddce6",
   "12gb2sm": "e456b5dc8458",
@@ -15048,6 +15076,7 @@
   "18zcsh2": "14040759610f",
   "190t8uo": "1f499d13602e",
   "193vcl0": "840ef7e9c3c0",
+  "194bqyk": "eab515dd694f",
   "19775sv": "e6b495fe20a5",
   "197ekxw": "dabd854de5f2",
   "1997z2t": "e1b166d742bb",
@@ -15417,6 +15446,7 @@
   "1tp9hzz": "e7d4484f102e",
   "1tqsw0z": "e16bc76be860",
   "1tr0scw": "28129572260f",
+  "1ty5ouq": "a9eebe69e5fe",
   "1u0x5mw": "8cc3c2a531b2",
   "1u5ik59": "60ff0990fe4c",
   "1ub9pms": "f6f3ddcf1831",
@@ -20203,9 +20233,9 @@
   },
   "2ecfoj": {
    "added": "2026-11-13",
-   "chars": 3407,
-   "hash": "9a1473338796",
-   "lastmod": "2026-12-10",
+   "chars": 3415,
+   "hash": "3a06306761d7",
+   "lastmod": "2026-12-11",
    "links": 83,
    "name": "野毛山動物園",
    "type": "Zoo"
@@ -20338,9 +20368,9 @@
   },
   "3f9zdp": {
    "added": "2026-11-23",
-   "chars": 2236,
-   "hash": "8fbf69ae3ba1",
-   "lastmod": "2026-12-10",
+   "chars": 2251,
+   "hash": "e30ee035b8b3",
+   "lastmod": "2026-12-11",
    "links": 76,
    "name": "セブン-イレブン 横浜西戸部店",
    "type": "ConvenienceStore"
