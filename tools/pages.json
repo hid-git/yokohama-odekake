@@ -9369,6 +9369,15 @@
    "name": "親と子のつどいの広場ぎんがむら（保土ケ谷区）",
    "type": "TouristAttraction"
   },
+  "cp1t6k": {
+   "added": "2026-12-11",
+   "chars": 1306,
+   "hash": "1499574c85f2",
+   "lastmod": "2026-12-11",
+   "links": 9,
+   "name": "深海生物まつり（八景島シーパラダイス）",
+   "type": "TouristAttraction"
+  },
   "cr2l24": {
    "added": "2026-11-16",
    "chars": 1601,
@@ -14222,7 +14231,7 @@
  "gakudo": {
   "area/": {
    "chars": 2730,
-   "hash": "2aaeb1a49c24",
+   "hash": "595cfa7c1314",
    "lastmod": "2026-12-11",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14277,10 +14286,10 @@
    "type": "CollectionPage"
   },
   "area/kanazawa/": {
-   "chars": 11713,
-   "hash": "2ea36d4be702",
-   "lastmod": "2026-12-10",
-   "links": 50,
+   "chars": 11812,
+   "hash": "80c0929ecf28",
+   "lastmod": "2026-12-11",
+   "links": 51,
    "name": "金沢区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -14550,7 +14559,7 @@
   },
   "matome/": {
    "chars": 963,
-   "hash": "03eed352c556",
+   "hash": "f78d0ac94db3",
    "lastmod": "2026-12-11",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14589,10 +14598,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 106351,
-   "hash": "d2d92e59094d",
+   "chars": 106583,
+   "hash": "ecbe6a2764a8",
    "lastmod": "2026-12-11",
-   "links": 766,
+   "links": 767,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -15698,6 +15707,7 @@
   "cisquo": "b7833d6b4735",
   "cjd5yp": "f234e97cc4e8",
   "co138c": "71036698e490",
+  "cp1t6k": "a822d53b786e",
   "cr2l24": "91222167a24e",
   "crc27b": "3e8957476244",
   "crjdb0": "e7d0eee6e675",
@@ -19354,10 +19364,10 @@
   },
   "1otyhp": {
    "added": "2026-11-30",
-   "chars": 2118,
-   "hash": "1690cf02cb22",
-   "lastmod": "2026-12-10",
-   "links": 75,
+   "chars": 2156,
+   "hash": "e6e1b5f1c61b",
+   "lastmod": "2026-12-11",
+   "links": 76,
    "name": "シーサイドライン 市大医学部駅",
    "type": "Place"
   },
@@ -20760,10 +20770,10 @@
   },
   "8g415g": {
    "added": "2026-11-13",
-   "chars": 2704,
-   "hash": "738ced35103e",
-   "lastmod": "2026-12-10",
-   "links": 75,
+   "chars": 2742,
+   "hash": "a20c19c439e5",
+   "lastmod": "2026-12-11",
+   "links": 76,
    "name": "横浜・八景島シーパラダイス",
    "type": "Aquarium"
   },
