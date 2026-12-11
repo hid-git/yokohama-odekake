@@ -762,9 +762,9 @@
   },
   "13ttafr": {
    "added": "2026-12-07",
-   "chars": 1612,
-   "hash": "da791dbc272f",
-   "lastmod": "2026-12-10",
+   "chars": 1602,
+   "hash": "fb886fa3eafb",
+   "lastmod": "2026-12-11",
    "links": 25,
    "name": "さくらんぼひろば【こども】（蒔田コミュニティハウス）",
    "type": "Event"
@@ -2825,9 +2825,9 @@
   },
   "1emojmd": {
    "added": "2026-11-21",
-   "chars": 2880,
-   "hash": "c69f65b88108",
-   "lastmod": "2026-12-10",
+   "chars": 2892,
+   "hash": "d8517852ca98",
+   "lastmod": "2026-12-11",
    "links": 30,
    "name": "HAPPY！ファミリークリスマス（ヨコハマ グランド インターコンチネンタル ホテル）",
    "type": "Event"
@@ -3630,9 +3630,9 @@
   },
   "1id01ow": {
    "added": "2026-11-21",
-   "chars": 1816,
-   "hash": "68baadb7f729",
-   "lastmod": "2026-12-10",
+   "chars": 1831,
+   "hash": "3f350274c6df",
+   "lastmod": "2026-12-11",
    "links": 25,
    "name": "しあわせベビーヨガ（根岸地区センター・助産師さんと一緒に）",
    "type": "Event"
@@ -5366,6 +5366,15 @@
    "name": "ゆったりんこ（岡村中学校コミュニティハウス）",
    "type": "TouristAttraction"
   },
+  "1qdiidf": {
+   "added": "2026-12-11",
+   "chars": 2910,
+   "hash": "1a55a5554b29",
+   "lastmod": "2026-12-11",
+   "links": 30,
+   "name": "サンタさんがワーポにやってくる！（横浜ワールドポーターズ）",
+   "type": "Event"
+  },
   "1qdx141": {
    "added": "2026-11-12",
    "chars": 3161,
@@ -5496,9 +5505,9 @@
   },
   "1qw3a29": {
    "added": "2026-12-07",
-   "chars": 1710,
-   "hash": "41117d31e196",
-   "lastmod": "2026-12-10",
+   "chars": 1717,
+   "hash": "816a9137ec91",
+   "lastmod": "2026-12-11",
    "links": 30,
    "name": "誕生月の子をみんなで祝おう（竹之丸保育園）",
    "type": "Event"
@@ -7096,9 +7105,9 @@
   },
   "22j0d2": {
    "added": "2026-12-05",
-   "chars": 2929,
-   "hash": "35ec04da9d8d",
-   "lastmod": "2026-12-10",
+   "chars": 2946,
+   "hash": "c3ea400e38a0",
+   "lastmod": "2026-12-11",
    "links": 30,
    "name": "みなとみらい ウインター ストリートミュージック（ワールドポーターズ屋上）",
    "type": "Event"
@@ -10391,9 +10400,9 @@
   },
   "h2j2vy": {
    "added": "2026-11-13",
-   "chars": 3153,
-   "hash": "554ab9a4c2e9",
-   "lastmod": "2026-12-10",
+   "chars": 3168,
+   "hash": "210551cd438b",
+   "lastmod": "2026-12-11",
    "links": 36,
    "name": "TOWERS Milight \"UP\"（みなとみらいのビルが一斉に点灯）",
    "type": "Event"
@@ -10808,9 +10817,9 @@
   },
   "itcsii": {
    "added": "2026-12-10",
-   "chars": 2732,
-   "hash": "d332d8ef1dc4",
-   "lastmod": "2026-12-10",
+   "chars": 2744,
+   "hash": "97c9c2ca9065",
+   "lastmod": "2026-12-11",
    "links": 30,
    "name": "岩崎学園クリスマスコンサート（MARK IS みなとみらい・ハンドベルとトーンチャイム）",
    "type": "Event"
@@ -13262,9 +13271,9 @@
   },
   "uutb71": {
    "added": "2026-12-05",
-   "chars": 2928,
-   "hash": "3c8f5f625f64",
-   "lastmod": "2026-12-10",
+   "chars": 2970,
+   "hash": "4ce8cb0793e0",
+   "lastmod": "2026-12-11",
    "links": 30,
    "name": "ROOF TOP WORLD CHRISTMAS 2026（ワールドポーターズ屋上・サンタさんのグリーティングも）",
    "type": "Event"
@@ -14312,7 +14321,7 @@
  "gakudo": {
   "area/": {
    "chars": 2730,
-   "hash": "27866d5d7210",
+   "hash": "14c394932828",
    "lastmod": "2026-12-11",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14408,7 +14417,7 @@
   },
   "area/naka/": {
    "chars": 18589,
-   "hash": "7358632968cd",
+   "hash": "ecfe4d8e2913",
    "lastmod": "2026-12-11",
    "links": 76,
    "name": "中区の子連れで行ける施設・遊び場",
@@ -14479,10 +14488,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 36933,
-   "hash": "e23a5fd3e44b",
+   "chars": 36986,
+   "hash": "9b2dd6382073",
    "lastmod": "2026-12-11",
-   "links": 806,
+   "links": 807,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14640,7 +14649,7 @@
   },
   "matome/": {
    "chars": 965,
-   "hash": "4f7b1fe7fca1",
+   "hash": "1a4554e3f35e",
    "lastmod": "2026-12-11",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14655,18 +14664,18 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 29402,
-   "hash": "d1b581b255db",
+   "chars": 29597,
+   "hash": "a8b0dff6c7b3",
    "lastmod": "2026-12-11",
-   "links": 184,
+   "links": 185,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 55754,
-   "hash": "b306c429e79f",
+   "chars": 55949,
+   "hash": "b078b6907f46",
    "lastmod": "2026-12-11",
-   "links": 423,
+   "links": 424,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -15439,6 +15448,7 @@
   "1q65yy7": "f63ae73c80ca",
   "1q7hvlo": "ac407186a86a",
   "1q91aan": "3325bf892189",
+  "1qdiidf": "3fe1f7c80ed1",
   "1qgttrm": "06418fbe6897",
   "1qhk9vb": "a0e4a6030314",
   "1qkdp8x": "08a6588be309",
@@ -17806,9 +17816,9 @@
   },
   "18k2nx4": {
    "added": "2026-11-12",
-   "chars": 3010,
-   "hash": "d7969b0f2bc1",
-   "lastmod": "2026-12-10",
+   "chars": 3006,
+   "hash": "136c8f53d7ee",
+   "lastmod": "2026-12-11",
    "links": 23,
    "name": "横浜ワールドポーターズ",
    "type": "ShoppingCenter"
@@ -21752,9 +21762,9 @@
   },
   "h22i4l": {
    "added": "2026-12-03",
-   "chars": 4114,
-   "hash": "2dc76712626f",
-   "lastmod": "2026-12-10",
+   "chars": 4110,
+   "hash": "bf55704651b1",
+   "lastmod": "2026-12-11",
    "links": 82,
    "name": "ナビオス横浜（横浜国際船員センター）",
    "type": "Place"
