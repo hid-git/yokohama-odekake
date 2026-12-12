@@ -1139,9 +1139,9 @@
   },
   "157nd17": {
    "added": "2026-12-09",
-   "chars": 1625,
-   "hash": "64793d84745e",
-   "lastmod": "2026-12-10",
+   "chars": 1641,
+   "hash": "dc5a1ff4a5ed",
+   "lastmod": "2026-12-12",
    "links": 28,
    "name": "鬼のお面製作（横浜市鴨居保育園）",
    "type": "Event"
@@ -4229,8 +4229,8 @@
   },
   "1l4yjav": {
    "added": "2026-12-11",
-   "chars": 1988,
-   "hash": "da9e953159a5",
+   "chars": 1986,
+   "hash": "99a3007fe7fb",
    "lastmod": "2026-12-12",
    "links": 28,
    "name": "自然観察会（舞岡公園 小谷戸の里・12月）",
@@ -6067,6 +6067,15 @@
    "name": "しばふパーク♫（横浜市役所アトリウムの屋内あそび場）",
    "type": "Event"
   },
+  "1t9ol7y": {
+   "added": "2026-12-12",
+   "chars": 1703,
+   "hash": "64f623623e26",
+   "lastmod": "2026-12-12",
+   "links": 23,
+   "name": "子育て中のリフレッシュタイム（ヨガと栄養のお話・日限山地域ケアプラザ）",
+   "type": "Event"
+  },
   "1tazxad": {
    "added": "2026-12-07",
    "chars": 1292,
@@ -6789,8 +6798,8 @@
   },
   "1x8dut": {
    "added": "2026-12-11",
-   "chars": 1870,
-   "hash": "f452e39e13ea",
+   "chars": 1868,
+   "hash": "6f02468aba52",
    "lastmod": "2026-12-12",
    "links": 28,
    "name": "鏡もち作り（舞岡公園 小谷戸の里）",
@@ -7729,9 +7738,9 @@
   },
   "453801": {
    "added": "2026-12-09",
-   "chars": 1819,
-   "hash": "8a1f7667d5a1",
-   "lastmod": "2026-12-10",
+   "chars": 1835,
+   "hash": "3532d12bf89e",
+   "lastmod": "2026-12-12",
    "links": 26,
    "name": "もくもくプラス 親子リトミック（霧が丘地域ケアプラザ）",
    "type": "Event"
@@ -9432,8 +9441,8 @@
   },
   "cdtda4": {
    "added": "2026-11-16",
-   "chars": 1395,
-   "hash": "921608b1a920",
+   "chars": 1389,
+   "hash": "bf7ec5c3c35e",
    "lastmod": "2026-12-12",
    "links": 12,
    "name": "野庭地区センターのプレイルーム（港南区）",
@@ -11831,9 +11840,9 @@
   },
   "nhb479": {
    "added": "2026-12-09",
-   "chars": 2003,
-   "hash": "4064403392ba",
-   "lastmod": "2026-12-10",
+   "chars": 2004,
+   "hash": "7e77c44835b4",
+   "lastmod": "2026-12-12",
    "links": 25,
    "name": "子育てサロン「ポケットパーク」（下永谷地域ケアプラザ・リトミックや手遊び）",
    "type": "Event"
@@ -12767,8 +12776,8 @@
   },
   "rwrh0t": {
    "added": "2026-12-11",
-   "chars": 1651,
-   "hash": "8480c6572083",
+   "chars": 1649,
+   "hash": "6cd8ac671b4e",
    "lastmod": "2026-12-12",
    "links": 23,
    "name": "竹細工〜和凧作りと凧揚げ（舞岡公園 小谷戸の里）",
@@ -14424,7 +14433,7 @@
  "gakudo": {
   "area/": {
    "chars": 2735,
-   "hash": "cca78fb2d579",
+   "hash": "a0a521c66762",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14496,7 +14505,7 @@
   },
   "area/konan/": {
    "chars": 8844,
-   "hash": "d26241da00e2",
+   "hash": "8a3b7243bbc6",
    "lastmod": "2026-12-12",
    "links": 36,
    "name": "港南区の子連れで行ける施設・遊び場",
@@ -14591,10 +14600,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 36698,
-   "hash": "320fec19bdd7",
+   "chars": 36747,
+   "hash": "19be42111d26",
    "lastmod": "2026-12-12",
-   "links": 801,
+   "links": 802,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14752,7 +14761,7 @@
   },
   "matome/": {
    "chars": 963,
-   "hash": "c51ddc1aef6a",
+   "hash": "7cfff60e2147",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14783,18 +14792,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 34449,
-   "hash": "1b2de07b116d",
+   "chars": 34535,
+   "hash": "cc2143e44508",
    "lastmod": "2026-12-12",
-   "links": 460,
+   "links": 461,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 107847,
-   "hash": "80983e838c65",
+   "chars": 108005,
+   "hash": "0eb6637f1ac9",
    "lastmod": "2026-12-12",
-   "links": 771,
+   "links": 772,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -14807,10 +14816,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 13373,
-   "hash": "99581d2a3924",
+   "chars": 13387,
+   "hash": "ef530ed8fe31",
    "lastmod": "2026-12-12",
-   "links": 831,
+   "links": 832,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -15646,6 +15655,7 @@
   "1t5ei3e": "779d34c81188",
   "1t5ykov": "bf3f9c5e690b",
   "1t86ax4": "8e1e93ad825b",
+  "1t9ol7y": "01e7e96361b8",
   "1tazxad": "84775b3bca20",
   "1tf2jjv": "f9364a8b2d83",
   "1tg9nez": "cd39783a993d",
@@ -16867,6 +16877,7 @@
   "6xpari": "26be475da25e",
   "76uq3r": "188a1ab08eb9",
   "7cauxe": "0854391ba0ca",
+  "7chdjo": "83dfa49956f3",
   "7fe7pr": "56cb0f718ece",
   "7gdd7c": "d103bc8b84e7",
   "7hkvu": "9ad80b38a61e",
@@ -17286,8 +17297,8 @@
   },
   "10ouqya": {
    "added": "2026-11-30",
-   "chars": 1268,
-   "hash": "c280e43c9333",
+   "chars": 1260,
+   "hash": "1032c41cbfa6",
    "lastmod": "2026-12-12",
    "links": 14,
    "name": "市営地下鉄 上永谷駅",
@@ -17313,8 +17324,8 @@
   },
   "10weagn": {
    "added": "2026-11-30",
-   "chars": 1402,
-   "hash": "e179af252f7f",
+   "chars": 1416,
+   "hash": "7d92cf0cf84a",
    "lastmod": "2026-12-12",
    "links": 20,
    "name": "市営地下鉄 下永谷駅",
@@ -17367,10 +17378,10 @@
   },
   "11n1p50": {
    "added": "2026-12-12",
-   "chars": 1548,
-   "hash": "742679b89a5d",
+   "chars": 1562,
+   "hash": "2fb1801d0077",
    "lastmod": "2026-12-12",
-   "links": 15,
+   "links": 16,
    "name": "スタジオアリス 港南台店（写真館）",
    "type": "Place"
   },
@@ -17972,10 +17983,10 @@
   },
   "16vbwil": {
    "added": "2026-12-12",
-   "chars": 1287,
-   "hash": "f41a43203342",
+   "chars": 1301,
+   "hash": "b83ff8c775a3",
    "lastmod": "2026-12-12",
-   "links": 13,
+   "links": 14,
    "name": "おやこひろばてとてと（港南区・親と子のつどいの広場）",
    "type": "Place"
   },
@@ -17999,10 +18010,10 @@
   },
   "16y1gb7": {
    "added": "2026-11-12",
-   "chars": 1678,
-   "hash": "5b3ccc8ca8a7",
+   "chars": 1692,
+   "hash": "a92c89e813e9",
    "lastmod": "2026-12-12",
-   "links": 20,
+   "links": 21,
    "name": "市営地下鉄 立場駅のベビーケアスペース",
    "type": "TrainStation"
   },
@@ -18566,10 +18577,10 @@
   },
   "1c0pdqx": {
    "added": "2026-11-30",
-   "chars": 1173,
-   "hash": "4be6027563e9",
+   "chars": 1187,
+   "hash": "a9f473c81a40",
    "lastmod": "2026-12-12",
-   "links": 14,
+   "links": 15,
    "name": "相鉄線 ゆめが丘駅",
    "type": "Place"
   },
@@ -18683,10 +18694,10 @@
   },
   "1d1snq6": {
    "added": "2026-12-11",
-   "chars": 1600,
-   "hash": "71f217748456",
+   "chars": 1614,
+   "hash": "54ad6c4621a4",
    "lastmod": "2026-12-12",
-   "links": 20,
+   "links": 21,
    "name": "コメダ珈琲店 横浜中田店",
    "type": "Place"
   },
@@ -18746,10 +18757,10 @@
   },
   "1dnjnu0": {
    "added": "2026-12-04",
-   "chars": 1414,
-   "hash": "8467f828fc28",
+   "chars": 1420,
+   "hash": "7d0476f38bfa",
    "lastmod": "2026-12-12",
-   "links": 14,
+   "links": 15,
    "name": "港南図書館",
    "type": "Library"
   },
@@ -19719,10 +19730,10 @@
   },
   "1m4z3z8": {
    "added": "2026-11-12",
-   "chars": 1092,
-   "hash": "da104fe9f7ab",
+   "chars": 1106,
+   "hash": "b4de3acf0680",
    "lastmod": "2026-12-12",
-   "links": 14,
+   "links": 15,
    "name": "ゆめが丘ソラトス（ゆめが丘駅直結）",
    "type": "ShoppingCenter"
   },
@@ -20151,10 +20162,10 @@
   },
   "1pje8zn": {
    "added": "2026-12-05",
-   "chars": 1518,
-   "hash": "e07f0e401e02",
+   "chars": 1532,
+   "hash": "c695524e23a3",
    "lastmod": "2026-12-12",
-   "links": 20,
+   "links": 21,
    "name": "ドコモショップ 立場店（泉区）",
    "type": "Place"
   },
@@ -21510,6 +21521,15 @@
    "name": "京急鶴見駅",
    "type": "Place"
   },
+  "7chdjo": {
+   "added": "2026-12-12",
+   "chars": 1203,
+   "hash": "cffc6bca6fa6",
+   "lastmod": "2026-12-12",
+   "links": 14,
+   "name": "日限山地域ケアプラザ（港南区）",
+   "type": "CivicStructure"
+  },
   "7fe7pr": {
    "added": "2026-12-05",
    "chars": 5596,
@@ -22710,10 +22730,10 @@
   },
   "hmdo8l": {
    "added": "2026-12-12",
-   "chars": 1393,
-   "hash": "0c8e614a8b51",
+   "chars": 1452,
+   "hash": "84814a9498fb",
    "lastmod": "2026-12-12",
-   "links": 16,
+   "links": 18,
    "name": "さわやか港南（日限山・子育てのたすけあい）",
    "type": "Place"
   },
@@ -23116,10 +23136,10 @@
   },
   "ki2xuf": {
    "added": "2026-12-12",
-   "chars": 1487,
-   "hash": "c327d0e9213f",
+   "chars": 1501,
+   "hash": "9e6df3354c89",
    "lastmod": "2026-12-12",
-   "links": 20,
+   "links": 21,
    "name": "港南区民活動支援センター（港南公会堂棟1階）",
    "type": "Place"
   },
@@ -23711,10 +23731,10 @@
   },
   "q0ef4o": {
    "added": "2026-11-30",
-   "chars": 1597,
-   "hash": "466837b48eb8",
+   "chars": 1599,
+   "hash": "cfd80e23e9e7",
    "lastmod": "2026-12-12",
-   "links": 22,
+   "links": 23,
    "name": "市営地下鉄 舞岡駅",
    "type": "Place"
   },
@@ -24765,10 +24785,10 @@
   },
   "zkar4u": {
    "added": "2026-12-12",
-   "chars": 1120,
-   "hash": "48e8e30a5c6d",
+   "chars": 1134,
+   "hash": "b6770790dd22",
    "lastmod": "2026-12-12",
-   "links": 13,
+   "links": 14,
    "name": "日野中央公園（港南区・レストハウス）",
    "type": "Park"
   },
