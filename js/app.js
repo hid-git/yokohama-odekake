@@ -1792,6 +1792,8 @@ function renderMeal(){
     { re: /^パパ$|^男性$|^父親$/, label: "パパも使える", ok: b => { const p = PAPA[b.n]; return !!p && ["men", "multi", "room"].includes(p.v); } }
   ];
   const areaName = k => (typeof FOOD !== "undefined" && FOOD[k] && FOOD[k].name) || ((FOOD_AREAS.find(a => a.k === k) || {}).name) || "";
+  // 「授乳室・おむつ替えは公式ページに記載なし」のような文で引っかからないよう、記載なしの文は探す対象から外す
+  const noNeg = v => String(v || "").split(/(?<=[。．])/).filter(x => !/記載なし|未確認/.test(x)).join("");
   const tokMatch = (hay, t) => hay.includes(t) || (t.length > 2 && t.endsWith("駅") && hay.includes(t.slice(0, -1)));
   const todayN = (() => { const t = new Date(); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); })();
   let IDX = null, FCL = null, fcLoading = false;
@@ -1809,9 +1811,9 @@ function renderMeal(){
     const babyU = baby.filter(x => !seen.has(x.b.n) && seen.add(x.b.n));
     const ev = EVENTS.map(e => {
       const nd = e.kind === "limited" ? (e.days || []).filter(d => dnum(d) >= todayN).sort((a, b) => dnum(a) - dnum(b)) : [];
-      return { e, nd, hay: norm([e.t, e.sum, e.venue, e.ward, e.tip, e.time].join(" ")) };
+      return { e, nd, hay: norm([e.t, e.sum, e.venue, e.ward, noNeg(e.tip), e.time].join(" ")) };
     }).filter(x => x.e.kind !== "limited" || x.nd.length);
-    const shops = KIDS_SHOPS.map(s => ({ s, hay: norm([s.n, s.gen, s.k, (s.tags || []).join(" ")].join(" ")) }));
+    const shops = KIDS_SHOPS.map(s => ({ s, hay: norm([s.n, s.gen, noNeg(s.k), (s.tags || []).join(" ")].join(" ")) }));
     const clothes = CLOTHES.map(c => ({ c, hay: norm([c.n, c.chain, c.ward, c.addr, (c.kinds || []).join(" ")].join(" ")) }));
     return IDX = { baby: babyU, ev, shops, clothes };
   }
