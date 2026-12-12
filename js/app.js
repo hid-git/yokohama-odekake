@@ -926,7 +926,7 @@ function initNear(){
 
 // 前回の絞り込み（日にち・年齢・区・こだわり・検索語）をこの端末に覚えておき、次に開いたときに戻す
 function saveState(){
-  try { localStorage.setItem("evstate", JSON.stringify({ day: state.day, age: state.age, area: state.area, q: state.q, flags: [...state.flags], at: Date.now() })); } catch (_) {}
+  try { localStorage.setItem("evstate", JSON.stringify({ day: state.dayAuto ? "all" : state.day, age: state.age, area: state.area, q: state.q, flags: [...state.flags], at: Date.now() })); } catch (_) {}
 }
 function stateLabel(){
   const p = [];
@@ -959,6 +959,25 @@ function restoreState(){
   if (typeof track === "function") setTimeout(() => track("restore", lb), 1500);
 }
 
+// はじめに開いたときは、開いた日（今日）のイベントだけを出す（今日に1件もなければ、次にイベントがある日）。
+// 「すべて」を押せば全部の日が出る。送られたリンク・検索・前回の条件があるときはそちらを使う（利用者の希望、2026年12月12日）
+function applyDefaultDay(){
+  const qs = new URLSearchParams(location.search);
+  if (qs.get("e") || qs.get("s") || state.day !== "all" || document.getElementById("restored")) return;
+  const t = new Date(), tk = t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate();
+  const seen = new Set(); EVENTS.forEach(e => { if (e.kind === "limited") e.days.forEach(d => { if (!(e.stop || {})[d]) seen.add(d); }); });
+  const k = [...seen].filter(d => dnum(d) >= tk).sort((a, b) => dnum(a) - dnum(b))[0];
+  if (!k) return;
+  const box = document.querySelector('.opts[data-key="day"]'); if (!box) return;
+  let b = box.querySelector(`.opt[data-v="${CSS.escape(k)}"]`);
+  if (!b) {  // 日にちボタンがない日（平日）は、「すべて」の右にその日のボタンを足す
+    b = document.createElement("button"); b.className = "opt"; b.dataset.v = k; b.id = "f-day-today";
+    b.textContent = (dnum(k) === tk ? "今日 " : "") + dlabel(k);
+    const all = box.querySelector('.opt[data-v="all"]'); all.insertAdjacentElement("afterend", b);
+  } else if (dnum(k) === tk && !/今日/.test(b.textContent)) b.textContent = "今日 " + b.textContent;
+  state.day = k; state.dayAuto = true;  // 自動で選んだ日は「前回の条件」として保存しない
+  box.querySelectorAll(".opt").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
+}
 function render(){
   saveState();
   { const rb = document.getElementById("restored"); if (rb) { const lb = stateLabel(); if (!lb) rb.remove(); else rb.querySelector("b").textContent = lb; } }
@@ -975,6 +994,14 @@ function render(){
     const list = hit.filter(e => e.kind === "limited" && e.days.some(d => ds.includes(d))).sort((a,b) => sortKey(a,ds) - sortKey(b,ds));
     if (!list.length) continue;
     secs.push([dkey(ds[0]), `<section class="group" data-k="${dkey(ds[0])}" data-nd="${ds.length}"><h2>${w.h}<small>${list.length}件・この日だけのイベント</small></h2><div class="list">${list.map(e => card(e, ds)).join("")}</div></section>`]);
+  }
+  if (state.day !== "all" && !WEEKENDS.some(w => w.ds.includes(state.day))) {
+    // 週末の見出しにない日（平日）を選んだとき：その日だけの見出しを出す（はじめに開いた日が平日のときなど。2026年12月12日）
+    const d = state.day, list = hit.filter(e => e.kind === "limited" && e.days.includes(d)).sort((a,b) => sortKey(a,[d]) - sortKey(b,[d]));
+    if (list.length) {
+      const [m, dd] = d.split("/").map(Number); const dow = new Date(dyear(m), m - 1, dd).getDay();
+      secs.push([dkey(d), `<section class="group" data-k="${dkey(d)}"><h2>${dow === 0 || dow === 6 ? "" : "平日 "}${m}月${dd}日(${"日月火水木金土"[dow]})<small>${list.length}件・この日のイベント</small></h2><div class="list">${list.map(e => card(e, [d])).join("")}</div></section>`]);
+    }
   }
   if (state.day === "all") {
     const wkAll = WEEKENDS.flatMap(w => w.ds);
@@ -1071,14 +1098,14 @@ function bind(){
         on ? state.flags.add(v) : state.flags.delete(v);
       } else {
         box.querySelectorAll(".opt").forEach(o => o.setAttribute("aria-pressed", o === b));
-        state[key] = v;
+        state[key] = v; if (key === "day") state.dayAuto = false;
       }
       render();
     });
   });
   document.getElementById("q").addEventListener("input", e => { state.q = e.target.value.trim(); render(); });
   document.getElementById("reset").addEventListener("click", () => {
-    state.day = "all"; state.age = "all"; state.area = "all"; state.q = ""; state.flags.clear();
+    state.day = "all"; state.dayAuto = false; state.age = "all"; state.area = "all"; state.q = ""; state.flags.clear();
     document.getElementById("q").value = "";
     document.querySelectorAll(".opts[data-key]").forEach(box => box.querySelectorAll(".opt").forEach(o => {
       o.setAttribute("aria-pressed", box.dataset.multi ? "false" : String(o.dataset.v === "all"));
@@ -1289,6 +1316,7 @@ setupAreas();
 document.getElementById("total").textContent = EVENTS.length;
 bind();
 restoreState();
+applyDefaultDay();
 render();
 openFromLink();
 renderFoodAll();
