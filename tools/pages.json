@@ -77,7 +77,7 @@
   "10inafq": {
    "added": "2026-11-12",
    "chars": 3169,
-   "hash": "3fc35c852280",
+   "hash": "be13aadff7e5",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "横浜美術館「じゆうエリア」（無料・親子で絵本の「くつぬぎスポット」）",
@@ -1188,8 +1188,8 @@
   },
   "157kgpx": {
    "added": "2026-11-28",
-   "chars": 4031,
-   "hash": "524eab007603",
+   "chars": 4130,
+   "hash": "2322532b0059",
    "lastmod": "2026-12-13",
    "links": 24,
    "name": "YOKOHAMA AIR CABIN（ロープウェイ）",
@@ -1865,7 +1865,7 @@
   "18qvqqz": {
    "added": "2026-11-12",
    "chars": 3152,
-   "hash": "c428a14ce39b",
+   "hash": "008a351085a6",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "横浜・みなとみらい Winter Holiday 2026（DQ×FF）",
@@ -3862,7 +3862,7 @@
   "1imqhxg": {
    "added": "2026-11-12",
    "chars": 3173,
-   "hash": "618a8ee76a36",
+   "hash": "b9760a822245",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "ヨコハマミライト2026（横浜駅東口〜みなとみらいのイルミネーション）",
@@ -9661,7 +9661,7 @@
   "bt5cf2": {
    "added": "2026-11-12",
    "chars": 4158,
-   "hash": "cefb0c9d5893",
+   "hash": "5bd5e37fc3a1",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "アンパンマンたちと楽しむクリスマス",
@@ -10336,7 +10336,7 @@
   "f1durf": {
    "added": "2026-11-12",
    "chars": 3257,
-   "hash": "1d276f3548d1",
+   "hash": "3f05817e95d8",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "みなとみらいクリスマスマーケット2026",
@@ -10819,8 +10819,8 @@
   "h2j2vy": {
    "added": "2026-11-13",
    "chars": 3272,
-   "hash": "2ebaa10e0936",
-   "lastmod": "2026-12-12",
+   "hash": "8d32a121efa5",
+   "lastmod": "2026-12-13",
    "links": 36,
    "name": "TOWERS Milight \"UP\"（みなとみらいのビルが一斉に点灯）",
    "type": "Event"
@@ -12063,7 +12063,7 @@
   "mowi0u": {
    "added": "2026-11-12",
    "chars": 4085,
-   "hash": "0d2e66e66857",
+   "hash": "8327a252dc2a",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "よこはまコスモワールド（入園無料・キッズカーニバル・ゾーン）",
@@ -15225,10 +15225,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 18074,
-   "hash": "9ed25c955286",
-   "lastmod": "2026-12-12",
-   "links": 1120,
+   "chars": 18094,
+   "hash": "22aec366bf95",
+   "lastmod": "2026-12-13",
+   "links": 1121,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -15397,6 +15397,10 @@
   "35.4466,139.6436": [
    "横浜ユーラシア文化館",
    "横浜都市発展記念館"
+  ],
+  "35.4510,139.6310": [
+   "市営地下鉄 桜木町駅",
+   "YOKOHAMA AIR CABIN（ロープウェイ 桜木町駅・運河パーク駅）"
   ],
   "35.4515,139.6302": [
    "コレットマーレ（桜木町駅前）",
@@ -17885,6 +17889,7 @@
   "omuka9": "e68ae81df60c",
   "oo8im6": "5ae99f390e5b",
   "oq92qg": "4b44c5abbdb7",
+  "oqcofq": "c56139056d98",
   "oskd4z": "d70279dfbef1",
   "p0va93": "ad15f6e1e972",
   "p21ndi": "3053273d1a5e",
@@ -18074,10 +18079,10 @@
  "spot": {
   "102eq2v": {
    "added": "2026-11-13",
-   "chars": 3334,
-   "hash": "e9a6fcd33e90",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3354,
+   "hash": "90bc332d41e1",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "Mulabo!（ムラーボ！）",
    "type": "Museum"
   },
@@ -18389,10 +18394,10 @@
   },
   "124no52": {
    "added": "2026-11-29",
-   "chars": 3703,
-   "hash": "f8d8827be2f6",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3723,
+   "hash": "7ca3863f144f",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "県民共済プラザビル（桜木町）",
    "type": "Place"
   },
@@ -18723,10 +18728,10 @@
   },
   "14ivco7": {
    "added": "2026-11-23",
-   "chars": 3455,
-   "hash": "6b472694a9d4",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3475,
+   "hash": "234440d46d8c",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "POLA THE BEAUTY 馬車道",
    "type": "HealthAndBeautyBusiness"
   },
@@ -18994,10 +18999,10 @@
   },
   "164e2xv": {
    "added": "2026-11-23",
-   "chars": 3415,
-   "hash": "360c914f4bc8",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3435,
+   "hash": "508db524f9c2",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "ローソン 横浜本町四丁目店",
    "type": "ConvenienceStore"
   },
@@ -19156,10 +19161,10 @@
   },
   "1762nsq": {
    "added": "2026-11-13",
-   "chars": 3547,
-   "hash": "6db203ce03dc",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3567,
+   "hash": "0838805427ca",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "横浜にぎわい座",
    "type": "PerformingArtsTheater"
   },
@@ -19219,10 +19224,10 @@
   },
   "17szuzu": {
    "added": "2026-12-03",
-   "chars": 4423,
-   "hash": "7f2a04713fd7",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 4443,
+   "hash": "bcea2ac000e2",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "ニューオータニイン横浜プレミアム（桜木町駅直結）",
    "type": "Place"
   },
@@ -19354,10 +19359,10 @@
   },
   "18ge06x": {
    "added": "2026-11-12",
-   "chars": 3804,
-   "hash": "8552d6cd6b40",
+   "chars": 3824,
+   "hash": "ed42606484a5",
    "lastmod": "2026-12-13",
-   "links": 80,
+   "links": 81,
    "name": "横浜ランドマークプラザ",
    "type": "ShoppingCenter"
   },
@@ -19372,10 +19377,10 @@
   },
   "18kwe75": {
    "added": "2026-11-22",
-   "chars": 4067,
-   "hash": "bad2b90a1b04",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 4087,
+   "hash": "b4c5da075078",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "Kアリーナ横浜（公演の来場者向け）",
    "type": "StadiumOrArena"
   },
@@ -19552,10 +19557,10 @@
   },
   "19zkydx": {
    "added": "2026-12-04",
-   "chars": 3879,
-   "hash": "b004c6368ea6",
+   "chars": 3899,
+   "hash": "052e932ffbdf",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "絹の湯 ホテルテラス横浜桜木町",
    "type": "Hotel"
   },
@@ -19570,10 +19575,10 @@
   },
   "1a5j8ji": {
    "added": "2026-11-23",
-   "chars": 3355,
-   "hash": "2a925fd0d257",
+   "chars": 3375,
+   "hash": "47748bcb31a8",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "セブン-イレブン 横浜桜木町駅前店（中区花咲町2-64）",
    "type": "ConvenienceStore"
   },
@@ -19660,10 +19665,10 @@
   },
   "1at2hy8": {
    "added": "2026-11-23",
-   "chars": 3404,
-   "hash": "406912e13d99",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 3424,
+   "hash": "e1211bfb5a8d",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "ぴあアリーナMM（公演の来場者向け）",
    "type": "StadiumOrArena"
   },
@@ -19768,10 +19773,10 @@
   },
   "1bglcli": {
    "added": "2026-11-30",
-   "chars": 3291,
-   "hash": "8da5049a6bc6",
+   "chars": 3311,
+   "hash": "16f5cec88862",
    "lastmod": "2026-12-13",
-   "links": 80,
+   "links": 81,
    "name": "みなとみらい線 みなとみらい駅",
    "type": "Place"
   },
@@ -19786,10 +19791,10 @@
   },
   "1bjwbnk": {
    "added": "2026-11-23",
-   "chars": 3290,
-   "hash": "3844766222f5",
+   "chars": 3310,
+   "hash": "d25adf6627a4",
    "lastmod": "2026-12-13",
-   "links": 85,
+   "links": 86,
    "name": "セブン-イレブン 横浜県庁前店",
    "type": "ConvenienceStore"
   },
@@ -20056,10 +20061,10 @@
   },
   "1d8dynq": {
    "added": "2026-11-20",
-   "chars": 3544,
-   "hash": "857d407f940c",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 3564,
+   "hash": "4a26bd7386cf",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "スマイル・ポート（西区の地域子育て支援拠点・KDX横浜みなとみらいタワー3F）",
    "type": "CivicStructure"
   },
@@ -20416,10 +20421,10 @@
   },
   "1fba7ke": {
    "added": "2026-11-23",
-   "chars": 3423,
-   "hash": "3f48d25da4dd",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3443,
+   "hash": "276da5a0f50f",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "野毛地区センター（ちぇるる野毛3F）",
    "type": "CivicStructure"
   },
@@ -20551,10 +20556,10 @@
   },
   "1fu4hte": {
    "added": "2026-12-04",
-   "chars": 3471,
-   "hash": "55b05420cb94",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 3491,
+   "hash": "9b2698f73ac9",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "ニトリ みなとみらい店（プライムギャラリーみなとみらい2F）",
    "type": "Museum"
   },
@@ -20713,10 +20718,10 @@
   },
   "1gr2fbr": {
    "added": "2026-11-30",
-   "chars": 3516,
-   "hash": "02ce9960c44d",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3536,
+   "hash": "879962c93605",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "みなとみらい線 新高島駅",
    "type": "Place"
   },
@@ -20794,10 +20799,10 @@
   },
   "1hgf5kn": {
    "added": "2026-11-23",
-   "chars": 3218,
-   "hash": "6e87bfa6b33b",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3238,
+   "hash": "1b14b67b6783",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "デイリーヤマザキ 横浜馬車道店",
    "type": "ConvenienceStore"
   },
@@ -20848,10 +20853,10 @@
   },
   "1hwrv7w": {
    "added": "2026-11-13",
-   "chars": 3303,
-   "hash": "5c6a2aaff291",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3323,
+   "hash": "e6e40913e06e",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "コニカミノルタプラネタリアYOKOHAMA",
    "type": "Museum"
   },
@@ -20902,10 +20907,10 @@
   },
   "1icjes": {
    "added": "2026-11-19",
-   "chars": 3741,
-   "hash": "8bf354a19b50",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3761,
+   "hash": "ee7130f72142",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "シァル桜木町（桜木町駅直結）",
    "type": "ShoppingCenter"
   },
@@ -21254,10 +21259,10 @@
   },
   "1l0g3g5": {
    "added": "2026-11-19",
-   "chars": 4017,
-   "hash": "19f02367a70c",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 4037,
+   "hash": "391d8ddc3a33",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "横浜市役所（桜木町駅前）",
    "type": "GovernmentBuilding"
   },
@@ -21470,10 +21475,10 @@
   },
   "1mirhte": {
    "added": "2026-12-07",
-   "chars": 3421,
-   "hash": "ca53db576bc4",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 3441,
+   "hash": "aa3de80bd17c",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "kino cinéma 横浜みなとみらい（映画館）",
    "type": "MovieTheater"
   },
@@ -21515,10 +21520,10 @@
   },
   "1mxkz1g": {
    "added": "2026-11-23",
-   "chars": 3128,
-   "hash": "d58d3174e011",
+   "chars": 3148,
+   "hash": "0f72c5d48125",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "パセラリゾーツ 横浜関内店（カラオケ）",
    "type": "EntertainmentBusiness"
   },
@@ -21560,10 +21565,10 @@
   },
   "1n4x9nx": {
    "added": "2026-11-12",
-   "chars": 3986,
-   "hash": "5a2ae1201778",
+   "chars": 4006,
+   "hash": "b527690f3616",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "MARK IS みなとみらい",
    "type": "ShoppingCenter"
   },
@@ -21596,10 +21601,10 @@
   },
   "1nai5cn": {
    "added": "2026-11-23",
-   "chars": 4541,
-   "hash": "ef687bd6a540",
+   "chars": 4561,
+   "hash": "0b2af36baaa2",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "ヨコハマ グランド インターコンチネンタル ホテル",
    "type": "Hotel"
   },
@@ -21614,10 +21619,10 @@
   },
   "1ncgs1l": {
    "added": "2026-12-03",
-   "chars": 4139,
-   "hash": "e6de37c29e30",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 4159,
+   "hash": "67b5dcf513b9",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "ウェスティンホテル横浜（みなとみらい）",
    "type": "Hotel"
   },
@@ -21866,10 +21871,10 @@
   },
   "1pe1vea": {
    "added": "2026-12-04",
-   "chars": 4122,
-   "hash": "4f10f76d51a4",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 4142,
+   "hash": "78efd6d23feb",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "京急EXホテル みなとみらい横浜（新高島駅）",
    "type": "Hotel"
   },
@@ -21992,19 +21997,19 @@
   },
   "1qg4qi4": {
    "added": "2026-11-12",
-   "chars": 3908,
-   "hash": "409401dd4ecf",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3928,
+   "hash": "65623003c1a4",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "コレットマーレ（桜木町駅前）",
    "type": "ShoppingCenter"
   },
   "1qg9n9d": {
    "added": "2026-11-30",
-   "chars": 3494,
-   "hash": "a2e1d890e777",
+   "chars": 3514,
+   "hash": "8224a0cc0465",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "市営地下鉄 桜木町駅",
    "type": "Place"
   },
@@ -22334,10 +22339,10 @@
   },
   "1taz5rj": {
    "added": "2026-11-23",
-   "chars": 2909,
-   "hash": "b0da9bde7bf4",
+   "chars": 2929,
+   "hash": "52b1c1fe0927",
    "lastmod": "2026-12-13",
-   "links": 85,
+   "links": 86,
    "name": "デイリーヤマザキ 関内仲通り店",
    "type": "ConvenienceStore"
   },
@@ -22541,10 +22546,10 @@
   },
   "1uq0gt": {
    "added": "2026-12-03",
-   "chars": 4267,
-   "hash": "f6d634de9e95",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 4287,
+   "hash": "a33931652205",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "ヒルトン・ガーデン・イン横浜みなとみらい",
    "type": "Place"
   },
@@ -22696,10 +22701,10 @@
   },
   "1w9bkir": {
    "added": "2026-11-29",
-   "chars": 3422,
-   "hash": "b3f5ad847cb3",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3442,
+   "hash": "0c8d9a8c5025",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "JR桜木町駅 ベビー休憩室（北改札内）",
    "type": "Place"
   },
@@ -22714,10 +22719,10 @@
   },
   "1wa9gix": {
    "added": "2026-11-13",
-   "chars": 3264,
-   "hash": "c1fd286fd728",
-   "lastmod": "2026-12-12",
-   "links": 84,
+   "chars": 3284,
+   "hash": "1b0424179246",
+   "lastmod": "2026-12-13",
+   "links": 85,
    "name": "Shiseido Beauty Park",
    "type": "Museum"
   },
@@ -22795,10 +22800,10 @@
   },
   "1wruy4z": {
    "added": "2026-11-13",
-   "chars": 3424,
-   "hash": "baeb212abb53",
+   "chars": 3444,
+   "hash": "3675461b093c",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "JICA横浜 海外移住資料館",
    "type": "Museum"
   },
@@ -23110,10 +23115,10 @@
   },
   "2ecfoj": {
    "added": "2026-11-13",
-   "chars": 3436,
-   "hash": "f2b05bd78c69",
+   "chars": 3456,
+   "hash": "cf220133e857",
    "lastmod": "2026-12-13",
-   "links": 84,
+   "links": 85,
    "name": "野毛山動物園",
    "type": "Zoo"
   },
@@ -23380,10 +23385,10 @@
   },
   "3uc3f9": {
    "added": "2026-11-13",
-   "chars": 4368,
-   "hash": "020e773a430d",
+   "chars": 4388,
+   "hash": "55353f56a308",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "横浜みなとみらい万葉倶楽部",
    "type": "EntertainmentBusiness"
   },
@@ -23506,10 +23511,10 @@
   },
   "4tc2jy": {
    "added": "2026-11-13",
-   "chars": 3587,
-   "hash": "8f76d266ca0f",
+   "chars": 3607,
+   "hash": "6ad08f9fbec7",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "横浜みなとみらいホール",
    "type": "PerformingArtsTheater"
   },
@@ -23587,10 +23592,10 @@
   },
   "5ja5s4": {
    "added": "2026-11-13",
-   "chars": 3686,
-   "hash": "b3e53ee31165",
+   "chars": 3706,
+   "hash": "b0016cfc6fc9",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "横浜みなと博物館（帆船日本丸）",
    "type": "Museum"
   },
@@ -23704,19 +23709,19 @@
   },
   "68b4v": {
    "added": "2026-12-12",
-   "chars": 3277,
-   "hash": "9181e94d1d9f",
+   "chars": 3297,
+   "hash": "8e770a66ee1d",
    "lastmod": "2026-12-13",
-   "links": 80,
+   "links": 81,
    "name": "ジャストカーテン 横浜ランドマーク店（ランドマークプラザ2F）",
    "type": "ShoppingCenter"
   },
   "68q4ac": {
    "added": "2026-11-13",
-   "chars": 3973,
-   "hash": "6bc5f095fbff",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3993,
+   "hash": "16ba26455ef1",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "パシフィコ横浜",
    "type": "EventVenue"
   },
@@ -23830,10 +23835,10 @@
   },
   "76uq3r": {
    "added": "2026-12-04",
-   "chars": 4099,
-   "hash": "e819095766b0",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 4119,
+   "hash": "1ac269b906f3",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "ヒルトン横浜（Kアリーナ横浜となり）",
    "type": "StadiumOrArena"
   },
@@ -23992,10 +23997,10 @@
   },
   "81kr2w": {
    "added": "2026-11-29",
-   "chars": 3039,
-   "hash": "f313ea01a805",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3059,
+   "hash": "05703996bed6",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "京急 日ノ出町駅",
    "type": "Place"
   },
@@ -24082,10 +24087,10 @@
   },
   "8eguna": {
    "added": "2026-12-03",
-   "chars": 3916,
-   "hash": "aa6af19b8e96",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3936,
+   "hash": "ff23bf3e6af8",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "ザ・カハラ・ホテル＆リゾート 横浜",
    "type": "Hotel"
   },
@@ -24154,19 +24159,19 @@
   },
   "8xe02h": {
    "added": "2026-11-23",
-   "chars": 3167,
-   "hash": "f09e38987b31",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3187,
+   "hash": "9596c15b8474",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "ナチュラルローソン 横浜住吉町四丁目店",
    "type": "ConvenienceStore"
   },
   "8ytnft": {
    "added": "2026-11-23",
-   "chars": 4511,
-   "hash": "3d6e9cd8aa9b",
+   "chars": 4531,
+   "hash": "bfb610dbe0a2",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "横浜マンダリンホテル（野毛）",
    "type": "Hotel"
   },
@@ -24334,10 +24339,10 @@
   },
   "a9ewxh": {
    "added": "2026-11-13",
-   "chars": 3438,
-   "hash": "07a22b7b737a",
+   "chars": 3458,
+   "hash": "502de9f43eb9",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "横浜能楽堂",
    "type": "PerformingArtsTheater"
   },
@@ -24469,10 +24474,10 @@
   },
   "b5zzid": {
    "added": "2026-11-23",
-   "chars": 3187,
-   "hash": "cdfad6d2e7a0",
-   "lastmod": "2026-12-12",
-   "links": 84,
+   "chars": 3207,
+   "hash": "7f61b0b6483c",
+   "lastmod": "2026-12-13",
+   "links": 85,
    "name": "横浜市中央図書館",
    "type": "Library"
   },
@@ -24505,10 +24510,10 @@
   },
   "bbqq7x": {
    "added": "2026-11-13",
-   "chars": 3407,
-   "hash": "12c7ee0515f0",
-   "lastmod": "2026-12-12",
-   "links": 82,
+   "chars": 3427,
+   "hash": "eecfc8ba30b7",
+   "lastmod": "2026-12-13",
+   "links": 83,
    "name": "三菱みなとみらい技術館",
    "type": "Museum"
   },
@@ -24685,10 +24690,10 @@
   },
   "csr15z": {
    "added": "2026-11-12",
-   "chars": 3838,
-   "hash": "9e6088423c9a",
+   "chars": 3858,
+   "hash": "5588aac215cf",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "クイーンズスクエア横浜（みなとみらい東急スクエア）",
    "type": "ShoppingCenter"
   },
@@ -24712,10 +24717,10 @@
   },
   "cydgfi": {
    "added": "2026-11-22",
-   "chars": 3947,
-   "hash": "7992a903397b",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3967,
+   "hash": "dbb6e9474f29",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "三井ホーム Visual Presentation Center 横浜（横浜三井ビルディング27階）",
    "type": "Place"
   },
@@ -24874,10 +24879,10 @@
   },
   "dlyuk8": {
    "added": "2026-11-12",
-   "chars": 3587,
-   "hash": "0ecb89fdff36",
+   "chars": 3607,
+   "hash": "1a20bd97c34e",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "みなとみらい東急スクエア",
    "type": "ShoppingCenter"
   },
@@ -25072,10 +25077,10 @@
   },
   "fe7673": {
    "added": "2026-11-25",
-   "chars": 3835,
-   "hash": "448ced1526e3",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3855,
+   "hash": "8466da6aa7e9",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "オーケー みなとみらい店（スーパー）",
    "type": "GroceryStore"
   },
@@ -25261,10 +25266,10 @@
   },
   "gatwa4": {
    "added": "2026-12-04",
-   "chars": 3854,
-   "hash": "d8c97466063c",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 3874,
+   "hash": "0e802efd4a12",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "三井ガーデンホテル横浜みなとみらいプレミア",
    "type": "Hotel"
   },
@@ -25379,10 +25384,10 @@
   },
   "h22i4l": {
    "added": "2026-12-03",
-   "chars": 4156,
-   "hash": "ecb4f7218d11",
+   "chars": 4176,
+   "hash": "2ca73f7d186e",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "ナビオス横浜（横浜国際船員センター）",
    "type": "Place"
   },
@@ -25478,10 +25483,10 @@
   },
   "hn1ug1": {
    "added": "2026-11-23",
-   "chars": 2892,
-   "hash": "b8dfb4e1243c",
+   "chars": 2912,
+   "hash": "61dd013979cb",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "セブン-イレブン 横浜羽衣町2丁目店",
    "type": "ConvenienceStore"
   },
@@ -25650,10 +25655,10 @@
   },
   "if6r24": {
    "added": "2026-11-13",
-   "chars": 3924,
-   "hash": "628ab4c54a04",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 3944,
+   "hash": "5f0ed4e4564b",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "横浜美術館",
    "type": "Museum"
   },
@@ -25785,10 +25790,10 @@
   },
   "javyeq": {
    "added": "2026-11-23",
-   "chars": 4298,
-   "hash": "924b27987d17",
+   "chars": 4318,
+   "hash": "0d49350594de",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "横浜ベイホテル東急",
    "type": "Hotel"
   },
@@ -25812,10 +25817,10 @@
   },
   "jlzno5": {
    "added": "2026-11-12",
-   "chars": 4451,
-   "hash": "c40c4f3cfc69",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 4471,
+   "hash": "f98b4877d53c",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "横浜アンパンマンこどもミュージアム",
    "type": "Museum"
   },
@@ -25884,10 +25889,10 @@
   },
   "k0vtjn": {
    "added": "2026-11-23",
-   "chars": 3343,
-   "hash": "4740bb00abb7",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 3363,
+   "hash": "348f8773bf59",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "セブン-イレブン 横浜みなとみらいパークビル店",
    "type": "ConvenienceStore"
   },
@@ -26425,10 +26430,10 @@
   },
   "o24gon": {
    "added": "2026-12-04",
-   "chars": 3781,
-   "hash": "468931d323fe",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3801,
+   "hash": "50bc57b2222f",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "横浜東急REIホテル（新高島駅）",
    "type": "Hotel"
   },
@@ -26461,10 +26466,10 @@
   },
   "o5w95z": {
    "added": "2026-12-04",
-   "chars": 3879,
-   "hash": "0f2f8d393f9c",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3899,
+   "hash": "2f75ae2b2ce8",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "横浜桜木町ワシントンホテル",
    "type": "Hotel"
   },
@@ -26567,6 +26572,15 @@
    "name": "美容室 NUBIA（ヌビア・藤が丘）",
    "type": "HairSalon"
   },
+  "oqcofq": {
+   "added": "2026-12-13",
+   "chars": 3707,
+   "hash": "e7e7d61bc638",
+   "lastmod": "2026-12-13",
+   "links": 84,
+   "name": "YOKOHAMA AIR CABIN（ロープウェイ 桜木町駅・運河パーク駅）",
+   "type": "Place"
+  },
   "oskd4z": {
    "added": "2026-11-13",
    "chars": 6010,
@@ -26668,10 +26682,10 @@
   },
   "phixwh": {
    "added": "2026-11-23",
-   "chars": 3522,
-   "hash": "505778ccae35",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3542,
+   "hash": "2f92c95d75e5",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "デイリーヤマザキ パシフィコ横浜店",
    "type": "ConvenienceStore"
   },
@@ -26722,10 +26736,10 @@
   },
   "pyxeoh": {
    "added": "2026-12-05",
-   "chars": 3466,
-   "hash": "f017db27764f",
-   "lastmod": "2026-12-12",
-   "links": 81,
+   "chars": 3486,
+   "hash": "c6577063374d",
+   "lastmod": "2026-12-13",
+   "links": 82,
    "name": "TSUTAYA 横浜みなとみらい店・スターバックス（MMミッドスクエア1F）",
    "type": "Place"
   },
@@ -26794,10 +26808,10 @@
   },
   "qgpiht": {
    "added": "2026-11-23",
-   "chars": 3689,
-   "hash": "bb3e01ef18d0",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3709,
+   "hash": "157c5a545afb",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "関内ホール（横浜市市民文化会館）",
    "type": "PerformingArtsTheater"
   },
@@ -27037,10 +27051,10 @@
   },
   "ruk7ap": {
    "added": "2026-11-23",
-   "chars": 3478,
-   "hash": "de12682b9fd2",
+   "chars": 3498,
+   "hash": "4c8463630f47",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "宮崎地域ケアプラザ（西区宮崎町）",
    "type": "CivicStructure"
   },
@@ -27118,10 +27132,10 @@
   },
   "s8zrir": {
    "added": "2026-11-30",
-   "chars": 3132,
-   "hash": "ae7c036345b4",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3152,
+   "hash": "bf30320ff085",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "市営地下鉄 高島町駅",
    "type": "Place"
   },
@@ -27325,10 +27339,10 @@
   },
   "u61k8u": {
    "added": "2026-11-13",
-   "chars": 4113,
-   "hash": "1789413faa32",
+   "chars": 4133,
+   "hash": "2a54e38cba04",
    "lastmod": "2026-12-13",
-   "links": 83,
+   "links": 84,
    "name": "よこはまコスモワールド",
    "type": "AmusementPark"
   },
@@ -27343,10 +27357,10 @@
   },
   "ubsrwe": {
    "added": "2026-11-22",
-   "chars": 3393,
-   "hash": "d7288b2d1b4a",
-   "lastmod": "2026-12-12",
-   "links": 83,
+   "chars": 3413,
+   "hash": "5b28520e294c",
+   "lastmod": "2026-12-13",
+   "links": 84,
    "name": "横浜ティンバーワーフ（臨港パーク内）",
    "type": "Place"
   },
@@ -28190,10 +28204,10 @@
   },
   "zgi032": {
    "added": "2026-11-23",
-   "chars": 3222,
-   "hash": "087146969d20",
+   "chars": 3242,
+   "hash": "50fcca5a73a0",
    "lastmod": "2026-12-13",
-   "links": 80,
+   "links": 81,
    "name": "セブン-イレブン 横浜ランドマークプラザ店",
    "type": "ConvenienceStore"
   },
