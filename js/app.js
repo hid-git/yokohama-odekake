@@ -701,7 +701,7 @@ function accessKey(e){
   if (/こどもの国/.test(s)) return "kodomonokuni";
   if (/ズーラシア/.test(s)) return "zoorasia";
   if (/三溪園/.test(s)) return "sankeien";
-  if (/瀬谷/.test(s)) return "seya";
+  if (/瀬谷駅/.test(s)) return "seya";
   if (/岸根/.test(s)) return "kishine";
   if (/センター北|牛久保|都筑/.test(s)) return "centerkita";
   return null;
