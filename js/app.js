@@ -1902,7 +1902,7 @@ function renderMeal(){
     const head = items.slice(0, SHOW).map(li).join(""), rest = items.slice(SHOW, 40).map(li).join("");
     return `<h3>${title}（${items.length}件）</h3><ul>${head}</ul>${rest ? `<details><summary class="gs-more">ほか${items.length - SHOW}件を見る</summary><ul>${rest}</ul></details>` : ""}`;
   }
-  let tTimer = null;
+  let tTimer = null, pendingG = null, lastG = "";
   function run(){
     const raw = box.value.trim();
     if (!raw) { out.hidden = true; out.innerHTML = ""; return; }
@@ -1947,13 +1947,18 @@ function renderMeal(){
     out.innerHTML = html; out.hidden = false;
     clearTimeout(tTimer);
     const n = bHit.length + bUnk.length + evs.length + sh.length + cl.length;
-    tTimer = setTimeout(() => { try { track("gsearch", raw, n + "件"); } catch (_) {} }, 1500);
+    // 入れ終わって1.5秒たったら記録。その前にアプリを切り替えた・結果を押した・Enterを押したときもその場で記録する
+    //（スマホでは裏に回るとタイマーが止まり、記録が送られないことがあったため。2026年12月13日）
+    pendingG = { raw, n }; tTimer = setTimeout(flushG, 1500);
   }
+  function flushG(){ clearTimeout(tTimer); if (!pendingG) return; const g = pendingG; pendingG = null; if (g.raw === lastG) return; lastG = g.raw; try { track("gsearch", g.raw, g.n + "件"); } catch (_) {} }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flushG(); });
+  window.addEventListener("pagehide", flushG);
   if (box && out) {
     let deb = null;
     box.addEventListener("input", () => { clearTimeout(deb); deb = setTimeout(run, 200); });
-    box.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); run(); box.blur(); } });
-    out.addEventListener("click", e => { const a = e.target.closest("a[data-gs]"); if (a) { try { track("gsearch_open", a.dataset.gs, a.textContent.slice(0, 60)); } catch (_) {} } });
+    box.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); run(); flushG(); box.blur(); } });
+    out.addEventListener("click", e => { const a = e.target.closest("a[data-gs]"); if (a) { flushG(); try { track("gsearch_open", a.dataset.gs, a.textContent.slice(0, 60)); } catch (_) {} } });
     // ?s=ことば で開いたときは検索した形で出す
     try { const sq = new URLSearchParams(location.search).get("s"); if (sq) { box.value = sq; run(); } } catch (_) {}
   }

@@ -394,10 +394,16 @@ document.getElementById("baby-list").innerHTML = BABY.map(b => `<article class="
       return `<h3>${esc(title)} (${hit.length})</h3>` + hit.slice(0, 8).map(it => `<div class="r" data-ev="${esc(it.n)}"><b>${esc(it.n)}</b> <span class="ja" lang="ja">${esc(it.ja || "")}</span>${it.meta ? `<div class="meta">${esc(it.meta)}</div>` : ""}${it.d ? `<p>${esc(short(it.d, 160))}</p>` : ""}<a href="${esc(it.url)}"${it.ja_page ? ' hreflang="ja"' : ' target="_blank" rel="noopener"'} data-act="gsearch">${it.ja_page ? "Details (Japanese page)" : /welcome\.city/.test(it.url) ? "Facility page (Japanese)" : "Official site"}</a></div>`).join("") + (hit.length > 8 ? `<p class="meta">+ ${hit.length - 8} more — try adding another word.</p>` : "");
     }).join("");
     out.innerHTML = html || `<p class="none">No matches for “${esc(q)}”. Try a shorter word, an area like “Minato Mirai”, or browse the lists below.</p>`;
-    clearTimeout(tq); tq = setTimeout(() => { if (q !== last && typeof track === "function") { last = q; track("gsearch", "EN: " + q, total + "件"); } }, 1500);
+    pend = { q, total }; clearTimeout(tq); tq = setTimeout(flush, 1500);
   }
+  // send now if the phone switches apps, the page closes or a result is tapped before the 1.5 s pause
+  let pend = null;
+  function flush(){ clearTimeout(tq); if (!pend) return; const g = pend; pend = null; if (g.q !== last && typeof track === "function") { last = g.q; track("gsearch", "EN: " + g.q, g.total + "件"); } }
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") flush(); });
+  window.addEventListener("pagehide", flush);
+  box.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); flush(); box.blur(); } });
   box.addEventListener("input", run);
-  out.addEventListener("click", e => { const a = e.target.closest("a[data-act=gsearch]"); if (a && typeof track === "function") { const r = a.closest(".r"); track("gsearch_open", "EN: " + box.value.trim(), r ? r.dataset.ev : ""); } });
+  out.addEventListener("click", e => { const a = e.target.closest("a[data-act=gsearch]"); if (a && typeof track === "function") { flush(); const r = a.closest(".r"); track("gsearch_open", "EN: " + box.value.trim(), r ? r.dataset.ev : ""); } });
   const s0 = new URLSearchParams(location.search).get("s"); if (s0) { box.value = s0; run(); }
 })();
 // ---- usage recording (anonymous, same spreadsheet as the Japanese page; see tools/tracking-apps-script.gs). Do not remove. ----
