@@ -1845,6 +1845,30 @@ function renderMeal(){
   const todayN = (() => { const t = new Date(); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); })();
   let IDX = null, FCL = null, fcLoading = false;
   // 後から読むデータ（js/data-more.js）が届いたら、索引を作り直して、入力中なら探し直す
+  // 検索欄の下の「今いる場所の近くの授乳室・おむつ替え」：現在地から近い順に、授乳室・おむつ替えのある施設を出す（2026年12月12日、利用者の希望）
+  { const hb = document.getElementById("gq-here");
+    if (hb) hb.addEventListener("click", () => {
+      out.hidden = false; out.innerHTML = `<p class="note">現在地を確認しています…</p>`;
+      const fail = () => { out.innerHTML = `<p class="note">現在地を取得できませんでした。上の欄に駅名か施設名（例：横浜駅、ららぽーと）を入れて探してください。</p>`; };
+      if (!navigator.geolocation) return fail();
+      try {
+        navigator.geolocation.getCurrentPosition(p => {
+          const c = [p.coords.latitude, p.coords.longitude], seen = new Set(), rows = [];
+          Object.entries(BABY).forEach(([k, list]) => { if (k === "hoji") return; list.forEach(b => {
+            if (seen.has(b.n) || !(b.d === true || b.f === true)) return; seen.add(b.n);
+            const g = placeGeo(b); if (!g) return; rows.push({ b, m: distM(c, g) }); }); });
+          rows.sort((x, y) => x.m - y.m);
+          const near = rows.filter(r => r.m <= 1100).slice(0, 10), list = near.length ? near : rows.slice(0, 5);
+          const mk = (v, lab) => v === true ? lab : "";
+          out.innerHTML = `<h3 class="gs-h">🍼 近くの授乳室・おむつ替え（${near.length ? "歩いて約20分以内" : "近くにないので、いちばん近い所"}）</h3><ul class="gs-near">` + list.map(r => {
+            const walk = Math.max(1, Math.round(r.m * 1.3 / 70));
+            const has = [mk(r.b.d, "おむつ替え"), mk(r.b.f, "授乳室"), mk(r.b.w, "お湯"), mk(r.b.mw, "レンジ")].filter(Boolean).join("・");
+            return `<li><a href="/spot/${hashId(r.b.n)}/" data-gs="現在地の近くの授乳室">${esc(r.b.n)}</a> <span class="m">${r.m < 2000 ? "歩いて約" + walk + "分" : "約" + (Math.round(r.m / 100) / 10) + "km"}｜${esc(has)}</span>${r.b.where ? `<div class="m">${esc(String(r.b.where).slice(0, 60))}</div>` : ""}</li>`;
+          }).join("") + `</ul><p class="note">距離はまっすぐの距離からのめやすです。場所・設備は施設の公式の情報から。使う前に施設の案内も見てください。</p>`;
+          if (typeof track === "function") track("near", "検索欄の現在地ボタン（授乳室）", String(list.length));
+        }, fail, { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 });
+      } catch (_) { fail(); }
+    }); }
   window.__gsReset = () => { IDX = null; if (box && box.value.trim() && typeof run === "function") run(); };
   function build(){
     if (IDX) return IDX;

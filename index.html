@@ -657,6 +657,8 @@ details.ledemore .lede { margin-top: 4px; }
 .meal .mshop { border:1px solid var(--line); border-radius:10px; padding:8px 10px; margin:6px 0; background:var(--card); color:var(--ink); } .meal .mshop summary { cursor:pointer; }
 .meal .mbadge { display:inline-block; font-size:12px; margin:2px 4px 0 0; padding:1px 6px; border-radius:6px; background:var(--ok-soft); color:var(--ok); }
 .meal #meal-q { width:100%; font-size:16px; padding:8px 10px; border:1px solid var(--line); border-radius:8px; margin:6px 0; box-sizing:border-box; background:var(--card); color:var(--ink); }
+.gsearch .nearbaby{margin-top:8px;width:100%;text-align:center}
+.gs-near li{margin:6px 0;line-height:1.5}.gs-near .m{color:var(--muted,#5b6875);font-size:.9em}
 </style>
 </head>
 <body>
@@ -696,7 +698,7 @@ details.ledemore .lede { margin-top: 4px; }
     <div class="helprow"><details class="iconhelp"><summary>アイコンの説明</summary><p class="sharenote">各イベントの右上にも同じ ☆・🔗・LINE があります。☆で入れたイベントは、上の「☆ お気に入り」でまとめて見られます（このスマホの中に保存）。各イベントの「LINEで送る」は公式ページのリンク付きなので、誰でも開けます。</p></details><button class="copybtn" id="theme-btn" type="button" aria-label="表示の明るさを切り替える"></button></div>
   </header>
 
-  <div class="gsearch" role="search"><label for="gq">🔎 キーワードでさがす</label><input class="search" id="gq" type="search" placeholder="例：東戸塚 電子レンジ、ららぽーと 授乳室、クリスマス" autocomplete="off" enterkeyhint="search"></div>
+  <div class="gsearch" role="search"><label for="gq">🔎 授乳室・おむつ替え・イベントをさがす</label><input class="search" id="gq" type="search" placeholder="駅名・施設名（例：横浜駅 授乳室、ららぽーと）" autocomplete="off" enterkeyhint="search"><button type="button" class="opt nearbaby" id="gq-here">📍 今いる場所の近くの授乳室・おむつ替え</button></div>
   <div class="gs-res" id="gs-res" hidden aria-live="polite"></div>
 
   <nav class="jump tabs" id="tabs" aria-label="ページの切り替え">
@@ -1090,6 +1092,6 @@ details.ledemore .lede { margin-top: 4px; }
 
 <script>window.KT_MORE="js/data-more.js?v=69144d2def";</script>
 <script src="js/data.js?v=c014be1000" defer></script>
-<script src="js/app.js?v=6f03085483" defer></script>
+<script src="js/app.js?v=a4a7cb583e" defer></script>
 </body>
 </html>
