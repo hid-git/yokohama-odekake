@@ -4968,6 +4968,15 @@
    "name": "2027年オリジナルポスターカレンダー プレゼント（ズーラシア）",
    "type": "Event"
   },
+  "1npsaji": {
+   "added": "2026-12-13",
+   "chars": 2772,
+   "hash": "92e4b8b8c66a",
+   "lastmod": "2026-12-13",
+   "links": 24,
+   "name": "新春子ども絵画コンテスト2027 入賞作品展示（よこはまコスモワールド）",
+   "type": "TouristAttraction"
+  },
   "1nq59q1": {
    "added": "2026-12-07",
    "chars": 1987,
@@ -11300,8 +11309,8 @@
   },
   "j22b9w": {
    "added": "2026-12-03",
-   "chars": 2925,
-   "hash": "c24ce6957fcc",
+   "chars": 2964,
+   "hash": "2f730cd39974",
    "lastmod": "2026-12-13",
    "links": 24,
    "name": "新春子ども絵画コンテスト2027（よこはまコスモワールド・ひつじの絵を募集）",
@@ -14825,7 +14834,7 @@
  "gakudo": {
   "area/": {
    "chars": 2668,
-   "hash": "a3ef6ae044d7",
+   "hash": "f5162e5d1477",
    "lastmod": "2026-12-13",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14920,10 +14929,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 18577,
-   "hash": "f35d7f40e19f",
+   "chars": 18680,
+   "hash": "11123f081989",
    "lastmod": "2026-12-13",
-   "links": 76,
+   "links": 77,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -15184,10 +15193,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 39622,
-   "hash": "841d1b13e4c4",
+   "chars": 39713,
+   "hash": "19f88cbe8858",
    "lastmod": "2026-12-13",
-   "links": 534,
+   "links": 535,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -16081,6 +16090,7 @@
   "1nkxlka": "b07f7c594099",
   "1nld3xt": "f94a3bb764dc",
   "1nn53m0": "b77ab8265c7f",
+  "1npsaji": "82337d63ebb8",
   "1nq59q1": "cc91a478404d",
   "1nqhr03": "966329f4fc36",
   "1nscgjn": "f36c5d652330",
@@ -23370,9 +23380,9 @@
   },
   "3uc3f9": {
    "added": "2026-11-13",
-   "chars": 4377,
-   "hash": "2056ad568ec3",
-   "lastmod": "2026-12-12",
+   "chars": 4368,
+   "hash": "020e773a430d",
+   "lastmod": "2026-12-13",
    "links": 83,
    "name": "横浜みなとみらい万葉倶楽部",
    "type": "EntertainmentBusiness"
@@ -27315,9 +27325,9 @@
   },
   "u61k8u": {
    "added": "2026-11-13",
-   "chars": 4106,
-   "hash": "eeba24c6f3c3",
-   "lastmod": "2026-12-12",
+   "chars": 4113,
+   "hash": "1789413faa32",
+   "lastmod": "2026-12-13",
    "links": 83,
    "name": "よこはまコスモワールド",
    "type": "AmusementPark"
