@@ -14897,10 +14897,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 14488,
-   "hash": "6ffbc70830f1",
+   "chars": 14504,
+   "hash": "cb9e79e38dfb",
    "lastmod": "2026-12-12",
-   "links": 896,
+   "links": 897,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -16549,6 +16549,7 @@
   "116muwe": "f5cd42de4c3e",
   "119vmyh": "5529199d134c",
   "11f6d70": "c0cb20c46ab2",
+  "11gk7r3": "8a239be4972f",
   "11hk0oh": "dae1868ffc0a",
   "11m8c2s": "8325966a92a8",
   "11n1p50": "1ce1fde253f8",
@@ -17515,10 +17516,10 @@
   },
   "10rp3iq": {
    "added": "2026-12-12",
-   "chars": 891,
-   "hash": "139d5bea381a",
+   "chars": 907,
+   "hash": "150308258a23",
    "lastmod": "2026-12-12",
-   "links": 9,
+   "links": 10,
    "name": "高松歯科医院（名瀬町）",
    "type": "Dentist"
   },
@@ -17551,10 +17552,10 @@
   },
   "119vmyh": {
    "added": "2026-12-12",
-   "chars": 1623,
-   "hash": "ddd607897453",
+   "chars": 1639,
+   "hash": "ec34160cd134",
    "lastmod": "2026-12-12",
-   "links": 15,
+   "links": 16,
    "name": "スタジオアリス イオンスタイル東戸塚店（写真館）",
    "type": "ShoppingCenter"
   },
@@ -17565,6 +17566,15 @@
    "lastmod": "2026-12-12",
    "links": 85,
    "name": "とみおかスマイル保育園（金沢区・あかちゃんの駅）",
+   "type": "Place"
+  },
+  "11gk7r3": {
+   "added": "2026-12-12",
+   "chars": 1350,
+   "hash": "6a5eb38ff7f5",
+   "lastmod": "2026-12-12",
+   "links": 15,
+   "name": "平戸幼稚園・ひらと保育園（平戸）",
    "type": "Place"
   },
   "11hk0oh": {
@@ -17912,10 +17922,10 @@
   },
   "14445ur": {
    "added": "2026-12-12",
-   "chars": 1151,
-   "hash": "69a1e6ef90dd",
+   "chars": 1167,
+   "hash": "8954b407c972",
    "lastmod": "2026-12-12",
-   "links": 9,
+   "links": 10,
    "name": "あゆみ会絵画教室（名瀬町）",
    "type": "Place"
   },
@@ -23525,10 +23535,10 @@
   },
   "inmm1g": {
    "added": "2026-12-05",
-   "chars": 1492,
-   "hash": "e528697e66de",
+   "chars": 1508,
+   "hash": "2f223eb643e4",
    "lastmod": "2026-12-12",
-   "links": 15,
+   "links": 16,
    "name": "シティホール江田（葬祭ホール）",
    "type": "PerformingArtsTheater"
   },
@@ -25173,10 +25183,10 @@
   },
   "wsnhoe": {
    "added": "2026-12-12",
-   "chars": 1556,
-   "hash": "e6d5ddf3f3c4",
+   "chars": 1572,
+   "hash": "73b29e421015",
    "lastmod": "2026-12-12",
-   "links": 15,
+   "links": 16,
    "name": "おくだデンタルクリニック 第二診療所（東戸塚）",
    "type": "MedicalClinic"
   },
