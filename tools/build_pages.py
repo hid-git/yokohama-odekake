@@ -704,6 +704,10 @@ def spot_page(b, area, d, spot_ids, track_url):
     tail = f"｜{amen}あり｜KidsTrip" if amen else "｜KidsTrip"
     if fl:
         title = f"{nm}の授乳室・おむつ替えは{'・'.join(fl[:3])}{'ほか' if len(fl) > 3 else ''}{tail}"
+    elif b.get("d") is True or b.get("f") is True:
+        # 階が分からない施設は、問いと答え（確かめられた設備）の形にする（2026年12月12日。785ページが同じ形の題名で画一的と外部の点検で指摘されたため）
+        hs = [{"調乳のお湯": "お湯", "離乳食のレンジ": "レンジ"}.get(x, x) for x in has]
+        title = f"{nm}に授乳室・おむつ替えはある？｜{'・'.join(hs)}あり｜KidsTrip"
     else:
         title = f"{nm}の授乳室・おむつ替え・お湯{'・電子レンジ' if b.get('mw') else ''}｜KidsTrip"
     # 検索結果で答え（どこにあるか）が先に見えるように、場所から書く（エリア名のかっこは入れない）
@@ -1560,6 +1564,71 @@ def matome_pages(d, track_url):
         emit("newyear", "年末年始・お正月の横浜 子連れイベントと休館日まとめ", f"年末年始・お正月の横浜 子連れイベントと休館日（{len(ny)}件・休む施設{len(ye['closed'])}か所）｜KidsTrip",
              f"横浜市内の年末年始・お正月の親子イベント{len(ny)}件と、年末年始に休む施設・遊び場{len(ye['closed'])}か所。お正月飾りの工作、書き初め、もちつきなど。", lead, _by_first(ny), ny, ye_html, count=len(ny))
 
+    # スーパー銭湯・温泉（子連れで行ける温浴施設。2026年12月12日、外部の点検で「個別ページはあるのに入口がない」と指摘されたため）
+    SENTO = r"温泉|銭湯|おふろの王様|極楽湯|万葉倶楽部|ユーランド|満天の湯"
+    s_ev = [e for e in ong if re.search(SENTO, e["t"]) and not re.search(r"ステージ|ゆず湯|パーティ", e["t"])]
+    s_lim = [e for e in lim if re.search(SENTO, e["t"] + " " + str(e.get("venue", "")))]
+    sbn = d.get("_spot_by_name", {})
+    s_sp = [b for n, b in sbn.items() if re.search(SENTO, n) and not re.search(r"食事処|山水草木|ホテル", n)]
+    def _key(x): return re.sub(r"（.*?）|\s", "", x)[:6]
+    rows, seen = [], set()
+    for e in s_ev:
+        sp = next((b for b in s_sp if _key(b["n"]) == _key(e["t"])), None)
+        rows.append((e, sp)); seen.add(_key(e["t"]))
+    for b in s_sp:
+        if _key(b["n"]) not in seen:
+            rows.append((None, b)); seen.add(_key(b["n"]))
+    if rows:
+        def mk(v): return {True: "○", False: "×"}.get(v, "？")
+        tr = ""
+        for e, b in rows:
+            nm = short(e["t"]) if e else short(b["n"])
+            links = []
+            if e: links.append(f'<a href="/event/{e["id"]}/">料金・時間</a>')
+            if b: links.append(f'<a href="/spot/{hash_id(b["n"])}/">おむつ替え・お湯</a>')
+            ward = (e or {}).get("ward") or ((((d.get("extra") or {}).get("sp") or {}).get(b["n"]) or {}).get("addr") or {}).get("ward", "") if b else (e or {}).get("ward") or ""
+            price = re.sub(r"（.*?）", "", (e or {}).get("priceText") or "公式ページで確認")[:60]
+            age = ((e or {}).get("ageText") or "公式ページで確認")[:30]
+            tr += (f'<tr><th scope="row">{E(nm)}<div class="small">{E(ward)}</div><div class="small">{"・".join(links)}</div></th>'
+                   f'<td>{mk(b.get("d")) if b else "？"}</td><td>{mk(b.get("w")) if b else "？"}</td><td class="small">{E(age)}</td><td class="small">{E(price)}</td></tr>')
+        table = ('<table class="bm"><thead><tr><th>施設</th><th>おむつ替え</th><th>お湯</th><th>何歳から</th><th>子どもの料金など</th></tr></thead><tbody>' + tr +
+                 '</tbody></table><p class="legend">○ あり　× なし　？ 調べた範囲で確認できず。料金・時間は変わることがあるので、行く前に各施設の公式ページで確かめてください。</p>')
+        detail = ""
+        for e, b in rows:
+            nm = short(e["t"]) if e else short(b["n"])
+            bits = []
+            if e:
+                bits.append(f'<p>{E(e["sum"])}</p>')
+                if e.get("tip"): bits.append(f'<p class="small">💡 {E(e["tip"])}</p>')
+                bits.append(f'<p class="small">時間：{E(e["time"])}</p>')
+            if b:
+                bits.append(f'<p class="small">赤ちゃんの設備：{E(b.get("where") or "公式ページに記載なし")}' + (("。" + "・".join(E(x) for x in (b.get("ex") or [])[:4])) if b.get("ex") else "") + "</p>")
+            detail += f'<h3>{E(nm)}</h3>' + "".join(bits) + '<p class="small">' + "　".join(([f'<a href="/event/{e["id"]}/">{E(nm)}のくわしいページ</a>'] if e else []) + ([f'<a href="/spot/{hash_id(b["n"])}/">{E(nm)}の授乳室・おむつ替え</a>'] if b else [])) + "</p>"
+        ev_html = (f'<h2>温浴施設で開かれる親子イベント（{len(s_lim)}件）</h2><ul class="links">' + "".join(matome_item(e) for e in s_lim) + "</ul>") if s_lim else ""
+        h1 = "横浜の子連れで行けるスーパー銭湯・温泉まとめ（おむつ替え・お湯・何歳から）"
+        lead = (f"<p>横浜市内で、赤ちゃん・小さい子と一緒に行けるスーパー銭湯・日帰り温泉を{len(rows)}か所まとめました。おむつ替えの台、粉ミルクのお湯、何歳から入れるか、子どもの料金を、各施設の公式ページで確かめた範囲で並べています。</p>"
+                "<p>おむつが取れていない子は大浴場に入れず、ベビーバスや家族風呂を使う施設が多いです。キッズルームや食事処の有無も施設ごとに違うので、下の一覧から各施設のページを見てください。</p>")
+        path = "matome/sento/"
+        ch2, cld2 = crumbs([("トップ", "/"), ("特集・まとめ", "/matome/"), (h1, "")])
+        body2 = f"""{ch2}
+<article class="card"><h1>{E(h1)}</h1>
+<details class="mlead" open><summary>この特集について</summary>{lead}</details>
+<h2>施設の一覧（{len(rows)}か所）</h2>{table}
+<h2>施設ごとのくわしい内容</h2>{detail}
+{ev_html}
+<div class="btns"><a class="btn" href="/spot/">授乳室・おむつ替えのある施設の一覧</a><a class="btn" href="/matome/">ほかの特集</a></div>
+{note}</article>"""
+        title2 = f"横浜 子連れで行けるスーパー銭湯・温泉{len(rows)}か所（おむつ替え・お湯・何歳から）｜KidsTrip"
+        desc2 = f"横浜市内の子連れで行けるスーパー銭湯・日帰り温泉{len(rows)}か所。おむつ替え・粉ミルクのお湯・何歳から入れるか・子どもの料金を公式で確かめて一覧に。"
+        urls = [(f"{SITE}event/{e['id']}/" if e else f"{SITE}spot/{hash_id(b['n'])}/", short(e["t"]) if e else short(b["n"])) for e, b in rows]
+        ld2 = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld2,
+               {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": len(urls),
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u, "name": n} for i, (u, n) in enumerate(urls)]}]
+        out.append((path, page(title2, desc2, path, body2, ld2, track_url=track_url, tpage=path)))
+        MATOME_LINKS.append((path, h1))
+        cards.append((path, h1, desc2, len(rows)))
+        MATOME_COUNT[path] = len(rows)
+
     # 入口 /matome/
     ch, cld = crumbs([("トップ", "/"), ("特集・まとめ", "")])
     lis = "".join(f'<li><a href="/{p_}"><b>{E(h)}</b></a>（{n}件）<div class="small">{E(ds)}</div></li>' for p_, h, ds, n in cards)
@@ -1698,7 +1767,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     body = f"""{ch}
 <article class="card"><h1>横浜の授乳室・おむつ替えのある施設一覧（エリア別）</h1>
 <p>横浜市内の、おむつ替え・授乳室・調乳のお湯・離乳食を温める電子レンジがある施設{len(spots)}か所を、エリアごとにまとめました（お湯が確かめられた施設は{nw}か所、電子レンジは{nmw}か所）。施設の名前を押すと、何階のどこにあるか、パパも使えるか、近くのごはん・子ども服のお店が見られます。○×は施設の公式ページなどで確かめたもので、「？」は調べた範囲で確認できなかったものです。</p>
-<div class="btns"><a class="btn main" href="/#foodall">近くのごはん・おむつを地図で探す</a><a class="btn" href="/eki/">駅のおむつ替え一覧（路線別）</a><a class="btn" href="/stay/">子連れで泊まるホテル</a></div>
+<div class="btns"><a class="btn main" href="/#foodall">近くのごはん・おむつを地図で探す</a><a class="btn" href="/eki/">駅のおむつ替え一覧（路線別）</a><a class="btn" href="/stay/">子連れで泊まるホテル</a><a class="btn" href="/matome/sento/">子連れで行けるスーパー銭湯・温泉</a></div>
 {sec}
 <p class="small">設備は工事などで変わることがあります。間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[n]}/", "name": short(n)} for i, n in enumerate([n for n in spots if spot_ids[n] not in d.get("_thin", {}).get("spot", set())])]
@@ -1943,7 +2012,7 @@ def main():
         src = re.sub(r'data-src="/tools/facilities\.json\?v=[0-9a-f]*"', f'data-src="/tools/facilities.json?v={fcv}"', src)
     src = re.sub(r"<!--PLAY:START-->.*?<!--PLAY:END-->", lambda _: f"<!--PLAY:START-->{playhtml}<!--PLAY:END-->", src, flags=re.S)
     # トップの「📰 特集」：まとめ記事への入口（横にスクロールする丸いボタン）
-    MSHORT = {"weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日"}
+    MSHORT = {"weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉"}
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
         f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in MATOME_LINKS) + "</ul></section>")
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
