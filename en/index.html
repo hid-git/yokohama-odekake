@@ -43,6 +43,15 @@ nav.jump { display:flex; gap:8px; flex-wrap:wrap; margin:12px 0; }
 nav.jump a { padding:6px 12px; border-radius:999px; background:var(--accent-soft); text-decoration:none; font-size:14px; font-weight:600; }
 .chips { display:flex; gap:6px; flex-wrap:wrap; margin:6px 0 12px; }
 .chip { border:1px solid var(--line); background:var(--card); color:var(--ink); border-radius:999px; padding:5px 12px; font:inherit; font-size:14px; cursor:pointer; }
+.gsearch { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:14px 0 4px; }
+.gsearch label { display:block; font-weight:700; margin-bottom:6px; }
+.gsearch input { width:100%; box-sizing:border-box; font:inherit; font-size:16px; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--paper); color:var(--ink); }
+.gsearch .hint { font-size:13px; color:var(--sub); margin:6px 0 0; }
+#gq-res h3 { font-size:15px; margin:14px 0 4px; }
+#gq-res .r { border-top:1px solid var(--line); padding:8px 0; }
+#gq-res .r b { font-size:15px; } #gq-res .r .ja { font-size:13px; color:var(--sub); }
+#gq-res .r p { margin:4px 0; font-size:14px; } #gq-res .r .meta { font-size:13px; color:var(--sub); }
+#gq-res .none { color:var(--sub); font-size:14px; margin:10px 0 0; }
 .chip.on { background:var(--accent); color:#fff; border-color:var(--accent); }
 .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:10px 0; }
 .meta { font-size:14px; color:var(--sub); margin:2px 0 6px; }
@@ -136,10 +145,16 @@ details.fold > summary .fsum::before { content:"▸ "; font-size:.7em; color:var
     </div>
   </div>
   <p class="small" id="asof"></p>
-  <nav class="jump"><a href="#tips">Before you go</a><a href="#spots">Spots</a><a href="#events">Winter events</a><a href="#baby">Nursing & diapers</a><a href="#hotels">Hotels</a><a href="#help">Help & emergencies</a></nav>
+  <nav class="jump"><a href="#search">Search</a><a href="#tips">Before you go</a><a href="#spots">Spots</a><a href="#events">Winter events</a><a href="#baby">Nursing & diapers</a><a href="#hotels">Hotels</a><a href="#help">Help & emergencies</a></nav>
   <div class="share"><button type="button" id="sh-native" hidden>📤 Share this guide</button><button type="button" id="sh-copy">🔗 Copy link</button><span id="sh-msg" class="small" aria-live="polite"></span></div>
 </header>
 <main>
+  <section id="search" class="gsearch" role="search">
+    <label for="gq">🔎 Search spots, events, nursing rooms & hotels</label>
+    <input id="gq" type="search" placeholder="e.g. Chinatown, train, nursing room, crib" autocomplete="off" enterkeyhint="search">
+    <p class="hint">English or Japanese names both work. Try “free”, “rainy”, “hot water”, “stroller” or “zoo”.</p>
+    <div id="gq-res" aria-live="polite"></div>
+  </section>
   <section id="tips">
     <details class="fold"><summary><h2 class="fsum">Before you go<span class="sub">8 quick tips — tap to open</span></h2></summary>
     <div class="box"><ul>
@@ -347,6 +362,44 @@ document.getElementById("bf-table").innerHTML = Object.entries(AREAS).map(([k, l
   return `<details class="fold bfarea"${k === Object.keys(AREAS)[0] ? " open" : ""}><summary><h3 class="bfh fsum">${esc(label)}<span class="sub">${rows.length} places</span></h3></summary><table class="bft"><thead><tr><th scope="col">Place</th><th scope="col">Diaper<br>changing</th><th scope="col">Nursing<br>room</th><th scope="col">Hot<br>water</th><th scope="col">Stroller<br>rental</th></tr></thead><tbody>${rows.map(b => `<tr><th scope="row"><a href="${BFURL}${b.sid}" target="_blank" rel="noopener" data-ev="${esc(b.n)}">${esc(b.n)}</a><span class="ja" lang="ja">${esc(b.ja)}</span>${b.note ? `<span class="bfn">${esc(b.note)}</span>` : ""}</th>${mk(b.d)}${mk(b.f)}${mk(b.w)}${mk(b.s)}</tr>`).join("")}</tbody></table></details>`;
 }).join("");
 document.getElementById("baby-list").innerHTML = BABY.map(b => `<article class="card" data-ev="${esc(b.n)}"><h3><span class="ico" aria-hidden="true">🍼</span>${esc(b.n)}</h3><div class="ja" lang="ja">${esc(b.ja)}</div><p>${esc(b.d)}</p>${link(b.url)}</article>`).join("");
+// ---- site search (one box for spots, events, baby facilities and hotels; added Dec 13, 2026) ----
+(function(){
+  const box = document.getElementById("gq"), out = document.getElementById("gq-res"); if (!box || !out) return;
+  const low = v => String(v || "").toLowerCase();
+  const short = (t, n) => { t = String(t || ""); return t.length > n ? t.slice(0, n).replace(/\s+\S*$/, "") + "…" : t; };
+  const yes = v => v && v !== "No" && v !== "?" && v !== "N";
+  const groups = [
+    ["Spots kids love", SPOTS.map(x => ({ n:x.n, ja:x.ja, meta:[AREAS[x.a], x.hours].filter(Boolean).join(" · "), d:x.d, url:x.url,
+      hay:[x.n, x.ja, AREAS[x.a], x.ty.map(t => TYPES[t]).join(" "), x.ty.includes("rain") ? "rainy rain indoor" : "", x.ty.includes("animal") ? "zoo animals" : "", x.ty.includes("train") ? "train trains cars railway" : "", x.hours, x.price, x.d, x.tip].join(" ") }))],
+    ["Winter events", EVENTS.map(x => ({ n:x.n, ja:x.ja, meta:x.when, d:x.d, url:x.url, hay:[x.n, x.ja, x.when, x.d, x.tip, "event events"].join(" ") }))],
+    ["Nursing rooms & diaper changing", BF.map(x => ({ n:x.n, ja:x.ja, meta:AREAS[x.a],
+      d:[x.d === "Y" ? "Diaper changing ✓" : "", x.f === "Y" ? "Nursing room ✓" : "", x.w === "Y" ? "Hot water ✓" : "", x.s === "Y" ? "Stroller rental ✓" : "", x.note || ""].filter(Boolean).join(" · "), url:BFURL + x.sid,
+      hay:[x.n, x.ja, AREAS[x.a], x.note, x.d === "Y" ? "diaper diapers changing table baby" : "", x.f === "Y" ? "nursing room breastfeeding feeding baby" : "", x.w === "Y" ? "hot water formula milk" : "", x.s === "Y" ? "stroller pram buggy rental" : ""].join(" ") }))
+      .concat(BABY.map(x => ({ n:x.n, ja:x.ja, meta:"Big mall / museum", d:x.d, url:x.url, hay:[x.n, x.ja, x.d, "nursing room diaper baby"].join(" ") })))],
+    ["Hotels (cribs, bed guards, co-sleeping)", HOTELS.map(x => ({ n:x.n, ja:x.ja, meta:AREAS[x.a],
+      d:[yes(x.c) ? "Crib: " + x.c : "", yes(x.g) ? "Bed guard: " + x.g : "", yes(x.s) ? "Kids sharing a bed: " + x.s : "", yes(x.m) ? "Microwave: " + x.m : "", x.note || ""].filter(Boolean).join(" · "), url:"/spot/" + x.sid + "/#stay", ja_page:true,
+      hay:[x.n, x.ja, AREAS[x.a], x.note, "hotel hotels stay", yes(x.c) ? "crib cot baby bed" : "", yes(x.g) ? "bed guard rail" : "", yes(x.s) ? "co-sleeping co sleeping sharing bed" : "", yes(x.m) ? "microwave" : ""].join(" ") }))]
+  ];
+  groups.forEach(g => g[1].forEach(it => it.h = low(it.hay)));
+  let tq = null, last = "";
+  function run(){
+    const q = box.value.trim(); const words = low(q).split(/[\s　,、]+/).filter(Boolean);
+    if (!words.length) { out.innerHTML = ""; return; }
+    let total = 0;
+    // facility words put that list first (someone typing "nursing room" wants the nursing-room list, not spots)
+    const first = /nursing|diaper|changing|hot water|formula|stroller|breastfe|授乳|おむつ/.test(low(q)) ? 2 : /hotel|crib|cot|bed guard|co-?sleep|ホテル/.test(low(q)) ? 3 : -1;
+    const order = first < 0 ? groups : [groups[first]].concat(groups.filter((_, i) => i !== first));
+    const html = order.map(([title, items]) => {
+      const hit = items.filter(it => words.every(w => it.h.includes(w))); total += hit.length; if (!hit.length) return "";
+      return `<h3>${esc(title)} (${hit.length})</h3>` + hit.slice(0, 8).map(it => `<div class="r" data-ev="${esc(it.n)}"><b>${esc(it.n)}</b> <span class="ja" lang="ja">${esc(it.ja || "")}</span>${it.meta ? `<div class="meta">${esc(it.meta)}</div>` : ""}${it.d ? `<p>${esc(short(it.d, 160))}</p>` : ""}<a href="${esc(it.url)}"${it.ja_page ? ' hreflang="ja"' : ' target="_blank" rel="noopener"'} data-act="gsearch">${it.ja_page ? "Details (Japanese page)" : /welcome\.city/.test(it.url) ? "Facility page (Japanese)" : "Official site"}</a></div>`).join("") + (hit.length > 8 ? `<p class="meta">+ ${hit.length - 8} more — try adding another word.</p>` : "");
+    }).join("");
+    out.innerHTML = html || `<p class="none">No matches for “${esc(q)}”. Try a shorter word, an area like “Minato Mirai”, or browse the lists below.</p>`;
+    clearTimeout(tq); tq = setTimeout(() => { if (q !== last && typeof track === "function") { last = q; track("gsearch", "EN: " + q, total + "件"); } }, 1500);
+  }
+  box.addEventListener("input", run);
+  out.addEventListener("click", e => { const a = e.target.closest("a[data-act=gsearch]"); if (a && typeof track === "function") { const r = a.closest(".r"); track("gsearch_open", "EN: " + box.value.trim(), r ? r.dataset.ev : ""); } });
+  const s0 = new URLSearchParams(location.search).get("s"); if (s0) { box.value = s0; run(); }
+})();
 // ---- usage recording (anonymous, same spreadsheet as the Japanese page; see tools/tracking-apps-script.gs). Do not remove. ----
 const TRACK_URL = "https://script.google.com/macros/s/AKfycbz-8TJu_2Yef6T5p4cB1GSJIDknuU3wyFDDJB8X34TLUm-PQu12v2B5rGiGugMV_2U/exec";
 const TRACK_ON = !!TRACK_URL && /(github\.io|kidstrip\.jp)$/.test(location.hostname);
@@ -378,6 +431,7 @@ document.addEventListener("click", ev => {
   const chip = ev.target.closest(".chips .chip");
   if (chip) { const box = chip.closest(".chips"); return track("filter", "EN " + (box.id === "area-chips" ? "area" : "type") + ":" + chip.textContent.trim()); }
   const a = ev.target.closest("a"); if (!a) return;
+  if (a.dataset.act === "gsearch") return; // recorded as gsearch_open by the search box
   if (a.dataset.act === "sns") return track("sns", a.dataset.lab || a.href, "en");
   const where = ev.target.closest("[data-ev]"), name = where ? where.dataset.ev : "";
   const href = a.getAttribute("href") || "";
