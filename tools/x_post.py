@@ -111,6 +111,26 @@ def age_label(t):
     t = _re.sub(r"[（(][^（）()]*記載なし[^（）()]*[）)]", "", t or "").strip()
     return "" if (not t or "記載なし" in t) else t
 
+def age_short(t, n=14):
+    """対象を n 字までに。途中で「…」と切れないよう、まず（ ）の中を外し、それでも長ければ「・」「、」の切れ目までにする。"""
+    import re as _re
+    t = age_label(t)
+    if len(t) <= n:
+        return t
+    t2 = _re.sub(r"[（(][^（）()]*[）)]?", "", t).strip()
+    if t2 and len(t2) <= n:
+        return t2
+    t2 = t2 or t
+    first = t2.split("。")[0]
+    if first and len(first) <= n and "。" in t2:
+        return first
+    for sep in ("・", "、", "／", " "):
+        cut = t2[:n].rfind(sep)
+        if cut >= 4:
+            return t2[:cut] + "など"
+    return ""
+
+
 def short(s, n=60):
     s = (s or "").strip()
     return s if len(s) <= n else s[:n] + "…"
@@ -250,7 +270,7 @@ def daily(events, ids, st, today):
     when = "今日" if x == today else ("あした" if (x - today).days == 1 else "")
     head = f"📅 {when}{label(x)} {e['t']}"
     price = "無料" if e.get("price") == "free" else short(e.get("priceText"), 14)
-    info = "・".join(filter(None, [e.get("ward"), price, short(age_label(e.get("ageText")), 14)]))
+    info = "・".join(filter(None, [e.get("ward"), price, age_short(e.get("ageText"), 14)]))
     lines = [head, info, short_sent(e.get("sum"), 70)]
     text = fit(lines, None)  # ふだんの紹介はリンクなし（料金を抑えるため）
     if post(text):
