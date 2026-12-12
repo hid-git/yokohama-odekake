@@ -946,7 +946,7 @@ function restoreState(){
   if (sv.age && sv.age !== "all" && has("age", sv.age)) state.age = sv.age;
   if (sv.area && sv.area !== "all" && has("area", sv.area)) state.area = sv.area;
   (sv.flags || []).forEach(f => { if (has("flags", f)) state.flags.add(f); });
-  if (sv.q) { state.q = sv.q; const qi = document.getElementById("q"); if (qi) qi.value = sv.q; }
+  // キーワード欄は2026年12月13日に外した（上の「授乳室・おむつ替え・イベントをさがす」に一本化）ので、前回のことばは戻さない
   document.querySelectorAll(".opts[data-key]").forEach(box => box.querySelectorAll(".opt").forEach(o => {
     const key = box.dataset.key;
     o.setAttribute("aria-pressed", box.dataset.multi ? String(state.flags.has(o.dataset.v)) : String(o.dataset.v === state[key]));
@@ -1103,10 +1103,10 @@ function bind(){
       render();
     });
   });
-  document.getElementById("q").addEventListener("input", e => { state.q = e.target.value.trim(); render(); });
+  { const qi = document.getElementById("q"); if (qi) qi.addEventListener("input", e => { state.q = e.target.value.trim(); render(); }); }
   document.getElementById("reset").addEventListener("click", () => {
     state.day = "all"; state.dayAuto = false; state.age = "all"; state.area = "all"; state.q = ""; state.flags.clear();
-    document.getElementById("q").value = "";
+    { const qi = document.getElementById("q"); if (qi) qi.value = ""; }
     document.querySelectorAll(".opts[data-key]").forEach(box => box.querySelectorAll(".opt").forEach(o => {
       o.setAttribute("aria-pressed", box.dataset.multi ? "false" : String(o.dataset.v === "all"));
     }));
