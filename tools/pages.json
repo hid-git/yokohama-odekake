@@ -1514,8 +1514,8 @@
   },
   "17ao3b8": {
    "added": "2026-12-07",
-   "chars": 1845,
-   "hash": "f1d3968e37c4",
+   "chars": 1847,
+   "hash": "0dca82807570",
    "lastmod": "2026-12-12",
    "links": 24,
    "name": "赤ちゃんとスキンシップ（上矢部地区センター）",
@@ -6733,10 +6733,10 @@
   },
   "1wb1m9y": {
    "added": "2026-11-17",
-   "chars": 1301,
-   "hash": "79539d10a460",
+   "chars": 1319,
+   "hash": "4cf099bbef68",
    "lastmod": "2026-12-12",
-   "links": 9,
+   "links": 10,
    "name": "中川地区センターのプレイルーム（泉区）",
    "type": "TouristAttraction"
   },
@@ -6997,10 +6997,10 @@
   },
   "1xeub9w": {
    "added": "2026-12-07",
-   "chars": 2107,
-   "hash": "318d7bd157cb",
+   "chars": 2125,
+   "hash": "9d9a5d8fad20",
    "lastmod": "2026-12-12",
-   "links": 19,
+   "links": 20,
    "name": "ぺんぎんおやこ広場（岡津地域ケアプラザ）",
    "type": "TouristAttraction"
   },
@@ -7681,8 +7681,8 @@
   },
   "3fb4hq": {
    "added": "2026-12-09",
-   "chars": 2078,
-   "hash": "e22b52159f41",
+   "chars": 2080,
+   "hash": "7476779b79bc",
    "lastmod": "2026-12-12",
    "links": 26,
    "name": "月イチカレー（上矢部地区センター・子どもの居場所）",
@@ -10395,8 +10395,8 @@
   },
   "fq8ye7": {
    "added": "2026-11-13",
-   "chars": 1662,
-   "hash": "69b814d0e5ad",
+   "chars": 1664,
+   "hash": "b744d3215f5f",
    "lastmod": "2026-12-12",
    "links": 14,
    "name": "上矢部地区センターのプレイルーム（戸塚区）",
@@ -15031,10 +15031,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 16940,
-   "hash": "4518e1d026a3",
+   "chars": 16958,
+   "hash": "bd1add500b17",
    "lastmod": "2026-12-12",
-   "links": 1045,
+   "links": 1046,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -17725,6 +17725,7 @@
   "w4kkrd": "77ae00e8e020",
   "w5f55g": "01f2bd8049f9",
   "w6ng1t": "9c78b13f6d65",
+  "w8bk9c": "2939b7f0db35",
   "w8w43c": "87daf875c7fe",
   "wan1jc": "fdebe4f51ed6",
   "wbmeuw": "dd362c6f4ebf",
@@ -17820,10 +17821,10 @@
   },
   "10e4i64": {
    "added": "2026-11-12",
-   "chars": 2424,
-   "hash": "706641af8947",
+   "chars": 2442,
+   "hash": "15e129a781bb",
    "lastmod": "2026-12-12",
-   "links": 64,
+   "links": 65,
    "name": "港南台バース",
    "type": "ShoppingCenter"
   },
@@ -17883,10 +17884,10 @@
   },
   "10q7i6q": {
    "added": "2026-12-12",
-   "chars": 1978,
-   "hash": "9623202268ec",
+   "chars": 1996,
+   "hash": "6454ea42838e",
    "lastmod": "2026-12-12",
-   "links": 59,
+   "links": 60,
    "name": "ひかりが丘地域ケアプラザ（旭区）",
    "type": "CivicStructure"
   },
@@ -18478,10 +18479,10 @@
   },
   "14omr4d": {
    "added": "2026-12-12",
-   "chars": 2116,
-   "hash": "d33c9b192b4c",
+   "chars": 2134,
+   "hash": "5fd723582716",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "ファミリーマート いずみ中央駅前店（泉区）",
    "type": "ConvenienceStore"
   },
@@ -18767,10 +18768,10 @@
   },
   "16q0dm8": {
    "added": "2026-12-12",
-   "chars": 2398,
-   "hash": "b4c5020356e4",
+   "chars": 2416,
+   "hash": "88a4c4613b74",
    "lastmod": "2026-12-12",
-   "links": 62,
+   "links": 63,
    "name": "JA横浜 中田支店（ATMあり）",
    "type": "Place"
   },
@@ -18857,10 +18858,10 @@
   },
   "17fogun": {
    "added": "2026-12-12",
-   "chars": 2180,
-   "hash": "7f54e9f6e371",
+   "chars": 2198,
+   "hash": "a7ec41fb603d",
    "lastmod": "2026-12-12",
-   "links": 59,
+   "links": 60,
    "name": "Bread & Cafe ぶどうの樹（いずみ中央）",
    "type": "Place"
   },
@@ -19100,10 +19101,10 @@
   },
   "18t0xva": {
    "added": "2026-12-12",
-   "chars": 2003,
-   "hash": "9216b99967db",
+   "chars": 2021,
+   "hash": "d0c2ed11dcf6",
    "lastmod": "2026-12-12",
-   "links": 59,
+   "links": 60,
    "name": "中川地区センター（泉区）",
    "type": "CivicStructure"
   },
@@ -19370,10 +19371,10 @@
   },
   "1b3xqis": {
    "added": "2026-12-12",
-   "chars": 2176,
-   "hash": "951820cc4828",
+   "chars": 2194,
+   "hash": "1d4f63849590",
    "lastmod": "2026-12-12",
-   "links": 62,
+   "links": 63,
    "name": "JA横浜 いずみ野駅前支店（ATMあり）",
    "type": "Place"
   },
@@ -19406,10 +19407,10 @@
   },
   "1bfk5p9": {
    "added": "2026-12-12",
-   "chars": 1884,
-   "hash": "50dc3b8f8430",
+   "chars": 1902,
+   "hash": "e00a0ac1d784",
    "lastmod": "2026-12-12",
-   "links": 57,
+   "links": 58,
    "name": "モスバーガー 弥生台店",
    "type": "Place"
   },
@@ -19532,10 +19533,10 @@
   },
   "1c2wmme": {
    "added": "2026-12-12",
-   "chars": 2167,
-   "hash": "3f51a7b758ce",
+   "chars": 2185,
+   "hash": "5ff12f143df8",
    "lastmod": "2026-12-12",
-   "links": 59,
+   "links": 60,
    "name": "しらゆり公園プール（夏だけ）",
    "type": "Park"
   },
@@ -19568,10 +19569,10 @@
   },
   "1chl7ln": {
    "added": "2026-12-12",
-   "chars": 1758,
-   "hash": "f870b25a4e9c",
+   "chars": 1776,
+   "hash": "705d3e6872ef",
    "lastmod": "2026-12-12",
-   "links": 55,
+   "links": 56,
    "name": "公文式 弥生台南教室",
    "type": "Place"
   },
@@ -19748,10 +19749,10 @@
   },
   "1dofen1": {
    "added": "2026-12-12",
-   "chars": 2150,
-   "hash": "79b6db36deb6",
+   "chars": 2168,
+   "hash": "8e0e4d8b6885",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "セブン-イレブン 横浜立場駅前店（泉区）",
    "type": "ConvenienceStore"
   },
@@ -19820,10 +19821,10 @@
   },
   "1e19qdi": {
    "added": "2026-12-12",
-   "chars": 2159,
-   "hash": "3250d83a3647",
+   "chars": 2177,
+   "hash": "2c6327470561",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "セブン-イレブン 横浜泉上飯田店（泉区）",
    "type": "ConvenienceStore"
   },
@@ -19856,10 +19857,10 @@
   },
   "1e9qba3": {
    "added": "2026-12-12",
-   "chars": 1993,
-   "hash": "21ae48cba210",
+   "chars": 2011,
+   "hash": "ad986550a3ee",
    "lastmod": "2026-12-12",
-   "links": 58,
+   "links": 59,
    "name": "ネイルサロン マハロ 横浜四季の森フォレオ店",
    "type": "NailSalon"
   },
@@ -19955,10 +19956,10 @@
   },
   "1exd14e": {
    "added": "2026-12-12",
-   "chars": 1854,
-   "hash": "f6c7582e1208",
+   "chars": 1872,
+   "hash": "7f504209da18",
    "lastmod": "2026-12-12",
-   "links": 56,
+   "links": 57,
    "name": "セブン-イレブン 横浜下飯田駅前店",
    "type": "ConvenienceStore"
   },
@@ -20207,10 +20208,10 @@
   },
   "1g4qyjk": {
    "added": "2026-12-12",
-   "chars": 2132,
-   "hash": "136ec30629d3",
+   "chars": 2150,
+   "hash": "b60fba517c66",
    "lastmod": "2026-12-12",
-   "links": 62,
+   "links": 63,
    "name": "いずみ野地域ケアプラザ（泉区）",
    "type": "CivicStructure"
   },
@@ -20234,10 +20235,10 @@
   },
   "1g84346": {
    "added": "2026-12-12",
-   "chars": 2399,
-   "hash": "e98d968f12dc",
+   "chars": 2417,
+   "hash": "8744eac70948",
    "lastmod": "2026-12-12",
-   "links": 63,
+   "links": 64,
    "name": "ラボ・パーティ 中田北（柳下パーティ）",
    "type": "Place"
   },
@@ -20603,10 +20604,10 @@
   },
   "1jdltfv": {
    "added": "2026-12-12",
-   "chars": 1906,
-   "hash": "896f0fed5f54",
+   "chars": 1924,
+   "hash": "a0acfabddd3b",
    "lastmod": "2026-12-12",
-   "links": 58,
+   "links": 59,
    "name": "横浜四季の森フォレオ（ショッピングセンター）",
    "type": "Place"
   },
@@ -20820,10 +20821,10 @@
   },
   "1l8k38t": {
    "added": "2026-12-12",
-   "chars": 2126,
-   "hash": "b039f33a5a57",
+   "chars": 2144,
+   "hash": "6e15795a1a8b",
    "lastmod": "2026-12-12",
-   "links": 58,
+   "links": 59,
    "name": "横浜市泉スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -21072,10 +21073,10 @@
   },
   "1n0npcd": {
    "added": "2026-12-12",
-   "chars": 2107,
-   "hash": "9a5f7951c32a",
+   "chars": 2125,
+   "hash": "600819fd5a22",
    "lastmod": "2026-12-12",
-   "links": 62,
+   "links": 63,
    "name": "とんかつ 桐の家（立場）",
    "type": "Place"
   },
@@ -21612,10 +21613,10 @@
   },
   "1qwljlp": {
    "added": "2026-11-13",
-   "chars": 2665,
-   "hash": "8ba6210e90f8",
+   "chars": 2683,
+   "hash": "02b945027716",
    "lastmod": "2026-12-12",
-   "links": 65,
+   "links": 66,
    "name": "はまぎん こども宇宙科学館（洋光台）",
    "type": "Museum"
   },
@@ -21756,10 +21757,10 @@
   },
   "1sp1bv0": {
    "added": "2026-12-12",
-   "chars": 1925,
-   "hash": "5ac59293af25",
+   "chars": 1943,
+   "hash": "6a146fb92ca9",
    "lastmod": "2026-12-12",
-   "links": 59,
+   "links": 60,
    "name": "POLA フレンズ横浜（化粧品・エステ・泉区）",
    "type": "HealthAndBeautyBusiness"
   },
@@ -21963,10 +21964,10 @@
   },
   "1u9asje": {
    "added": "2026-12-12",
-   "chars": 1876,
-   "hash": "a83c07ad157a",
+   "chars": 1894,
+   "hash": "7a8619f4b2e4",
    "lastmod": "2026-12-12",
-   "links": 58,
+   "links": 59,
    "name": "レストラン ペタルドゥサクラ（弥生台）",
    "type": "Place"
   },
@@ -22071,10 +22072,10 @@
   },
   "1uuiudm": {
    "added": "2026-12-12",
-   "chars": 2005,
-   "hash": "0aeeb4091bb6",
+   "chars": 2023,
+   "hash": "7b40c8c618fa",
    "lastmod": "2026-12-12",
-   "links": 62,
+   "links": 63,
    "name": "デニーズ 今宿西店",
    "type": "Hotel"
   },
@@ -22090,10 +22091,10 @@
   },
   "1v3hrg4": {
    "added": "2026-11-30",
-   "chars": 2360,
-   "hash": "c2f52341b712",
+   "chars": 2378,
+   "hash": "6a29dd94c14c",
    "lastmod": "2026-12-12",
-   "links": 64,
+   "links": 65,
    "name": "JR港南台駅",
    "type": "Place"
   },
@@ -22127,10 +22128,10 @@
   },
   "1v92l4y": {
    "added": "2026-12-12",
-   "chars": 2249,
-   "hash": "2b17d1bf8bb3",
+   "chars": 2267,
+   "hash": "8d07a865f037",
    "lastmod": "2026-12-12",
-   "links": 62,
+   "links": 63,
    "name": "いずみ台公園こどもログハウス「げんきっこ」",
    "type": "Park"
   },
@@ -22415,19 +22416,19 @@
   },
   "1xx1yan": {
    "added": "2026-12-12",
-   "chars": 2205,
-   "hash": "2c981431cec9",
+   "chars": 2223,
+   "hash": "ad42bd1f676d",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "カラオケ&ダーツ dime（中田）",
    "type": "EntertainmentBusiness"
   },
   "1y0a7h0": {
    "added": "2026-12-12",
-   "chars": 2095,
-   "hash": "f6898bee1bf1",
+   "chars": 2113,
+   "hash": "b49361cf8a31",
    "lastmod": "2026-12-12",
-   "links": 60,
+   "links": 61,
    "name": "下和泉地区センター（泉区）",
    "type": "CivicStructure"
   },
@@ -22721,10 +22722,10 @@
   },
   "3dbxfs": {
    "added": "2026-12-12",
-   "chars": 2563,
-   "hash": "3f683cfedcad",
+   "chars": 2581,
+   "hash": "4bb1159508e0",
    "lastmod": "2026-12-12",
-   "links": 65,
+   "links": 66,
    "name": "コンタクトのアイシティ ジョイナステラス二俣川店",
    "type": "ShoppingCenter"
   },
@@ -22811,10 +22812,10 @@
   },
   "3n6id7": {
    "added": "2026-12-12",
-   "chars": 1373,
-   "hash": "7f04145cdd93",
+   "chars": 1391,
+   "hash": "e884cbe86387",
    "lastmod": "2026-12-12",
-   "links": 54,
+   "links": 55,
    "name": "SCHフッボルエスタディオ横浜（サッカースクール）",
    "type": "Place"
   },
@@ -23072,10 +23073,10 @@
   },
   "5tibp0": {
    "added": "2026-12-12",
-   "chars": 2075,
-   "hash": "1d5fe364132c",
+   "chars": 2093,
+   "hash": "a0f1c1952eb0",
    "lastmod": "2026-12-12",
-   "links": 57,
+   "links": 58,
    "name": "POLA 横浜泉（化粧品・エステ・下和泉）",
    "type": "HealthAndBeautyBusiness"
   },
@@ -23135,10 +23136,10 @@
   },
   "6bj1v3": {
    "added": "2026-12-12",
-   "chars": 2120,
-   "hash": "a437c690af81",
+   "chars": 2138,
+   "hash": "aa5cbbed3752",
    "lastmod": "2026-12-12",
-   "links": 60,
+   "links": 61,
    "name": "セブン-イレブン 横浜泉区役所前店（泉区）",
    "type": "ConvenienceStore"
   },
@@ -23180,10 +23181,10 @@
   },
   "6pvr2g": {
    "added": "2026-12-12",
-   "chars": 1929,
-   "hash": "8442e1d7b01e",
+   "chars": 1947,
+   "hash": "0e9de5694b81",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "笹野台地域ケアプラザ（旭区）",
    "type": "CivicStructure"
   },
@@ -23225,10 +23226,10 @@
   },
   "72w0z0": {
    "added": "2026-12-12",
-   "chars": 1977,
-   "hash": "9c60e3ad0cfb",
+   "chars": 1995,
+   "hash": "d13e9c763b7e",
    "lastmod": "2026-12-12",
-   "links": 56,
+   "links": 57,
    "name": "上飯田地域ケアプラザ（泉区）",
    "type": "CivicStructure"
   },
@@ -23450,10 +23451,10 @@
   },
   "8dtayf": {
    "added": "2026-12-12",
-   "chars": 2257,
-   "hash": "2eb925858592",
+   "chars": 2275,
+   "hash": "859912fa3511",
    "lastmod": "2026-12-12",
-   "links": 62,
+   "links": 63,
    "name": "立場地区センター（泉区）",
    "type": "CivicStructure"
   },
@@ -23576,10 +23577,10 @@
   },
   "9dq7jm": {
    "added": "2026-12-12",
-   "chars": 2554,
-   "hash": "a884dddfc3a5",
+   "chars": 2572,
+   "hash": "a9986c071de8",
    "lastmod": "2026-12-12",
-   "links": 65,
+   "links": 66,
    "name": "二俣川地域ケアプラザ（旭区・コプレ二俣川6階）",
    "type": "CivicStructure"
   },
@@ -24098,10 +24099,10 @@
   },
   "d6zudm": {
    "added": "2026-12-12",
-   "chars": 2141,
-   "hash": "49a9fa28cba0",
+   "chars": 2159,
+   "hash": "d83ff7dcd99a",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "さかえ薬局（いずみ中央）",
    "type": "Pharmacy"
   },
@@ -24125,10 +24126,10 @@
   },
   "dc5lib": {
    "added": "2026-12-12",
-   "chars": 2411,
-   "hash": "a4fef900045e",
+   "chars": 2429,
+   "hash": "767508457a23",
    "lastmod": "2026-12-12",
-   "links": 63,
+   "links": 64,
    "name": "ベーカリー&カフェ はなむら・共働舎（立場）",
    "type": "Place"
   },
@@ -24152,10 +24153,10 @@
   },
   "dh3bsh": {
    "added": "2026-12-12",
-   "chars": 2187,
-   "hash": "15d3e92ba8ce",
+   "chars": 2205,
+   "hash": "2de6f1ee520d",
    "lastmod": "2026-12-12",
-   "links": 60,
+   "links": 61,
    "name": "ブルーミングケア横浜下和泉（高齢者デイサービス）",
    "type": "Place"
   },
@@ -24224,10 +24225,10 @@
   },
   "ds5j1e": {
    "added": "2026-12-12",
-   "chars": 2183,
-   "hash": "fdd88d7a9da9",
+   "chars": 2201,
+   "hash": "e88186a000ca",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "美容室 アトリエスピカ（中田）",
    "type": "HairSalon"
   },
@@ -24341,10 +24342,10 @@
   },
   "f91deb": {
    "added": "2026-12-12",
-   "chars": 1892,
-   "hash": "aec4004d32d9",
+   "chars": 1910,
+   "hash": "ccedda5e5b56",
    "lastmod": "2026-12-12",
-   "links": 62,
+   "links": 63,
    "name": "ツルヤ薬局（緑園都市）",
    "type": "Pharmacy"
   },
@@ -24602,10 +24603,10 @@
   },
   "gkxjdw": {
    "added": "2026-12-12",
-   "chars": 2179,
-   "hash": "b814acd94c50",
+   "chars": 2197,
+   "hash": "2671aadb02fc",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "珈琲専門店 亜煉路館 いずみ中央店（相鉄いずみ中央ライフ2F）",
    "type": "Place"
   },
@@ -24757,10 +24758,10 @@
   },
   "hrrs5k": {
    "added": "2026-12-12",
-   "chars": 1836,
-   "hash": "7e05ffc4f229",
+   "chars": 1854,
+   "hash": "e1630eff4cfe",
    "lastmod": "2026-12-12",
-   "links": 58,
+   "links": 59,
    "name": "プラチナライフ横浜善部町（高齢者デイサービス）",
    "type": "Place"
   },
@@ -24991,10 +24992,10 @@
   },
   "j09xz9": {
    "added": "2026-12-12",
-   "chars": 2241,
-   "hash": "7b44aeaeeb08",
+   "chars": 2259,
+   "hash": "7d3e50d52f1a",
    "lastmod": "2026-12-12",
-   "links": 63,
+   "links": 64,
    "name": "いこいの家（いずみ中央・地区社協のカフェ）",
    "type": "Place"
   },
@@ -25153,10 +25154,10 @@
   },
   "k8ttn5": {
    "added": "2026-12-12",
-   "chars": 2135,
-   "hash": "dc3602c01e28",
+   "chars": 2153,
+   "hash": "4fb76a99444c",
    "lastmod": "2026-12-12",
-   "links": 63,
+   "links": 64,
    "name": "中田中央公園（泉区・レストハウス）",
    "type": "Park"
   },
@@ -25595,10 +25596,10 @@
   },
   "nvl19a": {
    "added": "2026-12-12",
-   "chars": 2157,
-   "hash": "738792c35125",
+   "chars": 2175,
+   "hash": "58540c3010dd",
    "lastmod": "2026-12-12",
-   "links": 60,
+   "links": 61,
    "name": "JA横浜 和泉支店（ATMあり）",
    "type": "Place"
   },
@@ -25793,10 +25794,10 @@
   },
   "pad9yq": {
    "added": "2026-12-12",
-   "chars": 2206,
-   "hash": "7d526b8c615c",
+   "chars": 2224,
+   "hash": "a1eb6a7ac78c",
    "lastmod": "2026-12-12",
-   "links": 63,
+   "links": 64,
    "name": "JA横浜 飯田支店（ATMあり）",
    "type": "Place"
   },
@@ -25811,10 +25812,10 @@
   },
   "peaig0": {
    "added": "2026-12-12",
-   "chars": 2083,
-   "hash": "955298666f40",
+   "chars": 2101,
+   "hash": "7c9fcb0c35d3",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "モスバーガー いずみ中央駅店",
    "type": "Place"
   },
@@ -25982,10 +25983,10 @@
   },
   "qjjo7y": {
    "added": "2026-12-12",
-   "chars": 2142,
-   "hash": "e1b59141407d",
+   "chars": 2160,
+   "hash": "078c10d2df70",
    "lastmod": "2026-12-12",
-   "links": 60,
+   "links": 61,
    "name": "おにぎり のんのん 中田本店",
    "type": "Place"
   },
@@ -26324,8 +26325,8 @@
   },
   "sui11o": {
    "added": "2026-12-05",
-   "chars": 6005,
-   "hash": "2e044ef40464",
+   "chars": 6007,
+   "hash": "3f445a25c431",
    "lastmod": "2026-12-12",
    "links": 365,
    "name": "サンマルク 山手台店（泉区・レストラン）",
@@ -26495,10 +26496,10 @@
   },
   "ul3slb": {
    "added": "2026-12-12",
-   "chars": 2162,
-   "hash": "c26e321e6ba7",
+   "chars": 2180,
+   "hash": "f86692aa215e",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "いずみ中央地域ケアプラザ（泉区）",
    "type": "CivicStructure"
   },
@@ -26594,10 +26595,10 @@
   },
   "v1k6f": {
    "added": "2026-12-12",
-   "chars": 1831,
-   "hash": "07f7309c7b2d",
+   "chars": 1849,
+   "hash": "7ac331e38e99",
    "lastmod": "2026-12-12",
-   "links": 57,
+   "links": 58,
    "name": "上白根地域ケアプラザ（旭区）",
    "type": "CivicStructure"
   },
@@ -26675,19 +26676,19 @@
   },
   "w4kkrd": {
    "added": "2026-12-12",
-   "chars": 1960,
-   "hash": "48ad188178c3",
+   "chars": 1978,
+   "hash": "c9a6ab34b8e5",
    "lastmod": "2026-12-12",
-   "links": 58,
+   "links": 59,
    "name": "アクアファミリー歯科（横浜四季の森フォレオ3階）",
    "type": "Dentist"
   },
   "w5f55g": {
    "added": "2026-12-12",
-   "chars": 2110,
-   "hash": "2dd6fb3fdd72",
+   "chars": 2128,
+   "hash": "bbea48d9eb67",
    "lastmod": "2026-12-12",
-   "links": 61,
+   "links": 62,
    "name": "ローソン 横浜和泉中央北5丁目店（泉区）",
    "type": "ConvenienceStore"
   },
@@ -26699,6 +26700,15 @@
    "links": 364,
    "name": "新妻歯科クリニック（青葉台駅）",
    "type": "MedicalClinic"
+  },
+  "w8bk9c": {
+   "added": "2026-12-12",
+   "chars": 2095,
+   "hash": "c2a2ed734316",
+   "lastmod": "2026-12-12",
+   "links": 58,
+   "name": "セブン-イレブン 横浜西が岡店",
+   "type": "ConvenienceStore"
   },
   "w8w43c": {
    "added": "2026-11-29",
@@ -26964,10 +26974,10 @@
   },
   "xu359g": {
    "added": "2026-12-12",
-   "chars": 2397,
-   "hash": "5b654d0aeb5e",
+   "chars": 2415,
+   "hash": "7c3b28932b34",
    "lastmod": "2026-12-12",
-   "links": 63,
+   "links": 64,
    "name": "宮ノ前テラス（中田・公園のとなりのカフェ）",
    "type": "Park"
   },
@@ -27036,10 +27046,10 @@
   },
   "ygboy3": {
    "added": "2026-12-12",
-   "chars": 1779,
-   "hash": "474f195cedbe",
+   "chars": 1797,
+   "hash": "7796c4f00f7e",
    "lastmod": "2026-12-12",
-   "links": 57,
+   "links": 58,
    "name": "川井地域ケアプラザ（旭区）",
    "type": "CivicStructure"
   },
@@ -27171,10 +27181,10 @@
   },
   "z6dydv": {
    "added": "2026-12-12",
-   "chars": 2260,
-   "hash": "c7e08acfd8f9",
+   "chars": 2278,
+   "hash": "d7be623d56a7",
    "lastmod": "2026-12-12",
-   "links": 60,
+   "links": 61,
    "name": "岡津地域ケアプラザ（泉区）",
    "type": "CivicStructure"
   },
