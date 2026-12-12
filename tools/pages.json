@@ -664,8 +664,8 @@
   },
   "13cho6j": {
    "added": "2026-12-07",
-   "chars": 1698,
-   "hash": "841eac814b6c",
+   "chars": 1710,
+   "hash": "70d5892dfc32",
    "lastmod": "2026-12-12",
    "links": 28,
    "name": "ミニ門松づくり（今川公園）",
@@ -2012,10 +2012,10 @@
   },
   "19tz1h1": {
    "added": "2026-12-07",
-   "chars": 1961,
-   "hash": "e5458ae9fd83",
+   "chars": 1990,
+   "hash": "231945c6a527",
    "lastmod": "2026-12-12",
-   "links": 25,
+   "links": 27,
    "name": "マインコーポ二俣川そとあそび（旭区）",
    "type": "Event"
   },
@@ -4933,8 +4933,8 @@
   },
   "1oaqcbs": {
    "added": "2026-12-07",
-   "chars": 1954,
-   "hash": "00691b0ecf83",
+   "chars": 1964,
+   "hash": "6a7377694760",
    "lastmod": "2026-12-12",
    "links": 28,
    "name": "くぬぎの森のクリスマス（くぬぎ台小学校コミュニティハウス・ピアノつき読み聞かせ）",
@@ -5729,10 +5729,10 @@
   },
   "1ruom6l": {
    "added": "2026-11-13",
-   "chars": 2038,
-   "hash": "eeac2eb73e7b",
+   "chars": 2067,
+   "hash": "5f5d6e8e46fb",
    "lastmod": "2026-12-12",
-   "links": 15,
+   "links": 17,
    "name": "ひなたぼっこ（旭区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -10103,8 +10103,8 @@
   },
   "f3rco8": {
    "added": "2026-11-12",
-   "chars": 1143,
-   "hash": "181acc2b17a0",
+   "chars": 1152,
+   "hash": "531016af7aba",
    "lastmod": "2026-12-12",
    "links": 15,
    "name": "キッズランドUS 横浜希望が丘店",
@@ -10498,8 +10498,8 @@
   },
   "gw83uw": {
    "added": "2026-12-07",
-   "chars": 2259,
-   "hash": "b2220f37185a",
+   "chars": 2250,
+   "hash": "0163f5ff3c1b",
    "lastmod": "2026-12-12",
    "links": 30,
    "name": "県庁ブルーハーバーオーケストラ サックスセクション クリスマスコンサート（サンハート）",
@@ -11722,8 +11722,8 @@
   },
   "m8k3o3": {
    "added": "2026-12-07",
-   "chars": 2155,
-   "hash": "f562d5d9ab5a",
+   "chars": 2146,
+   "hash": "eb6c2b619a1d",
    "lastmod": "2026-12-12",
    "links": 30,
    "name": "おやこリトミック（サンハート）",
@@ -13618,8 +13618,8 @@
   },
   "vpdui9": {
    "added": "2026-12-07",
-   "chars": 1803,
-   "hash": "3ba38390b357",
+   "chars": 1813,
+   "hash": "1766b29d2d79",
    "lastmod": "2026-12-12",
    "links": 28,
    "name": "ハワイアンクリスマスコンサート（くぬぎ台小学校コミュニティハウス）",
@@ -14897,10 +14897,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 15557,
-   "hash": "618ee457b349",
+   "chars": 15606,
+   "hash": "398b192b4ad5",
    "lastmod": "2026-12-12",
-   "links": 959,
+   "links": 962,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -15094,6 +15094,10 @@
   "35.4646,139.6314": [
    "Kアリーナ横浜（公演の来場者向け）",
    "ヒルトン横浜（Kアリーナ横浜となり）"
+  ],
+  "35.4647,139.5318": [
+   "ドン・キホーテ 二俣川店",
+   "スタジオ キャンパス（美容室・二俣川）"
   ],
   "35.4655,139.6240": [
    "横浜ポルタ（横浜駅東口の地下街）",
@@ -16575,6 +16579,7 @@
  },
  "og_spot": {
   "102eq2v": "00da918975de",
+  "106i7l3": "9287eb237dfa",
   "10c089q": "c1c12512ce5c",
   "10e4i64": "748d0a545fda",
   "10h79ta": "9d8aa68c1c27",
@@ -16607,6 +16612,7 @@
   "124no52": "fa21beccfb57",
   "124pxfw": "2be6544bad85",
   "126vj8p": "244ee245ceea",
+  "127v1oq": "04fbc3080915",
   "12bh9xd": "329a4c01f42d",
   "12h7kr9": "5b5f9794e1bf",
   "12ir31d": "e76ca9f34788",
@@ -16900,6 +16906,7 @@
   "1mirhte": "84aae79d0900",
   "1mj7t0k": "1507c345c0b2",
   "1mryfer": "37daff0e4795",
+  "1mu11i": "069bf08cda04",
   "1muwebi": "5c8902e147e0",
   "1mxkz1g": "ab46777278b9",
   "1n21shp": "1018d88e1f38",
@@ -17544,6 +17551,15 @@
    "name": "Mulabo!（ムラーボ！）",
    "type": "Museum"
   },
+  "106i7l3": {
+   "added": "2026-12-12",
+   "chars": 1983,
+   "hash": "061fb83bedc5",
+   "lastmod": "2026-12-12",
+   "links": 32,
+   "name": "スタジオ キャンパス（美容室・二俣川）",
+   "type": "HairSalon"
+  },
   "10c089q": {
    "added": "2026-11-30",
    "chars": 6261,
@@ -17609,10 +17625,10 @@
   },
   "10q5e7k": {
    "added": "2026-12-04",
-   "chars": 1530,
-   "hash": "44c69c8883e9",
+   "chars": 1583,
+   "hash": "541b0972eae6",
    "lastmod": "2026-12-12",
-   "links": 28,
+   "links": 31,
    "name": "旭公会堂",
    "type": "Place"
   },
@@ -17645,10 +17661,10 @@
   },
   "112tac": {
    "added": "2026-12-12",
-   "chars": 1382,
-   "hash": "0bbf90c9a9ac",
+   "chars": 1431,
+   "hash": "d47d350bd64f",
    "lastmod": "2026-12-12",
-   "links": 25,
+   "links": 28,
    "name": "うさぎ鍼灸整体院（希望ヶ丘駅）",
    "type": "HealthAndBeautyBusiness"
   },
@@ -17735,10 +17751,10 @@
   },
   "11stvb": {
    "added": "2026-12-12",
-   "chars": 1419,
-   "hash": "b65f3956ae02",
+   "chars": 1468,
+   "hash": "e53e20377bcf",
    "lastmod": "2026-12-12",
-   "links": 24,
+   "links": 27,
    "name": "左近山地域ケアプラザ（旭区）",
    "type": "CivicStructure"
   },
@@ -17831,6 +17847,15 @@
    "links": 362,
    "name": "JA横浜 たちばな台支店（ATMあり）",
    "type": "Place"
+  },
+  "127v1oq": {
+   "added": "2026-12-12",
+   "chars": 1457,
+   "hash": "90e84dd73b2a",
+   "lastmod": "2026-12-12",
+   "links": 33,
+   "name": "セブン-イレブン 横浜旭区川島町店（旭区）",
+   "type": "ConvenienceStore"
   },
   "12bh9xd": {
    "added": "2026-11-30",
@@ -18367,10 +18392,10 @@
   },
   "1686wbd": {
    "added": "2026-12-04",
-   "chars": 1598,
-   "hash": "3d59ea184d3a",
+   "chars": 1647,
+   "hash": "6d52ddecfce5",
    "lastmod": "2026-12-12",
-   "links": 28,
+   "links": 31,
    "name": "旭図書館",
    "type": "Library"
   },
@@ -18997,8 +19022,8 @@
   },
   "1bevsaf": {
    "added": "2026-12-04",
-   "chars": 6259,
-   "hash": "535ee6c70e22",
+   "chars": 6263,
+   "hash": "9169ea6a8a2e",
    "lastmod": "2026-12-12",
    "links": 372,
    "name": "旭区役所",
@@ -19015,10 +19040,10 @@
   },
   "1bhqskz": {
    "added": "2026-12-04",
-   "chars": 2203,
-   "hash": "4595fbd6cd28",
+   "chars": 2252,
+   "hash": "19cf50efb370",
    "lastmod": "2026-12-12",
-   "links": 30,
+   "links": 33,
    "name": "サンハート（旭区民文化センター）",
    "type": "Place"
   },
@@ -19447,10 +19472,10 @@
   },
   "1ekeh19": {
    "added": "2026-12-12",
-   "chars": 1465,
-   "hash": "4c2b0b02b773",
+   "chars": 1514,
+   "hash": "884cdf8e422d",
    "lastmod": "2026-12-12",
-   "links": 31,
+   "links": 34,
    "name": "カワセ薬局本店（三ツ境駅）",
    "type": "Pharmacy"
   },
@@ -19600,10 +19625,10 @@
   },
   "1flkeuh": {
    "added": "2026-12-05",
-   "chars": 1920,
-   "hash": "fc625175094e",
+   "chars": 1969,
+   "hash": "f10c191858a3",
    "lastmod": "2026-12-12",
-   "links": 29,
+   "links": 32,
    "name": "ドン・キホーテ 二俣川店",
    "type": "Store"
   },
@@ -19699,10 +19724,10 @@
   },
   "1fymxdm": {
    "added": "2026-12-12",
-   "chars": 1740,
-   "hash": "ad6fb8c44af3",
+   "chars": 1789,
+   "hash": "16d389063ca5",
    "lastmod": "2026-12-12",
-   "links": 28,
+   "links": 31,
    "name": "セブン-イレブン 南本宿店（旭区）",
    "type": "ConvenienceStore"
   },
@@ -19744,8 +19769,8 @@
   },
   "1gcenob": {
    "added": "2026-11-30",
-   "chars": 6254,
-   "hash": "614df602f063",
+   "chars": 6263,
+   "hash": "e87f179bfef1",
    "lastmod": "2026-12-12",
    "links": 372,
    "name": "相鉄線 鶴ケ峰駅",
@@ -20499,6 +20524,15 @@
    "name": "ラーメン大桜 荏田店",
    "type": "Place"
   },
+  "1mu11i": {
+   "added": "2026-12-12",
+   "chars": 1953,
+   "hash": "3bba15954e63",
+   "lastmod": "2026-12-12",
+   "links": 31,
+   "name": "セブン-イレブン 二俣川店（旭区）",
+   "type": "ConvenienceStore"
+  },
   "1muwebi": {
    "added": "2026-11-30",
    "chars": 1780,
@@ -21185,10 +21219,10 @@
   },
   "1srk2s4": {
    "added": "2026-12-12",
-   "chars": 1388,
-   "hash": "f88de9655219",
+   "chars": 1437,
+   "hash": "be2e59042440",
    "lastmod": "2026-12-12",
-   "links": 24,
+   "links": 27,
    "name": "市沢地区センター（旭区）",
    "type": "CivicStructure"
   },
@@ -21320,8 +21354,8 @@
   },
   "1txxvyn": {
    "added": "2026-12-06",
-   "chars": 6199,
-   "hash": "15068753db69",
+   "chars": 6207,
+   "hash": "4c451d7a3f86",
    "lastmod": "2026-12-12",
    "links": 372,
    "name": "モスバーガー 鶴ヶ峰店",
@@ -21610,10 +21644,10 @@
   },
   "1wghf0h": {
    "added": "2026-12-12",
-   "chars": 1480,
-   "hash": "72adc9c92488",
+   "chars": 1529,
+   "hash": "3199f54dc8a4",
    "lastmod": "2026-12-12",
-   "links": 30,
+   "links": 33,
    "name": "旭プール（旭区白根・屋内25mプール）",
    "type": "SportsActivityLocation"
   },
@@ -21628,10 +21662,10 @@
   },
   "1wk3uoo": {
    "added": "2026-11-30",
-   "chars": 2053,
-   "hash": "74a365ca612c",
+   "chars": 2102,
+   "hash": "8745623baf3e",
    "lastmod": "2026-12-12",
-   "links": 30,
+   "links": 33,
    "name": "相鉄線 二俣川駅",
    "type": "Place"
   },
@@ -21790,10 +21824,10 @@
   },
   "1yaz2nj": {
    "added": "2026-12-12",
-   "chars": 1996,
-   "hash": "495e87341d34",
+   "chars": 2045,
+   "hash": "e68ea7b9c4a6",
    "lastmod": "2026-12-12",
-   "links": 29,
+   "links": 32,
    "name": "ORIHICA ジョイナステラス二俣川店",
    "type": "ShoppingCenter"
   },
@@ -22573,10 +22607,10 @@
   },
   "7wr92q": {
    "added": "2026-12-12",
-   "chars": 1393,
-   "hash": "7263da463b52",
+   "chars": 1442,
+   "hash": "d296ecb0928e",
    "lastmod": "2026-12-12",
-   "links": 29,
+   "links": 32,
    "name": "セブン-イレブン 横浜鶴ヶ峰本町1丁目店（旭区）",
    "type": "ConvenienceStore"
   },
@@ -22600,10 +22634,10 @@
   },
   "825xpt": {
    "added": "2026-12-12",
-   "chars": 1337,
-   "hash": "61a3c5561e84",
+   "chars": 1386,
+   "hash": "cf5e074bb9a7",
    "lastmod": "2026-12-12",
-   "links": 23,
+   "links": 26,
    "name": "JA横浜 白根支店（ATMあり）",
    "type": "Place"
   },
@@ -23419,10 +23453,10 @@
   },
   "egl4ru": {
    "added": "2026-12-12",
-   "chars": 1930,
-   "hash": "af7a2d715ae3",
+   "chars": 1979,
+   "hash": "b03531e719ca",
    "lastmod": "2026-12-12",
-   "links": 30,
+   "links": 33,
    "name": "バースデイ 西友二俣川店（3階）",
    "type": "Place"
   },
@@ -24592,10 +24626,10 @@
   },
   "m9xuob": {
    "added": "2026-12-12",
-   "chars": 1448,
-   "hash": "f72029a8a55f",
+   "chars": 1497,
+   "hash": "e6a6c909c7e6",
    "lastmod": "2026-12-12",
-   "links": 25,
+   "links": 28,
    "name": "旭スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -24844,10 +24878,10 @@
   },
   "p0va93": {
    "added": "2026-12-06",
-   "chars": 1940,
-   "hash": "a4ea2ed181b0",
+   "chars": 1989,
+   "hash": "11910328e95b",
    "lastmod": "2026-12-12",
-   "links": 30,
+   "links": 33,
    "name": "モスバーガー 西友二俣川店",
    "type": "Place"
   },
@@ -25078,10 +25112,10 @@
   },
   "qr1sam": {
    "added": "2026-12-12",
-   "chars": 1172,
-   "hash": "d8fd686d00f4",
+   "chars": 1221,
+   "hash": "d594c6209602",
    "lastmod": "2026-12-12",
-   "links": 22,
+   "links": 25,
    "name": "POLA 鶴ヶ峰（化粧品・エステ）",
    "type": "HealthAndBeautyBusiness"
   },
@@ -25609,10 +25643,10 @@
   },
   "uwtdaw": {
    "added": "2026-12-12",
-   "chars": 1509,
-   "hash": "99b83ac7aed4",
+   "chars": 1566,
+   "hash": "52f220abdffb",
    "lastmod": "2026-12-12",
-   "links": 28,
+   "links": 31,
    "name": "カフェレストラン マヤ（鶴ヶ峰）",
    "type": "Place"
   },
@@ -25834,10 +25868,10 @@
   },
   "wzbgmb": {
    "added": "2026-12-04",
-   "chars": 1621,
-   "hash": "133ed1c189ed",
+   "chars": 1670,
+   "hash": "5d371a4bc99e",
    "lastmod": "2026-12-12",
-   "links": 28,
+   "links": 31,
    "name": "こども自然公園",
    "type": "Park"
   },
@@ -26078,10 +26112,10 @@
   },
   "ypztsv": {
    "added": "2026-11-12",
-   "chars": 1926,
-   "hash": "930190b9f72c",
+   "chars": 1975,
+   "hash": "5a6a5db18f60",
    "lastmod": "2026-12-12",
-   "links": 29,
+   "links": 32,
    "name": "ジョイナステラス二俣川（二俣川駅直結）",
    "type": "ShoppingCenter"
   },
