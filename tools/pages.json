@@ -14897,10 +14897,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 14476,
-   "hash": "7309d26766b7",
+   "chars": 14488,
+   "hash": "6ffbc70830f1",
    "lastmod": "2026-12-12",
-   "links": 895,
+   "links": 896,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -16586,6 +16586,7 @@
   "13xsqg8": "414cd03ae11e",
   "13z08pm": "80b5f7ea36c2",
   "142bn04": "e0dbb5b70e3a",
+  "14445ur": "56a1ab3daf87",
   "149xj8q": "07191634688e",
   "14ae8tt": "5a38b9cf31d9",
   "14b20qg": "35ef44db5659",
@@ -17514,10 +17515,10 @@
   },
   "10rp3iq": {
    "added": "2026-12-12",
-   "chars": 879,
-   "hash": "27b0b623ca6d",
+   "chars": 891,
+   "hash": "139d5bea381a",
    "lastmod": "2026-12-12",
-   "links": 8,
+   "links": 9,
    "name": "高松歯科医院（名瀬町）",
    "type": "Dentist"
   },
@@ -17550,10 +17551,10 @@
   },
   "119vmyh": {
    "added": "2026-12-12",
-   "chars": 1611,
-   "hash": "b0927ff86c5d",
+   "chars": 1623,
+   "hash": "ddd607897453",
    "lastmod": "2026-12-12",
-   "links": 14,
+   "links": 15,
    "name": "スタジオアリス イオンスタイル東戸塚店（写真館）",
    "type": "ShoppingCenter"
   },
@@ -17908,6 +17909,15 @@
    "links": 332,
    "name": "FUJI 本郷台店（スーパー）",
    "type": "GroceryStore"
+  },
+  "14445ur": {
+   "added": "2026-12-12",
+   "chars": 1151,
+   "hash": "69a1e6ef90dd",
+   "lastmod": "2026-12-12",
+   "links": 9,
+   "name": "あゆみ会絵画教室（名瀬町）",
+   "type": "Place"
   },
   "149xj8q": {
    "added": "2026-11-30",
@@ -23515,10 +23525,10 @@
   },
   "inmm1g": {
    "added": "2026-12-05",
-   "chars": 1480,
-   "hash": "5d08db4fe327",
+   "chars": 1492,
+   "hash": "e528697e66de",
    "lastmod": "2026-12-12",
-   "links": 14,
+   "links": 15,
    "name": "シティホール江田（葬祭ホール）",
    "type": "PerformingArtsTheater"
   },
@@ -25163,10 +25173,10 @@
   },
   "wsnhoe": {
    "added": "2026-12-12",
-   "chars": 1544,
-   "hash": "d2eab7b61e27",
+   "chars": 1556,
+   "hash": "e6d5ddf3f3c4",
    "lastmod": "2026-12-12",
-   "links": 14,
+   "links": 15,
    "name": "おくだデンタルクリニック 第二診療所（東戸塚）",
    "type": "MedicalClinic"
   },
