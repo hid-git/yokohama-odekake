@@ -492,8 +492,8 @@
   },
   "12eaicr": {
    "added": "2026-12-11",
-   "chars": 2456,
-   "hash": "9097e9dd0ff2",
+   "chars": 2454,
+   "hash": "6850cff20c60",
    "lastmod": "2026-12-12",
    "links": 30,
    "name": "野毛山動物園「1月の野毛之印（のげのいん）」（休園前の記念スタンプ）",
@@ -2485,10 +2485,10 @@
   },
   "1c3sz6e": {
    "added": "2026-12-09",
-   "chars": 1766,
-   "hash": "ae1b7e54a352",
+   "chars": 1801,
+   "hash": "ee031ab83144",
    "lastmod": "2026-12-12",
-   "links": 26,
+   "links": 27,
    "name": "本もく座の節分おはなし会（本牧地区センター）",
    "type": "Event"
   },
@@ -2593,10 +2593,10 @@
   },
   "1cwk9wl": {
    "added": "2026-12-07",
-   "chars": 2419,
-   "hash": "c34b68623b0f",
+   "chars": 2458,
+   "hash": "8af5a97bf149",
    "lastmod": "2026-12-12",
-   "links": 29,
+   "links": 30,
    "name": "野毛山動物園「しましま＆あみあみ ありがとうおめでとうイベント」（シマウマのお別れ・キリンのソラの誕生日会）",
    "type": "Event"
   },
@@ -2748,8 +2748,8 @@
   },
   "1duxkp4": {
    "added": "2026-11-30",
-   "chars": 2206,
-   "hash": "a9f7930f162f",
+   "chars": 2203,
+   "hash": "70f1b5c6672c",
    "lastmod": "2026-12-12",
    "links": 26,
    "name": "都筑太鼓 新春初打ち（たまプラーザ テラス）",
@@ -4326,6 +4326,15 @@
    "name": "こどもの国 どんど焼き",
    "type": "Event"
   },
+  "1ld1lrp": {
+   "added": "2026-12-12",
+   "chars": 1762,
+   "hash": "49f52454ccde",
+   "lastmod": "2026-12-12",
+   "links": 25,
+   "name": "弘明寺の節分法会（鬼・天狗の行列・福豆の授与）",
+   "type": "Event"
+  },
   "1ljlw62": {
    "added": "2026-12-05",
    "chars": 2819,
@@ -4951,10 +4960,10 @@
   },
   "1o7nmsf": {
    "added": "2026-11-13",
-   "chars": 1854,
-   "hash": "e635a2fc718d",
+   "chars": 1905,
+   "hash": "9c272f16e79a",
    "lastmod": "2026-12-12",
-   "links": 20,
+   "links": 21,
    "name": "はぐはぐの樹（南区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -5133,10 +5142,10 @@
   },
   "1p48qip": {
    "added": "2026-11-14",
-   "chars": 1854,
-   "hash": "8138dc92e8c4",
+   "chars": 1905,
+   "hash": "30d0c1e2b06d",
    "lastmod": "2026-12-12",
-   "links": 20,
+   "links": 21,
    "name": "永田みなみ台公園こどもログハウス「わんぱくハウス」（南区）",
    "type": "TouristAttraction"
   },
@@ -5499,10 +5508,10 @@
   },
   "1qaa59i": {
    "added": "2026-12-12",
-   "chars": 2384,
-   "hash": "d4d8866c8fa0",
+   "chars": 2419,
+   "hash": "3347ff47f83c",
    "lastmod": "2026-12-12",
-   "links": 27,
+   "links": 28,
    "name": "横浜成田山（野毛のお不動さま）の節分会 豆まき",
    "type": "Event"
   },
@@ -6369,10 +6378,10 @@
   },
   "1ty5ouq": {
    "added": "2026-12-11",
-   "chars": 2211,
-   "hash": "9ce1a2c907a2",
+   "chars": 2242,
+   "hash": "ad4133138547",
    "lastmod": "2026-12-12",
-   "links": 29,
+   "links": 30,
    "name": "寄付して応援！野毛山動物園ミニマルシェ",
    "type": "Event"
   },
@@ -6706,8 +6715,8 @@
   },
   "1w9sop": {
    "added": "2026-11-30",
-   "chars": 2264,
-   "hash": "74d1a41a3aeb",
+   "chars": 2247,
+   "hash": "2f7ff5b2ac1e",
    "lastmod": "2026-12-12",
    "links": 27,
    "name": "獅子舞披露（たまプラーザ テラス）",
@@ -6997,10 +7006,10 @@
   },
   "1xik2et": {
    "added": "2026-12-03",
-   "chars": 2177,
-   "hash": "ac61d392d16c",
+   "chars": 2208,
+   "hash": "2f5640c91911",
    "lastmod": "2026-12-12",
-   "links": 19,
+   "links": 20,
    "name": "横浜マリンタワーで初日の出（2027年元日・展望フロアの早朝営業）",
    "type": "Event"
   },
@@ -7699,8 +7708,8 @@
   },
   "3k8fwv": {
    "added": "2026-12-12",
-   "chars": 1881,
-   "hash": "badb20eee740",
+   "chars": 1877,
+   "hash": "861d4454105a",
    "lastmod": "2026-12-12",
    "links": 25,
    "name": "おでかけ広場（はぐはぐの樹・南センター体育室）",
@@ -8454,6 +8463,15 @@
    "name": "日産グローバル本社ギャラリー（車の展示）",
    "type": "TouristAttraction"
   },
+  "6w1gb5": {
+   "added": "2026-12-12",
+   "chars": 2020,
+   "hash": "fb48b4ba0ff6",
+   "lastmod": "2026-12-12",
+   "links": 20,
+   "name": "弘明寺（弘明寺観音）の初詣と新年初護摩",
+   "type": "Event"
+  },
   "6yu8o0": {
    "added": "2026-12-09",
    "chars": 2084,
@@ -9130,8 +9148,8 @@
   },
   "adgpgi": {
    "added": "2026-11-12",
-   "chars": 1717,
-   "hash": "9ff33efd6fac",
+   "chars": 1714,
+   "hash": "b7d3589ccaf3",
    "lastmod": "2026-12-12",
    "links": 23,
    "name": "こどもの国 ジャンボカルタとり大会",
@@ -10697,10 +10715,10 @@
   },
   "hb65ta": {
    "added": "2026-11-17",
-   "chars": 1844,
-   "hash": "bd9b091e82de",
+   "chars": 1896,
+   "hash": "229718b99b38",
    "lastmod": "2026-12-12",
-   "links": 21,
+   "links": 22,
    "name": "さくらザウルス六ツ川ひろば（南区・親と子のつどいの広場）",
    "type": "TouristAttraction"
   },
@@ -11141,10 +11159,10 @@
   },
   "j45vh": {
    "added": "2026-11-12",
-   "chars": 1498,
-   "hash": "77cb23989577",
+   "chars": 1588,
+   "hash": "e4a6cf268460",
    "lastmod": "2026-12-12",
-   "links": 18,
+   "links": 20,
    "name": "弘明寺公園（大型遊具と電車が見える陸橋）",
    "type": "Park"
   },
@@ -12110,8 +12128,8 @@
   },
   "nsdjkf": {
    "added": "2026-12-07",
-   "chars": 1880,
-   "hash": "b2b031c4e300",
+   "chars": 1854,
+   "hash": "b94ae1a2b013",
    "lastmod": "2026-12-12",
    "links": 19,
    "name": "三溪園で過ごすお正月 〜鶴翔閣公開〜（2027年）",
@@ -14613,7 +14631,7 @@
  "gakudo": {
   "area/": {
    "chars": 2735,
-   "hash": "9f6e3984208a",
+   "hash": "4ba06b8f7c9e",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14701,7 +14719,7 @@
   },
   "area/minami/": {
    "chars": 13349,
-   "hash": "527ef51ad37e",
+   "hash": "160e49ac01cd",
    "lastmod": "2026-12-12",
    "links": 32,
    "name": "南区の子連れで行ける施設・遊び場",
@@ -14780,10 +14798,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 37755,
-   "hash": "ceeaa78e1408",
+   "chars": 37837,
+   "hash": "7584648e9a63",
    "lastmod": "2026-12-12",
-   "links": 821,
+   "links": 823,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14941,7 +14959,7 @@
   },
   "matome/": {
    "chars": 1075,
-   "hash": "cdb2f8e92817",
+   "hash": "b75dc8d1cc23",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14964,18 +14982,18 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 57841,
-   "hash": "17f6595e0d37",
+   "chars": 58027,
+   "hash": "33d811565416",
    "lastmod": "2026-12-12",
-   "links": 434,
+   "links": 436,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 37565,
-   "hash": "b861dd52b6c2",
+   "chars": 37676,
+   "hash": "1ffe504c1fca",
    "lastmod": "2026-12-12",
-   "links": 503,
+   "links": 504,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -15789,6 +15807,7 @@
   "1l7hhlh": "1d9ae8f22f52",
   "1l9nfax": "62dfc2166473",
   "1lamo7s": "bb8e396c2a53",
+  "1ld1lrp": "424b270657cb",
   "1ljlw62": "ce4c483be79e",
   "1ljw3e": "67ba952cbafe",
   "1lky5h": "edfad03e07fb",
@@ -16157,6 +16176,7 @@
   "6r1dp": "f87608e7f545",
   "6sjo3c": "01ced135631e",
   "6udv5h": "f06190338b5f",
+  "6w1gb5": "561aa4371545",
   "6yu8o0": "de957695f472",
   "702dw8": "ea9140d51e20",
   "718lnb": "3c01e4a57eda",
@@ -18184,8 +18204,8 @@
   },
   "134927x": {
    "added": "2026-11-29",
-   "chars": 6342,
-   "hash": "ddc0d74d3154",
+   "chars": 6332,
+   "hash": "09de7abf0f5e",
    "lastmod": "2026-12-12",
    "links": 369,
    "name": "京急 弘明寺駅",
@@ -19022,8 +19042,8 @@
   },
   "18vtnrr": {
    "added": "2026-12-04",
-   "chars": 6347,
-   "hash": "150019142417",
+   "chars": 6337,
+   "hash": "d49befd2bc00",
    "lastmod": "2026-12-12",
    "links": 369,
    "name": "南図書館",
