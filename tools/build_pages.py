@@ -466,6 +466,12 @@ def related_ids(e, d):
     return rows
 
 
+# スーパー銭湯・温泉（/matome/sento/ に集める施設と、そこへ戻るリンクを出す施設。2026年12月12日）
+SENTO_RE = r"温泉|銭湯|浴場|おふろの王様|極楽湯|万葉倶楽部|ユーランド|満天の湯"
+SENTO_SPOT_NG = r"食事処|山水草木|ホテル|海水浴|海の公園"
+SENTO_LINK = '<p class="sentolink"><a class="btn" href="/matome/sento/" data-act="related">♨ 横浜の子連れで行けるスーパー銭湯・温泉をくらべる（おむつ替え・お湯・何歳から）</a></p>'
+
+
 def related_html(e, d, rows):
     if not rows:
         return ""
@@ -596,6 +602,8 @@ def event_page(e, d, spot_ids, track_url):
     nxt.append('<a class="btn" href="/matome/weekend/" data-act="related">🗓 今週末のおでかけ特集</a>')
     if w1 in WARD_SLUG:
         nxt.append(f'<a class="btn" href="/area/{WARD_SLUG[w1]}/" data-act="related">🛝 {E(w1)}の施設・遊び場とイベント</a>')
+    if re.search(SENTO_RE, e["t"]) and not re.search(SENTO_SPOT_NG, e["t"]):
+        nxt.append('<a class="btn" href="/matome/sento/" data-act="related">♨ ほかのスーパー銭湯・温泉もくらべる</a>')
     next_html = '<section class="nextbox"><h2>このあと見る</h2><div class="btns">' + "".join(nxt) + "</div></section>"
     body = f"""{ch}
 <article class="card">
@@ -754,6 +762,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 <a class="btn line" href="{E(line_url(f"【{b['n']}】授乳室・おむつ替え" + chr(10) + SITE + path + "?ref=share"))}" target="_blank" rel="noopener">LINEで送る</a>
 <a class="btn xbtn" data-act="x_share" href="{E(x_url(f"{b['n']}の授乳室・おむつ替え"[:90], SITE + path + "?ref=share"))}" target="_blank" rel="noopener">𝕏 Xで送る</a></div>
 </article>
+{SENTO_LINK if (re.search(SENTO_RE, b["n"]) and not re.search(SENTO_SPOT_NG, b["n"])) else ""}
 {stay_html(b.get("stay"))}
 {same_ev}
 {papa_html}
@@ -1568,11 +1577,11 @@ def matome_pages(d, track_url):
              f"横浜市内の年末年始・お正月の親子イベント{len(ny)}件と、年末年始に休む施設・遊び場{len(ye['closed'])}か所。お正月飾りの工作、書き初め、もちつきなど。", lead, _by_first(ny), ny, ye_html, count=len(ny))
 
     # スーパー銭湯・温泉（子連れで行ける温浴施設。2026年12月12日、外部の点検で「個別ページはあるのに入口がない」と指摘されたため）
-    SENTO = r"温泉|銭湯|おふろの王様|極楽湯|万葉倶楽部|ユーランド|満天の湯"
-    s_ev = [e for e in ong if re.search(SENTO, e["t"]) and not re.search(r"ステージ|ゆず湯|パーティ", e["t"])]
+    SENTO = SENTO_RE
+    s_ev = [e for e in ong if re.search(SENTO, e["t"]) and not re.search(r"ステージ|ゆず湯|パーティ|" + SENTO_SPOT_NG, e["t"])]
     s_lim = [e for e in lim if re.search(SENTO, e["t"] + " " + str(e.get("venue", "")))]
     sbn = d.get("_spot_by_name", {})
-    s_sp = [b for n, b in sbn.items() if re.search(SENTO, n) and not re.search(r"食事処|山水草木|ホテル", n)]
+    s_sp = [b for n, b in sbn.items() if re.search(SENTO, n) and not re.search(SENTO_SPOT_NG, n)]
     def _key(x): return re.sub(r"（.*?）|\s", "", x)[:10]
     rows, seen = [], set()
     for e in s_ev:
