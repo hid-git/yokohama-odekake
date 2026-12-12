@@ -717,7 +717,11 @@ def spot_page(b, area, d, spot_ids, track_url):
     amen = "・".join(n for n, v in (("お湯", b.get("w")), ("レンジ", b.get("mw"))) if v is True)
     tail = f"｜{amen}あり｜KidsTrip" if amen else "｜KidsTrip"
     if fl:
-        title = f"{nm}の授乳室・おむつ替えは{'・'.join(fl[:3])}{'ほか' if len(fl) > 3 else ''}{tail}"
+        # 授乳室かおむつ替えのどちらかだけの施設は、あるものだけを題名に（ないものを「ある」と読まれないように。2026年12月13日、利用者の希望）
+        what = "授乳室・おむつ替え" if b.get("f") is True or b.get("d") is not True else "おむつ交換台"
+        if b.get("f") is True and b.get("d") is not True:
+            what = "授乳室"
+        title = f"{nm}の{what}は{'・'.join(fl[:3])}{'ほか' if len(fl) > 3 else ''}{tail}"
     elif b.get("d") is True or b.get("f") is True:
         # 階が分からない施設は、問いと答え（確かめられた設備）の形にする（2026年12月12日。785ページが同じ形の題名で画一的と外部の点検で指摘されたため）
         hs = [{"調乳のお湯": "お湯", "離乳食のレンジ": "レンジ"}.get(x, x) for x in has]
