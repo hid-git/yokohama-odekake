@@ -207,10 +207,10 @@
   },
   "119gyon": {
    "added": "2026-11-17",
-   "chars": 1162,
-   "hash": "7d20c8d5798c",
-   "lastmod": "2026-12-10",
-   "links": 10,
+   "chars": 1174,
+   "hash": "a788caa7e338",
+   "lastmod": "2026-12-12",
+   "links": 11,
    "name": "都筑地区センターのプレイルーム（都筑区）",
    "type": "TouristAttraction"
   },
@@ -6716,9 +6716,9 @@
   },
   "1wleufo": {
    "added": "2026-11-17",
-   "chars": 2074,
-   "hash": "84e5fef33f15",
-   "lastmod": "2026-12-10",
+   "chars": 2087,
+   "hash": "7cfd5ee07882",
+   "lastmod": "2026-12-12",
    "links": 28,
    "name": "都筑冒険遊び場まんまるプレイパーク（都筑区）",
    "type": "Event"
@@ -6907,10 +6907,10 @@
   },
   "1xew9gn": {
    "added": "2026-12-07",
-   "chars": 1779,
-   "hash": "c7773a91d325",
-   "lastmod": "2026-12-10",
-   "links": 12,
+   "chars": 1791,
+   "hash": "b5e834478f8e",
+   "lastmod": "2026-12-12",
+   "links": 13,
    "name": "あいちゃんひろば（都筑地区センター）",
    "type": "TouristAttraction"
   },
@@ -8806,9 +8806,9 @@
   },
   "9ib420": {
    "added": "2026-11-17",
-   "chars": 1295,
-   "hash": "c2fe2a9ced97",
-   "lastmod": "2026-12-10",
+   "chars": 1300,
+   "hash": "f6fa21676b38",
+   "lastmod": "2026-12-12",
    "links": 12,
    "name": "joinT（ジョイント）ハウス（都筑区・親と子のつどいの広場）",
    "type": "TouristAttraction"
@@ -14842,7 +14842,7 @@
   },
   "matome/": {
    "chars": 963,
-   "hash": "0df8f6abbe00",
+   "hash": "3af2c787558b",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14873,10 +14873,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 35261,
-   "hash": "7c677eecb8b0",
+   "chars": 35314,
+   "hash": "e31763df790b",
    "lastmod": "2026-12-12",
-   "links": 472,
+   "links": 473,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -14897,10 +14897,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 14531,
-   "hash": "3d116b94696e",
+   "chars": 14543,
+   "hash": "5192d7ec9a53",
    "lastmod": "2026-12-12",
-   "links": 898,
+   "links": 899,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -17024,6 +17024,7 @@
   "53yt3i": "e140680eca81",
   "567km8": "f84c2327f103",
   "5aqkxc": "790fe5bc4883",
+  "5bpfx1": "b9ef8dc55f0e",
   "5iuelc": "a3fb21f0f887",
   "5ja5s4": "d09e7a51eef7",
   "5jmmn7": "301398ac4995",
@@ -17805,10 +17806,10 @@
   },
   "131v6jv": {
    "added": "2026-12-04",
-   "chars": 2430,
-   "hash": "d4d1d4b8140b",
+   "chars": 2442,
+   "hash": "ef156bb9f3d9",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "都筑民家園（旧長沢家住宅）",
    "type": "Place"
   },
@@ -18599,10 +18600,10 @@
   },
   "19g0urr": {
    "added": "2026-11-30",
-   "chars": 1730,
-   "hash": "287852aecf56",
+   "chars": 1742,
+   "hash": "110ed07e06f9",
    "lastmod": "2026-12-12",
-   "links": 45,
+   "links": 46,
    "name": "市営地下鉄 北山田駅",
    "type": "Place"
   },
@@ -18617,10 +18618,10 @@
   },
   "19o2zdk": {
    "added": "2026-11-30",
-   "chars": 1863,
-   "hash": "5bc7de6e710a",
+   "chars": 1875,
+   "hash": "4d5308748bcd",
    "lastmod": "2026-12-12",
-   "links": 47,
+   "links": 48,
    "name": "市営地下鉄 川和町駅",
    "type": "Place"
   },
@@ -18770,10 +18771,10 @@
   },
   "1avxtgm": {
    "added": "2026-12-12",
-   "chars": 2332,
-   "hash": "2a23a9c127de",
+   "chars": 2344,
+   "hash": "0fb4a7c25821",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "スポーツショップ GALLERY・2 港北店（ノースポート・モール4F）",
    "type": "ShoppingCenter"
   },
@@ -18914,10 +18915,10 @@
   },
   "1bzh0zw": {
    "added": "2026-11-13",
-   "chars": 1878,
-   "hash": "6c8fc9b8fcb3",
+   "chars": 1890,
+   "hash": "7e33c3118759",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "横浜国際プール（北山田）",
    "type": "SportsActivityLocation"
   },
@@ -19220,10 +19221,10 @@
   },
   "1ebqnmg": {
    "added": "2026-12-04",
-   "chars": 2245,
-   "hash": "1103fe115d57",
+   "chars": 2257,
+   "hash": "6f1d0c982e90",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "都筑図書館",
    "type": "Library"
   },
@@ -19373,10 +19374,10 @@
   },
   "1fj6au9": {
    "added": "2026-12-11",
-   "chars": 2187,
-   "hash": "f37b4efa2edf",
+   "chars": 2199,
+   "hash": "4315ed7b12cb",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "コメダ珈琲店 港北東急SC店",
    "type": "Place"
   },
@@ -19391,10 +19392,10 @@
   },
   "1fl3loi": {
    "added": "2026-12-12",
-   "chars": 2282,
-   "hash": "040ca0bbae00",
+   "chars": 2298,
+   "hash": "94ffc81d0f53",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "Hair&Spa REARIZE（センター南・美容室）",
    "type": "HairSalon"
   },
@@ -19454,10 +19455,10 @@
   },
   "1fvfy18": {
    "added": "2026-11-13",
-   "chars": 2296,
-   "hash": "cbbe40bf4da2",
+   "chars": 2308,
+   "hash": "3767e8138c29",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "横浜市歴史博物館",
    "type": "Museum"
   },
@@ -20247,10 +20248,10 @@
   },
   "1muwebi": {
    "added": "2026-11-30",
-   "chars": 1744,
-   "hash": "506d05936d54",
+   "chars": 1756,
+   "hash": "17477b150b76",
    "lastmod": "2026-12-12",
-   "links": 40,
+   "links": 41,
    "name": "市営地下鉄 都筑ふれあいの丘駅",
    "type": "Place"
   },
@@ -20652,10 +20653,10 @@
   },
   "1q2tdrc": {
    "added": "2026-12-06",
-   "chars": 3022,
-   "hash": "e53203a1274d",
+   "chars": 3034,
+   "hash": "2598c08fa0ea",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "サウスウッド（センター南駅前）",
    "type": "Place"
   },
@@ -20733,10 +20734,10 @@
   },
   "1qo3518": {
    "added": "2026-12-12",
-   "chars": 2248,
-   "hash": "7d4fb124a6c0",
+   "chars": 2260,
+   "hash": "006726b9a861",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "眼鏡市場 ルララこうほく",
    "type": "Store"
   },
@@ -20787,10 +20788,10 @@
   },
   "1r95vai": {
    "added": "2026-12-12",
-   "chars": 2274,
-   "hash": "cbb2fb53bc9b",
+   "chars": 2286,
+   "hash": "3a8015045c5f",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "トイザらス・ベビーザらス 港北ニュータウン店（センター南）",
    "type": "Place"
   },
@@ -20931,10 +20932,10 @@
   },
   "1t485qs": {
    "added": "2026-11-12",
-   "chars": 2137,
-   "hash": "fc7b20d0ad8f",
+   "chars": 2149,
+   "hash": "4e2c4e7880d3",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "市営地下鉄 センター南駅のベビーケアスペース",
    "type": "TrainStation"
   },
@@ -21194,10 +21195,10 @@
   },
   "1vcco8d": {
    "added": "2026-11-12",
-   "chars": 2920,
-   "hash": "b9c4a7ba6656",
+   "chars": 2932,
+   "hash": "db832a4f7a6f",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "モザイクモール港北",
    "type": "ShoppingCenter"
   },
@@ -21221,10 +21222,10 @@
   },
   "1vv4roo": {
    "added": "2026-12-12",
-   "chars": 2306,
-   "hash": "1711628b4f54",
+   "chars": 2318,
+   "hash": "3a1b38a10ff2",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "コンタクトのアイシティ ノースポート店",
    "type": "Place"
   },
@@ -21239,10 +21240,10 @@
   },
   "1vxr9ap": {
    "added": "2026-11-30",
-   "chars": 1624,
-   "hash": "24d3dfaec29a",
+   "chars": 1636,
+   "hash": "de988e63b00b",
    "lastmod": "2026-12-12",
-   "links": 39,
+   "links": 40,
    "name": "市営地下鉄 東山田駅",
    "type": "Place"
   },
@@ -21401,10 +21402,10 @@
   },
   "1xr99pd": {
    "added": "2026-11-12",
-   "chars": 3183,
-   "hash": "bd175016f7a6",
+   "chars": 3195,
+   "hash": "34b034118463",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "ノースポート・モール",
    "type": "ShoppingCenter"
   },
@@ -21518,10 +21519,10 @@
   },
   "29icwr": {
    "added": "2026-12-05",
-   "chars": 2451,
-   "hash": "57016fc1d266",
+   "chars": 2463,
+   "hash": "76cb1f59197d",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "hair make arch（センター北の美容室）",
    "type": "HairSalon"
   },
@@ -21572,10 +21573,10 @@
   },
   "2tlkul": {
    "added": "2026-11-29",
-   "chars": 2695,
-   "hash": "dbea6d837180",
+   "chars": 2707,
+   "hash": "adfa062b7023",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "市営地下鉄 センター北駅",
    "type": "Place"
   },
@@ -21599,10 +21600,10 @@
   },
   "347klp": {
    "added": "2026-11-30",
-   "chars": 2233,
-   "hash": "5026be70aeed",
+   "chars": 2245,
+   "hash": "87d852d452d7",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "市営地下鉄 センター南駅",
    "type": "Place"
   },
@@ -21626,10 +21627,10 @@
   },
   "3b0ibf": {
    "added": "2026-11-27",
-   "chars": 2245,
-   "hash": "12b9672d1fdc",
+   "chars": 2257,
+   "hash": "6c1ae8304b47",
    "lastmod": "2026-12-12",
-   "links": 39,
+   "links": 40,
    "name": "IKEA横浜（旧IKEA港北）",
    "type": "Place"
   },
@@ -21644,10 +21645,10 @@
   },
   "3bh6r9": {
    "added": "2026-11-30",
-   "chars": 1831,
-   "hash": "8cb54b4920e5",
+   "chars": 1843,
+   "hash": "087392c0e03f",
    "lastmod": "2026-12-12",
-   "links": 47,
+   "links": 48,
    "name": "市営地下鉄 中川駅",
    "type": "Place"
   },
@@ -21725,10 +21726,10 @@
   },
   "3mq7mt": {
    "added": "2026-12-04",
-   "chars": 1889,
-   "hash": "c1d1d4db770a",
+   "chars": 1901,
+   "hash": "fd7a1093963b",
    "lastmod": "2026-12-12",
-   "links": 47,
+   "links": 48,
    "name": "ニトリ 港北ニュータウン店（都筑区あゆみが丘）",
    "type": "Place"
   },
@@ -21893,6 +21894,15 @@
    "links": 16,
    "name": "京急 上大岡駅（3F改札・京急百貨店側）",
    "type": "DepartmentStore"
+  },
+  "5bpfx1": {
+   "added": "2026-12-12",
+   "chars": 1814,
+   "hash": "fdf7b52a6ea1",
+   "lastmod": "2026-12-12",
+   "links": 41,
+   "name": "横浜市都筑プール（都筑ふれあいの丘）",
+   "type": "SportsActivityLocation"
   },
   "5iuelc": {
    "added": "2026-11-30",
@@ -22283,10 +22293,10 @@
   },
   "8oqirr": {
    "added": "2026-12-05",
-   "chars": 1640,
-   "hash": "ca7c0f840423",
+   "chars": 1652,
+   "hash": "169c7b5fccc7",
    "lastmod": "2026-12-12",
-   "links": 38,
+   "links": 39,
    "name": "すみれが丘クリニック（都筑区・小児科）",
    "type": "MedicalClinic"
   },
@@ -22346,10 +22356,10 @@
   },
   "9boktp": {
    "added": "2026-12-04",
-   "chars": 2217,
-   "hash": "a3c23af1c1dd",
+   "chars": 2229,
+   "hash": "0328f35c1760",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "都筑公会堂",
    "type": "Place"
   },
@@ -22427,10 +22437,10 @@
   },
   "9mql4j": {
    "added": "2026-12-05",
-   "chars": 2162,
-   "hash": "7723ee4bb2d2",
+   "chars": 2174,
+   "hash": "6c1b3959ab01",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "都筑区休日急患診療所（小児科・内科）",
    "type": "Place"
   },
@@ -22499,10 +22509,10 @@
   },
   "ac0c6f": {
    "added": "2026-12-05",
-   "chars": 1796,
-   "hash": "72d3c7e3e9b0",
+   "chars": 1808,
+   "hash": "c98017ee5be0",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "はるくるキッズクリニック（都筑区北山田・小児科）",
    "type": "MedicalClinic"
   },
@@ -22832,10 +22842,10 @@
   },
   "dahf7": {
    "added": "2026-12-12",
-   "chars": 2316,
-   "hash": "cada645d82fa",
+   "chars": 2328,
+   "hash": "ed9eff051fb0",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "ORIHICA ノースポート・モール センター北店",
    "type": "ShoppingCenter"
   },
@@ -23183,10 +23193,10 @@
   },
   "fwpis0": {
    "added": "2026-12-11",
-   "chars": 2396,
-   "hash": "47675a8090fe",
+   "chars": 2408,
+   "hash": "224252988f3c",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "コメダ珈琲店 センター北駅店",
    "type": "Place"
   },
@@ -23446,10 +23456,10 @@
   },
   "i5eeqk": {
    "added": "2026-12-05",
-   "chars": 1748,
-   "hash": "e13965f8fdf6",
+   "chars": 1760,
+   "hash": "4da4a3557100",
    "lastmod": "2026-12-12",
-   "links": 40,
+   "links": 41,
    "name": "バンビーナ小児科（都筑区南山田）",
    "type": "Place"
   },
@@ -24005,10 +24015,10 @@
   },
   "m2cal4": {
    "added": "2026-12-12",
-   "chars": 2349,
-   "hash": "82f89fd8d1fb",
+   "chars": 2361,
+   "hash": "ad1ed9a5604a",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "ホームセンターコーナン 港北センター南店",
    "type": "Place"
   },
@@ -24248,10 +24258,10 @@
   },
   "okyb79": {
    "added": "2026-11-19",
-   "chars": 2599,
-   "hash": "d6f2ec99c759",
+   "chars": 2611,
+   "hash": "823fe77d386f",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "港北みなも（センター南）",
    "type": "ShoppingCenter"
   },
@@ -24374,10 +24384,10 @@
   },
   "pmldjs": {
    "added": "2026-11-12",
-   "chars": 2446,
-   "hash": "7591cd70e4ef",
+   "chars": 2458,
+   "hash": "c80a9ffd854e",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "港北TOKYU S.C.（センター南）",
    "type": "ShoppingCenter"
   },
@@ -24536,10 +24546,10 @@
   },
   "qwcxru": {
    "added": "2026-12-04",
-   "chars": 2180,
-   "hash": "07747adc9a4f",
+   "chars": 2192,
+   "hash": "a34486a8e720",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "都筑区役所",
    "type": "GovernmentBuilding"
   },
@@ -24707,10 +24717,10 @@
   },
   "rzp5am": {
    "added": "2026-12-05",
-   "chars": 1406,
-   "hash": "38d99fbacf96",
+   "chars": 1427,
+   "hash": "52313cea47c7",
    "lastmod": "2026-12-12",
-   "links": 38,
+   "links": 39,
    "name": "パッパパスタ 港北ニュータウン店",
    "type": "Place"
   },
@@ -24995,10 +25005,10 @@
   },
   "uvsbuk": {
    "added": "2026-12-12",
-   "chars": 2524,
-   "hash": "c8eef1d3b6bc",
+   "chars": 2536,
+   "hash": "95108d3c8195",
    "lastmod": "2026-12-12",
-   "links": 44,
+   "links": 45,
    "name": "からだサロン レラ（センター北・リラクゼーション）",
    "type": "Place"
   },
