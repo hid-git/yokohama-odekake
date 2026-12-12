@@ -9650,8 +9650,8 @@
   },
   "d1dgxr": {
    "added": "2026-11-12",
-   "chars": 3577,
-   "hash": "7cc8673e47e0",
+   "chars": 3621,
+   "hash": "5702b66706f7",
    "lastmod": "2026-12-12",
    "links": 33,
    "name": "横浜ナイトフラワーズ（花火）",
@@ -11315,6 +11315,15 @@
    "name": "ポポラサテライト（都筑区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
+  "k1zt5t": {
+   "added": "2026-12-12",
+   "chars": 1437,
+   "hash": "dc38ec510d19",
+   "lastmod": "2026-12-12",
+   "links": 10,
+   "name": "大晦日の花火鑑賞クルーズ（横浜ナイトフラワーズを船から・ぷかりさん橋発）",
+   "type": "Event"
+  },
   "k234tf": {
    "added": "2026-11-12",
    "chars": 664,
@@ -12325,10 +12334,10 @@
   },
   "pkaun2": {
    "added": "2026-11-28",
-   "chars": 1743,
-   "hash": "b2fc235d1176",
+   "chars": 1793,
+   "hash": "9e02092853c2",
    "lastmod": "2026-12-12",
-   "links": 15,
+   "links": 16,
    "name": "シーバス カウントダウンクルーズ（船の上で年越し）",
    "type": "Event"
   },
@@ -14532,7 +14541,7 @@
  "gakudo": {
   "area/": {
    "chars": 2735,
-   "hash": "11dc8405ef7d",
+   "hash": "e40d0809da8e",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14636,7 +14645,7 @@
   },
   "area/nishi/": {
    "chars": 13975,
-   "hash": "14d02233e632",
+   "hash": "66a91cc3200b",
    "lastmod": "2026-12-12",
    "links": 88,
    "name": "西区の子連れで行ける施設・遊び場",
@@ -14699,10 +14708,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 37274,
-   "hash": "c5d2a080bc6a",
+   "chars": 37324,
+   "hash": "ffa5586a6f08",
    "lastmod": "2026-12-12",
-   "links": 812,
+   "links": 813,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14875,16 +14884,16 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 29648,
-   "hash": "84b14c323756",
+   "chars": 29692,
+   "hash": "862c57975600",
    "lastmod": "2026-12-12",
    "links": 184,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 57142,
-   "hash": "277f67d1ece5",
+   "chars": 57186,
+   "hash": "e20845fdf070",
    "lastmod": "2026-12-12",
    "links": 429,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
@@ -14915,8 +14924,8 @@
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 28000,
-   "hash": "d98e4cef9fe8",
+   "chars": 28044,
+   "hash": "53fa3b52ca70",
    "lastmod": "2026-12-12",
    "links": 160,
    "name": "今週末（12月12日(土)・13日(日)）の横浜 子連れおでかけ・イベントまとめ",
@@ -16331,6 +16340,7 @@
   "jxkb12": "1fdf65e4d249",
   "jxw7xy": "dfa58ffb899c",
   "k098lw": "4c85d7f6bad1",
+  "k1zt5t": "9aa1bd18b0ac",
   "k2meow": "3f6f5ab582c0",
   "k32w31": "97844348a4c9",
   "k3a0rv": "c6f4da14ef8d",
