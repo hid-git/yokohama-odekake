@@ -4985,6 +4985,15 @@
    "name": "新春永田ふれあい地域寄席（永田地区センター）",
    "type": "Event"
   },
+  "1ojcaa9": {
+   "added": "2026-12-12",
+   "chars": 1584,
+   "hash": "781184106d94",
+   "lastmod": "2026-12-12",
+   "links": 11,
+   "name": "2026〜2027カウントダウンクルーズ（リザーブドクルーズ・ぷかりさん橋発）",
+   "type": "Event"
+  },
   "1okmc70": {
    "added": "2026-11-14",
    "chars": 2728,
@@ -11317,10 +11326,10 @@
   },
   "k1zt5t": {
    "added": "2026-12-12",
-   "chars": 1437,
-   "hash": "dc38ec510d19",
+   "chars": 1490,
+   "hash": "a794aa5b7bc4",
    "lastmod": "2026-12-12",
-   "links": 10,
+   "links": 11,
    "name": "大晦日の花火鑑賞クルーズ（横浜ナイトフラワーズを船から・ぷかりさん橋発）",
    "type": "Event"
   },
@@ -12334,10 +12343,10 @@
   },
   "pkaun2": {
    "added": "2026-11-28",
-   "chars": 1793,
-   "hash": "9e02092853c2",
+   "chars": 1846,
+   "hash": "5894020fbc45",
    "lastmod": "2026-12-12",
-   "links": 16,
+   "links": 17,
    "name": "シーバス カウントダウンクルーズ（船の上で年越し）",
    "type": "Event"
   },
@@ -14541,7 +14550,7 @@
  "gakudo": {
   "area/": {
    "chars": 2735,
-   "hash": "e40d0809da8e",
+   "hash": "7aa2b8d9f8fa",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14645,7 +14654,7 @@
   },
   "area/nishi/": {
    "chars": 13975,
-   "hash": "66a91cc3200b",
+   "hash": "15a4695f1741",
    "lastmod": "2026-12-12",
    "links": 88,
    "name": "西区の子連れで行ける施設・遊び場",
@@ -14708,10 +14717,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 37324,
-   "hash": "ffa5586a6f08",
+   "chars": 37377,
+   "hash": "b2535458c68f",
    "lastmod": "2026-12-12",
-   "links": 813,
+   "links": 814,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -14869,7 +14878,7 @@
   },
   "matome/": {
    "chars": 1075,
-   "hash": "fc9382c24f7b",
+   "hash": "6aaacc88b993",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14900,10 +14909,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 36713,
-   "hash": "e42699a47f15",
+   "chars": 36918,
+   "hash": "382fa50ff65e",
    "lastmod": "2026-12-12",
-   "links": 495,
+   "links": 496,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -15778,6 +15787,7 @@
   "1ocasyn": "2c5131afcd3b",
   "1ocl7qj": "61b7a43f22fa",
   "1of8tc5": "3283c4cbb1f6",
+  "1ojcaa9": "cffef71808a0",
   "1okmc70": "e260443d09c7",
   "1orxqws": "336137bbd92c",
   "1outzri": "9f8a5501e0ac",
