@@ -693,17 +693,17 @@ function accessKey(e){
   if (/八景島/.test(s)) return "hakkeijima";
   if (/赤レンガ|象の鼻|大さん橋|新港|ハンマーヘッド|ナイトフラワーズ|コナン芸術花火|花火シンフォニア/.test(s)) return "akarenga";
   if (/桜木町|シァル|CIAL/.test(s)) return "sakuragicho";
-  if (/MARK IS|ランドマーク|日本丸|美術館|グランモール|シンフォステージ|みなとみらい/.test(s)) return "mm";
-  if (/横浜公園|関内|BASEGATE|BALLPARK/.test(s)) return "kannai";
-  if (/山下|マリンタワー|人形の家|中華街|MOVEUM|ミナトノアート|かえるのピクルス/.test(s)) return "yamashita";
+  if (/MARK IS|ランドマーク|日本丸|美術館|グランモール|シンフォステージ|みなとみらい(?!線)/.test(s)) return "mm";
+  if (/(?<!新)横浜公園|関内|BASEGATE|BALLPARK/.test(s)) return "kannai";
+  if (/山下(公園|町|ふ頭|埠頭|臨港)|マリンタワー|人形の家|中華街|アメリカ山|MOVEUM|ミナトノアート|かえるのピクルス/.test(s)) return "yamashita";
   if (/横浜駅東口|はまテラス|そごう/.test(s)) return "yokohamaEast";
-  if (/横浜アリーナ|新横浜/.test(s)) return "shinyokohama";
-  if (/こどもの国/.test(s)) return "kodomonokuni";
+  if (/横浜アリーナ|新横浜/.test(s) && !/三ッ池|三ツ池/.test(s)) return "shinyokohama";
+  if (/こどもの国(?!際)/.test(s)) return "kodomonokuni";
   if (/ズーラシア/.test(s)) return "zoorasia";
   if (/三溪園/.test(s)) return "sankeien";
   if (/瀬谷駅/.test(s)) return "seya";
   if (/岸根/.test(s)) return "kishine";
-  if (/センター北|牛久保|都筑/.test(s)) return "centerkita";
+  if (/センター北|牛久保|ノースポート|モザイクモール|あいたい|都筑民家園|歳勝土/.test(s)) return "centerkita";
   return null;
 }
 function accPoints(e, k, a){
