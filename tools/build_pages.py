@@ -132,6 +132,7 @@ h1{font-size:22px;line-height:1.4;margin:0 0 6px}h2{font-size:17px;margin:22px 0
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
 .ended{background:#fbf0d9;color:#7a5200;border-radius:12px;padding:10px 12px;margin:0 0 12px;font-weight:700}
 table.info{width:100%;border-collapse:collapse;font-size:14.5px}table.info th{width:6.5em;text-align:left;color:var(--muted);font-weight:700;vertical-align:top;padding:6px 8px 6px 0}table.info td{padding:6px 0;border-bottom:1px solid var(--line)}
+.lead{margin:2px 0 8px;font-size:14.5px;line-height:1.65;color:var(--ink)}.nextbox{margin:14px 0 0}.nextbox h2{margin:0 0 4px;font-size:15px}.nextbox .btns{margin:4px 0}
 .sum{margin:10px 0}.tip{background:var(--accent-soft);border-radius:10px;padding:8px 10px;font-size:14px}
 .btns{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}.btn{display:inline-block;padding:7px 14px;border-radius:999px;border:1px solid var(--accent);color:var(--accent);background:var(--card);text-decoration:none;font-weight:700;font-size:14px;cursor:pointer;font-family:inherit}
 .btn.main{background:var(--accent);color:#fff}.btn.line{background:#06c755;border-color:#06c755;color:#fff}.btn.xbtn{background:#000;border-color:#000;color:#fff}
@@ -471,7 +472,7 @@ def related_html(e, d, rows):
     w1 = (e.get("ward") or "").split("・")[0]
     li = "".join(f'<li><a href="/event/{x["id"]}/" data-act="related">{E(x["t"])}</a>（{E("・".join(jp_date(k) for k in both[:3]))}{"ほか" if len(both) > 3 else ""}・{E(x["ward"].split("・")[0])}）</li>' for _, _, x, both in rows)
     more = (f'<a class="btn" href="/area/{WARD_SLUG[w1]}/" data-act="related">{E(w1)}の施設・遊び場とイベント</a>' if w1 in WARD_SLUG else "") + '<a class="btn" href="/matome/weekend/" data-act="related">今週末のイベントをまとめて見る</a>'
-    return f'<h2>同じ日に{E(w1)}・となりの区で開かれる親子イベント</h2><ul class="links">{li}</ul><div class="btns">{more}</div>'
+    return f'<h2>同じ日に{E(w1)}・となりの区で開かれる親子イベント</h2><ul class="links">{li}</ul>'
 
 
 def event_page(e, d, spot_ids, track_url):
@@ -573,11 +574,30 @@ def event_page(e, d, spot_ids, track_url):
         same = [x for x in d["events"] if x["id"] != e["id"] and x["id"] not in rel_ids and x["kind"] == "limited" and d0 in (x.get("days") or [])]
         same.sort(key=lambda x: (w1 not in (x.get("ward") or ""), x["t"]))
         if same:
-            sameday_html = (f'<h2>{E(jp_date(d0))}に開かれるほかの親子イベント</h2><ul class="links">' + "".join(
+            sameday_html = (f'<h2 id="sameday">{E(jp_date(d0))}に開かれるほかの親子イベント</h2><ul class="links">' + "".join(
                 f'<li><a href="/event/{x["id"]}/">{E(x["t"])}</a>（{E(x["ward"])}）</li>' for x in same[:8]) + "</ul>")
+    # ひとことの要点（日時・場所・料金・対象・予約・雨の日を1行で。検索・AIの引用で最初に読まれるところ。2026年12月12日、利用者と決めた）
+    _price = re.sub(r"（.*?）", "", e.get("priceText") or "")[:30] or {"free": "無料", "admission": "入園料のみ", "paid": "有料"}.get(e["price"], "")
+    _when = (when_text(e) + "　" + e["time"]) if e["kind"] == "limited" else (e.get("period") or e["time"])
+    _resv = {True: "予約が必要", False: "予約なし"}.get(e.get("resv"), "")
+    lead = "。".join(x for x in [f"{_when[:70]}", f"{e['ward']}の{re.sub(r'（.*?）', '', e['venue'])[:40]}", _price and f"料金：{_price}", e.get("ageText") and f"対象：{e['ageText'][:30]}", _resv, d['rain'].get(e['rain'], '') and f"雨の日：{d['rain'].get(e['rain'], '')}"] if x) + "。"
+    # このあと見るもの（1ページで帰る人が84%だったため、近くの授乳室・同じ日のイベント・今週末の特集・区の遊び場へつなぐ。2026年12月12日）
+    nb = len(spot_rows) if spot_rows else len(babies)
+    nxt = []
+    if nb:
+        nxt.append(f'<a class="btn" href="#baby" data-act="related">👶 近くの授乳室・おむつ替え（{nb}か所）</a>')
+    elif ex.get("farSpots"):
+        nxt.append('<a class="btn" href="#baby" data-act="related">👶 いちばん近い授乳室・おむつ替え</a>')
+    if sameday_html:
+        nxt.append(f'<a class="btn" href="#sameday" data-act="related">📅 {E(jp_date(e["days"][0]))}のほかの親子イベント</a>')
+    nxt.append('<a class="btn" href="/matome/weekend/" data-act="related">🗓 今週末のおでかけ特集</a>')
+    if w1 in WARD_SLUG:
+        nxt.append(f'<a class="btn" href="/area/{WARD_SLUG[w1]}/" data-act="related">🛝 {E(w1)}の施設・遊び場とイベント</a>')
+    next_html = '<section class="nextbox"><h2>このあと見る</h2><div class="btns">' + "".join(nxt) + "</div></section>"
     body = f"""{ch}
 <article class="card">
 <h1>{E(e['t'])}</h1>
+<p class="lead">{E(lead)}</p>
 {('<p class="small">✓ ' + E(e['asof']) + 'に公式で確認</p>') if e.get('asof') else ''}
 {('<p class="tip">主催から「公式の情報を見てほしい」とのお願いがあるため、くわしい行き方・交通規制・当日の開催などは主催の公式ページで確認してください。</p><div class="btns"><a class="btn main" data-act="official" href="' + E(e['url']) + '" target="_blank" rel="noopener">' + E(e.get('officialLabel') or '主催の公式ページを開く') + '</a></div>') if e.get('officialOnly') else ''}
 <ul class="chips">{chips}</ul>
@@ -597,9 +617,10 @@ def event_page(e, d, spot_ids, track_url):
 <a class="btn" href="/?e={E(e['id'])}" rel="nofollow">一覧で見る（行き方・近くのごはん）</a>
 {'' if e.get('noShare') else '<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>\n<a class="btn line" href="' + E(line_url(share_text)) + '" target="_blank" rel="noopener">LINEで送る</a>\n<a class="btn xbtn" data-act="x_share" href="' + E(x_url(x_text, url + "?ref=share")) + '" target="_blank" rel="noopener">𝕏 Xで送る</a>'}</div>
 </article>
+{next_html}
 {related_html(e, d, rel)}
 {same_spot}
-{baby_sec}
+<section id="baby">{baby_sec}</section>
 {acc_html}
 {food_html}
 {clothes_list(ex.get("clothes", []))}
