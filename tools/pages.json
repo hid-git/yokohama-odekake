@@ -14752,7 +14752,7 @@
   },
   "matome/": {
    "chars": 963,
-   "hash": "531f004a7dde",
+   "hash": "ca55968e563a",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14783,10 +14783,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 34116,
-   "hash": "a9cda93d7c9f",
+   "chars": 34165,
+   "hash": "9174d674789b",
    "lastmod": "2026-12-12",
-   "links": 454,
+   "links": 455,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -14807,10 +14807,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 13130,
-   "hash": "b0c8ea20dd19",
+   "chars": 13157,
+   "hash": "e96e4fadca65",
    "lastmod": "2026-12-12",
-   "links": 814,
+   "links": 816,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -16588,6 +16588,7 @@
   "1fvfy18": "9f8dd6e4f7f5",
   "1fxe2h4": "872fbfed7259",
   "1fxhti1": "82eac53b933d",
+  "1g4qyjk": "a92429783b6e",
   "1g6k9vu": "fc13d44874b4",
   "1g7padl": "38e863fe4a10",
   "1gcenob": "3bf108d0d219",
@@ -17024,6 +17025,7 @@
   "k16dyl": "7ae7f28e8d5e",
   "k6tzy4": "6d241029aba2",
   "k7uolx": "865a94d72a74",
+  "k8ttn5": "f8f067d0c14b",
   "kcaqxf": "80f9539b6c20",
   "kel6xm": "42bf913079c8",
   "khknm6": "72407a70c76a",
@@ -17228,10 +17230,10 @@
   },
   "10e4i64": {
    "added": "2026-11-12",
-   "chars": 1712,
-   "hash": "cb622f6781c3",
+   "chars": 1737,
+   "hash": "012a88dc2a0c",
    "lastmod": "2026-12-12",
-   "links": 17,
+   "links": 19,
    "name": "港南台バース",
    "type": "ShoppingCenter"
   },
@@ -18760,10 +18762,10 @@
   },
   "1e9qba3": {
    "added": "2026-12-12",
-   "chars": 1296,
-   "hash": "1b9558f95d11",
+   "chars": 1321,
+   "hash": "5cceda45a472",
    "lastmod": "2026-12-12",
-   "links": 11,
+   "links": 13,
    "name": "ネイルサロン マハロ 横浜四季の森フォレオ店",
    "type": "NailSalon"
   },
@@ -18991,6 +18993,15 @@
    "links": 323,
    "name": "横浜市こども自然公園青少年野外活動センター",
    "type": "Park"
+  },
+  "1g4qyjk": {
+   "added": "2026-12-12",
+   "chars": 704,
+   "hash": "ae0477cfa701",
+   "lastmod": "2026-12-12",
+   "links": 9,
+   "name": "いずみ野地域ケアプラザ（泉区）",
+   "type": "CivicStructure"
   },
   "1g6k9vu": {
    "added": "2026-11-23",
@@ -19336,10 +19347,10 @@
   },
   "1jdltfv": {
    "added": "2026-12-12",
-   "chars": 1209,
-   "hash": "397734833e03",
+   "chars": 1234,
+   "hash": "ec1209313406",
    "lastmod": "2026-12-12",
-   "links": 11,
+   "links": 13,
    "name": "横浜四季の森フォレオ（ショッピングセンター）",
    "type": "Place"
   },
@@ -20201,10 +20212,10 @@
   },
   "1qwljlp": {
    "added": "2026-11-13",
-   "chars": 1663,
-   "hash": "acd4e6ddb040",
+   "chars": 1688,
+   "hash": "27adc6348ccf",
    "lastmod": "2026-12-12",
-   "links": 16,
+   "links": 18,
    "name": "はまぎん こども宇宙科学館（洋光台）",
    "type": "Museum"
   },
@@ -20553,10 +20564,10 @@
   },
   "1v3hrg4": {
    "added": "2026-11-30",
-   "chars": 1648,
-   "hash": "39fe6df86217",
+   "chars": 1673,
+   "hash": "8e466e4c9e02",
    "lastmod": "2026-12-12",
-   "links": 17,
+   "links": 19,
    "name": "JR港南台駅",
    "type": "Place"
   },
@@ -21013,10 +21024,10 @@
   },
   "3dbxfs": {
    "added": "2026-12-12",
-   "chars": 1870,
-   "hash": "1f7e9f19653a",
+   "chars": 1895,
+   "hash": "652ff1b5884e",
    "lastmod": "2026-12-12",
-   "links": 18,
+   "links": 20,
    "name": "コンタクトのアイシティ ジョイナステラス二俣川店",
    "type": "ShoppingCenter"
   },
@@ -21688,10 +21699,10 @@
   },
   "9dq7jm": {
    "added": "2026-12-12",
-   "chars": 1861,
-   "hash": "11a7b53af6b6",
+   "chars": 1886,
+   "hash": "5abe64c569dd",
    "lastmod": "2026-12-12",
-   "links": 18,
+   "links": 20,
    "name": "二俣川地域ケアプラザ（旭区・コプレ二俣川6階）",
    "type": "CivicStructure"
   },
@@ -22635,10 +22646,10 @@
   },
   "hrrs5k": {
    "added": "2026-12-12",
-   "chars": 1121,
-   "hash": "9215615d41ba",
+   "chars": 1146,
+   "hash": "09618c40ad33",
    "lastmod": "2026-12-12",
-   "links": 11,
+   "links": 13,
    "name": "プラチナライフ横浜善部町（高齢者デイサービス）",
    "type": "Place"
   },
@@ -22965,6 +22976,15 @@
    "links": 320,
    "name": "JR浅野駅",
    "type": "Place"
+  },
+  "k8ttn5": {
+   "added": "2026-12-12",
+   "chars": 697,
+   "hash": "edc31d7abdd4",
+   "lastmod": "2026-12-12",
+   "links": 9,
+   "name": "中田中央公園（泉区・レストハウス）",
+   "type": "Park"
   },
   "kcaqxf": {
    "added": "2026-12-05",
