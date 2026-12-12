@@ -579,8 +579,11 @@ def event_page(e, d, spot_ids, track_url):
     # ひとことの要点（日時・場所・料金・対象・予約・雨の日を1行で。検索・AIの引用で最初に読まれるところ。2026年12月12日、利用者と決めた）
     _price = re.sub(r"（.*?）", "", e.get("priceText") or "")[:30] or {"free": "無料", "admission": "入園料のみ", "paid": "有料"}.get(e["price"], "")
     _when = (when_text(e) + "　" + e["time"]) if e["kind"] == "limited" else (e.get("period") or e["time"])
+    if len(_when) > 70:  # 長いときは文の切れ目で切る（数字の途中で切らない）
+        _c = _when[:70]; _i = max(_c.rfind("。"), _c.rfind("）"), _c.rfind("、"))
+        _when = _c[:_i + 1].rstrip("。、") if _i > 20 else _c + "…"
     _resv = {True: "予約が必要", False: "予約なし"}.get(e.get("resv"), "")
-    lead = "。".join(x for x in [f"{_when[:70]}", f"{e['ward']}の{re.sub(r'（.*?）', '', e['venue'])[:40]}", _price and f"料金：{_price}", e.get("ageText") and f"対象：{e['ageText'][:30]}", _resv, d['rain'].get(e['rain'], '') and f"雨の日：{d['rain'].get(e['rain'], '')}"] if x) + "。"
+    lead = "。".join(x for x in [f"{_when}", f"{e['ward']}の{re.sub(r'（.*?）', '', e['venue'])[:40]}", _price and f"料金：{_price}", e.get("ageText") and f"対象：{e['ageText'][:30]}", _resv, d['rain'].get(e['rain'], '') and f"雨の日：{d['rain'].get(e['rain'], '')}"] if x) + "。"
     # このあと見るもの（1ページで帰る人が84%だったため、近くの授乳室・同じ日のイベント・今週末の特集・区の遊び場へつなぐ。2026年12月12日）
     nb = len(spot_rows) if spot_rows else len(babies)
     nxt = []
