@@ -1573,7 +1573,7 @@ def matome_pages(d, track_url):
     s_lim = [e for e in lim if re.search(SENTO, e["t"] + " " + str(e.get("venue", "")))]
     sbn = d.get("_spot_by_name", {})
     s_sp = [b for n, b in sbn.items() if re.search(SENTO, n) and not re.search(r"食事処|山水草木|ホテル", n)]
-    def _key(x): return re.sub(r"（.*?）|\s", "", x)[:6]
+    def _key(x): return re.sub(r"（.*?）|\s", "", x)[:10]
     rows, seen = [], set()
     for e in s_ev:
         sp = next((b for b in s_sp if _key(b["n"]) == _key(e["t"])), None)
