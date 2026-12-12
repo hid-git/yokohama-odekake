@@ -12375,6 +12375,15 @@
    "name": "子育てサロン ひまわり（桜美林ハイツ自治会館）",
    "type": "Event"
   },
+  "p5w6ud": {
+   "added": "2026-12-12",
+   "chars": 1678,
+   "hash": "8b0d7365c693",
+   "lastmod": "2026-12-12",
+   "links": 13,
+   "name": "横浜青葉温泉 喜楽里別邸（小学生から・未就学児は入館できない）",
+   "type": "TouristAttraction"
+  },
   "p6vqs7": {
    "added": "2026-11-21",
    "chars": 1753,
@@ -12465,6 +12474,15 @@
    "lastmod": "2026-12-12",
    "links": 22,
    "name": "かえるのピクルス スタンプラリーin横浜 2026",
+   "type": "TouristAttraction"
+  },
+  "poukn4": {
+   "added": "2026-12-12",
+   "chars": 1736,
+   "hash": "d77063fe6e49",
+   "lastmod": "2026-12-12",
+   "links": 13,
+   "name": "天然温泉 すすき野 湯けむりの里（14種類のお風呂・2歳まで無料）",
    "type": "TouristAttraction"
   },
   "ppr8h8": {
@@ -14640,17 +14658,17 @@
  "gakudo": {
   "area/": {
    "chars": 2735,
-   "hash": "a58d3077b798",
+   "hash": "f4a9d677ef2a",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
   "area/aoba/": {
-   "chars": 24879,
-   "hash": "38f7a0cbfbd3",
+   "chars": 25083,
+   "hash": "9ec1853306e3",
    "lastmod": "2026-12-12",
-   "links": 60,
+   "links": 62,
    "name": "青葉区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -14968,7 +14986,7 @@
   },
   "matome/": {
    "chars": 1075,
-   "hash": "c8d5372cd4d4",
+   "hash": "8e56706f6cdc",
    "lastmod": "2026-12-12",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -14999,26 +15017,26 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 38350,
-   "hash": "5c2d6d3f2fd0",
+   "chars": 38396,
+   "hash": "4027e0454a00",
    "lastmod": "2026-12-12",
-   "links": 515,
+   "links": 516,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 109542,
-   "hash": "3c35e437574a",
+   "chars": 109946,
+   "hash": "578f4fbc8964",
    "lastmod": "2026-12-12",
-   "links": 781,
+   "links": 783,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
   "matome/sento/": {
-   "chars": 4257,
-   "hash": "f4cbafb2671b",
+   "chars": 5017,
+   "hash": "f87255d17597",
    "lastmod": "2026-12-12",
-   "links": 13,
+   "links": 15,
    "name": "横浜の子連れで行けるスーパー銭湯・温泉まとめ（おむつ替え・お湯・何歳から）",
    "type": "CollectionPage"
   },
@@ -16550,6 +16568,7 @@
   "oonbxf": "69152688d73d",
   "opnnov": "c5d213cd979e",
   "ozer0n": "11992d9734fe",
+  "p5w6ud": "2f4f75448a5b",
   "pceh6i": "abd8b7a70781",
   "pch6h1": "ea531e643ad6",
   "pejk8i": "d7c346655659",
@@ -16558,6 +16577,7 @@
   "pm8cl0": "b62deef51a4b",
   "pnwrln": "7fed005fb6a8",
   "po3rvu": "5d104b6e0a53",
+  "poukn4": "0d222105fc83",
   "ppr8h8": "927f599d55ed",
   "pq5yhd": "8ed12b311989",
   "ptcbwy": "ef813f78e261",
@@ -19175,10 +19195,10 @@
   },
   "19b4e6w": {
    "added": "2026-12-12",
-   "chars": 6167,
-   "hash": "fe2ab3a54cd2",
+   "chars": 6216,
+   "hash": "2e53ed2cec29",
    "lastmod": "2026-12-12",
-   "links": 366,
+   "links": 367,
    "name": "セブン-イレブン 横浜すすき野2丁目店（青葉区）",
    "type": "ConvenienceStore"
   },
@@ -19508,10 +19528,10 @@
   },
   "1bqh168": {
    "added": "2026-12-12",
-   "chars": 6263,
-   "hash": "d5f157502486",
+   "chars": 6312,
+   "hash": "52840aa3721e",
    "lastmod": "2026-12-12",
-   "links": 366,
+   "links": 367,
    "name": "すすき野地域ケアプラザ（青葉区）",
    "type": "CivicStructure"
   },
@@ -19724,10 +19744,10 @@
   },
   "1dbga9q": {
    "added": "2026-12-12",
-   "chars": 6050,
-   "hash": "5ead2b3f829a",
+   "chars": 6099,
+   "hash": "956bb8d5eec2",
    "lastmod": "2026-12-12",
-   "links": 362,
+   "links": 363,
    "name": "Garden＆Exterior LEAD あざみ野（子どもの図書館「あざがに」）",
    "type": "Library"
   },
@@ -22247,10 +22267,10 @@
   },
   "1w2a6mx": {
    "added": "2026-12-12",
-   "chars": 6021,
-   "hash": "0f1321bfe50f",
+   "chars": 6069,
+   "hash": "743414c8c3c7",
    "lastmod": "2026-12-12",
-   "links": 366,
+   "links": 367,
    "name": "セブン-イレブン 横浜こどもの国店（青葉区）",
    "type": "ConvenienceStore"
   },
@@ -23030,8 +23050,8 @@
   },
   "53yt3i": {
    "added": "2026-12-06",
-   "chars": 1450,
-   "hash": "f5866ef85e20",
+   "chars": 1442,
+   "hash": "3042e282198c",
    "lastmod": "2026-12-12",
    "links": 14,
    "name": "モスバーガー 横浜こどもの国店",
@@ -24299,8 +24319,8 @@
   },
   "dnwegr": {
    "added": "2026-11-30",
-   "chars": 1379,
-   "hash": "55aa5765fb12",
+   "chars": 1399,
+   "hash": "c12583f8d225",
    "lastmod": "2026-12-12",
    "links": 14,
    "name": "東急 こどもの国駅",
@@ -25381,10 +25401,10 @@
   },
   "ktxwft": {
    "added": "2026-12-12",
-   "chars": 6350,
-   "hash": "868aa74ecc99",
+   "chars": 6398,
+   "hash": "fe9b9240c092",
    "lastmod": "2026-12-12",
-   "links": 369,
+   "links": 370,
    "name": "奈良地区センター（青葉区）",
    "type": "CivicStructure"
   },
