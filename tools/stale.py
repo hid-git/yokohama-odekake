@@ -10,7 +10,7 @@ import datetime, json, os, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 JS = r"""
 const fs = require('fs'); global.window = {}; global.document = {};
-eval(fs.readFileSync(process.argv[1], 'utf8').replace(/^const |^let /gm, 'var '));
+eval((fs.readFileSync(process.argv[1], 'utf8') + '\n' + fs.readFileSync(process.argv[1].replace(/data\.js$/, 'data-more.js'), 'utf8')).replace(/^const |^let /gm, 'var '));
 console.log(JSON.stringify(EVENTS.map(e => ({t: e.t, kind: e.kind, days: e.days || [], asof: e.asof || '', url: e.url || '', src: e.src || ''}))));
 """
 

@@ -181,6 +181,7 @@ function babyFoodNear(e){
 }
 function kidsFoodNear(e){
   const g = venueGeo(e); if (!g) return [];
+  if (typeof KIDS_SHOPS === "undefined") return [];
   return KIDS_SHOPS.filter(sh => sh.g).map(sh => ({ sh, min: Math.max(1, Math.round(distM(g, sh.g) * 1.3 / 70)) })).filter(x => x.min <= 10).sort((a, b) => a.min - b.min);
 }
 // お店の一覧：基本はお店で食べる。テイクアウトできるかは印で出す。多いときは店名とジャンルだけにして「くわしく」で開く
@@ -1312,6 +1313,24 @@ document.addEventListener("click", ev => {
 { const o = document.getElementById("origin"); if (o) { o.value = ORIGIN; o.addEventListener("change", ev => setOrigin(ev.target.value)); } }
 { const a = document.getElementById("arrive"); if (a) { a.value = ARRIVE; a.addEventListener("change", ev => setArrive(ev.target.value)); document.getElementById("arrive-clear").addEventListener("click", () => { a.value = ""; setArrive(""); }); } }
 initNear();
+// 後から読むデータ（お店・服のお店・施設の住所。js/data-more.js）：はじめの表示のあとで読み、届いたら出し直す（2026年12月12日。はじめに読む量を減らすため）
+function loadMore(){
+  if (window.__moreP) return window.__moreP;
+  window.__moreP = new Promise(res => {
+    if (typeof KIDS_SHOPS !== "undefined" || !window.KT_MORE) return res();
+    const s = document.createElement("script"); s.src = window.KT_MORE; s.async = true;
+    s.onload = () => {
+      try { renderFoodAll(); } catch (e) {}
+      try { if (!document.querySelector("#list details[open], .card details[open]")) render(); } catch (e) {}
+      try { window.__gsReset && window.__gsReset(); } catch (e) {}
+      res();
+    };
+    s.onerror = () => res();
+    document.head.appendChild(s);
+  });
+  return window.__moreP;
+}
+(window.requestIdleCallback || (f => setTimeout(f, 300)))(() => loadMore(), { timeout: 1500 });
 (function(){
   const btn = document.getElementById("theme-btn"); if (!btn) return;
   const cur = () => document.documentElement.getAttribute("data-theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -1797,13 +1816,15 @@ function renderMeal(){
   const tokMatch = (hay, t) => hay.includes(t) || (t.length > 2 && t.endsWith("駅") && hay.includes(t.slice(0, -1)));
   const todayN = (() => { const t = new Date(); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); })();
   let IDX = null, FCL = null, fcLoading = false;
+  // 後から読むデータ（js/data-more.js）が届いたら、索引を作り直して、入力中なら探し直す
+  window.__gsReset = () => { IDX = null; if (box && box.value.trim() && typeof run === "function") run(); };
   function build(){
     if (IDX) return IDX;
     const baby = [];
     for (const [k, list] of Object.entries(BABY)) {
       if (k === "hoji") continue;
       for (const b of list) {
-        const ad = SPOT_ADDR[b.n] || {};
+        const ad = (typeof SPOT_ADDR !== "undefined" && SPOT_ADDR[b.n]) || {};
         baby.push({ b, an: areaName(k), hay: norm([b.n, b.where, b.note, (b.ex || []).join(" "), b.mwText, areaName(k), ad.ward, ad.st, ad.sub, (PAPA[b.n] || {}).t].join(" ")) });
       }
     }
@@ -1813,8 +1834,8 @@ function renderMeal(){
       const nd = e.kind === "limited" ? (e.days || []).filter(d => dnum(d) >= todayN).sort((a, b) => dnum(a) - dnum(b)) : [];
       return { e, nd, hay: norm([e.t, e.sum, e.venue, e.ward, noNeg(e.tip), e.time].join(" ")) };
     }).filter(x => x.e.kind !== "limited" || x.nd.length);
-    const shops = KIDS_SHOPS.map(s => ({ s, hay: norm([s.n, s.gen, noNeg(s.k), (s.tags || []).join(" ")].join(" ")) }));
-    const clothes = CLOTHES.map(c => ({ c, hay: norm([c.n, c.chain, c.ward, c.addr, (c.kinds || []).join(" ")].join(" ")) }));
+    const shops = (typeof KIDS_SHOPS !== "undefined" ? KIDS_SHOPS : []).map(s => ({ s, hay: norm([s.n, s.gen, noNeg(s.k), (s.tags || []).join(" ")].join(" ")) }));
+    const clothes = (typeof CLOTHES !== "undefined" ? CLOTHES : []).map(c => ({ c, hay: norm([c.n, c.chain, c.ward, c.addr, (c.kinds || []).join(" ")].join(" ")) }));
     return IDX = { baby: babyU, ev, shops, clothes };
   }
   function fcLoadG(){

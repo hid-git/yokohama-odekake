@@ -41,6 +41,9 @@ def load_data():
         pg = b.new_page()
         pg.goto("file://" + os.path.join(ROOT, "index.html"))
         pg.wait_for_timeout(800)
+        # お店・服のお店・施設の住所は js/data-more.js にあり、はじめの表示のあとで読む（2026年12月12日に分けた）ので、届くまで待つ
+        pg.evaluate("() => (typeof loadMore === 'function' ? loadMore() : null)")
+        pg.wait_for_function("typeof KIDS_SHOPS !== 'undefined' && typeof SPOT_ADDR !== 'undefined'", timeout=20000)
         d = pg.evaluate("""() => ({
           // 2か月より先の日（js/app.js の RANGE_END で laterDays に分けたもの）も個別ページ・構造化データには戻す（2026年12月9日。先の日だけのイベントが通年施設あつかいになっていたため）
           events: EVENTS.map(e => Object.assign({}, e, { area: FOOD_OF[e.t] || "", days: (e.days || []).concat(e.laterDays || []) })),
@@ -2016,6 +2019,8 @@ def main():
     src = re.sub(r'src="js/app\.js\?v=[0-9a-f]*"', f'src="js/app.js?v={appv}"', src)
     datav = hashlib.sha1(open(os.path.join(ROOT, "js", "data.js"), "rb").read()).hexdigest()[:10]
     src = re.sub(r'src="js/data\.js\?v=[0-9a-f]*"', f'src="js/data.js?v={datav}"', src)
+    morev = hashlib.sha1(open(os.path.join(ROOT, "js", "data-more.js"), "rb").read()).hexdigest()[:10]
+    src = re.sub(r'window\.KT_MORE="js/data-more\.js\?v=[0-9a-f]*"', f'window.KT_MORE="js/data-more.js?v={morev}"', src)
     if os.path.exists(GAKUDO_JSON):
         gkv = hashlib.sha1(open(GAKUDO_JSON, "rb").read()).hexdigest()[:10]
         src = re.sub(r'data-src="/tools/gakudo\.json\?v=[0-9a-f]*"', f'data-src="/tools/gakudo.json?v={gkv}"', src)

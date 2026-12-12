@@ -10,7 +10,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = "/tmp/gsi_cache.json"
 JS = r"""
 const fs=require('fs');global.window={};global.document={};
-const src=fs.readFileSync(process.argv[1],'utf8');
+const src=fs.readFileSync(process.argv[1],'utf8')+'\n'+fs.readFileSync(process.argv[1].replace(/data\.js$/,'data-more.js'),'utf8');
 eval(src.replace(/^const |^let /gm,'var '));
 const out=[];
 const ADR=/横浜市([^\s、。（()）・]{1,4}区)\s*([^\s、。（()）・]*?[一-龥ぁ-んァ-ヶー々ヶケ]\d+(?:[-－]\d+)*)/;

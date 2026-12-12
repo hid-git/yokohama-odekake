@@ -26,5 +26,9 @@ for line in open(sys.argv[1]):
     except Exception as e: print("追加:", n, "位置なし", e)
     addr.append(f'  "{n}": {{ ward:"{ward}", st:"{st}"{(", sub:" + json.dumps(sub, ensure_ascii=False)) if sub else ""}, src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、{T.isoformat()}）", checked:"{T.isoformat()}" }},\n')
 s = s.replace("const SPOT_GEO = {\n", "const SPOT_GEO = {\n" + "".join(geo), 1)
-s = s.replace("const SPOT_ADDR = {\n", "const SPOT_ADDR = {\n" + "".join(addr), 1)
 open(P, "w").write(s)
+# 施設の住所（SPOT_ADDR）は 2026年12月12日から js/data-more.js にある
+M = "js/data-more.js"; m = open(M).read()
+assert m.count("const SPOT_ADDR = {\n") == 1
+m = m.replace("const SPOT_ADDR = {\n", "const SPOT_ADDR = {\n" + "".join(addr), 1)
+open(M, "w").write(m)

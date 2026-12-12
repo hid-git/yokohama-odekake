@@ -23,7 +23,7 @@ COLS = ["date", "events", "events_2m", "play", "ongoing_other", "ev_geo_pct", "s
 JS = r"""
 const fs = require('fs');
 global.window = {}; global.document = {};
-eval(fs.readFileSync(process.argv[1], 'utf8').replace(/^const |^let /gm, 'var '));
+eval((fs.readFileSync(process.argv[1], 'utf8') + '\n' + fs.readFileSync(process.argv[1].replace(/data\.js$/, 'data-more.js'), 'utf8')).replace(/^const |^let /gm, 'var '));
 const dates = new Set(DATES.map(d => d.k));
 const lim = EVENTS.filter(e => e.kind === 'limited');
 const ong = EVENTS.filter(e => e.kind === 'ongoing');
