@@ -146,7 +146,7 @@ td.y{color:var(--ok);text-align:center;font-weight:700}td.n{color:var(--bad);tex
 .legend,.small{font-size:12px;color:var(--muted)}ul.food .tag{font-size:11.5px;margin-left:6px;padding:1px 7px;border-radius:999px;background:#f1f4f7;color:#3b5266}ul.links{padding-left:1.2em}ul.links li{margin:4px 0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:8px 0}.chips li{font-size:12.5px;padding:2px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);font-weight:700}
 .linebox{margin:28px 0 0;padding:14px 16px;border:1px solid #06c75555;border-radius:12px;background:#06c7550f;text-align:center}.linebox p{margin:0 0 10px;font-size:14px}.linebtn{display:inline-block;background:#06c755;color:#fff!important;font-weight:bold;padding:10px 18px;border-radius:999px;text-decoration:none}footer{margin:28px 0 8px;font-size:12px;color:var(--muted)}
-.mlead{margin:4px 0 8px}.mlead summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:14px}.mlead[open] summary{margin-bottom:4px}
+details.fold{border:1px solid rgba(128,128,128,.35);border-radius:10px;margin:8px 0;padding:6px 10px}.fold>summary{cursor:pointer;list-style:none}.fold>summary::-webkit-details-marker{display:none}.fold>summary::before{content:"▶ ";color:var(--accent);font-size:12px}.fold[open]>summary::before{content:"▼ "}.fold>summary .fsum{display:inline;font-size:16px;margin:0}.fold[open]>summary{margin-bottom:6px}.mlead{margin:4px 0 8px}.mlead summary{cursor:pointer;color:var(--accent);font-weight:700;font-size:14px}.mlead[open] summary{margin-bottom:4px}
 a{color:var(--link)}
 :root{--link:#0b57b5;color-scheme:light}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#11171e;--card:#19212b;--ink:#e8edf2;--muted:#9aa8b5;--line:#2a3542;--accent:#5cb8dc;--accent-soft:#15303d;--ok:#6cc690;--bad:#f08a7e;--link:#8cc4ff;color-scheme:dark}
@@ -1697,11 +1697,11 @@ def matome_pages(d, track_url):
         sec = ""
         for a in order:
             rows = "".join(f'<tr><th scope="row"><a href="/spot/{sids[b["n"]]}/">{E(short(b["n"]))}</a><div class="small">{E(t)}</div></th><td>{mk2(b.get("d"))}</td><td>{mk2(b.get("f"))}</td><td>{mk2(b.get("w"))}</td></tr>' for b, t in bc_sp[a])
-            sec += (f'<h3>{E(d["areas"].get(a, "") or "そのほか")}（{len(bc_sp[a])}か所）</h3><table class="bm"><thead><tr><th>場所</th><th>おむつ替え</th><th>授乳室</th><th>お湯</th></tr></thead><tbody>{rows}</tbody></table>')
+            sec += (f'<details class="fold"><summary><h3 class="fsum">{E(d["areas"].get(a, "") or "そのほか")}（{len(bc_sp[a])}か所）</h3></summary><table class="bm"><thead><tr><th>場所</th><th>おむつ替え</th><th>授乳室</th><th>お湯</th></tr></thead><tbody>{rows}</tbody></table></details>')
         shop_html = ""
         if bc_sh:
-            shop_html = (f'<h2>ベビーカーで入りやすいお店（ごはん・カフェ {len(bc_sh)}軒）</h2><ul class="links">' +
-                         "".join(f'<li><b>{E(x["n"])}</b>{("（" + E(x["gen"]) + "）") if x.get("gen") else ""}<div class="small">{E(t)}</div></li>' for x, t in bc_sh) + "</ul>")
+            shop_html = (f'<h2>ベビーカーで入りやすいお店（ごはん・カフェ {len(bc_sh)}軒）</h2><details class="fold"><summary><h3 class="fsum">お店の一覧を開く（{len(bc_sh)}軒）</h3></summary><ul class="links">' +
+                         "".join(f'<li><b>{E(x["n"])}</b>{("（" + E(x["gen"]) + "）") if x.get("gen") else ""}<div class="small">{E(t)}</div></li>' for x, t in bc_sh) + "</ul></details>")
         h1 = "横浜 ベビーカーで入りやすい施設・お店まとめ（授乳室・おむつ替えつき）"
         lead = (f"<p>横浜市内で「ベビーカーのまま入れる」「ベビーカーごと入店OK」と、施設やお店が書いている場所を{n_sp + len(bc_sh)}か所まとめました（施設{n_sp}か所・お店{len(bc_sh)}軒）。授乳室・おむつ替え・お湯があるかも一緒に並べています。</p>"
                 "<p>多くは横浜市の子育て応援アプリ「パマトコ」のハマハグ協賛店舗・施設のページや、各施設の公式ページに書いてあることからです。混む時間や売り場によってはたたむようお願いされることもあるので、行く前にお店に確かめてください。</p>")
@@ -1710,7 +1710,7 @@ def matome_pages(d, track_url):
         body3 = f"""{ch3}
 <article class="card"><h1>{E(h1)}</h1>
 <details class="mlead" open><summary>この特集について</summary>{lead}</details>
-<h2>ベビーカーで入りやすい施設（{n_sp}か所・エリア別）</h2>{sec}
+<h2>ベビーカーで入りやすい施設（{n_sp}か所・エリア別）</h2><p class="small">見たいエリアを押すと開きます。</p>{sec}
 <p class="legend">○ あり　× なし　？ 調べた範囲で確認できず</p>
 {shop_html}
 <div class="btns"><a class="btn" href="/spot/">授乳室・おむつ替えのある施設の一覧</a><a class="btn" href="/eki/">駅のおむつ替え</a><a class="btn" href="/matome/">ほかの特集</a></div>
