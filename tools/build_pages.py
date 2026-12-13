@@ -48,6 +48,7 @@ def load_data():
           // 2か月より先の日（js/app.js の RANGE_END で laterDays に分けたもの）も個別ページ・構造化データには戻す（2026年12月9日。先の日だけのイベントが通年施設あつかいになっていたため）
           events: EVENTS.map(e => Object.assign({}, e, { area: FOOD_OF[e.t] || "", days: (e.days || []).concat(e.laterDays || []) })),
           baby: BABY,
+          shops: KIDS_SHOPS.map(x => ({ n: x.n, gen: x.gen || "", k: x.k || "", tags: x.tags || [], src: x.src || "" })),
           areas: Object.assign(Object.fromEntries(FOOD_AREAS.map(a => [a.k, (FOOD[a.k] && FOOD[a.k].name) || a.name || ""])), { hoji: "法事・お葬式のとき（葬祭ホール）" }),
           rain: RAIN_LABEL,
           weekends: WEEKENDS,
@@ -1667,6 +1668,64 @@ def matome_pages(d, track_url):
         cards.append((path, h1, desc2, len(rows)))
         MATOME_COUNT[path] = len(rows)
 
+    # ベビーカーで入りやすい施設・お店（データの文に「ベビーカーのまま」などと書いてあるものを自動で集める。2026年12月14日、利用者の希望）
+    BC_RE = r"ベビーカーのまま|ベビーカーで入|ベビーカーごと|ベビーカーも入|ベビーカー.{0,6}(入店|入館|入れる|OK|可)"
+    def _bc_text(*parts):
+        for t in parts:
+            for seg in re.split(r"[。／\n]", t or ""):
+                if re.search(BC_RE, seg) and not re.search(r"不可|入れず|入れない|ＮＧ|NG|ご遠慮|たたんで", seg):
+                    return re.sub(r"（[^）]*(利用者|公式|確認|ページ)[^）]*）", "", seg).strip()[:90]
+        return ""
+    bc_sp = {}
+    for area, lst in d["baby"].items():
+        if area == "hoji":
+            continue
+        for b in lst:
+            t = _bc_text(b.get("where"), *(b.get("ex") or []), b.get("note"))
+            if t and re.search(BC_RE, t):
+                bc_sp.setdefault(area, []).append((b, t))
+    bc_sh = []
+    for x in d.get("shops", []):
+        t = _bc_text(x.get("k"), " ".join(x.get("tags") or []))
+        if t:
+            bc_sh.append((x, t))
+    n_sp = sum(len(v) for v in bc_sp.values())
+    if n_sp + len(bc_sh) >= 10:
+        sids = {b["n"]: hash_id(b["n"]) for lst in d["baby"].values() for b in lst}
+        def mk2(v): return {True: "○", False: "×"}.get(v, "？")
+        order = [a for a in d["baby"].keys() if a in bc_sp]
+        sec = ""
+        for a in order:
+            rows = "".join(f'<tr><th scope="row"><a href="/spot/{sids[b["n"]]}/">{E(short(b["n"]))}</a><div class="small">{E(t)}</div></th><td>{mk2(b.get("d"))}</td><td>{mk2(b.get("f"))}</td><td>{mk2(b.get("w"))}</td></tr>' for b, t in bc_sp[a])
+            sec += (f'<h3>{E(d["areas"].get(a, "") or "そのほか")}（{len(bc_sp[a])}か所）</h3><table class="bm"><thead><tr><th>場所</th><th>おむつ替え</th><th>授乳室</th><th>お湯</th></tr></thead><tbody>{rows}</tbody></table>')
+        shop_html = ""
+        if bc_sh:
+            shop_html = (f'<h2>ベビーカーで入りやすいお店（ごはん・カフェ {len(bc_sh)}軒）</h2><ul class="links">' +
+                         "".join(f'<li><b>{E(x["n"])}</b>{("（" + E(x["gen"]) + "）") if x.get("gen") else ""}<div class="small">{E(t)}</div></li>' for x, t in bc_sh) + "</ul>")
+        h1 = "横浜 ベビーカーで入りやすい施設・お店まとめ（授乳室・おむつ替えつき）"
+        lead = (f"<p>横浜市内で「ベビーカーのまま入れる」「ベビーカーごと入店OK」と、施設やお店が書いている場所を{n_sp + len(bc_sh)}か所まとめました（施設{n_sp}か所・お店{len(bc_sh)}軒）。授乳室・おむつ替え・お湯があるかも一緒に並べています。</p>"
+                "<p>多くは横浜市の子育て応援アプリ「パマトコ」のハマハグ協賛店舗・施設のページや、各施設の公式ページに書いてあることからです。混む時間や売り場によってはたたむようお願いされることもあるので、行く前にお店に確かめてください。</p>")
+        path = "matome/babycar/"
+        ch3, cld3 = crumbs([("トップ", "/"), ("特集・まとめ", "/matome/"), (h1, "")])
+        body3 = f"""{ch3}
+<article class="card"><h1>{E(h1)}</h1>
+<details class="mlead" open><summary>この特集について</summary>{lead}</details>
+<h2>ベビーカーで入りやすい施設（{n_sp}か所・エリア別）</h2>{sec}
+<p class="legend">○ あり　× なし　？ 調べた範囲で確認できず</p>
+{shop_html}
+<div class="btns"><a class="btn" href="/spot/">授乳室・おむつ替えのある施設の一覧</a><a class="btn" href="/eki/">駅のおむつ替え</a><a class="btn" href="/matome/">ほかの特集</a></div>
+{note}</article>"""
+        title3 = f"横浜 ベビーカーで入りやすい施設・お店{n_sp + len(bc_sh)}か所（授乳室・おむつ替え）｜KidsTrip"
+        desc3 = f"横浜市内でベビーカーのまま入れる施設{n_sp}か所・お店{len(bc_sh)}軒。授乳室・おむつ替え・ミルクのお湯があるかもエリア別に一覧に。"
+        urls3 = [(f"{SITE}spot/{sids[b['n']]}/", short(b["n"])) for a in order for b, _ in bc_sp[a]]
+        ld3 = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld3,
+               {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": len(urls3),
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u, "name": n} for i, (u, n) in enumerate(urls3)]}]
+        out.append((path, page(title3, desc3, path, body3, ld3, track_url=track_url, tpage=path)))
+        MATOME_LINKS.append((path, h1))
+        cards.append((path, h1, desc3, n_sp + len(bc_sh)))
+        MATOME_COUNT[path] = n_sp + len(bc_sh)
+
     # 入口 /matome/
     ch, cld = crumbs([("トップ", "/"), ("特集・まとめ", "")])
     lis = "".join(f'<li><a href="/{p_}"><b>{E(h)}</b></a>（{n}件）<div class="small">{E(ds)}</div></li>' for p_, h, ds, n in cards)
@@ -2052,7 +2111,7 @@ def main():
         src = re.sub(r'data-src="/tools/facilities\.json\?v=[0-9a-f]*"', f'data-src="/tools/facilities.json?v={fcv}"', src)
     src = re.sub(r"<!--PLAY:START-->.*?<!--PLAY:END-->", lambda _: f"<!--PLAY:START-->{playhtml}<!--PLAY:END-->", src, flags=re.S)
     # トップの「📰 特集」：まとめ記事への入口（横にスクロールする丸いボタン）
-    MSHORT = {"weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉"}
+    MSHORT = {"weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる"}
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
         f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in MATOME_LINKS) + "</ul></section>")
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
