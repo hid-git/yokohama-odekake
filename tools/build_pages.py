@@ -1693,7 +1693,15 @@ def matome_pages(d, track_url):
     if n_sp + len(bc_sh) >= 10:
         sids = {b["n"]: hash_id(b["n"]) for lst in d["baby"].values() for b in lst}
         def mk2(v): return {True: "○", False: "×"}.get(v, "？")
-        order = [a for a in d["baby"].keys() if a in bc_sp]
+        # 横浜駅・みなとみらい・新横浜を先に、あとは件数の多い順、「そのほかの地域」は最後（利用者の希望、2026年12月14日）
+        _first = ["横浜駅", "みなとみらい", "新横浜"]
+        def _ord(a):
+            nm = d["areas"].get(a, "") or ""
+            for i, k in enumerate(_first):
+                if nm.startswith(k):
+                    return (0, i, 0)
+            return (2, 0, 0) if (a == "other" or nm.startswith("そのほか")) else (1, -len(bc_sp[a]), 0)
+        order = sorted([a for a in d["baby"].keys() if a in bc_sp], key=_ord)
         sec = ""
         for a in order:
             rows = "".join(f'<tr><th scope="row"><a href="/spot/{sids[b["n"]]}/">{E(short(b["n"]))}</a><div class="small">{E(t)}</div></th><td>{mk2(b.get("d"))}</td><td>{mk2(b.get("f"))}</td><td>{mk2(b.get("w"))}</td></tr>' for b, t in bc_sp[a])
