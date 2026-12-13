@@ -15838,10 +15838,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 18435,
-   "hash": "2de2754b8d39",
+   "chars": 18444,
+   "hash": "c400f5bdb907",
    "lastmod": "2026-12-14",
-   "links": 1149,
+   "links": 1150,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -17725,6 +17725,7 @@
   "184qyia": "5dc271a14654",
   "185c09g": "cb7c14953452",
   "187loto": "34f93825af11",
+  "18bi540": "931ebb47d6bb",
   "18brffo": "8deec4ff0e7e",
   "18dl6fy": "ec5e98374cbb",
   "18f0oid": "1c7cd5a369e3",
@@ -19999,6 +20000,15 @@
    "links": 14,
    "name": "藤が丘地区センター（青葉区）",
    "type": "CivicStructure"
+  },
+  "18bi540": {
+   "added": "2026-12-14",
+   "chars": 507,
+   "hash": "7e8ef3d25f75",
+   "lastmod": "2026-12-14",
+   "links": 0,
+   "name": "Calme（西神奈川・美容室）",
+   "type": "HairSalon"
   },
   "18brffo": {
    "added": "2026-12-12",
