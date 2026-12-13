@@ -2987,8 +2987,8 @@
   },
   "1eeh3he": {
    "added": "2026-12-07",
-   "chars": 2189,
-   "hash": "6cd4df2a5979",
+   "chars": 2197,
+   "hash": "0c94474801a9",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "クリスマスおはなし会（港北区民文化センター ミズキーホール）",
@@ -4572,8 +4572,8 @@
   },
   "1lris4u": {
    "added": "2026-12-05",
-   "chars": 2601,
-   "hash": "5f4fae220851",
+   "chars": 2629,
+   "hash": "93ba05e875aa",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "クリスマスゴスペルコンサート（トレッサ横浜）",
@@ -5406,8 +5406,8 @@
   },
   "1p8kks3": {
    "added": "2026-11-18",
-   "chars": 2074,
-   "hash": "14a06d0bfbc5",
+   "chars": 2082,
+   "hash": "0b5ad7b71750",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "横浜キヤノンイーグルス 横浜市民招待デー（ラグビー・日産スタジアム）",
@@ -5581,8 +5581,8 @@
   },
   "1pxd3pu": {
    "added": "2026-12-12",
-   "chars": 2151,
-   "hash": "5fc6a39fb8d3",
+   "chars": 2159,
+   "hash": "55ef0ea1ad33",
    "lastmod": "2026-12-13",
    "links": 28,
    "name": "アピタテラスにサンタさんがやってくる（アピタテラス横浜綱島）",
@@ -5618,10 +5618,10 @@
   },
   "1pzmydy": {
    "added": "2026-11-12",
-   "chars": 2187,
-   "hash": "6dcc93995201",
+   "chars": 2247,
+   "hash": "270a05c3a4d0",
    "lastmod": "2026-12-13",
-   "links": 20,
+   "links": 21,
    "name": "トレッサ横浜 無料キッズスペース（駐車場も無料）",
    "type": "TouristAttraction"
   },
@@ -7149,8 +7149,8 @@
   },
   "1x66rjl": {
    "added": "2026-11-27",
-   "chars": 2779,
-   "hash": "d55883eac13f",
+   "chars": 2787,
+   "hash": "c139b15b37d9",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "小塚崇彦presents キッズスケーターパフォーマンス＆スケート教室（トレッサ横浜）",
@@ -7954,10 +7954,10 @@
   },
   "3f04s": {
    "added": "2026-12-09",
-   "chars": 2615,
-   "hash": "09b9feef58ba",
+   "chars": 2675,
+   "hash": "d3e160148682",
    "lastmod": "2026-12-13",
-   "links": 19,
+   "links": 20,
    "name": "わくわくアイスワールド（トレッサ横浜のスケートリンク）",
    "type": "TouristAttraction"
   },
@@ -8302,8 +8302,8 @@
   },
   "4tcthn": {
    "added": "2026-12-07",
-   "chars": 1919,
-   "hash": "9cef4a09b9e1",
+   "chars": 1928,
+   "hash": "e2f16e703914",
    "lastmod": "2026-12-13",
    "links": 26,
    "name": "けん玉道場（潮田地区センター）",
@@ -9352,10 +9352,10 @@
   },
   "9twgz2": {
    "added": "2026-11-12",
-   "chars": 2417,
-   "hash": "bbd3073627b0",
+   "chars": 2477,
+   "hash": "4409021ceb48",
    "lastmod": "2026-12-13",
-   "links": 19,
+   "links": 20,
    "name": "トレッサ横浜 遊Kids愛ランド／キンダープラッツ",
    "type": "TouristAttraction"
   },
@@ -9431,10 +9431,10 @@
   },
   "a753yo": {
    "added": "2026-11-17",
-   "chars": 1895,
-   "hash": "2f53275bfb6e",
+   "chars": 1956,
+   "hash": "4c6bd08a9a3f",
    "lastmod": "2026-12-13",
-   "links": 16,
+   "links": 17,
    "name": "親と子のつどいの広場こまーま（鶴見区）",
    "type": "TouristAttraction"
   },
@@ -9676,10 +9676,10 @@
   },
   "b9avlg": {
    "added": "2026-11-12",
-   "chars": 2413,
-   "hash": "a00c2ae33623",
+   "chars": 2473,
+   "hash": "8714ed303479",
    "lastmod": "2026-12-13",
-   "links": 20,
+   "links": 21,
    "name": "わくわくアイスワールド（トレッサ横浜の屋内スケートリンク）",
    "type": "TouristAttraction"
   },
@@ -11559,6 +11559,15 @@
    "links": 28,
    "name": "ぐり〜んピース（中山地区センター）",
    "type": "TouristAttraction"
+  },
+  "j6877e": {
+   "added": "2026-12-13",
+   "chars": 2853,
+   "hash": "263fbd0ca532",
+   "lastmod": "2026-12-13",
+   "links": 30,
+   "name": "小塚崇彦さんとキッズスケーターのパフォーマンス（トレッサ横浜 わくわくアイスワールド）",
+   "type": "Event"
   },
   "j9pyxa": {
    "added": "2026-11-17",
@@ -15069,7 +15078,7 @@
  "gakudo": {
   "area/": {
    "chars": 2668,
-   "hash": "54f8aab8b223",
+   "hash": "cbd0ef0b8c12",
    "lastmod": "2026-12-13",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -15132,8 +15141,8 @@
    "type": "CollectionPage"
   },
   "area/kohoku/": {
-   "chars": 13811,
-   "hash": "26e647df8c3c",
+   "chars": 13829,
+   "hash": "b22a36f6147b",
    "lastmod": "2026-12-13",
    "links": 47,
    "name": "港北区の子連れで行ける施設・遊び場",
@@ -15236,10 +15245,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 37694,
-   "hash": "e5dff2bd1cab",
+   "chars": 37751,
+   "hash": "0ccebdac2257",
    "lastmod": "2026-12-13",
-   "links": 819,
+   "links": 820,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -15397,7 +15406,7 @@
   },
   "matome/": {
    "chars": 1061,
-   "hash": "86421995a3f3",
+   "hash": "00a04f4c3c69",
    "lastmod": "2026-12-13",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -15420,10 +15429,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 56468,
-   "hash": "498f0e71a1bb",
+   "chars": 56663,
+   "hash": "419929c5afc9",
    "lastmod": "2026-12-13",
-   "links": 424,
+   "links": 425,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -15436,10 +15445,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 110932,
-   "hash": "f7a281f95b56",
+   "chars": 111127,
+   "hash": "f3d7b12d985e",
    "lastmod": "2026-12-13",
-   "links": 785,
+   "links": 786,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -16909,6 +16918,7 @@
   "j4wymm": "f2a6ad58be94",
   "j5uc52": "2b15da48ec7a",
   "j676n9": "38fc9e80b8fd",
+  "j6877e": "95dd3a4cfe5e",
   "j9pyxa": "41fe2c349e84",
   "jat645": "74efd1ee1e5a",
   "jbhzbn": "765c87e3acd6",
@@ -24293,10 +24303,10 @@
   },
   "86ef0f": {
    "added": "2026-11-12",
-   "chars": 2835,
-   "hash": "9f66743f11f8",
+   "chars": 2888,
+   "hash": "d1461e390baf",
    "lastmod": "2026-12-13",
-   "links": 22,
+   "links": 23,
    "name": "トレッサ横浜",
    "type": "ShoppingCenter"
   },
@@ -25211,10 +25221,10 @@
   },
   "e8h33s": {
    "added": "2026-12-05",
-   "chars": 2128,
-   "hash": "c46bebca7347",
+   "chars": 2181,
+   "hash": "679b7003e2e3",
    "lastmod": "2026-12-13",
-   "links": 22,
+   "links": 23,
    "name": "石川こどもクリニック（トレッサ横浜 南棟1F・小児科）",
    "type": "MedicalClinic"
   },
