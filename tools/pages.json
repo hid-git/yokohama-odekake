@@ -3545,10 +3545,10 @@
   },
   "1hbbsl1": {
    "added": "2026-12-07",
-   "chars": 1784,
-   "hash": "96359f7ca12a",
+   "chars": 1832,
+   "hash": "0b58789f3283",
    "lastmod": "2026-12-13",
-   "links": 28,
+   "links": 29,
    "name": "おいしいおはなしよみきかせ会（磯子図書館・クリスマス）",
    "type": "Event"
   },
@@ -6809,6 +6809,15 @@
    "links": 18,
    "name": "あいちゃんひろば（中川西地区センター）",
    "type": "TouristAttraction"
+  },
+  "1vvduj": {
+   "added": "2026-12-13",
+   "chars": 1778,
+   "hash": "9b8018e3f6f8",
+   "lastmod": "2026-12-13",
+   "links": 23,
+   "name": "赤ちゃんカフェ（いそご赤ちゃん食堂がおでかけ・シェアベース洋光台）",
+   "type": "Event"
   },
   "1vvsi3b": {
    "added": "2026-11-17",
@@ -14907,7 +14916,7 @@
  "gakudo": {
   "area/": {
    "chars": 2668,
-   "hash": "558caf1dfb4c",
+   "hash": "2997fb8c6d8f",
    "lastmod": "2026-12-13",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -14938,8 +14947,8 @@
    "type": "CollectionPage"
   },
   "area/isogo/": {
-   "chars": 6598,
-   "hash": "2cbfd91aa184",
+   "chars": 6599,
+   "hash": "5509925cae67",
    "lastmod": "2026-12-13",
    "links": 39,
    "name": "磯子区の子連れで行ける施設・遊び場",
@@ -15074,10 +15083,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 36696,
-   "hash": "372a469e339d",
+   "chars": 36744,
+   "hash": "b50934a4f2ba",
    "lastmod": "2026-12-13",
-   "links": 801,
+   "links": 802,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -15235,17 +15244,17 @@
   },
   "matome/": {
    "chars": 1061,
-   "hash": "a61e76c2b684",
+   "hash": "8f6c405b454e",
    "lastmod": "2026-12-13",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 20167,
-   "hash": "30ad9928871f",
+   "chars": 20387,
+   "hash": "42b2e8249777",
    "lastmod": "2026-12-13",
-   "links": 142,
+   "links": 143,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
@@ -15274,10 +15283,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 108342,
-   "hash": "c3fe1112ccdb",
+   "chars": 108562,
+   "hash": "b09596a6e000",
    "lastmod": "2026-12-13",
-   "links": 768,
+   "links": 769,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -16317,6 +16326,7 @@
   "1vq87bs": "697b8d30c62d",
   "1vsvpr2": "56142f17bcd7",
   "1vt8pqa": "b01364818726",
+  "1vvduj": "ffa0b8854565",
   "1vyjcfi": "ea5e64f39ca4",
   "1w1stvm": "fc3a40ef91d8",
   "1w5n3p": "714535eaf025",
