@@ -749,6 +749,21 @@ def spot_page(b, area, d, spot_ids, track_url):
     near_ev_html = ('<h2>歩いて15分くらいで行けるイベント・遊び場</h2><ul class="links">' + "".join(
         f'<li><a href="/event/{x["id"]}/">{E(x["t"])}</a>（{E(when_text(x)[:30])}）</li>' for x in geo_ev[:8]) + "</ul>") if geo_ev else ""
     near = [x for x in d["baby"].get(area, []) if x["n"] != b["n"]]
+    # 同じエリアの表は、この施設から近い順に10か所まで（エリア全部を並べると、どのページの終わりも同じ長い表になるため。2026年12月13日）
+    _g = sx.get("geo")
+    if _g:
+        import math
+        def _km(x):
+            g2 = (d["extra"]["sp"].get(x["n"]) or {}).get("geo")
+            if not g2:
+                return None
+            dy = (g2[0] - _g[0]) * 111.0
+            dx = (g2[1] - _g[1]) * 111.0 * math.cos(math.radians(_g[0]))
+            return math.hypot(dx, dy)
+        near = sorted([(k, x) for x in near for k in [_km(x)] if k is not None and k <= 3.0], key=lambda t: t[0])
+        near = [x for _, x in near[:10]]
+    elif area == "other" or len(near) > 10:
+        near = []  # 位置が分からない施設では、関係の薄い長い表を出さない
     ex = "".join(f"<li>{E(x)}</li>" for x in b.get("ex") or [])
     ad = sx.get("addr")
     from urllib.parse import quote
@@ -780,7 +795,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 {food_list(sx.get("food", []), sx.get("courts", [])) or far_food_html(sx.get("farFood", []))}
 {far_spots_html(sx.get("farSpots", []), spot_ids, "近くのほかのおむつ替え・授乳室（約1〜5km）")}
 {clothes_list(sx.get("clothes", []))}
-{('<h2>同じエリアのほかの赤ちゃん設備</h2>' + matrix(near, spot_ids)) if near else ''}
+{(('<h2>近くのほかの赤ちゃん設備（約3km以内・近い順）</h2>' if _g else '<h2>同じエリアのほかの赤ちゃん設備</h2>') + matrix(near, spot_ids)) if near else ''}
 {near_ev_html}
 {('<h2>このあたりのイベント</h2><ul class="links">' + ''.join(f'<li><a href="/event/{x["id"]}/">{E(x["t"])}</a>（{E(when_text(x)[:30])}）</li>' for x in evs) + '</ul>') if evs else ''}
 """
