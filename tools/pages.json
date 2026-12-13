@@ -9605,10 +9605,10 @@
   },
   "a0dh8q": {
    "added": "2026-12-09",
-   "chars": 1746,
-   "hash": "c2a3c9b380f7",
+   "chars": 1764,
+   "hash": "10d8fe8fa52b",
    "lastmod": "2026-12-14",
-   "links": 29,
+   "links": 30,
    "name": "親子でワッと遊ぼう（白幡地区センター）",
    "type": "Event"
   },
@@ -10042,10 +10042,10 @@
   },
   "bo0f3j": {
    "added": "2026-12-09",
-   "chars": 1448,
-   "hash": "0d312f69958c",
+   "chars": 1466,
+   "hash": "25b016643087",
    "lastmod": "2026-12-14",
-   "links": 19,
+   "links": 20,
    "name": "0さいからのおはなし会 〜おやこであそぼう〜（白幡地区センター）",
    "type": "Event"
   },
@@ -10679,10 +10679,10 @@
   },
   "eeldq4": {
    "added": "2026-11-17",
-   "chars": 2112,
-   "hash": "ed3142a5b672",
+   "chars": 2130,
+   "hash": "2e07efe70e0b",
    "lastmod": "2026-12-14",
-   "links": 23,
+   "links": 24,
    "name": "白幡地区センターのプレイルーム（神奈川区）",
    "type": "TouristAttraction"
   },
@@ -13722,8 +13722,8 @@
   },
   "sasoq8": {
    "added": "2026-11-14",
-   "chars": 1365,
-   "hash": "3f6aa7df60aa",
+   "chars": 1363,
+   "hash": "68ae5357dafd",
    "lastmod": "2026-12-14",
    "links": 13,
    "name": "篠原地区センターのプレイルーム（港北区）",
@@ -14918,10 +14918,10 @@
   },
   "xheh92": {
    "added": "2026-12-13",
-   "chars": 2537,
-   "hash": "4b5e2bfae654",
+   "chars": 2555,
+   "hash": "1e97f7f387a7",
    "lastmod": "2026-12-14",
-   "links": 27,
+   "links": 28,
    "name": "白幡地区のすくすく子がめ隊（白幡宝づくりの会）",
    "type": "Event"
   },
@@ -15846,10 +15846,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 18481,
-   "hash": "f298873590ee",
+   "chars": 18499,
+   "hash": "22131a14064a",
    "lastmod": "2026-12-14",
-   "links": 1153,
+   "links": 1154,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -18605,6 +18605,7 @@
   "rdiu4l": "963d45ae649c",
   "rebp93": "03d73498608b",
   "ri7qax": "ec73c2b77080",
+  "rjrdkr": "a45bda225107",
   "rlczi9": "b2f16dd14d0f",
   "rp1qmy": "5cb5f6bd65c4",
   "rrta8a": "342751d6f6eb",
@@ -19915,8 +19916,8 @@
   },
   "17unsej": {
    "added": "2026-12-04",
-   "chars": 1814,
-   "hash": "425edd3d2ff7",
+   "chars": 1824,
+   "hash": "2b3409c84633",
    "lastmod": "2026-12-14",
    "links": 20,
    "name": "神奈川図書館",
@@ -20698,10 +20699,10 @@
   },
   "1ctdiu9": {
    "added": "2026-12-12",
-   "chars": 1466,
-   "hash": "e96a7577d8bd",
+   "chars": 1478,
+   "hash": "8ed679fda7ac",
    "lastmod": "2026-12-14",
-   "links": 21,
+   "links": 20,
    "name": "そうぜん歯科クリニック（白楽・六角橋）",
    "type": "MedicalClinic"
   },
@@ -23246,8 +23247,8 @@
   },
   "1u8rr98": {
    "added": "2026-12-05",
-   "chars": 1363,
-   "hash": "a52feba030c0",
+   "chars": 1361,
+   "hash": "0c706e668e40",
    "lastmod": "2026-12-14",
    "links": 16,
    "name": "スターチャイルド白楽ナーサリー（神奈川区・あかちゃんの駅）",
@@ -25831,10 +25832,10 @@
   },
   "eeqaa0": {
    "added": "2026-12-05",
-   "chars": 1400,
-   "hash": "2914edb0b64b",
+   "chars": 1402,
+   "hash": "e660b7032dcd",
    "lastmod": "2026-12-14",
-   "links": 17,
+   "links": 18,
    "name": "キッズパートナー六角橋（神奈川区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -26364,8 +26365,8 @@
   },
   "hr3fcj": {
    "added": "2026-12-14",
-   "chars": 1521,
-   "hash": "9b7e7ccb10d4",
+   "chars": 1526,
+   "hash": "055d2faef002",
    "lastmod": "2026-12-14",
    "links": 20,
    "name": "白幡地区センター（神奈川区・プレイルーム）",
@@ -27920,6 +27921,15 @@
    "name": "タッチまいはぁと（伊勢佐木町のアロマのお店）",
    "type": "HealthAndBeautyBusiness"
   },
+  "rjrdkr": {
+   "added": "2026-12-14",
+   "chars": 1466,
+   "hash": "bb11661a98cc",
+   "lastmod": "2026-12-14",
+   "links": 19,
+   "name": "三輪整体院・鍼灸マッサージ院（白幡町）",
+   "type": "HealthAndBeautyBusiness"
+  },
   "rlczi9": {
    "added": "2026-11-23",
    "chars": 1615,
@@ -28147,8 +28157,8 @@
   },
   "szssml": {
    "added": "2026-12-14",
-   "chars": 1376,
-   "hash": "6fd666207a89",
+   "chars": 1383,
+   "hash": "eb35c6b95296",
    "lastmod": "2026-12-14",
    "links": 17,
    "name": "六角橋地域ケアプラザ（神奈川区）",
@@ -29030,8 +29040,8 @@
   },
   "yq2gdg": {
    "added": "2026-12-12",
-   "chars": 1267,
-   "hash": "79729b9432d6",
+   "chars": 1273,
+   "hash": "8df333833ff9",
    "lastmod": "2026-12-14",
    "links": 15,
    "name": "神大寺あらい整骨院（片倉町）",
