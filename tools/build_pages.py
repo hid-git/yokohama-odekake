@@ -127,6 +127,7 @@ CSS = """
 .fac li{padding:8px 10px;margin:6px 0}
 .gk{list-style:none;padding:0}.gk li{border:1px solid #e5e5e5;border-radius:10px;padding:10px 12px;margin:8px 0;line-height:1.7}.gk h3{margin:0 0 2px;font-size:1.02em}
 :root{--paper:#f8fafc;--card:#fff;--ink:#18222e;--muted:#5b6875;--line:#dde3e9;--accent:#0a6f95;--accent-soft:#e2f0f6;--ok:#2e7d4f;--bad:#b3372b}
+.ksearch{display:flex;gap:6px;margin:8px 0 4px}.ksearch input{flex:1;min-width:0;font:inherit;font-size:16px;padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--ink)}.ksearch button{font:inherit;font-size:14px;font-weight:700;padding:8px 16px;border:0;border-radius:999px;background:var(--accent);color:#fff;cursor:pointer}:root[data-theme="dark"] .ksearch button{color:#11171e}@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .ksearch button{color:#11171e}}
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Zen Kaku Gothic New","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo",sans-serif;line-height:1.7}
 .wrap{max-width:760px;margin:0 auto;padding:16px}
 .top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}.top img{width:min(200px,50vw);height:auto;display:block}
@@ -191,6 +192,9 @@ def add_finder(body, label, ph):
     return body[:i] + box + toc + body[i:] + f"<script>{FINDER_JS}</script>"
 
 
+# 個別ページ（event/ID・spot/ID）のロゴの下の検索欄。トップの検索（/?s=ことば）へ送る。ref=kensaku で「来た場所」に出る
+# （検索から来た人の8割以上が1ページで帰るので、ほかの授乳室・イベントを探す入口に。利用者と決めた、2026年12月13日）
+KSEARCH = '<form class="ksearch" action="/" method="get" role="search"><input type="hidden" name="ref" value="kensaku"><input name="s" type="search" placeholder="🔎 授乳室・イベントをさがす" aria-label="授乳室・おむつ替え・イベントをさがす" enterkeyhint="search"><button type="submit">さがす</button></form>\n'
 def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=None, og_alt=None):
     if path in ("event/", "spot/", "eki/") or (path.startswith("area/") and path.count("/") == 2):
         body = add_finder(body, *{"event/": ("イベント名・会場・区で絞り込む", "例：クリスマス、動物園、中区"), "spot/": ("施設の名前・駅で絞り込む", "例：ららぽーと、横浜駅、そごう"), "eki/": ("駅の名前で絞り込む", "例：横浜、新横浜、戸塚")}.get(path, ("施設の名前・種類・町名で絞り込む", "例：プレイルーム、公園、町の名前")))
@@ -228,7 +232,7 @@ def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=
 <body>
 <div class="wrap">
 <div class="top"><a href="/"><img src="{up}img/logo.webp" width="640" height="191" alt="KidsTrip（キッズトリップ）トップへ"></a><a class="btn" href="/">イベント一覧へ</a></div>
-{body}
+{KSEARCH if re.match(r"(event|spot)/[^/]+/$", path) else ""}{body}
 <aside class="linebox"><p>毎週金曜に、横浜の今週末の子連れおでかけ情報をLINEでお届けします（無料）。</p><a class="linebtn" href="https://line.me/R/ti/p/@402izwka" target="_blank" rel="noopener" data-act="line" data-lab="ページ下">LINEで友だち追加して受け取る</a></aside>
 <footer><p>KidsTrip（キッズトリップ）横浜の子連れおでかけ・イベント一覧。施設・主催者の公式情報などをもとに要約しています。内容は変わることがあるので、出かける前に必ず公式ページで確認してください。</p>
 <p>サイトをよくするため、押されたボタン・リンクの回数を、名前などの個人情報なしで記録しています。</p>
