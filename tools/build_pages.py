@@ -172,24 +172,31 @@ if(a.hasAttribute("data-share"))return t("copy_link","個別ページ",n);if(a.d
 
 FINDER_JS = r"""(function(){var q=document.getElementById('kf');if(!q)return;var art=q.closest('article');var hs=[].slice.call(art.querySelectorAll('h2[id^="s"]'));
 function rows(b){var a=[],us=[];if(b.matches('ul,ol'))us.push(b);us=us.concat([].slice.call(b.querySelectorAll('ul,ol')));us.forEach(function(u){a=a.concat([].slice.call(u.children))});[].slice.call(b.querySelectorAll('tr')).forEach(function(r){if(r.querySelector('td'))a.push(r)});return a}
-function blk(h){var a=[],el=h.nextElementSibling;while(el&&el.tagName!=='H2'){a.push(el);el=el.nextElementSibling}return a}
-q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),tot=0;hs.forEach(function(h){var n=0,bs=blk(h);bs.forEach(function(b){rows(b).forEach(function(r){var ok=!v||r.textContent.toLowerCase().indexOf(v)>=0;r.style.display=ok?'':'none';if(ok)n++})});var sh=!v||n>0;h.style.display=sh?'':'none';bs.forEach(function(b){b.style.display=sh?'':'none'});tot+=n});
+function det(h){return h.parentNode&&h.parentNode.tagName==='SUMMARY'?h.parentNode.parentNode:null}
+function blk(h){var d=det(h);if(d)return [].slice.call(d.children).filter(function(c){return c.tagName!=='SUMMARY'});var a=[],el=h.nextElementSibling;while(el&&el.tagName!=='H2'&&el.tagName!=='DETAILS'){a.push(el);el=el.nextElementSibling}return a}
+q.addEventListener('input',function(){var v=q.value.trim().toLowerCase(),tot=0;hs.forEach(function(h){var n=0,bs=blk(h);bs.forEach(function(b){rows(b).forEach(function(r){var ok=!v||r.textContent.toLowerCase().indexOf(v)>=0;r.style.display=ok?'':'none';if(ok)n++})});var sh=!v||n>0,d=det(h);if(d){if(d.dataset.o===undefined)d.dataset.o=d.open?'1':'';d.style.display=sh?'':'none';d.open=v?sh:!!d.dataset.o}else{h.style.display=sh?'':'none';bs.forEach(function(b){b.style.display=sh?'':'none'})}tot+=n});
 document.getElementById('kfn').textContent=v?(tot?tot+'件見つかりました':'見つかりませんでした（ことばを短くしてみてください）'):'';document.getElementById('ktoc').style.display=v?'none':''})})();"""
+
+
+# たたんだ欄（details.fold）の中へのリンク（目次・#ye0 など）を押したら、その欄を開く
+FOLD_JS = r"""<script>(function(){function op(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var t=document.getElementById(id);for(var d=t&&t.closest('details');d;d=d.parentNode.closest('details'))d.open=true;if(t)t.scrollIntoView()}window.addEventListener('hashchange',op);op()})();</script>"""
 
 
 def add_finder(body, label, ph):
     """長い一覧ページ（区ごとの施設・/event/・/spot/）に、目次と「ことばで絞り込む」欄を入れる。JSが動かなくても一覧はそのまま読める"""
     heads = []
     def sub(m):
-        txt = re.sub(r"<[^>]+>", "", m.group(1))
+        txt = re.sub(r"<[^>]+>", "", m.group(2))
         if txt.startswith("ほかの区"): return m.group(0)
-        heads.append(txt); return f'<h2 id="s{len(heads)}">{m.group(1)}</h2>'
-    body = re.sub(r"<h2>(.*?)</h2>", sub, body)
+        heads.append(txt); return f'<h2{m.group(1)} id="s{len(heads)}">{m.group(2)}</h2>'
+    body = re.sub(r"<h2((?: class=\"fsum\")?)>(.*?)</h2>", sub, body)
     if len(heads) < 3: return body
     toc = '<nav class="toc" id="ktoc" aria-label="もくじ"><b>もくじ：</b>' + "".join(f'<a href="#s{i + 1}">{E(h)}</a>' for i, h in enumerate(heads)) + "</nav>"
     box = (f'<div class="finder"><label for="kf">{E(label)}</label><input id="kf" type="search" placeholder="{E(ph)}" autocomplete="off">'
            '<span id="kfn" class="small" aria-live="polite"></span></div>')
-    i = body.find('<h2 id="s1">')
+    i = body.find(' id="s1">'); i = body.rfind("<h2", 0, i)
+    j = body.rfind('<details class="fold">', 0, i)
+    if j >= 0 and "</details>" not in body[j:i]: i = j
     return body[:i] + box + toc + body[i:] + f"<script>{FINDER_JS}</script>"
 
 
@@ -234,7 +241,7 @@ def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=
 <div class="wrap">
 <div class="top"><a href="/"><img src="{up}img/logo.webp" width="640" height="191" alt="KidsTrip（キッズトリップ）トップへ"></a><a class="btn" href="/">イベント一覧へ</a></div>
 {KSEARCH if re.match(r"(event|spot)/[^/]+/$", path) else ""}{body}
-<aside class="linebox"><p>毎週金曜に、横浜の今週末の子連れおでかけ情報をLINEでお届けします（無料）。</p><a class="linebtn" href="https://line.me/R/ti/p/@402izwka" target="_blank" rel="noopener" data-act="line" data-lab="ページ下">LINEで友だち追加して受け取る</a></aside>
+{FOLD_JS if 'class="fold"' in body else ""}<aside class="linebox"><p>毎週金曜に、横浜の今週末の子連れおでかけ情報をLINEでお届けします（無料）。</p><a class="linebtn" href="https://line.me/R/ti/p/@402izwka" target="_blank" rel="noopener" data-act="line" data-lab="ページ下">LINEで友だち追加して受け取る</a></aside>
 <footer><p>KidsTrip（キッズトリップ）横浜の子連れおでかけ・イベント一覧。施設・主催者の公式情報などをもとに要約しています。内容は変わることがあるので、出かける前に必ず公式ページで確認してください。</p>
 <p>サイトをよくするため、押されたボタン・リンクの回数を、名前などの個人情報なしで記録しています。</p>
 <p class="small"><a href="/event/">イベント一覧</a>　<a href="/area/">区ごとの施設・遊び場</a>　<a href="/spot/">授乳室・おむつ替えのある施設</a>　<a href="/eki/">駅のおむつ替え</a>　<a href="/matome/">特集・まとめ</a><br><a href="/about/">このサイトについて</a>　<a href="/contact/">お問い合わせ</a>　<a href="/privacy/">プライバシーポリシー</a>　<a href="https://www.instagram.com/kidstrip_yokohama/" target="_blank" rel="noopener" data-act="sns" data-lab="instagram">Instagram</a>　<a href="https://x.com/KidsTrip_Y" target="_blank" rel="noopener" data-act="sns" data-lab="x">X</a>　<a href="https://line.me/R/ti/p/@402izwka" target="_blank" rel="noopener" data-act="sns" data-lab="line">LINE（毎週金曜に週末のおでかけ情報）</a></p></footer>
@@ -1487,10 +1494,10 @@ def matome_pages(d, track_url):
         for e in sorted(xs, key=key):
             w = e.get("ward", "").split("・")[0] or "そのほか"
             if w != cur:
-                h += ("</ul>" if cur is not None else "") + f'<h3>{E(w)}</h3><ul class="links">'
+                h += ("</ul></details>" if cur is not None else "") + f'<details class="fold"><summary><h3 class="fsum">{E(w)}（{sum(1 for x in xs if (x.get("ward", "").split("・")[0] or "そのほか") == w)}）</h3></summary><ul class="links">'
                 cur = w
             h += matome_item(e)
-        return h + ("</ul>" if cur is not None else "")
+        return h + ("</ul></details>" if cur is not None else "")
     places = ""
     if paid:
         places += f'<h2 id="spaid">有料の屋内遊び場・キッズパーク（{len(paid)}か所）</h2><p>ボールプール・トランポリン・砂場などのある、時間制の屋内遊び場です。料金・対象年齢は名前を押して確かめてください。</p>' + _by_ward(paid)
@@ -1561,10 +1568,10 @@ def matome_pages(d, track_url):
         for w, n, href, txt in rows:
             if w != cur:
                 lab = w if w in wl else f"{w}（授乳室・おむつ替えのある施設など）"
-                html += ("</ul>" if cur is not None else "") + (f'<h3 id="ye{groups.index(w)}">' if nav else "<h3>") + f'{E(lab)}</h3><ul class="links">'; cur = w
+                html += ("</ul></details>" if cur is not None else "") + '<details class="fold"><summary>' + (f'<h3 class="fsum" id="ye{groups.index(w)}">' if nav else '<h3 class="fsum">') + f'{E(lab)}（{sum(1 for r in rows if r[0] == w)}）</h3></summary><ul class="links">'; cur = w
             nm = f'<a href="{href}"><b>{E(n)}</b></a>' if href else f"<b>{E(n)}</b>"
             html += f'<li>{nm}<div class="small">{E(txt)}</div></li>'
-        return html + ("</ul>" if cur is not None else "")
+        return html + ("</ul></details>" if cur is not None else "")
     # 年明けから長く休む施設（リニューアル工事など。データに「○年1月○日から…休園」とあるもの）
     long_cl = []
     for e in ong:
@@ -1586,11 +1593,11 @@ def matome_pages(d, track_url):
         body_c = ""
         for i, k in enumerate(keys):
             rows = sorted(grp[k], key=lambda r: (wl.index(r[0]) if r[0] in wl else len(wl), r[0], r[1]))
-            body_c += f'<h3 id="yc{i}">{E(yearend_label(list(k)))}（{len(rows)}か所）</h3><ul class="links">'
+            body_c += f'<details class="fold"><summary><h3 class="fsum" id="yc{i}">{E(yearend_label(list(k)))}（{len(rows)}か所）</h3></summary><ul class="links">'
             for w, n, href, txt in rows:
                 nm = f'<a href="{href}"><b>{E(n)}</b></a>' if href else f"<b>{E(n)}</b>"
                 body_c += f'<li>{nm}<span class="small">（{E(w)}）</span><div class="small">{E(txt)}</div></li>'
-            body_c += "</ul>"
+            body_c += "</ul></details>"
         ye_html += (f'<h2 id="sclosed">年末年始に休む施設・遊び場（{sum(len(v) for v in grp.values())}か所）</h2>'
                    '<p class="small">各施設の公式ページに書いてある年末年始の休みを、休む日ごとに分けて載せています（休む日はふだんの休館日を除いた年末年始の分だけ）。書いていない施設は、ここに出ていなくても休むことがあります。</p>' + nav + body_c)
         if ye["open"]:
@@ -1821,13 +1828,14 @@ def eki_page(d, spots, spot_ids, track_url):
                     r.append(f'<tr><th scope="row"><a href="/spot/{spot_ids[n]}/">{E(label)}</a></th>{cell(b)}<td class="small">{E(memo)}</td></tr>')
                     if n not in listed: listed.append(n)
             if r: rows.append(f'<h3>{E(ln)}</h3><table class="bm"><thead><tr><th>駅</th><th>おむつ替え</th><th>場所・メモ</th></tr></thead><tbody>{"".join(r)}</tbody></table>')
-        secs.append(f'<h2>{E(co)}</h2>' + "".join(rows))
+        secs.append(f'<details class="fold"><summary><h2 class="fsum">{E(co)}</h2></summary>' + "".join(rows) + "</details>")
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), ("駅のおむつ替え一覧", "")])
     body = f"""{ch}
 <article class="card"><h1>横浜市内の駅のおむつ替え一覧（路線別）</h1>
 <p>横浜市内の駅のトイレに、おむつ替えの台（ベビーベッド・ベビーシート）があるかを、路線ごとに駅の順に並べました。○はおむつ替えができる駅、×はできない駅（駅にトイレがない駅も）、？は情報が分かれている・確かめられていない駅です。特に書いていなければ、おむつ替えの台は改札の中のトイレにあります。駅の名前を押すと、エレベーターの場所や、近くの授乳室・ごはんが見られます。</p>
 <p>出典は、交通エコロジー・モビリティ財団の「らくらくおでかけネット」と、各鉄道会社の公式ページ（京急の設備一覧・相鉄の駅のページ・JR東日本のベビー休憩室の一覧など）です。設備は工事などで変わることがあるので、出かける前に駅や各社のページでも確かめてください。</p>
 <div class="btns"><a class="btn main" href="/spot/">授乳室のある施設の一覧</a><a class="btn" href="/#foodall">近くのおむつ替えを地図で探す</a></div>
+<p class="small">見たい鉄道会社を押すと開きます。</p>
 {"".join(secs)}
 <p class="small">間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
     title = f"横浜市内の駅のおむつ替え一覧（路線別・{total}駅）｜KidsTrip"
@@ -1865,7 +1873,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     for n, (b, area) in spots.items():
         by_area.setdefault(area, []).append(b)
     order = list(d["baby"].keys())
-    sec = "".join(f'<h2>{E(d["areas"].get(a, "") or "そのほか")}（{len(by_area[a])}か所）</h2>' + ('<p class="small">子どもを連れてお葬式・法事に行くときのために。ふだんのエリアの一覧や近くの施設には出していません。</p>' if a == "hoji" else "") + matrix(by_area[a], spot_ids) for a in order if by_area.get(a))
+    sec = '<p class="small">見たいエリアを押すと開きます。</p>' + "".join(f'<details class="fold"><summary><h2 class="fsum">{E(d["areas"].get(a, "") or "そのほか")}（{len(by_area[a])}か所）</h2></summary>' + ('<p class="small">子どもを連れてお葬式・法事に行くときのために。ふだんのエリアの一覧や近くの施設には出していません。</p>' if a == "hoji" else "") + matrix(by_area[a], spot_ids) + "</details>" for a in order if by_area.get(a))
     nw = sum(1 for b, _ in spots.values() if b.get("w") is True)
     nmw = sum(1 for b, _ in spots.values() if b.get("mw") is True)
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "")])
