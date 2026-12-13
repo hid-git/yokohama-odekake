@@ -5734,6 +5734,15 @@
    "name": "ゆったりんこ（岡村中学校コミュニティハウス）",
    "type": "TouristAttraction"
   },
+  "1q9pexw": {
+   "added": "2026-12-13",
+   "chars": 2901,
+   "hash": "b3ad4c45db43",
+   "lastmod": "2026-12-13",
+   "links": 24,
+   "name": "ボーネルンド あそびのせかい たまプラーザ テラス店（キドキド）",
+   "type": "TouristAttraction"
+  },
   "1qaa59i": {
    "added": "2026-12-12",
    "chars": 2422,
@@ -8392,8 +8401,8 @@
   },
   "56ig0m": {
    "added": "2026-12-13",
-   "chars": 3102,
-   "hash": "9bc1d0098dab",
+   "chars": 3117,
+   "hash": "a3b2cac1b41d",
    "lastmod": "2026-12-13",
    "links": 30,
    "name": "キドキド たまプラーザ テラス店のあそびイベント（ボブルス・クリスマスのサプライズイベント・赤ちゃんとPLAYTIME）",
@@ -12947,8 +12956,8 @@
   },
   "pu9q9s": {
    "added": "2026-12-13",
-   "chars": 2478,
-   "hash": "f69e48730557",
+   "chars": 2493,
+   "hash": "29c8a8acc357",
    "lastmod": "2026-12-13",
    "links": 29,
    "name": "赤ちゃんとあそぶ1日【あそび場デビュー】（キドキド たまプラーザ テラス店）",
@@ -15150,17 +15159,17 @@
  "gakudo": {
   "area/": {
    "chars": 2668,
-   "hash": "0cc9e73b6154",
+   "hash": "1e2ea3770bab",
    "lastmod": "2026-12-13",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
   "area/aoba/": {
-   "chars": 25109,
-   "hash": "3f9c5ab99847",
+   "chars": 25215,
+   "hash": "bcd2683fcde4",
    "lastmod": "2026-12-13",
-   "links": 62,
+   "links": 63,
    "name": "青葉区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -15478,23 +15487,23 @@
   },
   "matome/": {
    "chars": 1061,
-   "hash": "52447a5e23ef",
+   "hash": "89e5d3168a3a",
    "lastmod": "2026-12-13",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 23110,
-   "hash": "aa0b5988fa8c",
+   "chars": 23140,
+   "hash": "4c87f72f8f09",
    "lastmod": "2026-12-13",
    "links": 155,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 28121,
-   "hash": "6b4197a71fe3",
+   "chars": 28136,
+   "hash": "a3292ef831b1",
    "lastmod": "2026-12-13",
    "links": 170,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
@@ -15517,10 +15526,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 113248,
-   "hash": "c5484e59f4e6",
+   "chars": 113564,
+   "hash": "9193a069068d",
    "lastmod": "2026-12-13",
-   "links": 794,
+   "links": 795,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -16481,6 +16490,7 @@
   "1q65yy7": "f63ae73c80ca",
   "1q7hvlo": "ac407186a86a",
   "1q91aan": "3325bf892189",
+  "1q9pexw": "e8851823afee",
   "1qaa59i": "6a451a8dfe1c",
   "1qdiidf": "3fe1f7c80ed1",
   "1qgttrm": "06418fbe6897",
@@ -16707,7 +16717,7 @@
   "50560t": "f71beb5ccd5c",
   "52qcq7": "b54e04670cc0",
   "52sniq": "589d2cd6c2e9",
-  "56ig0m": "517bcb552544",
+  "56ig0m": "b96ac69ded25",
   "5asa8u": "ff31382bfb5d",
   "5ctfuy": "bcba34604f19",
   "5hocv2": "9ae6f26993b6",
@@ -17112,7 +17122,7 @@
   "ppr8h8": "927f599d55ed",
   "pq5yhd": "8ed12b311989",
   "ptcbwy": "ef813f78e261",
-  "pu9q9s": "2b727d4de91e",
+  "pu9q9s": "6aa54550b314",
   "pvmt8o": "fd13af6f39b1",
   "px9o9g": "7fa56e645fbe",
   "pxqj6b": "7f82f788787d",
