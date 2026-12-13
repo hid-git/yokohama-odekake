@@ -709,6 +709,7 @@ const CLOTHES = [
 // 番地まで揃ったときだけ書く（「みなとみらい2-3」のような途中までの住所は入れない）。名前で自動に突き合わせない（1件ずつ目で確かめる）。郵便番号も公式にあるものだけ。
 // ward＝区、st＝区より後ろ（番地・建物名）、zip＝郵便番号、src＝確かめたページ、checked＝確かめた日、via＝利用者が送ってくれた内容のときに書く
 const SPOT_ADDR = {
+  "ホテルマイステイズ横浜関内": { zip:"231-0015", ward:"中区", st:"尾上町5-67-1", src:"https://iconia.co.jp/zh-cn/hotel-mystays-yokohama-kannai-kanagawa", checked:"2026-12-13" },
   "安楽亭 横浜洋光台店": { ward:"磯子区", st:"洋光台6-33-7", src:"https://anrakutei.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "ユーコープ 洋光台店": { ward:"磯子区", st:"洋光台5-10-4", src:"https://info.ucoop.coop/store/1228/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "クリエイトエス・ディー 磯子丸山店": { ward:"磯子区", st:"丸山2-4-15", src:"http://www.create-sd.co.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
@@ -723,7 +724,7 @@ const SPOT_ADDR = {
   "クリエイトエス・ディー 磯子汐見台店": { ward:"磯子区", st:"汐見台1-6", src:"http://www.create-sd.co.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "磯子地域ケアプラザ（磯子区）": { ward:"磯子区", st:"磯子3-1-22", src:"http://www.hama-wel.or.jp/office/isogo/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "上笹下地域ケアプラザ（磯子区）": { ward:"磯子区", st:"氷取沢町60-17", src:"http://www.kamisasage.com/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
-  "洋麺屋五右衛門 磯子店": { ward:"磯子区", st:"氷取沢町27-1", src:"https://www.n-rs.co.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
+  "洋麺屋五右衛門 磯子店": { ward:"磯子区", st:"氷取沢町28", src:"https://www.yomenya-goemon.com/store/kanto/", via:"五右衛門公式の店舗情報（パマトコのハマハグのページでは氷取沢町27-1。情報が分かれています）", checked:"2026-12-13" },
   "洋光台地域ケアプラザ（磯子区）": { ward:"磯子区", st:"洋光台6-7-1", src:"http://www.y-chojukai.or.jp/inst/youkou.php", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "セブン-イレブン 洋光台店": { ward:"磯子区", st:"洋光台5-3-6", src:"http://www.sej.co.jp/index.html", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "ヘアーサロン アイドル（洋光台・理容室）": { ward:"磯子区", st:"洋光台3-9-22", src:"https://pamatoco.city.yokohama.lg.jp/ctz/searchMapTop", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
@@ -843,7 +844,7 @@ const SPOT_ADDR = {
   "ガスト 南本宿店": { ward:"旭区", st:"南本宿町36-3", src:"https://www.skylark.co.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "安楽亭 横浜白根店": { ward:"旭区", st:"上白根1-1-26", src:"https://anrakutei.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "クリエイトエス・ディー 旭二俣川店": { ward:"旭区", st:"二俣川1-68-1", src:"http://www.create-sd.co.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
-  "クリエイトエス・ディー 旭川島町店": { ward:"旭区", st:"川島町2884-1", src:"http://www.create-sd.co.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
+  "クリエイトエス・ディー 旭川島町店": { zip:"241-0011", ward:"旭区", st:"川島町2884-1", src:"https://store.create-sd.co.jp/detail/0518/", checked:"2026-12-13" },
   "白根地域ケアプラザ（旭区）": { ward:"旭区", st:"白根2-3-18", sub:"パール横浜白根ビル2階", src:"http://shuhokai.or.jp/office/asahi-ku/cp-shirane.php", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "ユーコープ 白根店": { ward:"旭区", st:"白根4-32-1", src:"https://info.ucoop.coop/store/1325/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "熟成焼肉いちばん 鶴ヶ峰店": { ward:"旭区", st:"鶴ケ峰本町1-31-13", src:"https://www.jukusei-ichiban.jp/jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
