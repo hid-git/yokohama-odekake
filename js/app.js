@@ -1331,6 +1331,8 @@ document.addEventListener("toggle", ev => {
   const d = ev.target; if (!d || d.tagName !== "DETAILS" || !d.open) return;
   if (Date.now() - SUM_AT > 1500) return;
   const sm = d.querySelector("summary"), label = sm ? sm.textContent.replace(/[（(].*$/, "").trim().slice(0, 40) : "";
+  // イベントの絞り込み欄の「もっと絞る」は「くわしく」ではないので、絞り込みとして記録する（2026年12月13日。まとめの「よく開かれた『くわしく』」に混ざっていたため）
+  if (d.id === "more-filters") return track("filter", "もっと絞るを開いた");
   const where = d.closest("[data-ev]"); track("detail", label, where ? where.dataset.ev : "");
 }, true);
 document.addEventListener("click", ev => {
