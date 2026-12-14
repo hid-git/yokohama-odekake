@@ -616,9 +616,9 @@
   },
   "12ob24e": {
    "added": "2026-12-09",
-   "chars": 1858,
-   "hash": "a2b4c87f4070",
-   "lastmod": "2026-12-14",
+   "chars": 1860,
+   "hash": "fe6b6ee4c52f",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "鬼のお面制作（小学館アカデミーなかやま保育園）",
    "type": "Event"
@@ -839,6 +839,15 @@
    "links": 13,
    "name": "城郷小机地区センターのプレイルーム（港北区）",
    "type": "TouristAttraction"
+  },
+  "13x8dnq": {
+   "added": "2026-12-15",
+   "chars": 2253,
+   "hash": "0b661e2be997",
+   "lastmod": "2026-12-15",
+   "links": 26,
+   "name": "はじめての歯ぴか教室（戸塚区役所・4〜6か月児）",
+   "type": "Event"
   },
   "13yopf6": {
    "added": "2026-11-17",
@@ -1328,10 +1337,10 @@
   },
   "166laq": {
    "added": "2026-11-14",
-   "chars": 1915,
-   "hash": "0d226a624ed4",
-   "lastmod": "2026-12-14",
-   "links": 18,
+   "chars": 2082,
+   "hash": "ba863eee04b5",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "親と子の休憩室 はあとハウス（戸塚駅・サクラス戸塚1階）",
    "type": "TouristAttraction"
   },
@@ -1768,9 +1777,9 @@
   },
   "187q16l": {
    "added": "2026-11-15",
-   "chars": 1730,
-   "hash": "2dea7b8cf13f",
-   "lastmod": "2026-12-14",
+   "chars": 1727,
+   "hash": "1ec6ed583044",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "親子で楽しむおはなし会（磯子図書館）",
    "type": "Event"
@@ -1869,9 +1878,9 @@
   },
   "18lve07": {
    "added": "2026-12-07",
-   "chars": 1807,
-   "hash": "81fa89ccb0d7",
-   "lastmod": "2026-12-14",
+   "chars": 1818,
+   "hash": "c7ef4470e720",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "ヒップホップダンス 初級・中級 全4回（白根地区センター）",
    "type": "Event"
@@ -2014,9 +2023,9 @@
   },
   "193vcl0": {
    "added": "2026-12-07",
-   "chars": 2127,
-   "hash": "1f5ac476a070",
-   "lastmod": "2026-12-14",
+   "chars": 2129,
+   "hash": "451c42825793",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "常盤台あそびの会 見学会「親子ふれあいあそび」（常盤台コミュニティハウス）",
    "type": "Event"
@@ -2114,9 +2123,9 @@
   },
   "19lgppv": {
    "added": "2026-12-07",
-   "chars": 1984,
-   "hash": "921052340079",
-   "lastmod": "2026-12-14",
+   "chars": 1970,
+   "hash": "38f489aeff2e",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "ランチ交流（汲沢保育園）",
    "type": "Event"
@@ -2262,9 +2271,9 @@
   },
   "1a6bkel": {
    "added": "2026-12-12",
-   "chars": 1735,
-   "hash": "f478f33c22aa",
-   "lastmod": "2026-12-14",
+   "chars": 1721,
+   "hash": "03c98a58b05d",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "師岡熊野神社の筒粥神事（その年の吉凶を占う古い神事）",
    "type": "Event"
@@ -2719,9 +2728,9 @@
   },
   "1cccsrb": {
    "added": "2026-12-07",
-   "chars": 1713,
-   "hash": "2db887f0ec75",
-   "lastmod": "2026-12-14",
+   "chars": 1720,
+   "hash": "107a6ed376af",
+   "lastmod": "2026-12-15",
    "links": 25,
    "name": "交流保育 リズムであそぼう（左近山保育園）",
    "type": "Event"
@@ -3297,9 +3306,9 @@
   },
   "1fa42v7": {
    "added": "2026-12-07",
-   "chars": 1720,
-   "hash": "6b499b8a03de",
-   "lastmod": "2026-12-14",
+   "chars": 1718,
+   "hash": "00527bb4d4a1",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "わくわくおはなしらんど（舞岡地区センターの読み聞かせ）",
    "type": "Event"
@@ -3695,9 +3704,9 @@
   },
   "1h9gdwm": {
    "added": "2026-12-07",
-   "chars": 1721,
-   "hash": "fd1f32af129d",
-   "lastmod": "2026-12-14",
+   "chars": 1718,
+   "hash": "8babac93f5d3",
+   "lastmod": "2026-12-15",
    "links": 27,
    "name": "親子でのびのび体操あそび（踊場地区センター）",
    "type": "Event"
@@ -4197,9 +4206,9 @@
   },
   "1j5g0gn": {
    "added": "2026-12-07",
-   "chars": 1910,
-   "hash": "a4f325da6668",
-   "lastmod": "2026-12-14",
+   "chars": 1907,
+   "hash": "face994e45cd",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "交流保育「冬の遊びを楽しもう」（山手保育園）",
    "type": "Event"
@@ -4344,9 +4353,9 @@
   },
   "1jsdhe": {
    "added": "2026-12-07",
-   "chars": 1732,
-   "hash": "85111c91a0dd",
-   "lastmod": "2026-12-14",
+   "chars": 1743,
+   "hash": "be21cdc0807b",
+   "lastmod": "2026-12-15",
    "links": 27,
    "name": "遊び場しゃべり場ほっとタイム（踊場地区センター）",
    "type": "Event"
@@ -5469,9 +5478,9 @@
   },
   "1p207fd": {
    "added": "2026-12-09",
-   "chars": 1860,
-   "hash": "47f3818f7def",
-   "lastmod": "2026-12-14",
+   "chars": 1857,
+   "hash": "8e4560d127bf",
+   "lastmod": "2026-12-15",
    "links": 25,
    "name": "移動図書館はまかぜ号（竹山中公園）",
    "type": "Event"
@@ -5559,9 +5568,9 @@
   },
   "1pbcy3e": {
    "added": "2026-12-12",
-   "chars": 3060,
-   "hash": "1daf476221d8",
-   "lastmod": "2026-12-14",
+   "chars": 3057,
+   "hash": "eb1b79e4e27b",
+   "lastmod": "2026-12-15",
    "links": 30,
    "name": "釣りフェス2027 in Yokohama（パシフィコ横浜・高校生以下は無料）",
    "type": "Event"
@@ -5662,9 +5671,9 @@
   },
   "1pnvbu9": {
    "added": "2026-12-07",
-   "chars": 1795,
-   "hash": "4fb7a272f276",
-   "lastmod": "2026-12-14",
+   "chars": 1806,
+   "hash": "7d9996835d4c",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "ぷれひっぷほっぷだんす 全4回（白根地区センター）",
    "type": "Event"
@@ -6225,9 +6234,9 @@
   },
   "1rwb307": {
    "added": "2026-12-02",
-   "chars": 1796,
-   "hash": "6efe6902e66b",
-   "lastmod": "2026-12-14",
+   "chars": 1782,
+   "hash": "db288b539fd4",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "親子の広場「かわわ★わーい」（川和小学校コミュニティハウス）",
    "type": "Event"
@@ -6907,9 +6916,9 @@
   },
   "1uo67d2": {
    "added": "2026-12-07",
-   "chars": 2120,
-   "hash": "b2920986a87e",
-   "lastmod": "2026-12-14",
+   "chars": 2127,
+   "hash": "2f0b60fb6362",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "子育てサロン バームクーヘン（常盤台コミュニティハウス）",
    "type": "Event"
@@ -7219,9 +7228,9 @@
   },
   "1wet4e": {
    "added": "2026-11-17",
-   "chars": 1176,
-   "hash": "cbe54e84778d",
-   "lastmod": "2026-12-14",
+   "chars": 1223,
+   "hash": "5ee78d4047ef",
+   "lastmod": "2026-12-15",
    "links": 9,
    "name": "ゆうゆうひろば（戸塚区・親と子のつどいの広場）",
    "type": "TouristAttraction"
@@ -7393,9 +7402,9 @@
   },
   "1xc4qp2": {
    "added": "2026-11-17",
-   "chars": 1642,
-   "hash": "c05e5335512a",
-   "lastmod": "2026-12-14",
+   "chars": 1689,
+   "hash": "25926793a7a1",
+   "lastmod": "2026-12-15",
    "links": 20,
    "name": "つどいの広場きらきら（戸塚区）",
    "type": "TouristAttraction"
@@ -8148,10 +8157,10 @@
   },
   "3co2nr": {
    "added": "2026-11-14",
-   "chars": 2039,
-   "hash": "d8021bc73791",
-   "lastmod": "2026-12-14",
-   "links": 18,
+   "chars": 2156,
+   "hash": "f60b3cf78650",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "戸塚地区センターのプレイルーム（戸塚区）",
    "type": "TouristAttraction"
   },
@@ -8286,9 +8295,9 @@
   },
   "3ut6tl": {
    "added": "2026-11-17",
-   "chars": 1594,
-   "hash": "929f4dfad272",
-   "lastmod": "2026-12-14",
+   "chars": 1641,
+   "hash": "59d4aa9f68b6",
+   "lastmod": "2026-12-15",
    "links": 13,
    "name": "おやこの広場ぽっぽの家（泉区・親と子のつどいの広場）",
    "type": "TouristAttraction"
@@ -8304,9 +8313,9 @@
   },
   "3w5ko1": {
    "added": "2026-12-07",
-   "chars": 1996,
-   "hash": "1e15ba96abc2",
-   "lastmod": "2026-12-14",
+   "chars": 1984,
+   "hash": "94ca360282d3",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "子育てサロン ふふ（峰沢町岡沢町自治会館）",
    "type": "Event"
@@ -8360,10 +8369,10 @@
   },
   "423p1f": {
    "added": "2026-11-13",
-   "chars": 1872,
-   "hash": "bc5544d236b7",
-   "lastmod": "2026-12-14",
-   "links": 18,
+   "chars": 1989,
+   "hash": "2b0b0181a5c4",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "とっとの芽サテライト（戸塚区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -8926,9 +8935,9 @@
   },
   "6iw2m6": {
    "added": "2026-12-07",
-   "chars": 1639,
-   "hash": "0e63663b48b3",
-   "lastmod": "2026-12-14",
+   "chars": 1646,
+   "hash": "af96a7238891",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "育児講座「ごはんのおはなし」（原宿保育園）",
    "type": "Event"
@@ -8990,9 +8999,9 @@
   },
   "6qiosn": {
    "added": "2026-12-13",
-   "chars": 2881,
-   "hash": "c210e998a4e8",
-   "lastmod": "2026-12-14",
+   "chars": 2878,
+   "hash": "035e0f28a9f5",
+   "lastmod": "2026-12-15",
    "links": 30,
    "name": "ボーネルンドあそび場デビュー（6・7か月・キドキド MARK IS みなとみらい）",
    "type": "Event"
@@ -9330,9 +9339,9 @@
   },
   "8f09a3": {
    "added": "2026-12-13",
-   "chars": 2353,
-   "hash": "1eb5714756d5",
-   "lastmod": "2026-12-14",
+   "chars": 2360,
+   "hash": "e5b8f3aa67a5",
+   "lastmod": "2026-12-15",
    "links": 27,
    "name": "お楽しみDAY（ハッピーひろば・センター南・1月）",
    "type": "Event"
@@ -10185,9 +10194,9 @@
   },
   "c4s0mt": {
    "added": "2026-12-07",
-   "chars": 1897,
-   "hash": "22a7c9097b5d",
-   "lastmod": "2026-12-14",
+   "chars": 1881,
+   "hash": "75867c6020ec",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "交流保育「いっしょにあそぼう」（汲沢保育園）",
    "type": "Event"
@@ -10358,8 +10367,8 @@
   },
   "cws3eq": {
    "added": "2026-12-14",
-   "chars": 1652,
-   "hash": "c06a32661e06",
+   "chars": 1646,
+   "hash": "1b101102171b",
    "lastmod": "2026-12-15",
    "links": 24,
    "name": "神西・浦島丘すくすくかめっ子（鳥越会館）",
@@ -10506,9 +10515,9 @@
   },
   "dhkfqp": {
    "added": "2026-12-07",
-   "chars": 1731,
-   "hash": "ffd090b09b6d",
-   "lastmod": "2026-12-14",
+   "chars": 1738,
+   "hash": "2f20c95d857a",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "おおきくなったかな（今宿保育園・身体測定と写真撮影）",
    "type": "Event"
@@ -11929,9 +11938,9 @@
   },
   "jcfxxz": {
    "added": "2026-12-07",
-   "chars": 1938,
-   "hash": "56cc192655d2",
-   "lastmod": "2026-12-14",
+   "chars": 1949,
+   "hash": "37dffdf5184b",
+   "lastmod": "2026-12-15",
    "links": 26,
    "name": "遊び場しゃべり場ほっとタイム（舞岡地区センター）",
    "type": "Event"
@@ -12039,9 +12048,9 @@
   },
   "jp6pav": {
    "added": "2026-12-14",
-   "chars": 1581,
-   "hash": "dc3b4c65fae2",
-   "lastmod": "2026-12-14",
+   "chars": 1583,
+   "hash": "4d6d053ee579",
+   "lastmod": "2026-12-15",
    "links": 21,
    "name": "松見第1すくすくかめっ子（松見町1丁目町内会館）",
    "type": "Event"
@@ -12484,9 +12493,9 @@
   },
   "lxl6kh": {
    "added": "2026-12-07",
-   "chars": 1621,
-   "hash": "5056cb01ee34",
-   "lastmod": "2026-12-14",
+   "chars": 1618,
+   "hash": "d6b2ea80abb3",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "交流保育「お正月遊び」（東滝頭保育園）",
    "type": "Event"
@@ -12803,9 +12812,9 @@
   },
   "no94l6": {
    "added": "2026-11-16",
-   "chars": 2139,
-   "hash": "77dcca311d11",
-   "lastmod": "2026-12-14",
+   "chars": 2136,
+   "hash": "d1dccfece852",
+   "lastmod": "2026-12-15",
    "links": 30,
    "name": "おはなし おもちゃばこ（中山地区センター）",
    "type": "Event"
@@ -13845,9 +13854,9 @@
   },
   "sgdnfi": {
    "added": "2026-12-14",
-   "chars": 1645,
-   "hash": "0eb1b51a11ee",
-   "lastmod": "2026-12-14",
+   "chars": 1639,
+   "hash": "e8dc96334260",
+   "lastmod": "2026-12-15",
    "links": 24,
    "name": "神奈川すくすくかめっ子（新浦島ベイステージ）",
    "type": "Event"
@@ -13902,8 +13911,8 @@
   "sr1yzz": {
    "added": "2026-12-07",
    "chars": 1678,
-   "hash": "a21da555a88e",
-   "lastmod": "2026-12-14",
+   "hash": "770d2a2aa16a",
+   "lastmod": "2026-12-15",
    "links": 28,
    "name": "赤ちゃんcafé（寺尾地区センター）",
    "type": "Event"
@@ -14388,9 +14397,9 @@
   },
   "uuzh8i": {
    "added": "2026-12-09",
-   "chars": 1927,
-   "hash": "e8cada6564cd",
-   "lastmod": "2026-12-14",
+   "chars": 1924,
+   "hash": "ffd0a2900774",
+   "lastmod": "2026-12-15",
    "links": 30,
    "name": "誕生日フォト撮影会（小学館アカデミーなかやま保育園・2月生まれ）",
    "type": "Event"
@@ -15171,9 +15180,9 @@
   },
   "yek0xj": {
    "added": "2026-12-14",
-   "chars": 1634,
-   "hash": "873602b15170",
-   "lastmod": "2026-12-14",
+   "chars": 1628,
+   "hash": "5d4d51760bfb",
+   "lastmod": "2026-12-15",
    "links": 24,
    "name": "上三枚町すくすくかめっ子（三枚地区連合自治会会館）",
    "type": "Event"
@@ -15425,6 +15434,15 @@
    "name": "永谷地区センターのプレイルーム（港南区）",
    "type": "TouristAttraction"
   },
+  "zm4ert": {
+   "added": "2026-12-15",
+   "chars": 2269,
+   "hash": "b882dbe7b514",
+   "lastmod": "2026-12-15",
+   "links": 30,
+   "name": "離乳食教室（戸塚区役所・7〜8か月児）",
+   "type": "Event"
+  },
   "zqv8yr": {
    "added": "2026-12-13",
    "chars": 2261,
@@ -15441,6 +15459,15 @@
    "lastmod": "2026-12-14",
    "links": 30,
    "name": "ベビー＆ママヨガ（つどいの広場みらいポケット・鴨居）",
+   "type": "Event"
+  },
+  "zss5vz": {
+   "added": "2026-12-15",
+   "chars": 2351,
+   "hash": "24e3034d4a9b",
+   "lastmod": "2026-12-15",
+   "links": 30,
+   "name": "1歳からの食事と歯みがきレッスン（戸塚区役所）",
    "type": "Event"
   },
   "zt17mk": {
@@ -15521,7 +15548,7 @@
  "gakudo": {
   "area/": {
    "chars": 2751,
-   "hash": "d718f9ada3fa",
+   "hash": "80e76bc94f71",
    "lastmod": "2026-12-15",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -15649,7 +15676,7 @@
   },
   "area/totsuka/": {
    "chars": 8006,
-   "hash": "6c015e4f5265",
+   "hash": "a5439e0536f8",
    "lastmod": "2026-12-15",
    "links": 44,
    "name": "戸塚区の子連れで行ける施設・遊び場",
@@ -15688,10 +15715,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 36876,
-   "hash": "a0b13f3fb2ee",
+   "chars": 36984,
+   "hash": "6ea815c648ce",
    "lastmod": "2026-12-15",
-   "links": 797,
+   "links": 800,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -15849,17 +15876,17 @@
   },
   "matome/": {
    "chars": 1178,
-   "hash": "976649000124",
+   "hash": "7ffd99a8b06b",
    "lastmod": "2026-12-15",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 22315,
-   "hash": "ddb485728fa7",
+   "chars": 22541,
+   "hash": "53afee0719b5",
    "lastmod": "2026-12-15",
-   "links": 150,
+   "links": 152,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
@@ -15880,10 +15907,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 52530,
-   "hash": "500bb33a4101",
+   "chars": 52872,
+   "hash": "b19c0c34d2a6",
    "lastmod": "2026-12-15",
-   "links": 398,
+   "links": 401,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -15896,10 +15923,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 111182,
-   "hash": "06fae8bbcdb7",
+   "chars": 111524,
+   "hash": "aa529f89677c",
    "lastmod": "2026-12-15",
-   "links": 771,
+   "links": 774,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -16455,6 +16482,7 @@
   "13sz8j4": "8087dbbe425e",
   "13ttafr": "7232b60bf06a",
   "13vtpsv": "72fe98fb951c",
+  "13x8dnq": "2f3ec112339b",
   "13yopf6": "16d79182a74c",
   "13zwxcq": "fb3536d6a3dd",
   "1425gmi": "6e6daff5804e",
@@ -17663,8 +17691,10 @@
   "zfvbin": "fb8e46ce3ccc",
   "zg1hk2": "1d3a1a226be7",
   "zl93s0": "a4fc2613c9a5",
+  "zm4ert": "ccd112876002",
   "zqv8yr": "6250dc874a11",
   "zsg5n9": "3af80693b44c",
+  "zss5vz": "dab98d001453",
   "zt17mk": "27b5deaa7c2b",
   "ztmgik": "2ba375458086",
   "zwhw5x": "1df7b9d34697",
@@ -19105,10 +19135,10 @@
   },
   "11vekjp": {
    "added": "2026-11-14",
-   "chars": 1846,
-   "hash": "200b9687bc2b",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1847,
+   "hash": "b76e2809db4b",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "戸塚区役所 子育て応援ルーム「とことこ」（戸塚区総合庁舎・戸塚駅直結）",
    "type": "CivicStructure"
   },
@@ -19466,10 +19496,10 @@
   },
   "14b20qg": {
    "added": "2026-12-12",
-   "chars": 1813,
-   "hash": "8b189efbe3d5",
-   "lastmod": "2026-12-14",
-   "links": 14,
+   "chars": 1821,
+   "hash": "ae5c5ad5df35",
+   "lastmod": "2026-12-15",
+   "links": 15,
    "name": "ONE FOR ALL横浜 地域交流センター はまっぴひろば（戸塚）",
    "type": "Place"
   },
@@ -19610,10 +19640,10 @@
   },
   "14vzqz1": {
    "added": "2026-11-29",
-   "chars": 1797,
-   "hash": "8d88aaa2e3e6",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1798,
+   "hash": "cf5002a89ba9",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "JR戸塚駅 ベビー休憩室（橋上改札内）",
    "type": "Place"
   },
@@ -19845,10 +19875,10 @@
   },
   "16gq4wu": {
    "added": "2026-12-12",
-   "chars": 1776,
-   "hash": "8d0233a9948f",
-   "lastmod": "2026-12-14",
-   "links": 14,
+   "chars": 1784,
+   "hash": "9efb398ac891",
+   "lastmod": "2026-12-15",
+   "links": 15,
    "name": "フォトスタジオCocoa 横浜戸塚店（写真館）",
    "type": "Place"
   },
@@ -20448,10 +20478,10 @@
   },
   "1arde2v": {
    "added": "2026-12-11",
-   "chars": 1790,
-   "hash": "1b678aa56249",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1798,
+   "hash": "473e21da6154",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "コメダ珈琲店 戸塚西口店",
    "type": "Place"
   },
@@ -20970,10 +21000,10 @@
   },
   "1dp97a9": {
    "added": "2026-12-04",
-   "chars": 1921,
-   "hash": "ee84e3f1a876",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1940,
+   "hash": "16127027cbe2",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "男女共同参画センター横浜フォーラム",
    "type": "Place"
   },
@@ -21267,10 +21297,10 @@
   },
   "1fcp7os": {
    "added": "2026-12-04",
-   "chars": 1893,
-   "hash": "1a14fa85450f",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1901,
+   "hash": "e2d9b91ad4ab",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "戸塚図書館",
    "type": "Library"
   },
@@ -22789,10 +22819,10 @@
   },
   "1pfhd5i": {
    "added": "2026-11-14",
-   "chars": 2163,
-   "hash": "d4b34af14c1c",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 2164,
+   "hash": "5f840bf95fa6",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "戸塚モディ（戸塚駅前）",
    "type": "ShoppingCenter"
   },
@@ -23185,10 +23215,10 @@
   },
   "1st0tqi": {
    "added": "2026-12-05",
-   "chars": 1829,
-   "hash": "a326d382f43e",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1830,
+   "hash": "e8d0f81cf211",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "コナカ 戸塚東口店（戸塚区吉田町）",
    "type": "Place"
   },
@@ -24528,10 +24558,10 @@
   },
   "567km8": {
    "added": "2026-12-12",
-   "chars": 1579,
-   "hash": "1144eafe66b4",
-   "lastmod": "2026-12-14",
-   "links": 11,
+   "chars": 1675,
+   "hash": "995ccbab91dd",
+   "lastmod": "2026-12-15",
+   "links": 14,
    "name": "ヤッピーみんなのカフェ by humhum（戸塚・矢部町）",
    "type": "Place"
   },
@@ -25302,10 +25332,10 @@
   },
   "9r2ms3": {
    "added": "2026-12-13",
-   "chars": 1746,
-   "hash": "5ee089c14f1f",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1747,
+   "hash": "751b513123ec",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "さくらプラザ（戸塚区民文化センター・戸塚区総合庁舎4F）",
    "type": "Place"
   },
@@ -26591,10 +26621,10 @@
   },
   "i7qzhl": {
    "added": "2026-12-04",
-   "chars": 1868,
-   "hash": "e8cd996f1971",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1876,
+   "hash": "7c5888d93f27",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "戸塚公会堂",
    "type": "Place"
   },
@@ -26654,10 +26684,10 @@
   },
   "id777t": {
    "added": "2026-11-14",
-   "chars": 1630,
-   "hash": "6fc93f7c300b",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1631,
+   "hash": "0df27857f700",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "アピタ戸塚店（戸塚駅東口）",
    "type": "ShoppingCenter"
   },
@@ -27249,10 +27279,10 @@
   },
   "lw2ofl": {
    "added": "2026-11-14",
-   "chars": 1737,
-   "hash": "f00f91b4e99c",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1738,
+   "hash": "285794d25b92",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "サクラス戸塚（戸塚駅西口）",
    "type": "ShoppingCenter"
   },
@@ -27267,10 +27297,10 @@
   },
   "lyq0w8": {
    "added": "2026-12-12",
-   "chars": 1794,
-   "hash": "9d0f2625d978",
-   "lastmod": "2026-12-14",
-   "links": 14,
+   "chars": 1802,
+   "hash": "64cad4f8a0aa",
+   "lastmod": "2026-12-15",
+   "links": 15,
    "name": "戸塚地区センター",
    "type": "CivicStructure"
   },
@@ -28689,10 +28719,10 @@
   },
   "vhrq7z": {
    "added": "2026-11-12",
-   "chars": 2101,
-   "hash": "ea98accce84c",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 2102,
+   "hash": "af3d6c078161",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "東急プラザ戸塚・トツカーナ（戸塚駅直結）",
    "type": "ShoppingCenter"
   },
@@ -28869,10 +28899,10 @@
   },
   "wno9v1": {
    "added": "2026-11-30",
-   "chars": 1823,
-   "hash": "700cf54cf065",
-   "lastmod": "2026-12-14",
-   "links": 20,
+   "chars": 1826,
+   "hash": "b040acaacce5",
+   "lastmod": "2026-12-15",
+   "links": 21,
    "name": "市営地下鉄 戸塚駅",
    "type": "Place"
   },
