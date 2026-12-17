@@ -786,6 +786,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 <h1>{E(b['n'])}の授乳室・おむつ替え・お湯</h1>
 <table class="bm"><thead><tr><th>場所</th><th>おむつ替え</th><th>授乳室</th><th>お湯</th><th>レンジ</th></tr></thead><tbody><tr><th>{E(short(b['n']))}</th>{mark(b.get('d'))}{mark(b.get('f'))}{mark(b.get('w'))}{mark(b.get('mw'))}</tr></tbody></table>
 <p class="legend">○ あり　× なし　？ 調べた範囲で確認できず</p>
+<h2>{"授乳室・おむつ替えの場所" if (b.get("d") or b.get("f")) else "場所"}{"と住所" if ad else ""}</h2>
 <table class="info"><tr><th>場所</th><td>{E(b.get('where'))}</td></tr><tr><th>エリア</th><td>{E(d['areas'].get(area, ''))}</td></tr>{addr_row}{('<tr><th>電子レンジ</th><td>' + E(b.get('mwText')) + '</td></tr>') if b.get('mwText') else ''}</table>
 {f'<ul class="chips">{ex}</ul>' if ex else ''}
 <p class="sum">{E(b.get('note'))}</p>
@@ -801,7 +802,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 {same_ev}
 {papa_html}
 {food_list(sx.get("food", []), sx.get("courts", [])) or far_food_html(sx.get("farFood", []))}
-{far_spots_html(sx.get("farSpots", []), spot_ids, "近くのほかのおむつ替え・授乳室（約1〜5km）")}
+{far_spots_html(sx.get("farSpots", []), spot_ids, "近くのほかのおむつ替え・授乳室（5km以内・近い順）")}
 {clothes_list(sx.get("clothes", []))}
 {(('<h2>近くのほかの赤ちゃん設備（約3km以内・近い順）</h2>' if _g else '<h2>同じエリアのほかの赤ちゃん設備</h2>') + matrix(near, spot_ids)) if near else ''}
 {near_ev_html}
@@ -1009,6 +1010,7 @@ ABOUT_BODY = """<p class="crumb"><a href="/">トップ</a> ＞ このサイト�
 <li>無料の遊び場（地区センターのプレイルーム・地域子育て支援拠点・こどもログハウス・プレイパークなど）と、区ごとの施設・公園。</li>
 <li>子連れで入りやすいお店（キッズメニュー・離乳食の持ち込み・ベビーチェアなど）、ベビー服・子ども服のお店、子連れで泊まれるホテル（ベビーベッド・添い寝など）。</li>
 </ul>
+<p>毎週金曜には、その週末のおでかけ5選を<a href="https://www.youtube.com/@kidstrip_yokohama" target="_blank" rel="noopener" data-act="sns" data-lab="youtube">YouTube</a>と<a href="https://www.instagram.com/kidstrip_yokohama/" target="_blank" rel="noopener" data-act="sns" data-lab="instagram">Instagram</a>の短い動画と、<a href="/line/" data-act="line" data-lab="このサイトについて">LINE</a>でも紹介しています。</p>
 <h2>情報の集め方</h2>
 <ul>
 <li>出典にするのは、①施設・お店・主催者の公式、②横浜市・区・神奈川県などの行政、③新聞・地域ニュース、④実際に行った人から直接聞いた情報（「利用者の情報」と書きます）です。</li>
