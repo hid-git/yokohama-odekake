@@ -69,7 +69,7 @@
 
 ## SNSの自動投稿（X・Instagram・LINE。利用者の希望、2026年12月6日）
 - `.github/workflows/social-post.yml`（GitHub Actions）が動かす。作業場所からは api.x.com・graph.instagram.com・api.line.me につながらないので、投稿は GitHub Actions だけで行う。
-  - **毎朝7:30（日本時間）**：X（`tools/x_post.py daily`）が、今日から6日以内に開かれる `limited` から1件を選んで紹介（週末・無料・予約なし・子ども向け・屋内を優先。`officialOnly`・`noShare`・その日が `stop` のものは選ばない。一度紹介したイベントは60日のあいだ選ばない）。続けて Instagram（`tools/ig_post.py daily`）が同じイベントをストーリーズに出す（画像はイベントのOG画像から1080x1920で作り、`social/ig/` に commit して raw.githubusercontent.com のアドレスで渡す）。
+  - **毎朝7:30（日本時間）**：X（`tools/x_post.py daily`）が、今日から6日以内に開かれる `limited` から1件を選んで紹介（週末・無料・予約なし・子ども向け・屋内を優先。2026年12月18日から、モール・赤レンガ・みなとみらい・動物園など人が集まる会場（`x_post.py` の `BIG`）とキャラクター・サンタなど（`CHARA`）を大きく優先し、地区センター・図書館・保育園など近所の人向けの会場（`LOCAL`）は後に回す。利用者の希望。新しい大きな会場・キャラクターが出てきたら言葉を足す。`officialOnly`・`noShare`・その日が `stop` のものは選ばない。一度紹介したイベントは60日のあいだ選ばない）。続けて Instagram（`tools/ig_post.py daily`）が同じイベントをストーリーズに出す（画像はイベントのOG画像から1080x1920で作り、`social/ig/` に commit して raw.githubusercontent.com のアドレスで渡す）。
   - **`js/data.js` の push**：`stop` に新しく足された日を、X と Instagram のストーリーズに「中止」の速報として出す。だから中止を見つけたら、いつもどおり `stop:{"12/13":"雨で中止"}` を足して push すれば速報が出る（理由の文は公式に合わせる。間違えるとそのままSNSに出るので、必ず公式で確かめてから）。
   - **金曜17:30**：LINE（`tools/line_post.py weekly`）が `social/weekly/その金曜の日付/line.txt` を友だち全員に配信（Messaging API の broadcast。送る前に今月の残り通数と友だち数を比べ、足りなければ送らずに止まる）。
   - **金曜18:30**：Instagram（`tools/ig_post.py reel`）が `social/weekly/その金曜の日付/reel.mp4` と `ig_caption.txt` でリールを投稿（動画は https://kidstrip.jp/social/weekly/…/reel.mp4 から渡す）。

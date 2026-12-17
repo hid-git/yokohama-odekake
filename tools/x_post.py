@@ -11,7 +11,7 @@
 投稿したものは tools/x_posted.json に残し、同じものを二度投稿しない。
 文はデータ（js/data.js）にあることだけで作る（推測しない）。
 """
-import base64, datetime as dt, hashlib, hmac, json, os, random, subprocess, sys, time, urllib.parse, urllib.request
+import base64, datetime as dt, hashlib, hmac, json, os, random, re, subprocess, sys, time, urllib.parse, urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -230,6 +230,22 @@ def save_state(st):
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
 
 
+# 人が多く集まる会場・キャラクター（サイトでもよく開かれる）を優先し、近所の人向けの会場は後に回す（利用者の希望、2026年12月18日）
+BIG = re.compile(r"赤レンガ|ワールドポーターズ|ランドマーク|MARK IS|クイーンズスクエア|みなとみらい東急|コレットマーレ|ハンマーヘッド|山下公園|大さん橋|横浜公園|BASEGATE|パシフィコ|グランモール|象の鼻|マリンタワー|中華街|"
+                 r"ららぽーと|トレッサ|ノースポート|モザイクモール|ソラトス|たまプラーザ テラス|ベイクォーター|そごう|高島屋|ジョイナス|ニュウマン|アソビル|キュービックプラザ|アピタテラス|南部市場|IKEA|"
+                 r"ズーラシア|野毛山動物園|金沢動物園|こどもの国|八景島|三溪園|アンパンマン|カップヌードル|宇宙科学館|原鉄道|人形の家|日産スタジアム|横浜アリーナ|Kアリーナ")
+CHARA = re.compile(r"パウ・?パトロール|レゴ|トーマス|プラレール|すみっコ|ポケモン|サンリオ|ブルーイ|ムーミン|ドラえもん|ディズニー|シナぷしゅ|マインクラフト|プリキュア|仮面ライダー|サンタ|出初式|花火")
+LOCAL = re.compile(r"地区センター|コミュニティハウス|コミュニティ・?スクール|ケアプラザ|子育て支援拠点|つどいの広場|保育園|図書館|区役所|公会堂|町内会館|自治会館|スポーツ会館|ログハウス|プレイパーク")
+
+
+def pull(e):
+    """集まりやすさの点。会場名（なければ題名）で決める。"""
+    v = f"{e.get('venue', '')} {e['t']}"
+    if LOCAL.search(v):
+        return 1 if CHARA.search(e["t"]) else -3
+    return (5 if BIG.search(v) else 0) + (2 if CHARA.search(e["t"]) else 0)
+
+
 def pick_daily(events, ids, today, posted_ids):
     cands = []
     for e in events:
@@ -250,6 +266,7 @@ def pick_daily(events, ids, today, posted_ids):
             sc += 1 if (e.get("age") or [99])[0] <= 2 else 0
             sc += 2 if (e.get("age") or [0, 99])[-1] <= 12 else 0   # 子ども向けのものを優先
             sc += 1 if e.get("place", "").startswith("屋内") else 0
+            sc += pull(e)
             cands.append((sc, random.random(), x, md, e))
             break
     cands.sort(key=lambda c: (-c[0], c[1]))
