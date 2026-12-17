@@ -9,3 +9,5 @@ GitHub Actions（`.github/workflows/social-post.yml`）が、その日の夕方�
 
 その金曜だけ止めたいときは、同じフォルダに `HOLD` という名前のファイルを置く。
 LINE VOOM の投稿は自動にできないので、今までどおり手で載せる。
+
+`youtube.txt` は YouTube ショートのタイトルと説明の控え（1行目がタイトル）。自動投稿はないので、利用者が手で載せる。

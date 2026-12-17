@@ -107,7 +107,9 @@ def build(spec, out):
     lst = []
     for i, d in enumerate(durs):
         v = os.path.join(tmp, f"v{i}.mp4")
-        vf = f"format=yuv420p,loop=-1:1,trim=duration={d},fade=t=in:st=0:d={FADE}:color=white,fade=t=out:st={d-FADE}:d={FADE}:color=white"
+        # 1枚目は白からのフェードを入れず、題名の画面からすぐ始める（投稿アプリのサムネイルが真っ白にならないように。2026年12月18日）
+        fin = "" if i == 0 else f"fade=t=in:st=0:d={FADE}:color=white,"
+        vf = f"format=yuv420p,loop=-1:1,trim=duration={d},{fin}fade=t=out:st={d-FADE}:d={FADE}:color=white"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", "30", "-i", os.path.join(tmp, f"s{i}.jpg"), "-vf", vf,
                         "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", "-r", "30", v + ".tmp.mp4"], check=True)
         os.rename(v + ".tmp.mp4", v)
