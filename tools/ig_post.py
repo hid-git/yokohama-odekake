@@ -212,7 +212,7 @@ def daily(events, ids, st, today):
                         ev, x = e, dd; break
             if ev: break
     if not ev:
-        c = X.pick_daily(events, ids, today, set(st["daily"].values()))
+        c = X.pick_daily(events, ids, today, set(st["daily"].values()), st)
         if not c:
             print("投稿できるイベントがない"); return False
         _, _, x, _, ev = c
@@ -289,7 +289,7 @@ def main():
         ch = reel(st, today)
     else:
         sys.exit("mode は daily / stop / reel / seed / refresh / image")
-    lim = (today - dt.timedelta(days=60)).isoformat()
+    lim = (today - dt.timedelta(days=330)).isoformat()
     st["daily"] = {k: v for k, v in st["daily"].items() if k >= lim}
     if ch:
         save_state(st)

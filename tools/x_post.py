@@ -246,9 +246,42 @@ def pull(e):
     return (5 if BIG.search(v) else 0) + (2 if CHARA.search(e["t"]) else 0)
 
 
-def pick_daily(events, ids, today, posted_ids):
+def base(t):
+    """題名から（ ）の中・年・月・回の数字を外した形。月ごと・年ごとに項目が分かれた同じ催しを見分ける。"""
+    t = re.sub(r"[（(].*?[）)]", "", t or "")
+    return re.sub(r"第?[0-9０-９]+(年|月|回|日)?|[\s　!！?？・〜~「」『』【】♪★☆]", "", t)
+
+
+def big_key(e):
+    m = BIG.search(f"{e.get('venue', '')} {e['t']}")
+    return m.group(0) if m else (e.get("venue") or "")[:8]
+
+
+def seen(events, ids, st, today):
+    """これまでに紹介したもの：同じ催しの名前（base＋会場）と、7日以内に紹介した会場。"""
+    names = dict(st.get("names", {}))
+    pages = json.loads((ROOT / "tools" / "pages.json").read_text(encoding="utf-8")).get("event", {})
+    by_id = {ids.get(e["t"]) or e["t"]: e for e in events}
+    bases, recent = set(), set()
+    for d, pid in st["daily"].items():
+        e = by_id.get(pid)
+        t = names.get(d) or (e and e["t"]) or pages.get(pid, {}).get("name")
+        if not t:
+            continue
+        b = base(t)
+        bases.add((b, big_key(e or {"t": t})))
+        bases.add((b, big_key({"t": t})))
+        if 0 <= (today - dt.date.fromisoformat(d)).days <= 7:
+            recent.add(big_key(e or {"t": t}))
+    return bases, recent
+
+
+def pick_daily(events, ids, today, posted_ids, st=None):
+    bases, recent = seen(events, ids, st, today) if st else (set(), set())
     cands = []
     for e in events:
+        if st and ((base(e["t"]), big_key(e)) in bases or (base(e["t"]), big_key({"t": e["t"]})) in bases):
+            continue  # 名前の月・年がちがうだけの同じ催しも、二度紹介しない
         if e.get("kind") != "limited" or e.get("officialOnly") or e.get("noShare"):
             continue
         if e["t"] in posted_ids or (ids.get(e["t"]) in posted_ids):
@@ -267,6 +300,7 @@ def pick_daily(events, ids, today, posted_ids):
             sc += 2 if (e.get("age") or [0, 99])[-1] <= 12 else 0   # 子ども向けのものを優先
             sc += 1 if e.get("place", "").startswith("屋内") else 0
             sc += pull(e)
+            sc -= 8 if big_key(e) in recent else 0     # 7日以内に紹介した会場は、ほかになければ
             cands.append((sc, random.random(), x, md, e))
             break
     cands.sort(key=lambda c: (-c[0], c[1]))
@@ -279,7 +313,7 @@ def daily(events, ids, st, today):
         print("今日はもう投稿済み:", st["daily"][key])
         return False
     posted = set(st["daily"].values())
-    c = pick_daily(events, ids, today, posted)
+    c = pick_daily(events, ids, today, posted, st)
     if not c:
         print("投稿できるイベントがない")
         return False
@@ -292,6 +326,7 @@ def daily(events, ids, st, today):
     text = fit(lines, None)  # ふだんの紹介はリンクなし（料金を抑えるため）
     if post(text):
         st["daily"][key] = ids.get(e["t"]) or e["t"]
+        st.setdefault("names", {})[key] = e["t"]
         return True
     return False
 
@@ -327,9 +362,11 @@ def main():
         ch = stops(events, ids, st, today, seed=True) or not STATE.exists()
     else:
         sys.exit("mode は daily / stop / seed")
-    # 古い記録は60日で消す
-    lim = (today - dt.timedelta(days=60)).isoformat()
-    st["daily"] = {k: v for k, v in st["daily"].items() if k >= lim}
+    # 記録は約1年残す（同じ催しを二度紹介しないため。1年たてば、次の年の同じ催しは紹介してよい）
+    lim = (today - dt.timedelta(days=330)).isoformat()
+    for k0 in ("daily", "names"):
+        if k0 in st:
+            st[k0] = {k: v for k, v in st[k0].items() if k >= lim}
     if ch:
         save_state(st)
 
