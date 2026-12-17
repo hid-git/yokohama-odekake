@@ -276,6 +276,70 @@ def seen(events, ids, st, today):
     return bases, recent
 
 
+_RANK = None
+
+
+def rank():
+    """サイトでこの7日によく見られたイベント（見た人の数）。記録のApps Scriptの ?rank=7 から。取れないときは空（今までどおり選ぶ）。"""
+    global _RANK
+    if _RANK is not None:
+        return _RANK
+    _RANK = {}
+    try:
+        m = re.search(r'const TRACK_URL = "(https://script\.google\.com/[^"]+)"', (ROOT / "js" / "data.js").read_text(encoding="utf-8"))
+        with urllib.request.urlopen(m.group(1) + "?rank=7", timeout=60) as r:
+            j = json.loads(r.read().decode())
+        for k, n in (j.get("ids") or []) + (j.get("names") or []):
+            _RANK[str(k)] = _RANK.get(str(k), 0) + int(n)
+        print(f"アクセスの順位：{len(_RANK)}件", file=sys.stderr)
+    except Exception as ex:  # 順位がなくても投稿は止めない
+        print("アクセスの順位は取れなかった（今までどおり選ぶ）:", type(ex).__name__, file=sys.stderr)
+    return _RANK
+
+
+def popular(e, ids):
+    n = rank().get(ids.get(e["t"]), 0) + rank().get(e["t"], 0)
+    return min(6, 1 + n // 2) if n >= 2 else 0
+
+
+LONG_DAYS = (1, 3)  # 火・木は、何週間も続くもの（赤レンガのスケートなど）から選ぶ（利用者の希望、2026年12月18日）
+
+
+def period_end(e, today):
+    """会期のある ongoing の最後の日。会期の中でなければ None。長すぎるもの（半年より長い）は催しとみなさない。"""
+    m = re.match(r"(?:(\d{4})/)?(\d{1,2})/(\d{1,2})〜(?:(\d{4})/)?(\d{1,2})/(\d{1,2})", e.get("period") or "")
+    if not m:
+        return None
+    y1, m1, d1, y2, m2, d2 = m.groups()
+    try:
+        a = dt.date(int(y1), int(m1), int(d1)) if y1 else to_date(f"{m1}/{d1}", today)
+        b = dt.date(int(y2), int(m2), int(d2)) if y2 else dt.date(a.year + (int(m2) < a.month), int(m2), int(d2))
+    except ValueError:
+        return None
+    return b if a <= today < b and (b - a).days <= 183 else None
+
+
+def pick_long(events, ids, today, posted_ids, st):
+    bases, recent = seen(events, ids, st, today)
+    cands = []
+    for e in events:
+        end = period_end(e, today) if e.get("kind") == "ongoing" else None
+        if not end or e.get("officialOnly") or e.get("noShare") or e.get("stop") or f"{today.month}/{today.day}" in (e.get("closed") or []):
+            continue
+        if ids.get(e["t"]) in posted_ids or e["t"] in posted_ids or (base(e["t"]), big_key(e)) in bases or (base(e["t"]), big_key({"t": e["t"]})) in bases:
+            continue
+        if pull(e) < 5:  # 大きな会場のものだけ
+            continue
+        txt = " ".join(str(e.get(k) or "") for k in ("period", "time", "tip"))
+        if re.search(WEEK[today.weekday()] + r"[^。／]{0,12}休", txt) or re.search(r"土日|平日だけ|の平日", (e.get("period") or "") + e["t"]):
+            continue  # その曜日が休みのもの・曜日が決まっているものは「開催中」と出さない
+        sc = pull(e) + popular(e, ids) + (2 if (end - today).days <= 14 else 0) + (1 if e.get("price") == "free" else 0)
+        sc -= 8 if big_key(e) in recent else 0
+        cands.append((sc, random.random(), end, None, e))
+    cands.sort(key=lambda c: (-c[0], c[1]))
+    return cands[0] if cands and cands[0][0] > 0 else None
+
+
 def pick_daily(events, ids, today, posted_ids, st=None):
     bases, recent = seen(events, ids, st, today) if st else (set(), set())
     cands = []
@@ -299,7 +363,7 @@ def pick_daily(events, ids, today, posted_ids, st=None):
             sc += 1 if (e.get("age") or [99])[0] <= 2 else 0
             sc += 2 if (e.get("age") or [0, 99])[-1] <= 12 else 0   # 子ども向けのものを優先
             sc += 1 if e.get("place", "").startswith("屋内") else 0
-            sc += pull(e)
+            sc += pull(e) + popular(e, ids)
             sc -= 8 if big_key(e) in recent else 0     # 7日以内に紹介した会場は、ほかになければ
             cands.append((sc, random.random(), x, md, e))
             break
@@ -313,13 +377,14 @@ def daily(events, ids, st, today):
         print("今日はもう投稿済み:", st["daily"][key])
         return False
     posted = set(st["daily"].values())
-    c = pick_daily(events, ids, today, posted, st)
+    c = pick_long(events, ids, today, posted, st) if today.weekday() in LONG_DAYS else None
+    c = c or pick_daily(events, ids, today, posted, st)
     if not c:
         print("投稿できるイベントがない")
         return False
     _, _, x, md, e = c
     when = "今日" if x == today else ("あした" if (x - today).days == 1 else "")
-    head = f"📅 {when}{label(x)} {e['t']}"
+    head = f"📅 {when}{label(x)} {e['t']}" if md else f"📅 開催中（{label(x)}まで） {e['t']}"
     price = "無料" if e.get("price") == "free" else short(e.get("priceText"), 14)
     info = "・".join(filter(None, [e.get("ward"), price, age_short(e.get("ageText"), 14)]))
     lines = [head, info, short_sent(e.get("sum"), 70)]
@@ -356,6 +421,9 @@ def main():
     events, ids, st = load_events(), event_ids(), load_state()
     if mode == "daily":
         ch = daily(events, ids, st, today)
+        if ch:
+            save_state(st)  # 先に残す（このあとで失敗しても二重に投稿しないように）
+        ch = stops(events, ids, st, today) or ch  # 順番待ちで消えた速報があれば、ここで拾う（同じプロセスで：トークンは1回しか使えないため）
     elif mode == "stop":
         ch = stops(events, ids, st, today)
     elif mode == "seed":

@@ -97,7 +97,35 @@ function stationArea_(name) {
   return res;
 }
 
-function doGet() { return out_("ok"); }
+// ?rank=7 で、この7日によく見られたイベントの順位を返す（Xの毎朝の紹介が、人気のイベントを選ぶのに使う。2026年12月18日）
+// 出すのはイベントのID・名前と、見た人の数だけ（訪問者ID・端末・地域などは出さない）。2人以上が見たものだけ
+function doGet(e) {
+  const days = Math.min(30, Number(e && e.parameter && e.parameter.rank) || 0);
+  if (!days) return out_("ok");
+  const cache = CacheService.getScriptCache(), key = "rank" + days, saved = cache.get(key);
+  if (saved) return ContentService.createTextOutput(saved).setMimeType(ContentService.MimeType.JSON);
+  let body;
+  try { body = JSON.stringify(rank_(days)); cache.put(key, body, 3600); } catch (err) { body = JSON.stringify({ ok: 0 }); }
+  return ContentService.createTextOutput(body).setMimeType(ContentService.MimeType.JSON);
+}
+function rank_(days) {
+  const ss = SpreadsheetApp.getActive(), now = new Date(), from = new Date(now.getTime() - days * 864e5);
+  const since = Utilities.formatDate(from, TZ, "yyyy-MM-dd");
+  const months = [...new Set([Utilities.formatDate(from, TZ, "yyyy-MM"), Utilities.formatDate(now, TZ, "yyyy-MM")])];
+  const ids = {}, names = {};
+  const add = (o, k, vid) => { if (k && vid) (o[k] = o[k] || {})[vid] = 1; };
+  months.forEach(m => {
+    const sh = ss.getSheetByName(m); if (!sh) return;
+    sh.getDataRange().getValues().slice(1).forEach(r => {
+      if (dayOf_(r[0]) < since || rowKind_(r) !== "人") return;
+      const p = /^event\/([0-9a-z-]+)\//.exec(String(r[8] || ""));
+      if (p) add(ids, p[1], r[7]);                                             // 個別ページを見た人
+      else if (/^(公式サイト|予約ページ|経路検索)$/.test(r[1])) add(names, String(r[3] || "").slice(0, 200), r[7]); // トップの一覧から公式・予約・経路を開いた人
+    });
+  });
+  const top = o => Object.keys(o).map(k => [k, Object.keys(o[k]).length]).filter(x => x[1] >= 2).sort((a, b) => b[1] - a[1]).slice(0, 80);
+  return { ok: 1, days: days, ids: top(ids), names: top(names) };
+}
 function out_(t) { return ContentService.createTextOutput(t); }
 
 function monthSheet_(name) {
