@@ -863,7 +863,7 @@ const SPOT_ADDR = {
   "宮ノ前テラス（中田・公園のとなりのカフェ）": { ward:"泉区", st:"中田東4-59-41", src:"https://miyanomaesutoro.amebaownd.com/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "ラボ・パーティ 中田北（柳下パーティ）": { ward:"泉区", st:"中田北1-28-3", src:"http://www.labo-party.jp/hiroba/space/yagichi", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "立場地区センター（泉区）": { ward:"泉区", st:"中田北1-9-14", src:"https://tateba-c.com", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
-  "SCHフッボルエスタディオ横浜（サッカースクール）": { ward:"泉区", st:"和泉町3255", src:"http://www.sch-futbol.com", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
+  "SCHフッボルエスタディオ横浜（サッカースクール）": { ward:"泉区", st:"和泉町3255", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "いこいの家（いずみ中央・地区社協のカフェ）": { ward:"泉区", st:"和泉中央北4-1-8", src:"https://pamatoco.city.yokohama.lg.jp/ctz/hamahugDetail", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "いずみ中央地域ケアプラザ（泉区）": { ward:"泉区", st:"和泉中央北5-14-1", src:"http://www.hama-wel.or.jp/office/izumityuuou/index.html", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
   "都岡地区センター（旭区）": { ward:"旭区", st:"今宿西町292-2", src:"http://www.asahikushisetsukyoukai.jp/tsuoka/", via:"パマトコのハマハグのページ（利用者が送った画面、2026年12月12日）", checked:"2026-12-12" },
