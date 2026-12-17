@@ -185,7 +185,7 @@
 
 ## プレイパーク（市の一覧にあってサイトにないもの。2026年12月5日）
 - まかどの森プレイパーク（中区・間門小学校の中段運動場、月2回の土日・11〜16時。日程はInstagram・Facebookだけ。ブログは更新終了）
-- あざみ野西公園プレイパーク（青葉区、毎月最終の土曜か日曜・11〜15時・雨天中止。どちらの日かはInstagram https://www.instagram.com/playpark.azaminonishi/ だけ）
+- あざみ野西公園プレイパーク（青葉区、毎月最終の土曜か日曜・11〜15時・雨天中止。どちらの日かはInstagram https://www.instagram.com/playpark.azaminonishi/ だけ）／12/20（日）は利用者が送った画面で載せた（12/18）。1月以降の日はInstagramで
 - 桂山公園プレイパーク（栄区・桂山公園／上郷六反町公園、不定期。Facebook https://www.facebook.com/katsurayama.pp ）
 - どれも日にちがInstagram・Facebookにしか出ないので、利用者が画面を送ってくれたら載せる。出典：横浜にプレイパークを創ろうネットワーク「横浜市内プレイパーク一覧」
 
