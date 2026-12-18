@@ -68,11 +68,44 @@ def weighted_len(s):
 NOLINK = "くわしくはプロフィールのリンクから"
 
 
-def fit(lines, url, limit=280):
+# 会場・まちの名前のハッシュタグ（その場所で探している人に見つかるように。利用者の希望、2026年12月19日）。
+# 上から順に、会場名・題名に合ったものを最大2つ。合わなければ区の名前（#港北区 など）。
+PLACE_TAGS = [
+    (r"赤レンガ", "#横浜赤レンガ倉庫"), (r"ワールドポーターズ", "#横浜ワールドポーターズ"), (r"ランドマーク", "#ランドマークプラザ"),
+    (r"MARK IS", "#MARKISみなとみらい"), (r"クイーンズスクエア", "#クイーンズスクエア横浜"), (r"コレットマーレ", "#コレットマーレ"),
+    (r"ハンマーヘッド", "#横浜ハンマーヘッド"), (r"山下公園", "#山下公園"), (r"大さん橋", "#大さん橋"), (r"横浜公園", "#横浜公園"),
+    (r"BASEGATE", "#BASEGATE横浜関内"), (r"パシフィコ", "#パシフィコ横浜"), (r"象の鼻", "#象の鼻テラス"), (r"マリンタワー", "#横浜マリンタワー"),
+    (r"中華街", "#横浜中華街"), (r"ららぽーと", "#ららぽーと横浜"), (r"トレッサ", "#トレッサ横浜"), (r"ノースポート", "#ノースポートモール"),
+    (r"モザイクモール", "#モザイクモール港北"), (r"ソラトス", "#ゆめが丘ソラトス"), (r"たまプラーザ", "#たまプラーザ"),
+    (r"ベイクォーター", "#横浜ベイクォーター"), (r"アピタテラス", "#アピタテラス横浜綱島"), (r"アソビル", "#アソビル"),
+    (r"ズーラシア", "#ズーラシア"), (r"野毛山動物園", "#野毛山動物園"), (r"金沢動物園", "#金沢動物園"), (r"こどもの国", "#こどもの国"),
+    (r"八景島", "#八景島シーパラダイス"), (r"三溪園", "#三溪園"), (r"アンパンマン", "#横浜アンパンマンこどもミュージアム"),
+    (r"カップヌードル", "#カップヌードルミュージアム"), (r"宇宙科学館", "#はまぎんこども宇宙科学館"), (r"原鉄道", "#原鉄道模型博物館"),
+    (r"日産スタジアム", "#日産スタジアム"), (r"横浜アリーナ", "#横浜アリーナ"),
+    (r"みなとみらい|グランモール|MMテラス|シンフォステージ", "#みなとみらい"), (r"関内|馬車道|伊勢佐木", "#関内"),
+    (r"元町", "#元町"), (r"新横浜", "#新横浜"), (r"センター北|センター南", "#センター北"), (r"横浜駅|高島屋|そごう|ジョイナス|ニュウマン|スカイビル", "#横浜駅"),
+]
+
+
+def place_tags(e, n=2):
+    import re as _re
+    v = f"{e.get('venue', '')} {e.get('t', '')}"
+    out = []
+    for pat, tag in PLACE_TAGS:
+        if _re.search(pat, v) and tag not in out:
+            out.append(tag)
+        if len(out) >= n:
+            break
+    if not out and e.get("ward"):
+        out.append("#" + e["ward"])
+    return " ".join(out)
+
+
+def fit(lines, url, limit=280, extra=""):
     """lines を上から入るだけ入れ、最後に URL（なければ NOLINK の一言）とタグ。入らない行は短くする。
     X の API はリンク付きの投稿が1回0.20ドル、リンクなしが0.015ドルなので、ふだんの紹介はリンクなし、
     中止の速報だけリンク付きにしている（利用者の方針、2026年12月6日）。本文に kidstrip.jp などのドメインも書かない（リンクとみなされるため）。"""
-    tail = f"\n{url or NOLINK}\n{TAGS}"
+    tail = f"\n{url or NOLINK}\n{TAGS}" + (f" {extra}" if extra else "")
     if not url:  # リンクなしの投稿では、文の中のドメイン（例：xxx.com・xxx.jp）も消す
         import re
         lines = [re.sub(r"(https?://)?[A-Za-z0-9.-]+\.(jp|com|net|org|info|io|me|tv|co)(/\S*)?", "", ln).strip() for ln in lines]
@@ -388,7 +421,7 @@ def daily(events, ids, st, today):
     price = "無料" if e.get("price") == "free" else short(e.get("priceText"), 14)
     info = "・".join(filter(None, [e.get("ward"), price, age_short(e.get("ageText"), 14)]))
     lines = [head, info, short_sent(e.get("sum"), 70)]
-    text = fit(lines, None)  # ふだんの紹介はリンクなし（料金を抑えるため）
+    text = fit(lines, None, extra=place_tags(e))  # ふだんの紹介はリンクなし（料金を抑えるため）
     if post(text):
         st["daily"][key] = ids.get(e["t"]) or e["t"]
         st.setdefault("names", {})[key] = e["t"]
