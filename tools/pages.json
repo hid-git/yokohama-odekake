@@ -8236,6 +8236,15 @@
    "name": "こどもの国 秋の自然つめあわせ（木の実の宝箱づくり）",
    "type": "TouristAttraction"
   },
+  "1ybn4aq": {
+   "added": "2026-12-18",
+   "chars": 1178,
+   "hash": "1669b8d7464e",
+   "lastmod": "2026-12-18",
+   "links": 8,
+   "name": "JR東日本 トレインスタンプラリー2027（横浜駅にも「サフィール踊り子」のスタンプ）",
+   "type": "TouristAttraction"
+  },
   "1yc15w4": {
    "added": "2026-12-17",
    "chars": 1889,
@@ -16875,7 +16884,7 @@
  "gakudo": {
   "area/": {
    "chars": 2744,
-   "hash": "5dadb9f24738",
+   "hash": "8f41523f819b",
    "lastmod": "2026-12-18",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -16978,10 +16987,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 13913,
-   "hash": "72483952e0f4",
+   "chars": 14031,
+   "hash": "b595749e9f15",
    "lastmod": "2026-12-18",
-   "links": 88,
+   "links": 89,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -17203,7 +17212,7 @@
   },
   "matome/": {
    "chars": 1178,
-   "hash": "50fe38043bb8",
+   "hash": "91c77a349a74",
    "lastmod": "2026-12-18",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -17250,10 +17259,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 123589,
-   "hash": "c46e13bd213f",
+   "chars": 123862,
+   "hash": "9a83f49625a9",
    "lastmod": "2026-12-18",
-   "links": 855,
+   "links": 856,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -18402,6 +18411,7 @@
   "1xww32q": "6f78ffd54b68",
   "1y050vj": "05632ce75be1",
   "1yapjhp": "bea2ab37a0dc",
+  "1ybn4aq": "6698897ba823",
   "1yc15w4": "26326a09f621",
   "1yck6o9": "7e8346139570",
   "1yg1iyd": "fc23e53f22eb",
