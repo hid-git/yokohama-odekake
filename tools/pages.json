@@ -5887,8 +5887,8 @@
   },
   "1okmc70": {
    "added": "2026-11-14",
-   "chars": 2676,
-   "hash": "bb82a61896f6",
+   "chars": 2831,
+   "hash": "7c63d7cb4716",
    "lastmod": "2026-12-18",
    "links": 24,
    "name": "クイーンズスクエア横浜クリスマス2026（音と光のショータイム）",
@@ -15127,6 +15127,15 @@
    "name": "ほどっこひろば（ほどがや地区センター）",
    "type": "TouristAttraction"
   },
+  "skoasv": {
+   "added": "2026-12-18",
+   "chars": 3069,
+   "hash": "b1613af17d1c",
+   "lastmod": "2026-12-18",
+   "links": 24,
+   "name": "「文豪ストレイドッグス」ヨコハマ降誕祭2026 デジタルスタンプラリー（山下公園・赤レンガなど6か所）",
+   "type": "TouristAttraction"
+  },
   "sly695": {
    "added": "2026-12-05",
    "chars": 2084,
@@ -16938,7 +16947,7 @@
  "gakudo": {
   "area/": {
    "chars": 2744,
-   "hash": "e85d2fe5603b",
+   "hash": "08e6f0cb4d29",
    "lastmod": "2026-12-18",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -17033,10 +17042,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 19028,
-   "hash": "3c5bab3b7a3d",
+   "chars": 19155,
+   "hash": "05ba5f935bf6",
    "lastmod": "2026-12-18",
-   "links": 79,
+   "links": 80,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -17266,7 +17275,7 @@
   },
   "matome/": {
    "chars": 1178,
-   "hash": "403be2a6f60a",
+   "hash": "40213d12e28e",
    "lastmod": "2026-12-18",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -17313,10 +17322,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 124329,
-   "hash": "f04966b8b734",
+   "chars": 124582,
+   "hash": "042538e261ec",
    "lastmod": "2026-12-18",
-   "links": 857,
+   "links": 858,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -19051,6 +19060,7 @@
   "sez85v": "b378b906c919",
   "sgdnfi": "dc3844b384ae",
   "sgh58o": "371cdfdfdb5d",
+  "skoasv": "1b06c8847527",
   "snh40y": "73840eb84946",
   "sobd14": "b8031544fd13",
   "sr1yzz": "7ffffd7b40f9",
