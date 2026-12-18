@@ -7,7 +7,7 @@
   出力：social/daily/日付/short.mp4・youtube.txt（タイトルと説明）と social/daily/latest.json（https://kidstrip.jp/yt/ が読む）。
   7日より前のフォルダは消す（リポジトリが重くならないように）。
 作り：最初の1枚で「いつ・どこ・何」が大きく分かる形（ショートは最初の1〜2秒で見続けるかが決まるため）。
-  ①題名の画面 3.2秒 → ②くわしく（OG画像・場所・時間・料金）4.8秒 → ③最後の画面 2.8秒。どれもゆっくり寄る動き。
+  ①題名の画面 3.2秒 → ②くわしく（OG画像・場所・時間・料金）4.8秒 → ③最後の画面 2.8秒。動きは付けない（揺れて見えるため）。
 文はすべて js/data.js の内容から（推測しない）。BGM は tools/short/bgm.py（自作の曲）。
 """
 import datetime as dt, json, os, shutil, subprocess, sys, tempfile
@@ -173,12 +173,11 @@ def render(frames, out):
     parts = []
     for i, (im, dur) in enumerate(zip(frames, DURS)):
         jp = tmp / f"f{i}.jpg"; im.save(jp, quality=92)
-        n = int(dur * 30)
-        # ゆっくり寄る（1.00→1.035倍）。最初の画面は白からのフェードを入れない（サムネイルが白くならないように）
-        z = f"zoompan=z='1+0.035*on/{n}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d={n}:s={W}x{H}:fps=30"
-        fade = f",fade=t=out:st={dur - 0.25}:d=0.25:color=white" + ("" if i == 0 else ",fade=t=in:st=0:d=0.2:color=white")
+        # 動きは付けない（ゆっくり寄る動きは細かく揺れて見え、気持ち悪いと利用者から。2026年12月19日）。
+        # 最初の画面は白からのフェードを入れない（サムネイルが白くならないように）
+        fade = f"fade=t=out:st={dur - 0.25}:d=0.25:color=white" + ("" if i == 0 else ",fade=t=in:st=0:d=0.2:color=white")
         v = tmp / f"v{i}.mp4"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str(jp), "-vf", f"scale=1188:2112,{z}{fade},format=yuv420p",
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str(jp), "-vf", f"{fade},format=yuv420p",
                         "-t", str(dur), "-c:v", "libx264", "-crf", "24", "-preset", "veryfast", "-r", "30", str(v)], check=True)
         parts.append(f"file '{v}'")
     (tmp / "list.txt").write_text("\n".join(parts))
