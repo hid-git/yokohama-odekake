@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>今日のショート（KidsTrip・作業用）</title>
+<!-- 毎日のYouTubeショートを載せるための作業用ページ（利用者だけが使う。noindex）。
+     tools/short/make_daily.py が毎朝 social/daily/日付/ に動画と文を作り、social/daily/latest.json に書く。2026年12月19日 -->
+<style>
+body{font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;margin:0;padding:16px;background:#fff9f0;color:#23303f;line-height:1.6}
+h1{font-size:20px;margin:0 0 8px}
+.sub{color:#6b7785;font-size:14px;margin-bottom:14px}
+video{width:100%;max-width:360px;display:block;margin:0 auto 12px;border-radius:12px;background:#000}
+.btn{display:block;width:100%;box-sizing:border-box;text-align:center;padding:14px;margin:8px 0;border-radius:12px;border:0;font-size:17px;font-weight:700;text-decoration:none;cursor:pointer}
+.dl{background:#3a7bd5;color:#fff}.cp{background:#fff;color:#3a7bd5;border:2px solid #3a7bd5}.yt{background:#e33;color:#fff}
+pre{white-space:pre-wrap;background:#fff;border-radius:10px;padding:12px;font-size:14px;border:1px solid #e3d9cc}
+.steps{font-size:14px;background:#fff;border-radius:10px;padding:10px 14px;border:1px solid #e3d9cc}
+.ok{color:#2f9e6e;font-weight:700;text-align:center;min-height:1.6em}
+</style>
+</head>
+<body>
+<h1>📱 今日のYouTubeショート</h1>
+<div class="sub" id="info">読み込み中…</div>
+<video id="v" controls playsinline></video>
+<a class="btn dl" id="dl" download>① 動画を保存する</a>
+<button class="btn cp" data-k="title">② タイトルをコピー</button>
+<pre id="title"></pre>
+<button class="btn cp" data-k="desc">③ 説明をコピー</button>
+<pre id="desc"></pre>
+<div class="ok" id="ok"></div>
+<a class="btn yt" href="https://studio.youtube.com/" target="_blank" rel="noopener">④ YouTube Studio を開く</a>
+<div class="steps">
+載せるとき：公開・「いいえ、子ども向けではありません」・場所は横浜市。<br>
+夕方〜夜（あしたの予定を考える時間）に載せる。<br>
+動画は「あした」のイベント。毎朝7時ごろに新しくなります。
+</div>
+<script>
+var D={};
+fetch('/social/daily/latest.json?'+Date.now()).then(function(r){return r.json()}).then(function(j){
+  D=j;
+  document.getElementById('info').textContent=j.date+' 作成｜'+j.event;
+  var v=document.getElementById('v'); v.src=j.video; v.poster=j.cover;
+  var a=document.getElementById('dl'); a.href=j.video; a.setAttribute('download','kidstrip_'+j.date+'.mp4');
+  document.getElementById('title').textContent=j.title;
+  document.getElementById('desc').textContent=j.desc;
+}).catch(function(){document.getElementById('info').textContent='まだ今日の動画がありません'});
+document.querySelectorAll('.cp').forEach(function(b){b.onclick=function(){
+  var t=D[b.dataset.k]||''; var ok=document.getElementById('ok');
+  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){ok.textContent='コピーしました'},function(){ok.textContent='長押しで選んでコピーしてください'});
+}});
+</script>
+</body>
+</html>

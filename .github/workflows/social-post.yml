@@ -1,5 +1,5 @@
 # KidsTrip の SNS 自動投稿（X・Instagram・LINE）。くわしくは CLAUDE.md の「SNSの自動投稿」。
-#   毎朝 6:37〜8:17（日本時間。最初に動いた1回だけ）  X：イベント紹介1件 → Instagram：同じイベントのストーリーズ
+#   毎朝 6:37〜8:17（日本時間。最初に動いた1回だけ）  X：イベント紹介1件 → Instagram：同じイベントのストーリーズ → YouTubeショート用の動画を作るだけ（あしたのイベント。https://kidstrip.jp/yt/）
 #   js/data.js の push     X・Instagram：新しく足された中止（stop）の速報
 #   金曜 17:30            LINE：social/weekly/金曜の日付/line.txt を友だち全員に配信
 #   金曜 18:30            Instagram：social/weekly/金曜の日付/reel.mp4 と ig_caption.txt でリール
@@ -97,6 +97,15 @@ jobs:
       - name: Instagram stories
         if: vars.IG_PAUSE != '1' && env.IG_TOKEN != '' && contains(fromJSON('["daily","stop","seed"]'), steps.t.outputs.task)
         run: python3 tools/ig_post.py ${{ steps.t.outputs.task }}
+      - name: YouTube daily short (make only)
+        # あしたのイベント1件の縦動画を作り、social/daily/ に置く。載せるのは利用者が手で（https://kidstrip.jp/yt/）。2026年12月19日
+        if: vars.YT_PAUSE != '1' && steps.t.outputs.task == 'daily'
+        run: |
+          D=$(TZ=Asia/Tokyo date +%F)
+          if [ -f "social/daily/$D/short.mp4" ]; then echo "今日の動画はもうある"; exit 0; fi
+          sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-cjk ffmpeg >/dev/null
+          python3 -m pip install -q pillow numpy scipy
+          python3 tools/short/make_daily.py "$D" || echo "動画を作れなかった（投稿には影響なし）"
       - name: LINE weekly
         if: vars.LINE_PAUSE != '1' && steps.t.outputs.task == 'line'
         run: python3 tools/line_post.py weekly
@@ -121,7 +130,8 @@ jobs:
       - name: Save what was posted
         if: always()
         run: |
-          for f in tools/x_posted.json tools/ig_posted.json tools/line_sent.json tools/social_status.json; do [ -f "$f" ] && git add "$f"; done
+          for f in tools/x_posted.json tools/ig_posted.json tools/line_sent.json tools/social_status.json tools/yt_picked.json; do [ -f "$f" ] && git add "$f"; done
+          [ -d social/daily ] && git add -A social/daily
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=kidstrip-bot -c user.email=info@kidstrip.jp commit -q -m "SNSに投稿した記録を更新（自動）"
           for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 5; done
