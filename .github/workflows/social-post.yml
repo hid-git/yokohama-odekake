@@ -104,7 +104,7 @@ jobs:
           D=$(TZ=Asia/Tokyo date +%F)
           if [ -f "social/daily/$D/short.mp4" ]; then echo "今日の動画はもうある"; exit 0; fi
           sudo apt-get -qq update && sudo apt-get -qq install -y fonts-noto-cjk ffmpeg >/dev/null
-          python3 -m pip install -q pillow numpy scipy
+          python3 -m pip install -q pillow numpy scipy budoux
           python3 tools/short/make_daily.py "$D" || echo "動画を作れなかった（投稿には影響なし）"
       - name: LINE weekly
         if: vars.LINE_PAUSE != '1' && steps.t.outputs.task == 'line'

@@ -37,7 +37,13 @@ def wrap(d, text, font, width, max_lines):
         if ch == "\n":
             lines.append(cur); cur = ""; continue
         if d.textlength(cur + ch, font=font) > width and ch not in "、。）」』・…ーっゃゅょ":
-            lines.append(cur); cur = ch
+            # 「9:30」「17:00」「Room201」のような英数字のかたまりは途中で切らず、かたまりごと次の行へ
+            import re as _re
+            m = _re.search(r"[0-9A-Za-z:.,/]+$", cur)
+            if m and _re.match(r"[0-9A-Za-z:.,/]", ch) and m.start() > 0:
+                lines.append(cur[:m.start()]); cur = cur[m.start():] + ch
+            else:
+                lines.append(cur); cur = ch
         else:
             cur += ch
     if cur:
@@ -48,14 +54,95 @@ def wrap(d, text, font, width, max_lines):
     return lines
 
 
-def fit_title(d, t, width, sizes=(124, 112, 100, 90, 80, 72), max_lines=4):
+def phrases(t):
+    """題名を意味のまとまりに分ける（BudouX。「キッズわくわく／クリスマス抽選会」のように、単語の途中で改行しないため。2026年12月19日）。
+    空白でまず分け、「わくわく」「もこもこ」のようなくり返しの言葉は分けない。BudouX がなければ1字ずつ。"""
+    import re as _re
+    try:
+        import budoux
+        P = budoux.load_default_japanese_parser()
+    except Exception:
+        return list(t)
+    out = []
+    for ch in t.split(" "):
+        if not ch:
+            continue
+        ps = list(P.parse(ch))
+        spans = [(m.start(), m.end()) for m in _re.finditer(r"([ぁ-ゖァ-ヺ]{2})\1", ch)]
+        merged = True
+        while merged:
+            merged = False; pos = 0
+            for i in range(len(ps) - 1):
+                pos += len(ps[i])
+                if any(a < pos < b for a, b in spans):
+                    ps[i:i + 2] = [ps[i] + ps[i + 1]]; merged = True; break
+        ps[-1] += " "
+        out += ps
+    if out:
+        out[-1] = out[-1].rstrip()
+    return out
+
+
+def wrap_phrases(d, t, font, width, info=None):
+    """意味のまとまりごとに行に詰める。1つのまとまりが1行に入らないときは、ひらがな・漢字とカタカナの境目、それでもだめなら字で切る。"""
+    import re as _re
+    lines, cur = [], ""
+    for ph in phrases(t):
+        if d.textlength((cur + ph).rstrip(), font=font) <= width:
+            cur += ph; continue
+        if cur.strip():
+            lines.append(cur.rstrip()); cur = ""
+        if d.textlength(ph.rstrip(), font=font) <= width:
+            cur = ph; continue
+        for piece in [x for x in _re.split(r"(?<=[ぁ-ん一-龥])(?=[ァ-ヴー]{2,})", ph) if x]:
+            if d.textlength((cur + piece).rstrip(), font=font) <= width:
+                cur += piece; continue
+            if cur.strip():
+                lines.append(cur.rstrip()); cur = ""
+            if d.textlength(piece.rstrip(), font=font) <= width:
+                cur = piece
+            else:
+                sub = wrap(d, piece, font, width, 99)
+                lines += sub[:-1]; cur = sub[-1]
+                if info is not None:
+                    info["split"] = True   # まとまりの途中で切った
+    if cur.strip():
+        lines.append(cur.rstrip())
+    return lines
+
+
+def fit_lines(d, text, font, width, max_lines):
+    """max_lines に入らないときは「…」で切らず、入る範囲の最後の区切り（、。／・）で切る。かっこが開いたままなら閉じる。"""
+    ls = wrap(d, text, font, width, 99)
+    if len(ls) <= max_lines:
+        return ls
+    room = "".join(ls[:max_lines])
+    cut = max(room.rfind(c) for c in "、。／")
+    if cut >= 6:
+        t = room[:cut]
+    else:
+        t = room[:-1]
+    if t.count("（") > t.count("）"):
+        t += "）"
+    ls = wrap(d, t, font, width, 99)
+    while len(ls) > max_lines:   # 閉じかっこで1行あふれたら少し削る
+        t = t[:-2] + ("）" if t.endswith("）") else "")
+        ls = wrap(d, t, font, width, 99)
+    return ls
+
+
+def fit_title(d, t, width, sizes=(124, 112, 100, 90, 80, 72, 66, 60), max_lines=4):
     # 最後の行が2〜3字だけ残る（「てくる」など）のを避け、ひとつ小さい字にする
     for s in sizes:
-        ls = wrap(d, t, F(s), width, 99)
-        if len(ls) <= max_lines and (len(ls) == 1 or len(ls[-1]) >= 5 or s == sizes[-1]):
+        info = {}
+        ls = wrap_phrases(d, t, F(s), width, info)
+        widest = max(d.textlength(ln, font=F(s)) for ln in ls)   # 行の終わりの禁則で幅をこえた行がないか
+        if info.get("split") and s != sizes[-1]:
+            continue   # まとまりの途中で切れるなら、ひとつ小さい字にする
+        if len(ls) <= max_lines and widest <= width and (len(ls) == 1 or len(ls[-1]) >= 3 or s == sizes[-1]):
             return s, ls
     s = sizes[-1]
-    return s, wrap(d, t, F(s), width, max_lines)
+    return s, wrap_phrases(d, t, F(s), width)[:max_lines]
 
 
 def split_title(t):
@@ -93,7 +180,7 @@ def frame1(e, when, acc):
     d.text((W // 2, 150), when, font=F(104), fill="white", anchor="mm")
     d.text((W // 2, 272), f"横浜・{e.get('ward', '')}", font=F(64), fill="white", anchor="mm")
     title, venue = split_title(e["t"])
-    s, ls = fit_title(d, title, W - 170)
+    s, ls = fit_title(d, title, W - 200)
     vls = wrap(d, venue, F(54, False), W - 160, 2) if venue else []
     cs = chips(e)
     total = len(ls) * int(s * 1.28) + len(vls) * 82 + (154 if cs else 0)
@@ -125,26 +212,30 @@ def frame2(e, pid, acc, asof):
         o = Image.open(og).convert("RGB")
         o = o.resize((960, int(960 * o.height / o.width)))
         im.paste(o, ((W - 960) // 2, y)); y += o.height + 70
-    rows = [("場所", e.get("venue", "")), ("時間", e.get("time", "")), ("料金", e.get("priceText", "")), ("対象", X.age_label(e.get("ageText", "")))]
+    price = "無料" if e.get("price") == "free" and len(e.get("priceText") or "") > 12 else e.get("priceText", "")
+    rows = [("場所", e.get("venue", "")), ("時間", e.get("time", "")), ("料金", price), ("対象", X.age_label(e.get("ageText", "")))]
+    f = F(44, False)
     for k, v in rows:
         v = (v or "").strip()
         if not v:
             continue
-        d.rounded_rectangle([60, y, 210, y + 76], radius=18, fill=acc)
-        d.text((135, y + 38), k, font=F(44), fill="white", anchor="mm")
-        ls = wrap(d, v, F(48, False), W - 300, 2)
+        d.rounded_rectangle([60, y, 200, y + 70], radius=18, fill=acc)
+        d.text((130, y + 35), k, font=F(40), fill="white", anchor="mm")
+        ls = fit_lines(d, v, f, W - 300, 3)
         yy = y + 6
         for ln in ls:
-            d.text((240, yy), ln, font=F(48, False), fill=(35, 48, 63)); yy += 66
-        y = max(y + 96, yy + 24)
+            d.text((228, yy), ln, font=f, fill=(35, 48, 63)); yy += 60
+        y = max(y + 90, yy + 22)
         if y > H - 520:
             break
     s = X.short_sent(e.get("sum"), 60)
     if s and y < H - 420:
         y += 20
-        for ln in wrap(d, s, F(50), W - 140, 4):
-            d.text((70, y), ln, font=F(50), fill=(60, 70, 85)); y += 72
-    d.text((W // 2, H - 120), f"{asof}時点の公式情報から。行く前に公式ページで確かめてね", font=F(32, False), fill=(120, 130, 140), anchor="mm")
+        for ln in wrap(d, s, F(48), W - 160, 4):
+            d.text((80, y), ln, font=F(48), fill=(60, 70, 85)); y += 68
+    # 下の一言は2行に分けて、端で切れないように（寄る動きで端が少し切れるため、左右に余白を残す。2026年12月19日）
+    for i, ln in enumerate([f"{asof}時点の公式情報から", "行く前に公式ページで確かめてね"]):
+        d.text((W // 2, H - 150 + i * 48), ln, font=F(34, False), fill=(120, 130, 140), anchor="mm")
     return im
 
 
