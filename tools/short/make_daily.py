@@ -1,4 +1,4 @@
-"""毎日のYouTubeショート（1件だけ・約11秒）を作る。利用者がその日の夕方〜夜にYouTubeへ手で載せる（利用者と決めた、2026年12月19日。
+"""毎日のYouTubeショート（1件約11秒。あしたが土・日・祝日なら3本、ほかは1本）を作る。利用者がその日の夕方〜夜にYouTubeへ手で載せる（利用者と決めた、2026年12月19日。
 ショートは見られるまで数時間〜1日かかるので「今日これから」ではなく「あした」のイベントを、親があしたの予定を考える夜に出す）。
 
 使い方：python3 tools/short/make_daily.py [YYYY-MM-DD]
@@ -159,7 +159,7 @@ def frame3(acc):
         im.paste(lg, ((W - lg.width) // 2, y), lg); y += 300
     except Exception:
         y += 100
-    for ln, s, c in [("毎日1つ、横浜の", 80, (35, 48, 63)), ("子連れイベントを紹介", 80, (35, 48, 63)),
+    for ln, s, c in [("毎日、横浜の子連れ", 80, (35, 48, 63)), ("イベントを紹介", 80, (35, 48, 63)),
                      ("", 40, None), ("保存して、おでかけ前に見返してね", 56, acc), ("", 40, None),
                      ("くわしくは", 52, (90, 100, 112)), ("「KidsTrip 横浜」で検索", 70, (35, 48, 63))]:
         if ln:
@@ -203,47 +203,24 @@ def render(frames, out):
     return tmp
 
 
-def main():
-    today = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.datetime.now(X.JST).date()
-    key = today.isoformat()
-    xst = json.loads((ROOT / "tools" / "x_posted.json").read_text(encoding="utf-8"))
-    ypath = ROOT / "tools" / "yt_picked.json"
-    yst = json.loads(ypath.read_text(encoding="utf-8")) if ypath.exists() else {"daily": {}, "names": {}}
-    if key in yst["daily"] and (ROOT / "social" / "daily" / key / "short.mp4").exists():
-        print("今日の分はもうある:", yst["names"].get(key)); return
-    events = X.load_events()
-    ids = X.event_ids()
-    posted = set(yst["daily"].values()) | set(yst["names"].values())
-    for d_, pid_ in xst.get("daily", {}).items():  # この7日にXで紹介したものも選ばない（ちがうイベントで見つけてもらう）
-        if 0 <= (today - dt.date.fromisoformat(d_)).days <= 7:
-            posted |= {pid_, xst.get("names", {}).get(d_)}
-    c = None
-    for gap in (1, 2):  # あした。なければあさって
-        day = today + dt.timedelta(days=gap)
-        only = []
-        for v in events:
-            ds = [md for md in (v.get("days") or []) if X.to_date(md, today) == day]
-            if ds:
-                v2 = dict(v); v2["days"] = ds; only.append(v2)
-        c = X.pick_daily(only, ids, today, posted, yst)
-        if c:
-            break
-    if not c:
-        print("あした・あさってのイベントがない"); return
-    _, _, x, md, e = c
-    e = next(v for v in events if v["t"] == e["t"])
-    pid = e.get("id") or ids.get(e["t"]) or ""
-    dated = True
+def holidays():
+    """js/data.js の DATES で祝日（c:"hol"）になっている日（"12/23" の形）。"""
+    import re
+    txt = (ROOT / "js" / "data.js").read_text(encoding="utf-8")
+    m = re.search(r"const DATES\s*=\s*\[(.*?)\];", txt, re.S)
+    return set(re.findall(r'k:"(\d+/\d+)"[^}]*c:"hol"', m.group(1))) if m else set()
+
+
+def how_many(today):
+    """あしたが土・日・祝日なら3本、ほかは1本（利用者と決めた、2026年12月19日：日〜木は1本、金・土と祝日の前の日は3本）。"""
+    tm = today + dt.timedelta(days=1)
+    return 3 if tm.weekday() >= 5 or f"{tm.month}/{tm.day}" in holidays() else 1
+
+
+def describe(e, x, today, n_total):
     when = ("あした " if (x - today).days == 1 else "") + X.label(x)
-    acc = ACC[today.toordinal() % len(ACC)]
-    asof = e.get("asof") or today.strftime("%Y年%-m月%-d日")
-    frames = [frame1(e, when, acc), frame2(e, pid, acc, asof), frame3(acc)]
-    outdir = ROOT / "social" / "daily" / key
-    outdir.mkdir(parents=True, exist_ok=True)
-    tmp = render(frames, outdir / "short.mp4")
-    frames[0].save(outdir / "cover.jpg", quality=85)
     title_main, _ = split_title(e["t"])
-    datelab = X.label(x) if dated else "開催中"
+    datelab = X.label(x)
     title = f"{title_main}【{datelab}・{e.get('ward', '')}】横浜の子連れおでかけ #Shorts"
     if len(title) > 100:
         title = f"{title_main[:60]}…【{datelab}・{e.get('ward', '')}】 #Shorts"
@@ -254,14 +231,73 @@ def main():
         f"{when} {e['t']}", info, X.short_sent(e.get("sum"), 120), "",
         f"時間：{e.get('time', '')}" if e.get("time") else None,
         "行く前に公式ページで最新の情報を確かめてね。", "",
-        "毎日1つ、横浜の子連れおでかけ・イベントを紹介しています。",
+        "毎日、横浜の子連れおでかけ・イベントを紹介しています。",
         "くわしくは「KidsTrip 横浜」で検索、またはチャンネルのプロフィールのリンクから", "",
         tags] if v is not None)
-    (outdir / "youtube.txt").write_text(f"【タイトル】\n{title}\n\n【説明】\n{desc}\n", encoding="utf-8")
-    latest = {"date": key, "video": f"/social/daily/{key}/short.mp4", "cover": f"/social/daily/{key}/cover.jpg",
-              "title": title, "desc": desc, "event": e["t"], "page": f"/event/{pid}/"}
+    return when, title, desc
+
+
+def main():
+    today = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.datetime.now(X.JST).date()
+    key = today.isoformat()
+    xst = json.loads((ROOT / "tools" / "x_posted.json").read_text(encoding="utf-8"))
+    ypath = ROOT / "tools" / "yt_picked.json"
+    yst = json.loads(ypath.read_text(encoding="utf-8")) if ypath.exists() else {"daily": {}, "names": {}}
+    yst.setdefault("extra", {})
+    if key in yst["daily"] and (ROOT / "social" / "daily" / key / "short.mp4").exists():
+        print("今日の分はもうある:", yst["names"].get(key)); return
+    events = X.load_events()
+    ids = X.event_ids()
+    posted = set(yst["daily"].values()) | set(yst["names"].values())
+    for lst in yst["extra"].values():
+        posted |= set(lst)
+    for d_, pid_ in xst.get("daily", {}).items():  # この7日にXで紹介したものも選ばない（ちがうイベントで見つけてもらう）
+        if 0 <= (today - dt.date.fromisoformat(d_)).days <= 7:
+            posted |= {pid_, xst.get("names", {}).get(d_)}
+    n = how_many(today)
+    picked, venues = [], set()
+    for gap in (1, 2):  # あした。足りなければあさって
+        day = today + dt.timedelta(days=gap)
+        while len(picked) < n:
+            only = []
+            for v in events:
+                if X.big_key(v) in venues:   # 同じ日に同じ会場を2本にしない
+                    continue
+                ds = [md for md in (v.get("days") or []) if X.to_date(md, today) == day]
+                if ds:
+                    v2 = dict(v); v2["days"] = ds; only.append(v2)
+            c = X.pick_daily(only, ids, today, posted, yst)
+            if not c:
+                break
+            e = next(v for v in events if v["t"] == c[4]["t"])
+            picked.append((c[2], e)); posted.add(e["t"]); venues.add(X.big_key(e))
+        if len(picked) >= n:
+            break
+    if not picked:
+        print("あした・あさってのイベントがない"); return
+    outdir = ROOT / "social" / "daily" / key
+    outdir.mkdir(parents=True, exist_ok=True)
+    items = []
+    for i, (x, e) in enumerate(picked):
+        sfx = "" if i == 0 else str(i + 1)
+        pid = e.get("id") or ids.get(e["t"]) or ""
+        when, title, desc = describe(e, x, today, len(picked))
+        acc = ACC[(today.toordinal() + i) % len(ACC)]
+        asof = e.get("asof") or today.strftime("%Y年%-m月%-d日")
+        frames = [frame1(e, when, acc), frame2(e, pid, acc, asof), frame3(acc)]
+        render(frames, outdir / f"short{sfx}.mp4")
+        frames[0].save(outdir / f"cover{sfx}.jpg", quality=85)
+        (outdir / f"youtube{sfx}.txt").write_text(f"【タイトル】\n{title}\n\n【説明】\n{desc}\n", encoding="utf-8")
+        items.append({"video": f"/social/daily/{key}/short{sfx}.mp4", "cover": f"/social/daily/{key}/cover{sfx}.jpg",
+                      "title": title, "desc": desc, "event": e["t"], "page": f"/event/{pid}/"})
+        print(outdir / f"short{sfx}.mp4", "|", title)
+    latest = {"date": key, "items": items}
+    latest.update({k: items[0][k] for k in ("video", "cover", "title", "desc", "event", "page")})  # 前の形でも読めるように
     (ROOT / "social" / "daily" / "latest.json").write_text(json.dumps(latest, ensure_ascii=False, indent=1), encoding="utf-8")
-    yst["daily"][key] = pid or e["t"]; yst["names"][key] = e["t"]
+    first = picked[0][1]
+    yst["daily"][key] = first.get("id") or ids.get(first["t"]) or first["t"]; yst["names"][key] = first["t"]
+    if len(picked) > 1:
+        yst["extra"][key] = [e["t"] for _, e in picked[1:]]
     ypath.write_text(json.dumps(yst, ensure_ascii=False, indent=1), encoding="utf-8")
     # 古い日の動画を消す
     for p in (ROOT / "social" / "daily").iterdir():
@@ -271,8 +307,6 @@ def main():
                     shutil.rmtree(p)
             except ValueError:
                 pass
-    print(outdir / "short.mp4", f"{sum(DURS):.1f}s", "frames:", tmp)
-    print(title)
 
 
 if __name__ == "__main__":

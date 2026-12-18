@@ -16,39 +16,41 @@ video{width:100%;max-width:360px;display:block;margin:0 auto 12px;border-radius:
 .dl{background:#3a7bd5;color:#fff}.cp{background:#fff;color:#3a7bd5;border:2px solid #3a7bd5}.yt{background:#e33;color:#fff}
 pre{white-space:pre-wrap;background:#fff;border-radius:10px;padding:12px;font-size:14px;border:1px solid #e3d9cc}
 .steps{font-size:14px;background:#fff;border-radius:10px;padding:10px 14px;border:1px solid #e3d9cc}
-.ok{color:#2f9e6e;font-weight:700;text-align:center;min-height:1.6em}
+.ok{position:fixed;left:0;right:0;bottom:16px;color:#fff;background:#2f9e6e;font-weight:700;text-align:center;border-radius:12px;margin:0 16px;padding:0}.ok:empty{display:none}.ok:not(:empty){padding:10px}
+.item{background:#fff3e3;border-radius:16px;padding:12px;margin:0 0 18px}h2{font-size:17px;margin:4px 0 10px}
 </style>
 </head>
 <body>
 <h1>📱 今日のYouTubeショート</h1>
 <div class="sub" id="info">読み込み中…</div>
-<video id="v" controls playsinline></video>
-<a class="btn dl" id="dl" download>① 動画を保存する</a>
-<button class="btn cp" data-k="title">② タイトルをコピー</button>
-<pre id="title"></pre>
-<button class="btn cp" data-k="desc">③ 説明をコピー</button>
-<pre id="desc"></pre>
-<div class="ok" id="ok"></div>
-<a class="btn yt" href="https://studio.youtube.com/" target="_blank" rel="noopener">④ YouTube Studio を開く</a>
+<div id="list"></div>
+<a class="btn yt" href="https://studio.youtube.com/" target="_blank" rel="noopener">YouTube Studio を開く</a>
 <div class="steps">
-載せるとき：公開・「いいえ、子ども向けではありません」・場所は横浜市。<br>
-夕方〜夜（あしたの予定を考える時間）に載せる。<br>
-動画は「あした」のイベント。毎朝7時ごろに新しくなります。
+1本ずつ：①動画を保存 → ②タイトルをコピー → ③説明をコピー → YouTubeに載せる。<br>
+設定は公開・「いいえ、子ども向けではありません」・場所は横浜市。<br>
+夕方〜夜（あしたの予定を考える時間）に載せる。動画は「あした」のイベント。<br>
+日〜木は1本、金・土と祝日の前の日は3本。毎朝7時ごろに新しくなります。
 </div>
+<div class="ok" id="ok"></div>
 <script>
-var D={};
+function el(t,a,txt){var e=document.createElement(t);for(var k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e}
+function copy(t){var ok=document.getElementById('ok');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){ok.textContent='コピーしました'},function(){ok.textContent='長押しで選んでコピーしてください'});setTimeout(function(){ok.textContent=''},2500)}
 fetch('/social/daily/latest.json?'+Date.now()).then(function(r){return r.json()}).then(function(j){
-  D=j;
-  document.getElementById('info').textContent=j.date+' 作成｜'+j.event;
-  var v=document.getElementById('v'); v.src=j.video; v.poster=j.cover;
-  var a=document.getElementById('dl'); a.href=j.video; a.setAttribute('download','kidstrip_'+j.date+'.mp4');
-  document.getElementById('title').textContent=j.title;
-  document.getElementById('desc').textContent=j.desc;
+  var items=j.items||[j];
+  document.getElementById('info').textContent=j.date+' 作成｜'+items.length+'本';
+  var L=document.getElementById('list');
+  items.forEach(function(it,i){
+    var box=el('div',{'class':'item'});
+    box.appendChild(el('h2',{},(i+1)+'本目：'+it.event));
+    var v=el('video',{controls:'',playsinline:'',preload:'metadata',poster:it.cover,src:it.video});box.appendChild(v);
+    var a=el('a',{'class':'btn dl',href:it.video,download:'kidstrip_'+j.date+'_'+(i+1)+'.mp4'},'① 動画を保存する');box.appendChild(a);
+    var b1=el('button',{'class':'btn cp'},'② タイトルをコピー');b1.onclick=function(){copy(it.title)};box.appendChild(b1);
+    box.appendChild(el('pre',{},it.title));
+    var b2=el('button',{'class':'btn cp'},'③ 説明をコピー');b2.onclick=function(){copy(it.desc)};box.appendChild(b2);
+    box.appendChild(el('pre',{},it.desc));
+    L.appendChild(box);
+  });
 }).catch(function(){document.getElementById('info').textContent='まだ今日の動画がありません'});
-document.querySelectorAll('.cp').forEach(function(b){b.onclick=function(){
-  var t=D[b.dataset.k]||''; var ok=document.getElementById('ok');
-  (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){ok.textContent='コピーしました'},function(){ok.textContent='長押しで選んでコピーしてください'});
-}});
 </script>
 </body>
 </html>
