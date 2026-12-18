@@ -218,7 +218,7 @@ def how_many(today):
 
 
 def describe(e, x, today, n_total):
-    when = ("あした " if (x - today).days == 1 else "") + X.label(x)
+    when = {0: "今日 ", 1: "あした "}.get((x - today).days, "") + X.label(x)
     title_main, _ = split_title(e["t"])
     datelab = X.label(x)
     title = f"{title_main}【{datelab}・{e.get('ward', '')}】横浜の子連れおでかけ #Shorts"
@@ -238,7 +238,9 @@ def describe(e, x, today, n_total):
 
 
 def main():
-    today = dt.date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else dt.datetime.now(X.JST).date()
+    args = [a for a in sys.argv[1:] if not a.startswith("--")]
+    today = dt.date.fromisoformat(args[0]) if args else dt.datetime.now(X.JST).date()
+    today_mode = "--today" in sys.argv   # 手で作るとき用：「今日」のイベントで作る（利用者が朝に上げるとき。2026年12月19日）
     key = today.isoformat()
     xst = json.loads((ROOT / "tools" / "x_posted.json").read_text(encoding="utf-8"))
     ypath = ROOT / "tools" / "yt_picked.json"
@@ -254,9 +256,11 @@ def main():
     for d_, pid_ in xst.get("daily", {}).items():  # この7日にXで紹介したものも選ばない（ちがうイベントで見つけてもらう）
         if 0 <= (today - dt.date.fromisoformat(d_)).days <= 7:
             posted |= {pid_, xst.get("names", {}).get(d_)}
-    n = how_many(today)
+    n = how_many(today - dt.timedelta(days=1)) if today_mode else how_many(today)
+    import re as _re
+    now_min = dt.datetime.now(X.JST).hour * 60 + dt.datetime.now(X.JST).minute
     picked, venues = [], set()
-    for gap in (1, 2):  # あした。足りなければあさって
+    for gap in ((0,) if today_mode else (1, 2)):  # あした。足りなければあさって（--today のときは今日だけ）
         day = today + dt.timedelta(days=gap)
         while len(picked) < n:
             only = []
@@ -264,6 +268,10 @@ def main():
                 if X.big_key(v) in venues:   # 同じ日に同じ会場を2本にしない
                     continue
                 ds = [md for md in (v.get("days") or []) if X.to_date(md, today) == day]
+                if ds and gap == 0:   # 今日のものは、もう終わった時間のものを外す
+                    hm = [int(h) * 60 + int(m) for h, m in _re.findall(r"(\d{1,2}):(\d{2})", v.get("time") or "")]
+                    if hm and max(hm) <= now_min + 30:
+                        ds = []
                 if ds:
                     v2 = dict(v); v2["days"] = ds; only.append(v2)
             c = X.pick_daily(only, ids, today, posted, yst)
