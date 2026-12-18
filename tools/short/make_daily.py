@@ -7,7 +7,7 @@
   出力：social/daily/日付/short.mp4・youtube.txt（タイトルと説明）と social/daily/latest.json（https://kidstrip.jp/yt/ が読む）。
   7日より前のフォルダは消す（リポジトリが重くならないように）。
 作り：最初の1枚で「いつ・どこ・何」が大きく分かる形（ショートは最初の1〜2秒で見続けるかが決まるため）。
-  ①題名の画面 3.2秒 → ②くわしく（OG画像・場所・時間・料金）4.8秒 → ③最後の画面 2.8秒。動きは付けない（揺れて見えるため）。
+  ①題名の画面 3.2秒 → ②くわしく（OG画像・場所・時間・料金）4.8秒 → ③最後の画面 2.8秒。どれもゆっくりなめらかに寄る（Pillow で1フレームずつ作る）。
 文はすべて js/data.js の内容から（推測しない）。BGM は tools/short/bgm.py（自作の曲）。
 """
 import datetime as dt, json, os, shutil, subprocess, sys, tempfile
@@ -169,16 +169,29 @@ def frame3(acc):
 
 
 def render(frames, out):
+    from PIL import Image
     tmp = Path(tempfile.mkdtemp(prefix="daily_"))
     parts = []
     for i, (im, dur) in enumerate(zip(frames, DURS)):
         jp = tmp / f"f{i}.jpg"; im.save(jp, quality=92)
-        # 動きは付けない（ゆっくり寄る動きは細かく揺れて見え、気持ち悪いと利用者から。2026年12月19日）。
+        # ゆっくり寄る（1.00→1.03倍）。ffmpeg の zoompan は位置を1ピクセル単位に丸めるのでガタガタ揺れて見えた（利用者から、2026年12月19日）。
+        # 1フレームずつ小数の位置で切り出して縮める（Pillow の resize の box）ので、なめらかに寄る。
         # 最初の画面は白からのフェードを入れない（サムネイルが白くならないように）
         fade = f"fade=t=out:st={dur - 0.25}:d=0.25:color=white" + ("" if i == 0 else ",fade=t=in:st=0:d=0.2:color=white")
         v = tmp / f"v{i}.mp4"
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-loop", "1", "-i", str(jp), "-vf", f"{fade},format=yuv420p",
-                        "-t", str(dur), "-c:v", "libx264", "-crf", "24", "-preset", "veryfast", "-r", "30", str(v)], check=True)
+        n = int(round(dur * 30))
+        big = im.convert("RGB")
+        p = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", "30", "-i", "-",
+                              "-vf", f"{fade},format=yuv420p", "-c:v", "libx264", "-crf", "24", "-preset", "veryfast", str(v)], stdin=subprocess.PIPE)
+        for k in range(n):
+            z = 1 + 0.03 * (k / max(1, n - 1)) ** 0.9
+            cw, ch = W / z, H / z
+            x0, y0 = (W - cw) / 2, (H - ch) / 2
+            fr = big.resize((W, H), Image.BICUBIC, box=(x0, y0, x0 + cw, y0 + ch))
+            p.stdin.write(fr.tobytes())
+        p.stdin.close(); p.wait()
+        if p.returncode:
+            raise SystemExit("ffmpeg に失敗")
         parts.append(f"file '{v}'")
     (tmp / "list.txt").write_text("\n".join(parts))
     silent = tmp / "silent.mp4"
