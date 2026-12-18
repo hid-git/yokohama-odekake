@@ -561,8 +561,8 @@
   },
   "12cqcou": {
    "added": "2026-11-29",
-   "chars": 2699,
-   "hash": "05b0c47156ef",
+   "chars": 2676,
+   "hash": "72a46c71b4d3",
    "lastmod": "2026-12-18",
    "links": 24,
    "name": "横浜港フォトジェニックイルミネーション2026（大さん橋の屋上）",
@@ -2136,9 +2136,9 @@
   },
   "18zcsh2": {
    "added": "2026-12-06",
-   "chars": 2414,
-   "hash": "d18f8374ad83",
-   "lastmod": "2026-12-17",
+   "chars": 2617,
+   "hash": "ff89fb18478c",
+   "lastmod": "2026-12-18",
    "links": 23,
    "name": "アメリカ山公園 ROOFTOP ILLUMINATION（元町・中華街駅の屋上公園）",
    "type": "Park"
@@ -7416,6 +7416,15 @@
    "name": "潮田はなしのお宿（潮田地区センター）",
    "type": "Event"
   },
+  "1u45z6x": {
+   "added": "2026-12-18",
+   "chars": 2904,
+   "hash": "91a752ce15f0",
+   "lastmod": "2026-12-18",
+   "links": 30,
+   "name": "横浜GRITSのアイスホッケー体験教室（アートリンク in 横浜赤レンガ倉庫・小学生）",
+   "type": "Event"
+  },
   "1u4plrd": {
    "added": "2026-11-26",
    "chars": 1112,
@@ -10118,10 +10127,10 @@
   },
   "8ajjpi": {
    "added": "2026-12-16",
-   "chars": 2012,
-   "hash": "c05dec7fcdde",
+   "chars": 2067,
+   "hash": "53d196583ac2",
    "lastmod": "2026-12-18",
-   "links": 29,
+   "links": 30,
    "name": "スペシャル☆サイエンス・ショウ「アリストテレスと探る！電気の正体」（宇宙科学館）",
    "type": "Event"
   },
@@ -14206,6 +14215,15 @@
    "name": "シルク博物館（かいこの観察・糸くり体験）",
    "type": "TouristAttraction"
   },
+  "omk2x7": {
+   "added": "2026-12-18",
+   "chars": 3022,
+   "hash": "28067ea4e3ae",
+   "lastmod": "2026-12-18",
+   "links": 24,
+   "name": "アニメ カードキャプターさくら TaKaRaBaKo POPUP SHOP（横浜赤レンガ倉庫）",
+   "type": "TouristAttraction"
+  },
   "oo305l": {
    "added": "2026-11-12",
    "chars": 1053,
@@ -16902,7 +16920,7 @@
  "gakudo": {
   "area/": {
    "chars": 2744,
-   "hash": "66f13c641b42",
+   "hash": "fa1a9df76a11",
    "lastmod": "2026-12-18",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -16997,10 +17015,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 18908,
-   "hash": "92c36e920b4e",
+   "chars": 19028,
+   "hash": "3c5bab3b7a3d",
    "lastmod": "2026-12-18",
-   "links": 78,
+   "links": 79,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -17069,10 +17087,10 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 42219,
-   "hash": "c9cdb46197db",
+   "chars": 42274,
+   "hash": "88a1f3e537b7",
    "lastmod": "2026-12-18",
-   "links": 898,
+   "links": 899,
    "name": "横浜の子連れイベント一覧（日にち順）",
    "type": "CollectionPage"
   },
@@ -17230,7 +17248,7 @@
   },
   "matome/": {
    "chars": 1178,
-   "hash": "f8cf4a79037a",
+   "hash": "906323606bc0",
    "lastmod": "2026-12-18",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -17269,18 +17287,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 45666,
-   "hash": "62b84f09e58b",
+   "chars": 45776,
+   "hash": "a628173dd5bf",
    "lastmod": "2026-12-18",
-   "links": 577,
+   "links": 578,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 124092,
-   "hash": "b92e15218454",
+   "chars": 124329,
+   "hash": "f04966b8b734",
    "lastmod": "2026-12-18",
-   "links": 856,
+   "links": 857,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -18362,6 +18380,7 @@
   "1tr0scw": "28129572260f",
   "1ty5ouq": "a9eebe69e5fe",
   "1u0x5mw": "9f9184df77fd",
+  "1u45z6x": "7c75fce70ff6",
   "1u5ik59": "60ff0990fe4c",
   "1ub9pms": "f6f3ddcf1831",
   "1ubfhez": "54840d766415",
@@ -18946,6 +18965,7 @@
   "ojrnr1": "5f8b583f2f48",
   "ojsm4v": "0277b77da866",
   "om56p8": "c78bd4112832",
+  "omk2x7": "bb8d8c4289b2",
   "oob9np": "d2111751b0bd",
   "ozer0n": "11992d9734fe",
   "p5w6ud": "2f4f75448a5b",
@@ -24328,8 +24348,8 @@
   },
   "1pgq843": {
    "added": "2026-11-13",
-   "chars": 2608,
-   "hash": "2350c12c2492",
+   "chars": 2600,
+   "hash": "41a5bf6b68d1",
    "lastmod": "2026-12-18",
    "links": 23,
    "name": "マリーンルージュ（レストラン船）",
@@ -27552,8 +27572,8 @@
   },
   "eizyq4": {
    "added": "2026-11-12",
-   "chars": 2690,
-   "hash": "2467112d7ecd",
+   "chars": 2698,
+   "hash": "94639cc1f6a6",
    "lastmod": "2026-12-18",
    "links": 24,
    "name": "横浜赤レンガ倉庫",
