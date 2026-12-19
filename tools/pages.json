@@ -16270,6 +16270,15 @@
    "name": "大きな紙で白い森をつくろう（横浜市民ギャラリー）",
    "type": "Event"
   },
+  "w79bjr": {
+   "added": "2026-12-19",
+   "chars": 2961,
+   "hash": "720f6133f1ef",
+   "lastmod": "2026-12-19",
+   "links": 24,
+   "name": "ファンタジーキッズリゾート 港北店（センター南・0〜12歳の室内遊園地）",
+   "type": "TouristAttraction"
+  },
   "w80fqr": {
    "added": "2026-11-17",
    "chars": 926,
@@ -17290,7 +17299,7 @@
  "gakudo": {
   "area/": {
    "chars": 2698,
-   "hash": "2e792d95fb30",
+   "hash": "4ef0f6416af4",
    "lastmod": "2026-12-19",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -17433,10 +17442,10 @@
    "type": "CollectionPage"
   },
   "area/tsuzuki/": {
-   "chars": 13298,
-   "hash": "f0268008fe72",
+   "chars": 13410,
+   "hash": "0d3a25386d70",
    "lastmod": "2026-12-19",
-   "links": 56,
+   "links": 57,
    "name": "都筑区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -17618,7 +17627,7 @@
   },
   "matome/": {
    "chars": 1178,
-   "hash": "c95ed5d5fefb",
+   "hash": "8c90494e0538",
    "lastmod": "2026-12-19",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -17657,18 +17666,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 45955,
-   "hash": "21ad3327faf4",
+   "chars": 46144,
+   "hash": "ae357f04e4fb",
    "lastmod": "2026-12-19",
-   "links": 580,
+   "links": 581,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 129942,
-   "hash": "e8f3dc22c91e",
+   "chars": 130294,
+   "hash": "558b01ff59a7",
    "lastmod": "2026-12-19",
-   "links": 885,
+   "links": 886,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -19509,6 +19518,7 @@
   "vqtyy3": "0ca5cae29ab3",
   "vy2g65": "49e2997af788",
   "w62d5a": "007bf057501a",
+  "w79bjr": "16ef981931c3",
   "w9zkss": "e3564a748315",
   "wa5sxz": "5e65dad6cfd6",
   "wapqva": "a89485a279e6",
@@ -22504,8 +22514,8 @@
   },
   "1avxtgm": {
    "added": "2026-12-12",
-   "chars": 2045,
-   "hash": "5ee10d5c4373",
+   "chars": 2067,
+   "hash": "a1ecd3a3ce3e",
    "lastmod": "2026-12-19",
    "links": 20,
    "name": "スポーツショップ GALLERY・2 港北店（ノースポート・モール4F）",
@@ -25052,8 +25062,8 @@
   },
   "1qo3518": {
    "added": "2026-12-12",
-   "chars": 2036,
-   "hash": "67276117e200",
+   "chars": 2064,
+   "hash": "232434703ba9",
    "lastmod": "2026-12-19",
    "links": 21,
    "name": "眼鏡市場 ルララこうほく",
@@ -25358,8 +25368,8 @@
   },
   "1t485qs": {
    "added": "2026-11-12",
-   "chars": 1880,
-   "hash": "dea0d662280d",
+   "chars": 1884,
+   "hash": "0c87cd5e94c8",
    "lastmod": "2026-12-19",
    "links": 20,
    "name": "市営地下鉄 センター南駅のベビーケアスペース",
@@ -25738,8 +25748,8 @@
   },
   "1vv4roo": {
    "added": "2026-12-12",
-   "chars": 2019,
-   "hash": "d92bf1d4be72",
+   "chars": 2041,
+   "hash": "12ddb8204335",
    "lastmod": "2026-12-19",
    "links": 20,
    "name": "コンタクトのアイシティ ノースポート店",
@@ -26314,8 +26324,8 @@
   },
   "347klp": {
    "added": "2026-11-30",
-   "chars": 1976,
-   "hash": "151d1d9c017d",
+   "chars": 1980,
+   "hash": "18bb1c7fdd38",
    "lastmod": "2026-12-19",
    "links": 20,
    "name": "市営地下鉄 センター南駅",
@@ -28025,8 +28035,8 @@
   },
   "dahf7": {
    "added": "2026-12-12",
-   "chars": 2029,
-   "hash": "0656de87d8c0",
+   "chars": 2051,
+   "hash": "ad25227dbd80",
    "lastmod": "2026-12-19",
    "links": 20,
    "name": "ORIHICA ノースポート・モール センター北店",
@@ -29558,8 +29568,8 @@
   },
   "m2cal4": {
    "added": "2026-12-12",
-   "chars": 2014,
-   "hash": "895a09334de2",
+   "chars": 2123,
+   "hash": "f2cfd46a556e",
    "lastmod": "2026-12-19",
    "links": 21,
    "name": "ホームセンターコーナン 港北センター南店",
@@ -29873,8 +29883,8 @@
   },
   "okyb79": {
    "added": "2026-11-19",
-   "chars": 2256,
-   "hash": "1c3a71430c66",
+   "chars": 2267,
+   "hash": "ee808d4de578",
    "lastmod": "2026-12-19",
    "links": 21,
    "name": "港北みなも（センター南）",
@@ -30035,8 +30045,8 @@
   },
   "pice5r": {
    "added": "2026-12-12",
-   "chars": 2135,
-   "hash": "fccaa428dcd6",
+   "chars": 2157,
+   "hash": "a9a4b6b96165",
    "lastmod": "2026-12-19",
    "links": 20,
    "name": "キッズリパブリック ノースポート・モール店（3F）",
