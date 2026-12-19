@@ -16,6 +16,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
 sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(HERE))
 import x_post as X  # noqa: E402
 
 W, H = 1080, 1920
@@ -180,16 +181,36 @@ def frame1(e, when, acc):
     d.text((W // 2, 150), when, font=F(104), fill="white", anchor="mm")
     d.text((W // 2, 272), f"横浜・{e.get('ward', '')}", font=F(64), fill="white", anchor="mm")
     title, venue = split_title(e["t"])
-    s, ls = fit_title(d, title, W - 200)
-    vls = wrap(d, venue, F(54, False), W - 160, 2) if venue else []
-    cs = chips(e)
-    total = len(ls) * int(s * 1.28) + len(vls) * 82 + (154 if cs else 0)
-    y = 360 + max(60, (H - 360 - 300 - total) // 2)   # 帯の下と下の名前のあいだの真ん中に
+    # 帯のすぐ下に、イベントの種類に合わせた自作のイラスト（tools/short/illust.py）。白地に文字だけだと
+    # フィードで9割が次へ進んでいたため、絵で指を止めてもらう（利用者の希望、2026年12月19日）
+    top = 360; ill = None; isz = 0; vf = F(54, False)
+    try:
+        import illust
+        kind = illust.pick(e)
+        for isz in (560, 460, 380):   # 題名が長いときは絵を小さくして、題名を意味のまとまりで入れる
+            top = 400 + isz + 30
+            s, ls = fit_title(d, title, W - 160, sizes=(104, 96, 88, 80, 72, 66, 60), max_lines=4)
+            vf = F(50, False)
+            vls = wrap(d, venue, vf, W - 160, 1) if venue else []
+            cs = chips(e)
+            total = len(ls) * int(s * 1.28) + len(vls) * 82 + (154 if cs else 0)
+            if top + total <= H - 260:
+                break
+        ill = illust.draw(kind, isz)
+        im.paste(ill, ((W - isz) // 2, 400), ill)
+    except Exception:
+        top = 360
+        s, ls = fit_title(d, title, W - 200)
+        vf = F(54, False)
+        vls = wrap(d, venue, vf, W - 160, 2) if venue else []
+        cs = chips(e)
+        total = len(ls) * int(s * 1.28) + len(vls) * 82 + (154 if cs else 0)
+    y = top + max(20 if top > 360 else 60, (H - top - 300 - total) // 2)   # 上と下の名前のあいだの真ん中に
     for ln in ls:
         d.text((W // 2, y), ln, font=F(s), fill=(35, 48, 63), anchor="ma"); y += int(s * 1.28)
     for ln in vls:
         y += 10
-        d.text((W // 2, y), ln, font=F(54, False), fill=(90, 100, 112), anchor="ma"); y += 72
+        d.text((W // 2, y), ln, font=vf, fill=(90, 100, 112), anchor="ma"); y += 72
     y += 50
     if cs:
         f = F(58); pad = 34; gap = 26
