@@ -160,12 +160,32 @@ def chips(e):
         out.append("無料")
     if e.get("resv") is False:
         out.append("予約なし")
-    a = e.get("age") or []
-    if a and a[0] == 0 and (len(a) < 2 or a[1] >= 1):
-        out.append("0歳から")
     if e.get("rain") == "ok" and "屋内" in (e.get("place") or ""):
         out.append("雨でもOK")
     return out[:3]
+
+
+def age_badge(e):
+    """何歳向けかを1枚目に大きく出す（利用者の希望、2026年12月20日）。対象が公式に書いていないものは出さない。"""
+    if not X.age_label(e.get("ageText", "")):
+        return ""
+    a = e.get("age") or []
+    if len(a) < 2:
+        return ""
+    lo, hi = a[0], a[1]
+    def up(h):
+        return {6: "未就学児", 12: "小学生", 15: "中学生", 18: "高校生"}.get(h)
+    if hi >= 99:
+        return "0歳から・だれでも" if lo == 0 else f"{lo}歳から"
+    if lo == 0 and hi == 0:
+        return "0歳（赤ちゃん）"
+    if lo == 0:
+        return f"0歳〜{up(hi)}" if up(hi) and hi > 6 else (f"0〜{hi}歳" if hi < 6 else "0歳〜未就学児")
+    if lo >= 6 and hi == 12:
+        return "小学生"
+    if lo >= 6 and up(hi):
+        return f"小学生〜{up(hi)}" if lo <= 7 else f"{lo}歳〜{up(hi)}"
+    return f"{lo}歳〜{up(hi)}" if up(hi) and hi > 6 else f"{lo}〜{hi}歳"
 
 
 def bg(color):
@@ -192,8 +212,8 @@ def frame1(e, when, acc):
             s, ls = fit_title(d, title, W - 160, sizes=(104, 96, 88, 80, 72, 66, 60), max_lines=4)
             vf = F(50, False)
             vls = wrap(d, venue, vf, W - 160, 1) if venue else []
-            cs = chips(e)
-            total = len(ls) * int(s * 1.28) + len(vls) * 82 + (154 if cs else 0)
+            cs = chips(e); ab = age_badge(e)
+            total = len(ls) * int(s * 1.28) + len(vls) * 82 + (154 if cs else 0) + (150 if ab else 0)
             if top + total <= H - 260:
                 break
         ill = illust.draw(kind, isz)
@@ -203,8 +223,8 @@ def frame1(e, when, acc):
         s, ls = fit_title(d, title, W - 200)
         vf = F(54, False)
         vls = wrap(d, venue, vf, W - 160, 2) if venue else []
-        cs = chips(e)
-        total = len(ls) * int(s * 1.28) + len(vls) * 82 + (154 if cs else 0)
+        cs = chips(e); ab = age_badge(e)
+        total = len(ls) * int(s * 1.28) + len(vls) * 82 + (154 if cs else 0) + (150 if ab else 0)
     y = top + max(20 if top > 360 else 60, (H - top - 300 - total) // 2)   # 上と下の名前のあいだの真ん中に
     for ln in ls:
         d.text((W // 2, y), ln, font=F(s), fill=(35, 48, 63), anchor="ma"); y += int(s * 1.28)
@@ -212,6 +232,10 @@ def frame1(e, when, acc):
         y += 10
         d.text((W // 2, y), ln, font=vf, fill=(90, 100, 112), anchor="ma"); y += 72
     y += 50
+    if ab:   # 何歳向けかを色の帯で大きく
+        f = F(66); txt = f"対象 {ab}"; w = d.textlength(txt, font=f) + 90
+        d.rounded_rectangle([(W - w) / 2, y, (W + w) / 2, y + 118], radius=59, fill=acc)
+        d.text((W // 2, y + 59), txt, font=f, fill="white", anchor="mm"); y += 150
     if cs:
         f = F(58); pad = 34; gap = 26
         ws = [d.textlength(c, font=f) + pad * 2 for c in cs]
@@ -272,8 +296,13 @@ def frame3(acc):
     except Exception:
         y += 100
     for ln, s, c in [("毎日、横浜の子連れ", 80, (35, 48, 63)), ("イベントを紹介", 80, (35, 48, 63)),
-                     ("", 40, None), ("保存して、おでかけ前に見返してね", 56, acc), ("", 40, None),
+                     ("", 40, None), ("SUB", 0, None), ("保存して、おでかけ前に見返してね", 56, acc), ("", 40, None),
                      ("くわしくは", 52, (90, 100, 112)), ("「KidsTrip 横浜」で検索", 70, (35, 48, 63))]:
+        if ln == "SUB":   # チャンネル登録のお願い（利用者の希望、2026年12月20日）
+            f = F(62); txt = "チャンネル登録よろしくね！"; w = d.textlength(txt, font=f) + 100
+            d.rounded_rectangle([(W - w) / 2, y, (W + w) / 2, y + 130], radius=65, fill=(204, 0, 0))
+            d.text((W // 2, y + 65), txt, font=f, fill="white", anchor="mm"); y += 190
+            continue
         if ln:
             d.text((W // 2, y), ln, font=F(s), fill=c, anchor="ma")
         y += int(s * 1.45)
@@ -329,6 +358,19 @@ def how_many(today):
     return 3 if tm.weekday() >= 5 or f"{tm.month}/{tm.day}" in holidays() else 1
 
 
+def day_time(t, x):
+    """「12/2 10:45・13:00、12/21 11:00」のように日ごとの時間が並ぶときは、その日の分だけにする（終わった日の回を説明に出さない）。"""
+    import re as _re
+    md = f"{x.month}/{x.day}"
+    segs = [g.strip() for g in _re.split(r"[、，,／]", t) if g.strip()]
+    dated = [g for g in segs if _re.match(r"\d{1,2}/\d{1,2}", g)]
+    if len(dated) < 2:
+        return t
+    keep = [g for g in segs if not _re.match(r"\d{1,2}/\d{1,2}", g) or _re.match(md + r"(?!\d)", g)]
+    keep = [_re.sub(r"^" + md + r"(?!\d)\s*", "", g) for g in keep]
+    return "、".join(k for k in keep if k) or t
+
+
 def describe(e, x, today, n_total):
     when = {0: "今日 ", 1: "あした "}.get((x - today).days, "") + X.label(x)
     title_main, _ = split_title(e["t"])
@@ -341,9 +383,9 @@ def describe(e, x, today, n_total):
     tags = " ".join(filter(None, ["#子連れおでかけ #横浜イベント #子連れ横浜", X.place_tags(e)]))
     desc = "\n".join(v for v in [
         f"{when} {e['t']}", info, X.short_sent(e.get("sum"), 120), "",
-        f"時間：{e.get('time', '')}" if e.get("time") else None,
+        f"時間：{day_time(e.get('time', ''), x)}" if e.get("time") else None,
         "行く前に公式ページで最新の情報を確かめてね。", "",
-        "毎日、横浜の子連れおでかけ・イベントを紹介しています。",
+        "毎日、横浜の子連れおでかけ・イベントを紹介しています。チャンネル登録よろしくね！",
         "くわしくは「KidsTrip 横浜」で検索、またはチャンネルのプロフィールのリンクから", "",
         tags] if v is not None)
     return when, title, desc
@@ -372,12 +414,23 @@ def main():
     import re as _re
     now_min = dt.datetime.now(X.JST).hour * 60 + dt.datetime.now(X.JST).minute
     picked, venues = [], set()
+    # 同じ催しを会場違いで何本も出さない（仮面ライダーのキャンペーンが3会場で3本になり、2本目以降はほぼ見られなかった。
+    # 利用者の希望、2026年12月20日）。題名のかっこの前が同じものは、その日1本・7日以内にショートにしたものも外す
+    def series(t):
+        return _re.sub(r"\s+", "", split_title(t)[0])
+    used = set()
+    for d_, t_ in list(yst.get("names", {}).items()) + [(d_, t_) for d_, ts in yst["extra"].items() for t_ in ts]:
+        try:
+            if 0 <= (today - dt.date.fromisoformat(d_)).days <= 7 and t_:
+                used.add(series(t_))
+        except ValueError:
+            pass
     for gap in ((0,) if today_mode else (1, 2)):  # あした。足りなければあさって（--today のときは今日だけ）
         day = today + dt.timedelta(days=gap)
         while len(picked) < n:
             only = []
             for v in events:
-                if X.big_key(v) in venues:   # 同じ日に同じ会場を2本にしない
+                if X.big_key(v) in venues or series(v["t"]) in used:   # 同じ日に同じ会場・同じ催しを2本にしない
                     continue
                 ds = [md for md in (v.get("days") or []) if X.to_date(md, today) == day]
                 if ds and gap == 0:   # 今日のものは、もう終わった時間のものを外す
@@ -390,7 +443,7 @@ def main():
             if not c:
                 break
             e = next(v for v in events if v["t"] == c[4]["t"])
-            picked.append((c[2], e)); posted.add(e["t"]); venues.add(X.big_key(e))
+            picked.append((c[2], e)); posted.add(e["t"]); venues.add(X.big_key(e)); used.add(series(e["t"]))
         if len(picked) >= n:
             break
     if not picked:
