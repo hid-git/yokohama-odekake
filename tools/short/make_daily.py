@@ -1,4 +1,4 @@
-"""毎日のYouTubeショート（1件約11秒。あしたが土・日・祝日なら3本、ほかは1本）を作る。利用者がその日の夕方〜夜にYouTubeへ手で載せる（利用者と決めた、2026年12月19日。
+"""毎日のYouTubeショート（1件約10秒。あしたが土・日・祝日なら3本、ほかは1本）を作る。利用者がその日の夕方〜夜にYouTubeへ手で載せる（利用者と決めた、2026年12月19日。
 ショートは見られるまで数時間〜1日かかるので「今日これから」ではなく「あした」のイベントを、親があしたの予定を考える夜に出す）。
 
 使い方：python3 tools/short/make_daily.py [YYYY-MM-DD]
@@ -7,7 +7,7 @@
   出力：social/daily/日付/short.mp4・youtube.txt（タイトルと説明）と social/daily/latest.json（https://kidstrip.jp/yt/ が読む）。
   7日より前のフォルダは消す（リポジトリが重くならないように）。
 作り：最初の1枚で「いつ・どこ・何」が大きく分かる形（ショートは最初の1〜2秒で見続けるかが決まるため）。
-  ①題名の画面 3.2秒 → ②くわしく（OG画像・場所・時間・料金）4.8秒 → ③最後の画面 2.8秒。どれもゆっくりなめらかに寄る（Pillow で1フレームずつ作る）。
+  ①題名の画面 2.0秒（2026年12月21日までは3.2秒） → ②くわしく（OG画像・場所・時間・料金）4.8秒 → ③最後の画面 2.8秒。どれもゆっくりなめらかに寄る（Pillow で1フレームずつ作る）。
 文はすべて js/data.js の内容から（推測しない）。BGM は tools/short/bgm.py（自作の曲）。
 """
 import datetime as dt, json, os, shutil, subprocess, sys, tempfile
@@ -23,7 +23,7 @@ W, H = 1080, 1920
 FONT_B = "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc"
 FONT_R = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 ACC = [(232, 93, 74), (58, 123, 213), (47, 158, 110), (212, 160, 23), (138, 92, 209), (224, 116, 43)]
-DURS = [3.2, 4.8, 2.8]
+DURS = [2.0, 4.8, 2.8]   # ①は3.2秒だった。1回あたり約3.6秒しか見られていなかったので、場所・時間・料金を早く出す（利用者の希望、2026年12月21日から試し中）
 KEEP_DAYS = 7
 
 
@@ -70,6 +70,7 @@ def phrases(t):
             continue
         ps = list(P.parse(ch))
         spans = [(m.start(), m.end()) for m in _re.finditer(r"([ぁ-ゖァ-ヺ]{2})\1", ch)]
+        spans += [(m.start(), m.end()) for m in _re.finditer(r"えいご[A-Za-z]*", ch)]   # 「えい／ごPARK」と切れたため（2026年12月21日）
         merged = True
         while merged:
             merged = False; pos = 0
