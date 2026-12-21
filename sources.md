@@ -170,3 +170,5 @@
 - コミュニティカフェicocca（港南区日野南）：https://icocca.org/ （月のカレンダーは画像。おやこひろば・こども食堂・こどもパン教室の日にちが出る。読めないので利用者に画面をお願いする。2026年12月21日）
 - 港南台タウンカフェ：https://town-cafe.jp/kounandai/ （夏休みはキッズ向けのハンドメイド教室がある。「小箱スクエア」の月のお知らせを、春休み・夏休みの前に見る。2026年12月21日）
 - こどもの本のみせ ともだち（港北区日吉本町）：http://tomodachi2.stars.ne.jp/ ・Instagram @tomodachicbs の「ともだちだより」（2か月ごと。店のおはなし会、綱島・日吉地区センター、わくわく絵本の会（第1水曜・¥50・山口さん家）、鯛ヶ崎公園のおはなし会（第3水曜11:00・雨天中止）の日にち。1・2月号が出たら日にちを直す。2026年12月22日）
+- 港北区の子育て支援者の会場（13か所）：https://www.city.yokohama.lg.jp/kohoku/kosodate_kyoiku/kosodateshien/kosodate2.html ／港北区社協「プレイルーム」の一覧：https://www.kouhokushakyo.or.jp/scene/odekake/play-room/ ／活動ホームもとみや（鶴見区）のおもちゃ文庫「てぃだ」：https://motomiya.npogenki-yokohama.com/ （月の案内が月初に出る。2026年12月22日）
+- やうやう（港北区綱島西・ヨーヨー専門店と駄菓子屋）：https://www.yoyoshopyauyau.com/ （子ども・親子向けのイベント・ヨーヨーの体験教室。2026年12月22日）
