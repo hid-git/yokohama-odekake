@@ -1942,6 +1942,7 @@ const SPOT_ADDR = {
   "京急 能見台駅": { zip:"236-0053", ward:"金沢区", st:"能見台通2-1", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
   "京急 金沢文庫駅": { zip:"236-0016", ward:"金沢区", st:"谷津町384", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
   "京急 金沢八景駅": { zip:"236-0027", ward:"金沢区", st:"瀬戸15-1", src:"https://www.keikyu.co.jp/company/youran/pageindices/index30.html", via:"京急グループ会社要覧2022-2023の駅一覧（国土地理院の住所検索で、駅の並びどおりの位置になることを確かめた）", checked:"2026-11-29" },
+  "ウィング上大岡（上大岡駅直結）": { ward:"港南区", st:"上大岡西1-6-1", src:"https://kids-keikyu.jp/report-department/", via:"京急電鉄の子育てサイト POKA POKA けいきゅう", checked:"2026-12-21" },
   "京急百貨店（上大岡駅直結）": { zip:"233-8556", ward:"港南区", st:"上大岡西1-6-1", src:"https://www.keikyu-depart.co.jp/", via:"公式の営業時間のご案内（利用者が送った本文）", checked:"2026-11-29" },
   "横浜みなとみらい万葉倶楽部": { zip:"231-0001", ward:"中区", st:"新港2-7-1", src:"https://www.welcome.city.yokohama.jp/spot/details.php?bbid=609", via:"横浜市観光情報公式サイトの施設ページ（利用者が送った本文。地図の画面とも一致）", checked:"2026-11-29" },
   "港北TOKYU S.C.（センター南）": { zip:"224-0032", ward:"都筑区", st:"茅ケ崎中央5-1", src:"https://www.kohoku-tokyusc.jp/", via:"利用者が送った公式ページの本文", checked:"2026-11-29" },
