@@ -13169,8 +13169,8 @@
   },
   "i11bfl": {
    "added": "2026-11-17",
-   "chars": 1701,
-   "hash": "d85c7c928a14",
+   "chars": 1765,
+   "hash": "fe2d12a989f8",
    "lastmod": "2026-12-22",
    "links": 15,
    "name": "子育て支援スペースCOCOひよし（港北区・親と子のつどいの広場）",
@@ -16037,6 +16037,7 @@
   "thp5ne": {
    "added": "2026-12-22",
    "chars": 1644,
+   "ended": true,
    "hash": "88335dcede0e",
    "lastmod": "2026-12-22",
    "links": 15,
@@ -17742,7 +17743,7 @@
  "gakudo": {
   "area/": {
    "chars": 2760,
-   "hash": "8289335d2398",
+   "hash": "2cbcb83f0301",
    "lastmod": "2026-12-22",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -17805,10 +17806,10 @@
    "type": "CollectionPage"
   },
   "area/kohoku/": {
-   "chars": 14043,
-   "hash": "fc0924d35d2a",
+   "chars": 13946,
+   "hash": "90949dd120ed",
    "lastmod": "2026-12-22",
-   "links": 48,
+   "links": 47,
    "name": "港北区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -18070,7 +18071,7 @@
   },
   "matome/": {
    "chars": 1176,
-   "hash": "bb2dc160629a",
+   "hash": "71af9870b988",
    "lastmod": "2026-12-22",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -18109,18 +18110,18 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 47520,
-   "hash": "5a3d4a6f6cb6",
+   "chars": 47473,
+   "hash": "7896c4f02b7c",
    "lastmod": "2026-12-22",
-   "links": 600,
+   "links": 599,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 118607,
-   "hash": "7ee4b27b5819",
+   "chars": 118448,
+   "hash": "ab5e77fa3ff1",
    "lastmod": "2026-12-22",
-   "links": 801,
+   "links": 800,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -19900,7 +19901,6 @@
   "tdj31e": "d557c8bfb2a9",
   "tfqpqi": "99a0bc080ec0",
   "tg6hzc": "d01f997de199",
-  "thp5ne": "078b604f686f",
   "tjvopw": "2f8e7bffb288",
   "tk1x6a": "bba68bbbaa3f",
   "tloqus": "273b2426fccd",
@@ -22090,19 +22090,19 @@
   },
   "12s9kad": {
    "added": "2026-12-22",
-   "chars": 1622,
-   "hash": "91ea0624d5b0",
+   "chars": 1576,
+   "hash": "d67e62e3bfe7",
    "lastmod": "2026-12-22",
-   "links": 18,
+   "links": 17,
    "name": "眼鏡市場 横浜日吉店",
    "type": "Store"
   },
   "12ut2wu": {
    "added": "2026-12-22",
-   "chars": 1293,
-   "hash": "700f3029a8d5",
+   "chars": 1247,
+   "hash": "78463678dc0a",
    "lastmod": "2026-12-22",
-   "links": 14,
+   "links": 13,
    "name": "日吉もりや接骨院",
    "type": "Place"
   },
@@ -22199,10 +22199,10 @@
   },
   "13f8bvt": {
    "added": "2026-12-22",
-   "chars": 1661,
-   "hash": "cd8d0941707f",
+   "chars": 1615,
+   "hash": "58ec58bd4971",
    "lastmod": "2026-12-22",
-   "links": 18,
+   "links": 17,
    "name": "クリエイトエス・ディー 港北日吉本町店",
    "type": "Pharmacy"
   },
@@ -22226,10 +22226,10 @@
   },
   "13ijkhk": {
    "added": "2026-12-22",
-   "chars": 1116,
-   "hash": "8d474f220e9e",
+   "chars": 1070,
+   "hash": "c90990519ad7",
    "lastmod": "2026-12-22",
-   "links": 13,
+   "links": 12,
    "name": "セブン-イレブン 横浜日吉5丁目店",
    "type": "ConvenienceStore"
   },
@@ -23019,10 +23019,10 @@
   },
   "17oqflb": {
    "added": "2026-12-12",
-   "chars": 1753,
-   "hash": "905f15af8c73",
+   "chars": 1707,
+   "hash": "cc447369307a",
    "lastmod": "2026-12-22",
-   "links": 14,
+   "links": 13,
    "name": "子育て支援スペース COCOひよし",
    "type": "Place"
   },
@@ -23307,10 +23307,10 @@
   },
   "18u60vf": {
    "added": "2026-12-22",
-   "chars": 1693,
-   "hash": "d47dd188d94c",
+   "chars": 1647,
+   "hash": "1a06f1978d22",
    "lastmod": "2026-12-22",
-   "links": 20,
+   "links": 19,
    "name": "セブン-イレブン 横浜綱島西6丁目店",
    "type": "ConvenienceStore"
   },
@@ -26233,10 +26233,10 @@
   },
   "1o3v626": {
    "added": "2026-12-12",
-   "chars": 1788,
-   "hash": "1a2d9438937c",
+   "chars": 1742,
+   "hash": "bd65001124b1",
    "lastmod": "2026-12-22",
-   "links": 20,
+   "links": 19,
    "name": "スタジオアリス アピタテラス横浜綱島店（写真館）",
    "type": "ShoppingCenter"
   },
@@ -26368,10 +26368,10 @@
   },
   "1oyegd4": {
    "added": "2026-12-22",
-   "chars": 1446,
-   "hash": "ded1c492ff5a",
+   "chars": 1400,
+   "hash": "a4938d0ff1d9",
    "lastmod": "2026-12-22",
-   "links": 16,
+   "links": 15,
    "name": "セブン-イレブン 横浜日吉本町3丁目店",
    "type": "ConvenienceStore"
   },
@@ -26890,10 +26890,10 @@
   },
   "1sj1m9f": {
    "added": "2026-12-22",
-   "chars": 1464,
-   "hash": "4fc90641932a",
+   "chars": 1418,
+   "hash": "d12b87d2e06a",
    "lastmod": "2026-12-22",
-   "links": 14,
+   "links": 13,
    "name": "フォトスタジオ アトリエ木下 日吉店",
    "type": "Place"
   },
@@ -28197,10 +28197,10 @@
   },
   "33lpq4": {
    "added": "2026-12-22",
-   "chars": 1529,
-   "hash": "5a2a2a36c1bb",
+   "chars": 1483,
+   "hash": "aa21c20558fe",
    "lastmod": "2026-12-22",
-   "links": 19,
+   "links": 18,
    "name": "セブン-イレブン 横浜日吉普通部通り店",
    "type": "ConvenienceStore"
   },
@@ -28728,10 +28728,10 @@
   },
   "5jmmn7": {
    "added": "2026-12-12",
-   "chars": 1641,
-   "hash": "ab5d91bc5c13",
+   "chars": 1595,
+   "hash": "1cabba8a11e0",
    "lastmod": "2026-12-22",
-   "links": 16,
+   "links": 15,
    "name": "こんぺいとう（日吉本町・親と子のつどいの広場）",
    "type": "Place"
   },
@@ -29062,8 +29062,8 @@
   },
   "73ez66": {
    "added": "2026-12-22",
-   "chars": 1403,
-   "hash": "fabedadbdeae",
+   "chars": 1402,
+   "hash": "98a8abba685d",
    "lastmod": "2026-12-22",
    "links": 20,
    "name": "こじま寝装（日吉本町・ふとん）",
@@ -30034,10 +30034,10 @@
   },
   "brqi45": {
    "added": "2026-12-22",
-   "chars": 1566,
-   "hash": "051b94faf6d7",
+   "chars": 1520,
+   "hash": "8c9b130e9060",
    "lastmod": "2026-12-22",
-   "links": 18,
+   "links": 17,
    "name": "オールドアパートメント（日吉・レンタルスペース）",
    "type": "Place"
   },
@@ -30934,10 +30934,10 @@
   },
   "ge1o6y": {
    "added": "2026-12-22",
-   "chars": 1329,
-   "hash": "53022f24ce78",
+   "chars": 1283,
+   "hash": "6ebd849454c9",
    "lastmod": "2026-12-22",
-   "links": 15,
+   "links": 14,
    "name": "セブン-イレブン 横浜日吉7丁目店",
    "type": "ConvenienceStore"
   },
@@ -32161,10 +32161,10 @@
   },
   "mcor61": {
    "added": "2026-12-22",
-   "chars": 1715,
-   "hash": "b25f1b601a6d",
+   "chars": 1669,
+   "hash": "40851e63586d",
    "lastmod": "2026-12-22",
-   "links": 20,
+   "links": 19,
    "name": "POLA THE BEAUTY アピタテラス横浜綱島（化粧品・エステ）",
    "type": "HealthAndBeautyBusiness"
   },
@@ -34078,10 +34078,10 @@
   },
   "wn0p1": {
    "added": "2026-11-12",
-   "chars": 2263,
-   "hash": "3ebdc12f53b0",
+   "chars": 2217,
+   "hash": "fe4834175a36",
    "lastmod": "2026-12-22",
-   "links": 20,
+   "links": 19,
    "name": "アピタテラス横浜綱島",
    "type": "ShoppingCenter"
   },
