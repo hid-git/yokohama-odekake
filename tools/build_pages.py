@@ -870,6 +870,41 @@ def body_chars(htmltext):
     return len(re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", s))))
 
 
+# 本文のうち、そのページだけの中身の字数（2026年12月23日、AdSense の「修正が必要」を受けて。利用者と決めた）。
+# 「近くの○○」「このあと見る」など自動の一覧から下と、20ページ以上に同じ文がある決まり文句は数えない。
+# これが少ないページ（施設ページ OWN_MIN["spot"]・イベントページ OWN_MIN["event"] 未満）は、設備や説明が足りて厚くなるまで noindex・sitemapから外す。
+OWN_MIN = {"spot": 150, "event": 200}
+_NEAR_RX = re.compile(r'<(?:section|div)[^>]*class="nextbox"|<h2[^>]*>\s*(?:歩いて|近くの|このあと見る|同じ日に|[^<]{0,12}の無料で遊べる場所|これからの)')
+
+
+def _own_sents(htmltext):
+    s = re.sub(r"(?s)<(script|style|head)[^>]*>.*?</\1>", "", htmltext)
+    s = re.sub(r"(?s)<footer.*?</footer>", "", s)
+    m = _NEAR_RX.search(s)
+    if m:
+        s = s[:m.start()]
+    t = html.unescape(re.sub(r"<[^>]+>", "\n", s))
+    return [x.strip() for x in re.split(r"[。\n]", t) if x.strip()]
+
+
+def thin_sets(built):
+    """body_chars が MIN_CHARS 未満か、そのページだけの中身が OWN_MIN 未満のページの id（種類ごと）"""
+    sents = {k: {pid: _own_sents(h) for pid, (_, h, _) in built[k].items()} for k in built}
+    cnt = {}
+    for k in sents:
+        for v in sents[k].values():
+            for x in set(v):
+                cnt[x] = cnt.get(x, 0) + 1
+    out = {}
+    for k in built:
+        out[k] = set()
+        for pid, (_, h, _) in built[k].items():
+            own = sum(len(re.sub(r"\s", "", x)) for x in sents[k][pid] if cnt[x] < 20)
+            if body_chars(h) < MIN_CHARS or own < OWN_MIN.get(k, 0):
+                out[k].add(pid)
+    return out
+
+
 def _norm(x):
     return re.sub(r"[\s　（）()「」『』・〜~\-—:：、。,.!！?？'\"]", "", x or "").lower()
 
@@ -2034,7 +2069,7 @@ def main():
         path, htmltext, name = spot_page(b, area, d, spot_ids, track_url)
         built["spot"][spot_ids[n]] = (path, htmltext, name)
     # 本文が薄くて noindex になるページ（sitemap から外すもの）。一覧ページの ItemList からも外して、sitemap と数を揃える
-    d["_thin"] = {k: {pid for pid, (_, h, _) in built[k].items() if body_chars(h) < MIN_CHARS} for k in built}
+    d["_thin"] = thin_sets(built)
     gk_man = {}
     for gp, gh in gakudo_pages(track_url) + area_pages(d, track_url, spots, spot_ids) + matome_pages(d, track_url) + index_pages(d, spots, spot_ids, track_url, fm.group(1) if fm else "/") + eki_page(d, spots, spot_ids, track_url):
         os.makedirs(os.path.join(ROOT, gp), exist_ok=True)
@@ -2051,7 +2086,7 @@ def main():
     new_man = {"event": {}, "spot": {}}
     for kind in ("event", "spot"):
         for pid, (path, htmltext, name) in built[kind].items():
-            thin = body_chars(htmltext) < MIN_CHARS
+            thin = pid in d["_thin"][kind]
             if thin and 'name="robots"' not in htmltext:  # 中身が薄いページは、厚くなるまで検索に出さない（sitemapにも入れない）
                 htmltext = htmltext.replace('<meta charset="utf-8">', '<meta charset="utf-8">\n<meta name="robots" content="noindex">', 1)
             h = hashlib.sha1(re.sub(r"情報の時点：[^<]*", "", htmltext).encode()).hexdigest()[:12]
