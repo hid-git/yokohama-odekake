@@ -1242,7 +1242,7 @@ def fac_sections(w, ong):
     return "".join(out) + src, n
 
 
-def area_pages(d, track_url):
+def area_pages(d, track_url, spots=None, spot_ids=None):
     """区ごとの「子連れで行ける施設・遊び場」ページ（/area/区/）と、その入口（/area/）。通年の施設は /event/ のURLのまま、ここからつなぐ。"""
     out = []
     evs = d["events"]
@@ -1266,6 +1266,15 @@ def area_pages(d, track_url):
                       for k in kinds for g in [[e for e in free if play_kind(e) == k]] if g)
         if paid:
             sec += f'<h2>有料・入園料のいる施設（料金要確認のものも）（{len(paid)}）</h2><ul class="links">' + "".join(li(e, str(e.get("place", "")).split("（")[0]) for e in sorted(paid, key=lambda e: e["t"])) + "</ul>"
+        # この区の授乳室・おむつ替えのある施設（住所の区が分かるものだけ。法事は除く）。区のページから /spot/ へつなぐため（点検の指摘、2026年12月23日）
+        bws = []
+        for nm_, (b_, a_) in (spots or {}).items():
+            if a_ == "hoji" or nm_ not in (spot_ids or {}): continue
+            if ((((d.get("extra") or {}).get("sp") or {}).get(nm_) or {}).get("addr") or {}).get("ward") == w: bws.append(b_)
+        if bws:
+            bws.sort(key=lambda b_: (0 if b_.get("f") is True else 1 if b_.get("d") is True else 2, b_["n"]))
+            sec += (f'<details class="fold"><summary><h2 class="fsum">{w}の授乳室・おむつ替えのある施設（{len(bws)}か所）</h2></summary>'
+                    f'<p class="small">住所が{w}と確かめられた施設・お店だけです（授乳室のある所を先に）。エリアごとの一覧は<a href="/spot/">授乳室・おむつ替えのある施設</a>で。</p>' + matrix(bws, spot_ids) + "</details>")
         fsec, fn = fac_sections(w, xs)
         sec += fsec
         if ys:
@@ -1291,7 +1300,7 @@ def area_pages(d, track_url):
     tn = sum(r[2] for r in rows); tf = sum(r[4] for r in rows); te = len(lim)
     def wline(w, slug, n, m, nf, kc, ny):
         parts = "・".join(f"{k.replace('地区センターの', '').replace('・親子の広場', '').replace('・屋外の遊び場', '').replace('・モール・博物館など', '')}{c}" for k, c in kc.items() if c)
-        nxt = f"いちばん近いイベントは{when_text(ny)[:20]}の「{ny['t'][:30]}」。" if ny else "いまはこの区で日にちの決まったイベントを載せていません。"
+        nxt = f"いちばん近いイベントは{when_text(ny)[:20]}の「{ny['t'][:30] + ('…' if len(ny['t']) > 30 else '')}」。" if ny else "いまはこの区で日にちの決まったイベントを載せていません。"
         return (f'<li><a href="/area/{slug}/"><b>{w}</b></a>：施設・遊び場{n}か所（うち無料{nf}か所{("：" + parts) if parts else ""}）、これからの親子イベント{m}件。{E(nxt)}</li>')
     body = f"""{ch}
 <article class="card"><h1>横浜市の区ごとの子連れで行ける施設・遊び場</h1>
@@ -1875,7 +1884,16 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     for n, (b, area) in spots.items():
         by_area.setdefault(area, []).append(b)
     order = list(d["baby"].keys())
-    sec = '<p class="small">見たいエリアを押すと開きます。</p>' + "".join(f'<details class="fold"><summary><h2 class="fsum">{E(d["areas"].get(a, "") or "そのほか")}（{len(by_area[a])}か所）</h2></summary>' + ('<p class="small">子どもを連れてお葬式・法事に行くときのために。ふだんのエリアの一覧や近くの施設には出していません。</p>' if a == "hoji" else "") + matrix(by_area[a], spot_ids) + "</details>" for a in order if by_area.get(a))
+    def _area_wards(a):
+        """エリアの施設の住所の区（2か所以上あるもの、多い順に3区まで）を、区のページへのリンクにする（2026年12月23日）"""
+        if a == "hoji": return ""
+        cnt = {}
+        for b in by_area.get(a, []):
+            w_ = ((((d.get("extra") or {}).get("sp") or {}).get(b["n"]) or {}).get("addr") or {}).get("ward")
+            if w_ in WARD_SLUG: cnt[w_] = cnt.get(w_, 0) + 1
+        ws = [w_ for w_, c in sorted(cnt.items(), key=lambda x: -x[1]) if c >= 2][:3]
+        return ('<p class="small">区ごとの施設・遊び場：' + "・".join(f'<a href="/area/{WARD_SLUG[w_]}/">{w_}</a>' for w_ in ws) + '</p>') if ws else ""
+    sec = '<p class="small">見たいエリアを押すと開きます。</p>' + "".join(f'<details class="fold"><summary><h2 class="fsum">{E(d["areas"].get(a, "") or "そのほか")}（{len(by_area[a])}か所）</h2></summary>' + _area_wards(a) + ('<p class="small">子どもを連れてお葬式・法事に行くときのために。ふだんのエリアの一覧や近くの施設には出していません。</p>' if a == "hoji" else "") + matrix(by_area[a], spot_ids) + "</details>" for a in order if by_area.get(a))
     nw = sum(1 for b, _ in spots.values() if b.get("w") is True)
     nmw = sum(1 for b, _ in spots.values() if b.get("mw") is True)
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "")])
@@ -1981,7 +1999,7 @@ def main():
     # 本文が薄くて noindex になるページ（sitemap から外すもの）。一覧ページの ItemList からも外して、sitemap と数を揃える
     d["_thin"] = {k: {pid for pid, (_, h, _) in built[k].items() if body_chars(h) < MIN_CHARS} for k in built}
     gk_man = {}
-    for gp, gh in gakudo_pages(track_url) + area_pages(d, track_url) + matome_pages(d, track_url) + index_pages(d, spots, spot_ids, track_url, fm.group(1) if fm else "/") + eki_page(d, spots, spot_ids, track_url):
+    for gp, gh in gakudo_pages(track_url) + area_pages(d, track_url, spots, spot_ids) + matome_pages(d, track_url) + index_pages(d, spots, spot_ids, track_url, fm.group(1) if fm else "/") + eki_page(d, spots, spot_ids, track_url):
         os.makedirs(os.path.join(ROOT, gp), exist_ok=True)
         open(os.path.join(ROOT, gp, "index.html"), "w", encoding="utf-8").write(gh)
         hh = hashlib.sha1(gh.encode()).hexdigest()[:12]
