@@ -18083,8 +18083,8 @@
  },
  "gakudo": {
   "area/": {
-   "chars": 2749,
-   "hash": "d18538d7ce54",
+   "chars": 3377,
+   "hash": "870c582bd4f2",
    "lastmod": "2026-12-23",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -18251,11 +18251,43 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 39077,
-   "hash": "ce8894ce69bf",
-   "lastmod": "2026-12-22",
-   "links": 830,
-   "name": "横浜の子連れイベント一覧（日にち順）",
+   "chars": 2544,
+   "hash": "6c019be08c67",
+   "lastmod": "2026-12-23",
+   "links": 44,
+   "name": "横浜の子連れイベント一覧（月ごと・日にち順）",
+   "type": "CollectionPage"
+  },
+  "event/2026-12/": {
+   "chars": 14523,
+   "hash": "8d88cbb23b71",
+   "lastmod": "2026-12-23",
+   "links": 286,
+   "name": "横浜の子連れイベント 2026年12月（282件）",
+   "type": "CollectionPage"
+  },
+  "event/2027-01/": {
+   "chars": 21903,
+   "hash": "6576be2896b1",
+   "lastmod": "2026-12-23",
+   "links": 481,
+   "name": "横浜の子連れイベント 2027年1月（477件）",
+   "type": "CollectionPage"
+  },
+  "event/2027-02/": {
+   "chars": 2917,
+   "hash": "a5de7aadb29a",
+   "lastmod": "2026-12-23",
+   "links": 64,
+   "name": "横浜の子連れイベント 2027年2月（60件）",
+   "type": "CollectionPage"
+  },
+  "event/2027-03/": {
+   "chars": 901,
+   "hash": "646aae34ed4f",
+   "lastmod": "2026-12-23",
+   "links": 15,
+   "name": "横浜の子連れイベント 2027年3月（11件）",
    "type": "CollectionPage"
   },
   "gakudo/": {

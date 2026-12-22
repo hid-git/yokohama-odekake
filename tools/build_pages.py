@@ -204,8 +204,8 @@ def add_finder(body, label, ph):
 # （検索から来た人の8割以上が1ページで帰るので、ほかの授乳室・イベントを探す入口に。利用者と決めた、2026年12月13日）
 KSEARCH = '<form class="ksearch" action="/" method="get" role="search"><input type="hidden" name="ref" value="kensaku"><input name="s" type="search" placeholder="🔎 授乳室・イベントをさがす" aria-label="授乳室・おむつ替え・イベントをさがす" enterkeyhint="search"><button type="submit">さがす</button></form>\n'
 def page(title, desc, path, body, ld, noindex=False, track_url="", tpage="", og=None, og_alt=None):
-    if path in ("event/", "spot/", "eki/") or (path.startswith("area/") and path.count("/") == 2):
-        body = add_finder(body, *{"event/": ("イベント名・会場・区で絞り込む", "例：クリスマス、動物園、中区"), "spot/": ("施設の名前・駅で絞り込む", "例：ららぽーと、横浜駅、そごう"), "eki/": ("駅の名前で絞り込む", "例：横浜、新横浜、戸塚")}.get(path, ("施設の名前・種類・町名で絞り込む", "例：プレイルーム、公園、町の名前")))
+    if path in ("event/", "spot/", "eki/") or (path.startswith("area/") and path.count("/") == 2) or re.match(r"event/\d{4}-\d{2}/$", path):
+        body = add_finder(body, *{"event/": ("イベント名・会場・区で絞り込む", "例：クリスマス、動物園、中区"), "spot/": ("施設の名前・駅で絞り込む", "例：ららぽーと、横浜駅、そごう"), "eki/": ("駅の名前で絞り込む", "例：横浜、新横浜、戸塚")}.get("event/" if re.match(r"event/\d{4}-\d{2}/$", path) else path, ("施設の名前・種類・町名で絞り込む", "例：プレイルーム、公園、町の名前")))
     url = SITE + path
     up = "../" * path.strip("/").count("/") + "../"
     robots = '<meta name="robots" content="noindex">\n' if noindex else ""
@@ -920,7 +920,13 @@ def en_links(d, spots, spot_ids):
     for _, lab in AREA_ORDER:
         if lab not in order: order.append(lab)
     items = "".join(f'<details class="jagrp"><summary>{E(lab)} ({len(groups[lab])})</summary><ul class="jalinks">{"".join(groups[lab])}</ul></details>' for lab in order if lab in groups)
-    block = ('<!--JA:START--><section id="ja-pages"><details class="fold"><summary><h2 class="fsum">More details (in Japanese)'
+    hubs = ('<p class="jahubs">Full lists (in Japanese, use your browser\'s translate): '
+            '<a href="/spot/" hreflang="ja">All nursing rooms &amp; diaper changing spots by area</a> <span class="jp">JP</span> · '
+            '<a href="/event/" hreflang="ja">All family events by month</a> <span class="jp">JP</span> · '
+            '<a href="/area/" hreflang="ja">Places to go with kids, by ward</a> <span class="jp">JP</span> · '
+            '<a href="/eki/" hreflang="ja">Diaper changing at stations</a> <span class="jp">JP</span> · '
+            '<a href="/matome/weekend/" hreflang="ja">This weekend</a> <span class="jp">JP</span></p>')
+    block = ('<!--JA:START--><section id="ja-pages">' + hubs + '<details class="fold"><summary><h2 class="fsum">More details (in Japanese)'
              f'<span class="sub">{len(found)} pages by area — tap to open</span></h2></summary>'
              '<p>Each page below (marked <span class="jp">JP</span>) is in Japanese, with the official link, access, nearby family restaurants, and nursing rooms / diaper changing within walking distance. Use your browser\'s translate feature.</p>'
              f'{items}</details></section><!--JA:END-->')
@@ -1253,6 +1259,7 @@ def area_pages(d, track_url, spots=None, spot_ids=None):
         price = {"free": "無料", "admission": "入園料のみ", "paid": "有料"}.get(e.get("price"), "料金は要確認")
         return f'<li><a href="/event/{e["id"]}/">{E(e["t"])}</a>（{E(price)}{("・" + E(extra)) if extra else ""}）<div class="small">{E(e.get("sum", "")[:70])}</div></li>'
     rows = []
+    fac_n = {}
     for w, slug in WARD_SLUG.items():
         xs = [e for e in ong if w in wards_of(e)]
         ys = sorted([e for e in lim if w in wards_of(e)], key=lambda e: (iso(e["days"][0]), e.get("start") or 0))
@@ -1277,6 +1284,7 @@ def area_pages(d, track_url, spots=None, spot_ids=None):
                     f'<p class="small">住所が{w}と確かめられた施設・お店だけです（授乳室のある所を先に）。エリアごとの一覧は<a href="/spot/">授乳室・おむつ替えのある施設</a>で。</p>' + matrix(bws, spot_ids) + "</details>")
         fsec, fn = fac_sections(w, xs)
         sec += fsec
+        fac_n[w] = fn
         if ys:
             sec += f'<h2>{w}でこれから開かれる親子イベント（{len(ys)}）</h2><ul class="links">' + "".join(
                 f'<li><a href="/event/{e["id"]}/">{E(e["t"])}</a>（{E(when_text(e)[:30])}）</li>' for e in ys[:20]) + "</ul>"
@@ -1297,20 +1305,21 @@ def area_pages(d, track_url, spots=None, spot_ids=None):
                                f"{w}で0歳〜小学生と行ける施設・遊び場{len(xs)}か所（地区センターのプレイルーム・子育て支援拠点・こどもログハウス・公園など）と、これから開かれる親子イベント。",
                                path, body, ld, track_url=track_url, tpage=path)))
     ch, cld = crumbs([("トップ", "/"), ("区ごとの施設・遊び場", "")])
-    tn = sum(r[2] for r in rows); tf = sum(r[4] for r in rows); te = len(lim)
+    tn = sum(r[2] for r in rows); tf = sum(r[4] for r in rows); te = len(lim); tfac = sum(fac_n.get(r[0], 0) for r in rows)
     def wline(w, slug, n, m, nf, kc, ny):
         parts = "・".join(f"{k.replace('地区センターの', '').replace('・親子の広場', '').replace('・屋外の遊び場', '').replace('・モール・博物館など', '')}{c}" for k, c in kc.items() if c)
         nxt = f"いちばん近いイベントは{when_text(ny)[:20]}の「{ny['t'][:30] + ('…' if len(ny['t']) > 30 else '')}」。" if ny else "いまはこの区で日にちの決まったイベントを載せていません。"
-        return (f'<li><a href="/area/{slug}/"><b>{w}</b></a>：施設・遊び場{n}か所（うち無料{nf}か所{("：" + parts) if parts else ""}）、これからの親子イベント{m}件。{E(nxt)}</li>')
+        fnw = fac_n.get(w, 0)
+        return (f'<li><a href="/area/{slug}/"><b>{w}</b></a>：施設・遊び場・公園{n + fnw}か所（遊び場・施設{n}か所（うち無料{nf}か所{("：" + parts) if parts else ""}）{f"＋市の公園・図書館など{fnw}か所" if fnw else ""}）、これからの親子イベント{m}件。{E(nxt)}</li>')
     body = f"""{ch}
 <article class="card"><h1>横浜市の区ごとの子連れで行ける施設・遊び場</h1>
-<p>横浜市18区の、子どもと行ける施設・遊び場（地区センターのプレイルーム・子育て支援拠点・こどもログハウス・公園・動物園など）を区ごとにまとめました。いま載せているのは施設・遊び場{tn}か所（うち無料{tf}か所）と、これから開かれる親子イベント{te}件です。区を選ぶと、種類ごとの一覧と、その区でこれから開かれるイベントが見られます。</p>
+<p>横浜市18区の、子どもと行ける施設・遊び場（地区センターのプレイルーム・子育て支援拠点・こどもログハウス・公園・動物園など）を区ごとにまとめました。いま載せているのは施設・遊び場・公園{tn + tfac}か所（遊び場・施設{tn}か所（うち無料{tf}か所）と、市の公園・図書館・コミュニティハウスなど{tfac}か所。区のページの題名の数と同じ数え方です）と、これから開かれる親子イベント{te}件です。区を選ぶと、種類ごとの一覧と、その区でこれから開かれるイベントが見られます。</p>
 <p>雨の日は屋内の地区センターのプレイルームや子育て支援拠点、晴れた日は公園やこどもログハウスが便利です。開館日・時間は施設ごとに違うので、各施設のページから公式ページで確かめてください。</p>
 <h2>区ごとの件数と特徴</h2>
 <ul class="links">{"".join(wline(*r) for r in rows)}</ul>
 <p class="small">情報の時点：{TODAY.year}年{TODAY.month}月{TODAY.day}日（毎日更新）。件数はこのサイトに載せているものだけで、区内のすべての施設ではありません。</p></article>"""
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}area/{r[1]}/", "name": f"{r[0]}の子連れで行ける施設・遊び場"} for i, r in enumerate(rows)]
-    out.append(("area/", page(f"横浜市の区ごとの子連れで行ける施設・遊び場（{len(rows)}区・{tn}か所）｜KidsTrip", f"横浜市18区ごとに、子どもと行ける施設・遊び場{tn}か所（無料{tf}か所）と、これから開かれる親子イベントをまとめました。", "area/", body,
+    out.append(("area/", page(f"横浜市の区ごとの子連れで行ける施設・遊び場・公園（{len(rows)}区・{tn + tfac}か所）｜KidsTrip", f"横浜市18区ごとに、子どもと行ける施設・遊び場・公園{tn + tfac}か所（遊び場・施設{tn}か所のうち無料{tf}か所）と、これから開かれる親子イベントをまとめました。", "area/", body,
                               [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜市の区ごとの子連れで行ける施設・遊び場", "url": SITE + "area/", "inLanguage": "ja"}, cld,
                                {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜市の区ごとの子連れで行ける施設・遊び場", "numberOfItems": len(items), "itemListElement": items}], track_url=track_url, tpage="area/")))
     return out
@@ -1860,24 +1869,52 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     """一覧ページ：/event/（日にちのあるイベント）・/spot/（赤ちゃん設備のある施設）・/contact/（お問い合わせ）"""
     out = []
     lim = sorted([e for e in d["events"] if e.get("kind") == "limited" and e.get("days")], key=lambda e: (iso(e["days"][0]), e.get("start") or 0, e["t"]))
+    # 月ごとに分ける：/event/ は月のページへの入口と直近のイベント、/event/YYYY-MM/ にその月から始まるもの全部（1ページを軽くするため。点検の指摘、2026年12月23日）
     months = []
     for e in lim:
-        mo = iso(e["days"][0]).strftime("%Y年%-m月")
-        if not months or months[-1][0] != mo: months.append((mo, []))
-        months[-1][1].append(e)
-    sec = "".join(f'<h2>{mo}から始まるイベント（{len(xs)}件）</h2><ul class="links">' + "".join(
-        f'<li><a href="/event/{e["id"]}/">{E(e["t"])}</a>（{E(when_text(e)[:30])}・{E(e.get("ward", ""))}）</li>' for e in xs) + "</ul>" for mo, xs in months)
+        dt0 = iso(e["days"][0]); key = dt0.strftime("%Y-%m"); mo = dt0.strftime("%Y年%-m月")
+        if not months or months[-1][0] != key: months.append((key, mo, []))
+        months[-1][2].append(e)
+    thin_ev = d.get("_thin", {}).get("event", set())
+    def eli(e): return f'<li><a href="/event/{e["id"]}/">{E(e["t"])}</a>（{E(when_text(e)[:30])}・{E(e.get("ward", ""))}）</li>'
+    mnav = '<ul class="links">' + "".join(f'<li><a href="/event/{k}/"><b>{mo}から始まるイベント</b></a>（{len(xs)}件）</li>' for k, mo, xs in months) + "</ul>"
+    for i, (k, mo, xs) in enumerate(months):
+        path = f"event/{k}/"
+        ch, cld = crumbs([("トップ", "/"), ("イベント一覧", "/event/"), (mo, "")])
+        prv = f'<a class="btn" href="/event/{months[i-1][0]}/">← {months[i-1][1]}</a>' if i else ""
+        nxt = f'<a class="btn" href="/event/{months[i+1][0]}/">{months[i+1][1]} →</a>' if i + 1 < len(months) else ""
+        body = f"""{ch}
+<article class="card"><h1>横浜の子連れイベント {mo}（{len(xs)}件）</h1>
+<p>横浜市内で{mo}に始まる、0歳〜小学生の親子向けイベント{len(xs)}件を、日にちの順に並べました。名前を押すと、日にち・時間・料金・予約・雨の日の扱いと、近くの授乳室・ごはんが見られます。日にち・区・無料かどうかで絞り込むときは<a href="/">トップの一覧</a>から。</p>
+<div class="btns"><a class="btn main" href="/">日にち・区で絞り込む</a><a class="btn" href="/event/">ほかの月</a>{prv}{nxt}</div>
+<h2>{mo}から始まるイベント（{len(xs)}件）</h2><ul class="links">{"".join(eli(e) for e in xs)}</ul>
+<h2>ほかの月のイベント</h2>{mnav}
+<p class="small">内容は変わることがあるので、出かける前に必ず各イベントの公式ページで確かめてください。</p></article>"""
+        items = [{"@type": "ListItem", "position": j + 1, "url": f"{SITE}event/{e['id']}/", "name": e["t"]} for j, e in enumerate([e for e in xs if e["id"] not in thin_ev])]
+        out.append((path, page(f"横浜の子連れイベント {mo}（{len(xs)}件・日にち順）｜KidsTrip", f"横浜市内で{mo}に始まる0歳〜小学生の親子向けイベント{len(xs)}件を日にち順に。区のおはなし会や無料の工作、モール・ホールの催しなど。",
+                               path, body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"横浜の子連れイベント {mo}", "url": SITE + path, "inLanguage": "ja"}, cld,
+                                            {"@context": "https://schema.org", "@type": "ItemList", "name": f"横浜の子連れイベント {mo}", "numberOfItems": len(items), "itemListElement": items}],
+                               track_url=track_url, tpage=path)))
+    # 過ぎた月のページは、イベント一覧へ移す案内にする（noindex）
+    cur = {k for k, _, _ in months}
+    for dd in glob.glob(os.path.join(ROOT, "event", "[0-9][0-9][0-9][0-9]-[0-9][0-9]")):
+        if os.path.basename(dd) not in cur:
+            to = SITE + "event/"
+            open(os.path.join(dd, "index.html"), "w", encoding="utf-8").write(f'<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="robots" content="noindex"><link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0; url={to}"><title>イベント一覧に移動しました｜KidsTrip</title></head><body><p><a href="{to}">イベント一覧に移動しました</a></p></body></html>')
+    soon = [e for e in lim if iso(e["days"][0]) <= TODAY + datetime.timedelta(days=7)] if lim else []
+    soon = soon[:40] if len(soon) >= 10 else lim[:20]
     ch, cld = crumbs([("トップ", "/"), ("イベント一覧", "")])
     body = f"""{ch}
-<article class="card"><h1>横浜の子連れイベント一覧（日にち順）</h1>
-<p>横浜市内で、これから開かれる0歳〜小学生の親子向けイベント{len(lim)}件を、始まる日の順に並べました。名前を押すと、日にち・時間・料金・予約・雨の日の扱いと、近くの授乳室・ごはんが見られます。日にち・区・無料かどうかで絞り込むときは<a href="/">トップの一覧</a>から。いつでも行ける施設・公園は<a href="/area/">区ごとの施設・遊び場</a>にまとめています。</p>
-<div class="btns"><a class="btn main" href="/">日にち・区で絞り込む</a><a class="btn" href="/area/">区ごとの施設・遊び場</a></div>
-{sec}
-<p class="small">内容は変わることがあるので、出かける前に必ず各イベントの公式ページで確かめてください。</p></article>"""
-    items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}event/{e['id']}/", "name": e["t"]} for i, e in enumerate([e for e in lim if e["id"] not in d.get("_thin", {}).get("event", set())])]
-    out.append(("event/", page(f"横浜の子連れイベント一覧（{len(lim)}件・日にち順）｜KidsTrip", f"横浜市内でこれから開かれる0歳〜小学生の親子向けイベント{len(lim)}件を日にち順に。クリスマス・お正月のイベントや区のおはなし会、無料の工作など。",
+<article class="card"><h1>横浜の子連れイベント一覧（月ごと・日にち順）</h1>
+<p>横浜市内で、これから開かれる0歳〜小学生の親子向けイベント{len(lim)}件を、始まる月ごとのページに分けて並べました。月を選ぶと、その月に始まるイベントが日にちの順に見られます。名前を押すと、日にち・時間・料金・予約・雨の日の扱いと、近くの授乳室・ごはんが見られます。日にち・区・無料かどうかで絞り込むときは<a href="/">トップの一覧</a>から。いつでも行ける施設・公園は<a href="/area/">区ごとの施設・遊び場</a>にまとめています。</p>
+<div class="btns"><a class="btn main" href="/">日にち・区で絞り込む</a><a class="btn" href="/area/">区ごとの施設・遊び場</a><a class="btn" href="/matome/weekend/">今週末の特集</a></div>
+<h2>月ごとのイベント</h2>{mnav}
+<h2>まもなく始まるイベント（{len(soon)}件）</h2><ul class="links">{"".join(eli(e) for e in soon)}</ul>
+<p class="small">ほかのイベントは、上の月ごとのページで見られます。内容は変わることがあるので、出かける前に必ず各イベントの公式ページで確かめてください。</p></article>"""
+    items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}event/{k}/", "name": f"横浜の子連れイベント {mo}"} for i, (k, mo, _) in enumerate(months)]
+    out.append(("event/", page(f"横浜の子連れイベント一覧（{len(lim)}件・月ごと）｜KidsTrip", f"横浜市内でこれから開かれる0歳〜小学生の親子向けイベント{len(lim)}件を、月ごとに日にち順で。クリスマス・お正月のイベントや区のおはなし会、無料の工作など。",
                                "event/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜の子連れイベント一覧", "url": SITE + "event/", "inLanguage": "ja"}, cld,
-                                                {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れイベント一覧", "numberOfItems": len(items), "itemListElement": items}],
+                                                {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れイベント一覧（月ごと）", "numberOfItems": len(items), "itemListElement": items}],
                                track_url=track_url, tpage="event/")))
     # 赤ちゃん設備のある施設（エリアごと。いちばん最初に出てくるエリアに入れる）
     by_area = {}
@@ -2076,7 +2113,7 @@ def main():
     def urlset(us):
         return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
             f"  <url><loc>{u}</loc><lastmod>{lm}</lastmod><changefreq>{cf}</changefreq></url>\n" for u, lm, cf in us) + "</urlset>\n"
-    IDX = {SITE + "event/", SITE + "spot/"}  # /matome/ は /event/ を含まないので、ふつうのページ（sitemap-pages）に入る  # 一覧ページはふつうのページとして扱う
+    IDX = {SITE + "event/", SITE + "spot/"} | {u for u, _, _ in urls if re.search(r"/event/\d{4}-\d{2}/$", u)}  # /matome/ は /event/ を含まないので、ふつうのページ（sitemap-pages）に入る  # 一覧ページはふつうのページとして扱う
     def is_event(u):
         if "/event/" not in u or u in IDX: return False
         return new_man["event"].get(u.rstrip("/").split("/")[-1], {}).get("type") == "Event"
