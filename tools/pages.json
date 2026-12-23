@@ -3171,10 +3171,10 @@
   },
   "1cdc1lo": {
    "added": "2026-11-29",
-   "chars": 2167,
-   "hash": "5534736009f3",
+   "chars": 2181,
+   "hash": "3aa1af5f62ba",
    "lastmod": "2026-12-23",
-   "links": 23,
+   "links": 24,
    "name": "あーすぷらざ ふゆの工作 〜お正月飾りをつくろう！〜（干支の絵馬・門松）",
    "type": "Event"
   },
@@ -6429,10 +6429,10 @@
   },
   "1orxqws": {
    "added": "2026-12-07",
-   "chars": 2087,
-   "hash": "df4c92d0e148",
+   "chars": 2101,
+   "hash": "a85f46be7da9",
    "lastmod": "2026-12-23",
-   "links": 23,
+   "links": 24,
    "name": "かながわこどもひろば おはなし会（あーすぷらざ・毎週木曜）",
    "type": "Event"
   },
@@ -8693,8 +8693,8 @@
   },
   "1x8dut": {
    "added": "2026-12-11",
-   "chars": 1999,
-   "hash": "590d1200f5f0",
+   "chars": 2022,
+   "hash": "7d5e0678df9c",
    "lastmod": "2026-12-23",
    "links": 28,
    "name": "鏡もち作り（舞岡公園 小谷戸の里）",
@@ -10493,10 +10493,10 @@
   },
   "6bpflk": {
    "added": "2026-12-10",
-   "chars": 2025,
-   "hash": "91e6dbe5f750",
+   "chars": 2039,
+   "hash": "442b8a87ae66",
    "lastmod": "2026-12-23",
-   "links": 23,
+   "links": 24,
    "name": "スティールパン ミニコンサート「感じようカリブの風♪」（あーすぷらざ）",
    "type": "Event"
   },
@@ -10620,10 +10620,10 @@
   },
   "6oyugl": {
    "added": "2026-12-07",
-   "chars": 1940,
-   "hash": "50295c81f9d3",
+   "chars": 1954,
+   "hash": "fbc5c0d91f02",
    "lastmod": "2026-12-23",
-   "links": 23,
+   "links": 24,
    "name": "あーすぷらざ 冬休み子ども上映（1月：『ビッケ』『KUBO/クボ 二本の弦の秘密』『ムーミン谷の冬』）",
    "type": "Event"
   },
@@ -13628,10 +13628,10 @@
   },
   "i67r6e": {
    "added": "2026-11-29",
-   "chars": 2222,
-   "hash": "effb8540ab8f",
+   "chars": 2236,
+   "hash": "0566c16b64d9",
    "lastmod": "2026-12-23",
-   "links": 23,
+   "links": 24,
    "name": "あーすぷらざ 冬休み子ども上映（12/25『ムーミン谷の冬』無料・12/26『雄獅少年 ライオン少年』）",
    "type": "Event"
   },
@@ -15006,10 +15006,10 @@
   },
   "njtjpy": {
    "added": "2026-11-12",
-   "chars": 2139,
-   "hash": "de5c29919ca7",
+   "chars": 2153,
+   "hash": "01ea06210db0",
    "lastmod": "2026-12-23",
-   "links": 17,
+   "links": 18,
    "name": "あーすぷらざ こどもファンタジー展示室（雨の日OKの屋内遊び場）",
    "type": "TouristAttraction"
   },
@@ -16107,8 +16107,8 @@
   },
   "rwrh0t": {
    "added": "2026-12-11",
-   "chars": 1831,
-   "hash": "8e471448a8fc",
+   "chars": 1854,
+   "hash": "3a1e29293dd8",
    "lastmod": "2026-12-23",
    "links": 24,
    "name": "竹細工〜和凧作りと凧揚げ（舞岡公園 小谷戸の里）",
@@ -17012,10 +17012,10 @@
   },
   "vags3f": {
    "added": "2026-12-10",
-   "chars": 2093,
-   "hash": "bcecf84807c5",
+   "chars": 2107,
+   "hash": "fa36fc29f0d5",
    "lastmod": "2026-12-23",
-   "links": 23,
+   "links": 24,
    "name": "上映会「ダーウィンが来た！」（あーすぷらざ）",
    "type": "Event"
   },
@@ -18353,10 +18353,10 @@
    "type": "CollectionPage"
   },
   "area/sakae/": {
-   "chars": 10024,
-   "hash": "627bcc69a683",
+   "chars": 10038,
+   "hash": "bd24702556d3",
    "lastmod": "2026-12-23",
-   "links": 76,
+   "links": 77,
    "name": "栄区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -18602,7 +18602,7 @@
   },
   "matome/": {
    "chars": 1176,
-   "hash": "aabd7c0ddde8",
+   "hash": "556604e24a06",
    "lastmod": "2026-12-23",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -18641,10 +18641,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 49256,
-   "hash": "b44b987a7963",
+   "chars": 49337,
+   "hash": "70eea72f64ca",
    "lastmod": "2026-12-23",
-   "links": 626,
+   "links": 627,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -18673,10 +18673,10 @@
    "type": "CollectionPage"
   },
   "spot/": {
-   "chars": 24568,
-   "hash": "37187cbbfbd1",
+   "chars": 24582,
+   "hash": "ed51c71ef278",
    "lastmod": "2026-12-23",
-   "links": 1508,
+   "links": 1509,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
    "type": "CollectionPage"
   },
@@ -20863,6 +20863,7 @@
   "1c2wmme": "550204215ec3",
   "1c3a8nb": "e1088069399a",
   "1c3hr4w": "63c1c83af05b",
+  "1c4gq0m": "02bbed3dd6a3",
   "1c5uc31": "2bc34dd28658",
   "1c7fon9": "44fbb74ea8ee",
   "1cctddj": "e20e0dc6bb40",
@@ -22960,8 +22961,8 @@
   },
   "142bn04": {
    "added": "2026-12-05",
-   "chars": 1598,
-   "hash": "9ec1416a3104",
+   "chars": 1618,
+   "hash": "f98089922bd3",
    "lastmod": "2026-12-23",
    "links": 21,
    "name": "FUJI 本郷台店（スーパー）",
@@ -23698,8 +23699,8 @@
   },
   "17jlpb5": {
    "added": "2026-12-23",
-   "chars": 1534,
-   "hash": "417330fd5f1c",
+   "chars": 1530,
+   "hash": "c1d659104d27",
    "lastmod": "2026-12-23",
    "links": 16,
    "name": "セブン-イレブン 横浜栄飯島店",
@@ -23780,10 +23781,10 @@
   },
   "180xga5": {
    "added": "2026-12-23",
-   "chars": 1591,
-   "hash": "ed742eaf6a74",
+   "chars": 1587,
+   "hash": "d76db2ade681",
    "lastmod": "2026-12-23",
-   "links": 19,
+   "links": 20,
    "name": "ローソン 栄小菅ケ谷三丁目店",
    "type": "ConvenienceStore"
   },
@@ -24603,6 +24604,15 @@
    "lastmod": "2026-12-23",
    "links": 16,
    "name": "ビックカメラ 新横浜店（新横浜駅ビル）",
+   "type": "Place"
+  },
+  "1c4gq0m": {
+   "added": "2026-12-23",
+   "chars": 1922,
+   "hash": "b4a4258c6a3b",
+   "lastmod": "2026-12-23",
+   "links": 19,
+   "name": "Studio liko（小山台・親子で通えるヨガ・エクササイズ・リトミック）",
    "type": "Place"
   },
   "1c5uc31": {
@@ -27340,10 +27350,10 @@
   },
   "1pikejj": {
    "added": "2026-12-21",
-   "chars": 1298,
-   "hash": "e10359be3260",
+   "chars": 1318,
+   "hash": "159d612d36ee",
    "lastmod": "2026-12-23",
-   "links": 19,
+   "links": 20,
    "name": "港南台オレンジ歯科（日野南）",
    "thin": true,
    "type": "Dentist"
@@ -27671,8 +27681,8 @@
   },
   "1rnx1lo": {
    "added": "2026-12-04",
-   "chars": 1733,
-   "hash": "77ad0274d5d3",
+   "chars": 1753,
+   "hash": "d98d76e891ef",
    "lastmod": "2026-12-23",
    "links": 21,
    "name": "リリス（栄区民文化センター）",
@@ -28869,10 +28879,10 @@
   },
   "1y93d9s": {
    "added": "2026-12-12",
-   "chars": 1673,
-   "hash": "dda57a4b6e73",
+   "chars": 1698,
+   "hash": "16d12a7f859b",
    "lastmod": "2026-12-23",
-   "links": 21,
+   "links": 20,
    "name": "小菅ケ谷北公園（栄区・利用拠点）",
    "type": "Park"
   },
@@ -29613,10 +29623,10 @@
   },
   "4nlyuk": {
    "added": "2026-12-21",
-   "chars": 1485,
-   "hash": "6a2847458c0d",
+   "chars": 1509,
+   "hash": "8cf7dbed066d",
    "lastmod": "2026-12-23",
-   "links": 17,
+   "links": 18,
    "name": "コミュニティカフェ icocca（日野南）",
    "type": "Place"
   },
@@ -29823,8 +29833,8 @@
   },
   "5s8two": {
    "added": "2026-12-23",
-   "chars": 1666,
-   "hash": "d865ef87881b",
+   "chars": 1687,
+   "hash": "5b2ae1461f8c",
    "lastmod": "2026-12-23",
    "links": 21,
    "name": "Bic Heart Cafe（本郷台）",
@@ -30171,10 +30181,10 @@
   },
   "7chdjo": {
    "added": "2026-12-12",
-   "chars": 1047,
-   "hash": "781cba7e098d",
+   "chars": 1061,
+   "hash": "9684541d4be8",
    "lastmod": "2026-12-23",
-   "links": 10,
+   "links": 11,
    "name": "日限山地域ケアプラザ（港南区）",
    "type": "CivicStructure"
   },
@@ -30542,8 +30552,8 @@
   },
   "8we7mc": {
    "added": "2026-12-23",
-   "chars": 1564,
-   "hash": "0db7b520e426",
+   "chars": 1584,
+   "hash": "fb315fd458a7",
    "lastmod": "2026-12-23",
    "links": 21,
    "name": "Fuji 本郷台店（スーパー）",
@@ -31686,8 +31696,8 @@
   },
   "eoiyli": {
    "added": "2026-11-13",
-   "chars": 1647,
-   "hash": "e3969d6b87fd",
+   "chars": 1667,
+   "hash": "b9630e65b46c",
    "lastmod": "2026-12-23",
    "links": 21,
    "name": "あーすぷらざ（本郷台）",
@@ -32295,10 +32305,10 @@
   },
   "hmdo8l": {
    "added": "2026-12-12",
-   "chars": 1314,
-   "hash": "3ef361dcea7b",
+   "chars": 1328,
+   "hash": "f8a8fbb5fb09",
    "lastmod": "2026-12-23",
-   "links": 15,
+   "links": 16,
    "name": "さわやか港南（日限山・子育てのたすけあい）",
    "type": "Place"
   },
@@ -34664,8 +34674,8 @@
   },
   "slx185": {
    "added": "2026-12-23",
-   "chars": 1680,
-   "hash": "4e37ad149e32",
+   "chars": 1677,
+   "hash": "22823b2c53e2",
    "lastmod": "2026-12-23",
    "links": 20,
    "name": "セブン-イレブン 横浜栄小山台2丁目店",
@@ -34934,8 +34944,8 @@
   },
   "uaks9j": {
    "added": "2026-12-10",
-   "chars": 2005,
-   "hash": "325763c272e5",
+   "chars": 2007,
+   "hash": "2136cbd98198",
    "lastmod": "2026-12-23",
    "links": 21,
    "name": "済生会横浜市南部病院（港南台）",
