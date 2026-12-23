@@ -3956,6 +3956,15 @@
    "name": "ほどっこひろば（今井地区センター）",
    "type": "TouristAttraction"
   },
+  "1fht3e7": {
+   "added": "2026-12-24",
+   "chars": 1778,
+   "hash": "c2f9f359bb6f",
+   "lastmod": "2026-12-24",
+   "links": 22,
+   "name": "パパと体操（日吉本町地域ケアプラザ・1〜2歳の親子）",
+   "type": "Event"
+  },
   "1fiacin": {
    "added": "2026-11-12",
    "chars": 2759,
@@ -5057,9 +5066,9 @@
   },
   "1jgtqym": {
    "added": "2026-12-18",
-   "chars": 1755,
-   "hash": "4c0193e7e1b8",
-   "lastmod": "2026-12-23",
+   "chars": 1754,
+   "hash": "2e8dbdc67152",
+   "lastmod": "2026-12-24",
    "links": 21,
    "name": "あったかエコなデイキャンプ（こども自然公園 青少年野外活動センター・小学生）",
    "type": "Event"
@@ -5423,10 +5432,10 @@
   },
   "1l480ml": {
    "added": "2026-11-17",
-   "chars": 1766,
-   "hash": "d64749d5a242",
+   "chars": 1885,
+   "hash": "4912b8c38d96",
    "lastmod": "2026-12-24",
-   "links": 19,
+   "links": 21,
    "name": "こんぺいとう（港北区・親と子のつどいの広場）",
    "type": "TouristAttraction"
   },
@@ -5640,10 +5649,10 @@
   },
   "1m04wy2": {
    "added": "2026-12-22",
-   "chars": 1480,
-   "hash": "ddacff2f60cd",
-   "lastmod": "2026-12-23",
-   "links": 15,
+   "chars": 1520,
+   "hash": "de762ac32f1d",
+   "lastmod": "2026-12-24",
+   "links": 16,
    "name": "消防ヘリコプター離着陸訓練の一般公開（県立保土ケ谷公園）",
    "type": "Event"
   },
@@ -7300,10 +7309,10 @@
   },
   "1rid3lj": {
    "added": "2026-12-07",
-   "chars": 1542,
-   "hash": "dad86ba3dbf5",
+   "chars": 1591,
+   "hash": "c18533b614b7",
    "lastmod": "2026-12-24",
-   "links": 23,
+   "links": 24,
    "name": "くりんくらんのパネルシアター（寺尾地区センター）",
    "type": "Event"
   },
@@ -7496,10 +7505,10 @@
   },
   "1sb7a8c": {
    "added": "2026-12-18",
-   "chars": 2675,
-   "hash": "6db96e23692f",
-   "lastmod": "2026-12-23",
-   "links": 20,
+   "chars": 2715,
+   "hash": "252a790762fd",
+   "lastmod": "2026-12-24",
+   "links": 21,
    "name": "みなとみらい熱気球係留搭乗体験会（横浜ハンマーヘッド・早朝）",
    "type": "Event"
   },
@@ -8056,8 +8065,8 @@
   },
   "1u0x5mw": {
    "added": "2026-12-07",
-   "chars": 1686,
-   "hash": "c2d631ccd5e1",
+   "chars": 1704,
+   "hash": "0380868d5ac7",
    "lastmod": "2026-12-24",
    "links": 30,
    "name": "潮田はなしのお宿（潮田地区センター）",
@@ -9156,10 +9165,10 @@
   },
   "1z0m9cm": {
    "added": "2026-12-07",
-   "chars": 1913,
-   "hash": "d47bc37ec7d9",
-   "lastmod": "2026-12-23",
-   "links": 21,
+   "chars": 1959,
+   "hash": "9a2c01ba2fca",
+   "lastmod": "2026-12-24",
+   "links": 22,
    "name": "COCOHEの0歳からのコンサート（神奈川公会堂・演目は未発表）",
    "type": "Event"
   },
@@ -9221,9 +9230,9 @@
   },
   "25qwzt": {
    "added": "2026-12-18",
-   "chars": 2178,
-   "hash": "3069def25fd9",
-   "lastmod": "2026-12-23",
+   "chars": 2372,
+   "hash": "79bb29895f16",
+   "lastmod": "2026-12-24",
    "links": 30,
    "name": "子育て支援者会場（日吉本町地域ケアプラザ・プレイルームで子育ての相談）",
    "type": "Event"
@@ -9378,9 +9387,9 @@
   },
   "2qu28f": {
    "added": "2026-12-22",
-   "chars": 2270,
-   "hash": "082fc1de41f6",
-   "lastmod": "2026-12-23",
+   "chars": 2281,
+   "hash": "4629289b84e9",
+   "lastmod": "2026-12-24",
    "links": 30,
    "name": "おはなし会（日吉地区センター・こどもの本のみせ ともだち）",
    "type": "Event"
@@ -9982,8 +9991,8 @@
   },
   "4f7y3r": {
    "added": "2026-12-07",
-   "chars": 1579,
-   "hash": "e13ebae5b966",
+   "chars": 1587,
+   "hash": "1cda12af9d85",
    "lastmod": "2026-12-24",
    "links": 28,
    "name": "はなしのお宿（生麦地区センター）",
@@ -10354,10 +10363,10 @@
   },
   "5t4x21": {
    "added": "2026-12-18",
-   "chars": 2728,
-   "hash": "d0ac45d6c770",
-   "lastmod": "2026-12-23",
-   "links": 21,
+   "chars": 2765,
+   "hash": "5299de30c0eb",
+   "lastmod": "2026-12-24",
+   "links": 22,
    "name": "小学館＆あんふぁん こどもフェスティバル2027（パシフィコ横浜・事前応募の抽選）",
    "type": "Event"
   },
@@ -10411,8 +10420,8 @@
   },
   "5zxr34": {
    "added": "2026-12-18",
-   "chars": 1843,
-   "hash": "3ca4c3b999e0",
+   "chars": 1855,
+   "hash": "ed22dfabd3e8",
    "lastmod": "2026-12-24",
    "links": 26,
    "name": "園内ガイド（横浜市こども植物園・見ごろの植物をスタッフが案内）",
@@ -13236,9 +13245,9 @@
   },
   "gordry": {
    "added": "2026-12-18",
-   "chars": 1694,
-   "hash": "c7e01a612ba1",
-   "lastmod": "2026-12-23",
+   "chars": 1714,
+   "hash": "5847bf5b12e3",
+   "lastmod": "2026-12-24",
    "links": 21,
    "name": "第35回かるがもファミリーマラソン（保土ケ谷公園・2kmファミリーの部）",
    "type": "Event"
@@ -15148,10 +15157,10 @@
   },
   "ntgjue": {
    "added": "2026-12-16",
-   "chars": 1262,
-   "hash": "ae772ec54dd0",
+   "chars": 1302,
+   "hash": "d5ebe03828e7",
    "lastmod": "2026-12-24",
-   "links": 18,
+   "links": 19,
    "name": "おはなしワールド（大正地区センター）",
    "type": "Event"
   },
@@ -15484,8 +15493,8 @@
   },
   "pcnb3u": {
    "added": "2026-12-22",
-   "chars": 2421,
-   "hash": "77b54a31dbe3",
+   "chars": 2433,
+   "hash": "f84fb97774bd",
    "lastmod": "2026-12-24",
    "links": 30,
    "name": "読み聞かせの会（綱島地区センター・こどもの本のみせ ともだち）",
@@ -15630,10 +15639,10 @@
   },
   "pvmt8o": {
    "added": "2026-11-14",
-   "chars": 2086,
-   "hash": "dd312f4653c4",
+   "chars": 2207,
+   "hash": "93339bcc7906",
    "lastmod": "2026-12-24",
-   "links": 22,
+   "links": 24,
    "name": "綱島公園こどもログハウス（港北区）",
    "type": "TouristAttraction"
   },
@@ -16571,6 +16580,15 @@
    "name": "みんなのインクルーシブスポーツin保土ケ谷（県立保土ケ谷公園）",
    "type": "Event"
   },
+  "tlnyd8": {
+   "added": "2026-12-24",
+   "chars": 2163,
+   "hash": "a3d9a67680eb",
+   "lastmod": "2026-12-24",
+   "links": 28,
+   "name": "赤ちゃん会（日吉本町地域ケアプラザ・7〜12か月の赤ちゃんとママ）",
+   "type": "Event"
+  },
   "tloqus": {
    "added": "2026-12-18",
    "chars": 1988,
@@ -16727,10 +16745,10 @@
   },
   "u1not6": {
    "added": "2026-12-13",
-   "chars": 2592,
-   "hash": "f66c97e1b1b0",
-   "lastmod": "2026-12-23",
-   "links": 24,
+   "chars": 2638,
+   "hash": "f3747c9c2ad0",
+   "lastmod": "2026-12-24",
+   "links": 25,
    "name": "0歳からの・はじめてのオーケストラ バレンタインコンサート（港北区民文化センター ミズキーホール）",
    "type": "Event"
   },
@@ -17650,9 +17668,9 @@
   },
   "xjo7m4": {
    "added": "2026-12-18",
-   "chars": 2072,
-   "hash": "ed12a7ae61d1",
-   "lastmod": "2026-12-23",
+   "chars": 2251,
+   "hash": "077574f61201",
+   "lastmod": "2026-12-24",
    "links": 30,
    "name": "ほんちょ（日吉本町地域ケアプラザの大きなお部屋の開放・未就学児）",
    "type": "Event"
@@ -17740,9 +17758,9 @@
   },
   "xy2brv": {
    "added": "2026-12-07",
-   "chars": 2212,
-   "hash": "6a8cc663f45b",
-   "lastmod": "2026-12-23",
+   "chars": 2261,
+   "hash": "4fd40a740e65",
+   "lastmod": "2026-12-24",
    "links": 30,
    "name": "よこはまPlayPlay いずみ台公園プレイパーク（泉区）",
    "type": "Event"
@@ -17896,9 +17914,9 @@
   },
   "yp07v1": {
    "added": "2026-12-06",
-   "chars": 2017,
-   "hash": "254a4d26b04b",
-   "lastmod": "2026-12-23",
+   "chars": 2023,
+   "hash": "13d868f04236",
+   "lastmod": "2026-12-24",
    "links": 30,
    "name": "よこはまPlayPlay 打越公園プレイパーク（神奈川区）",
    "type": "Event"
@@ -18289,7 +18307,7 @@
  "gakudo": {
   "area/": {
    "chars": 3358,
-   "hash": "5aac9bc7b9be",
+   "hash": "f11e1e77a92b",
    "lastmod": "2026-12-24",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -18353,7 +18371,7 @@
   },
   "area/kohoku/": {
    "chars": 18411,
-   "hash": "24b4f9fe71b9",
+   "hash": "63239c0f360a",
    "lastmod": "2026-12-24",
    "links": 274,
    "name": "港北区の子連れで行ける施設・遊び場",
@@ -18457,7 +18475,7 @@
   },
   "event/": {
    "chars": 2583,
-   "hash": "d80e77a3ed59",
+   "hash": "3c2620e8f9ab",
    "lastmod": "2026-12-24",
    "links": 44,
    "name": "横浜の子連れイベント一覧（月ごと・日にち順）",
@@ -18465,34 +18483,34 @@
   },
   "event/2026-12/": {
    "chars": 10486,
-   "hash": "044eb1cae277",
+   "hash": "424bece021c7",
    "lastmod": "2026-12-24",
    "links": 204,
    "name": "横浜の子連れイベント 2026年12月（200件）",
    "type": "CollectionPage"
   },
   "event/2027-01/": {
-   "chars": 23980,
-   "hash": "6683a4a71d29",
+   "chars": 23998,
+   "hash": "2a1718335441",
    "lastmod": "2026-12-24",
    "links": 525,
    "name": "横浜の子連れイベント 2027年1月（521件）",
    "type": "CollectionPage"
   },
   "event/2027-02/": {
-   "chars": 2992,
-   "hash": "dc8a7b8f7387",
+   "chars": 3048,
+   "hash": "8da6d23f342b",
    "lastmod": "2026-12-24",
-   "links": 66,
-   "name": "横浜の子連れイベント 2027年2月（62件）",
+   "links": 67,
+   "name": "横浜の子連れイベント 2027年2月（63件）",
    "type": "CollectionPage"
   },
   "event/2027-03/": {
-   "chars": 944,
-   "hash": "b166fa85f42f",
+   "chars": 983,
+   "hash": "32b6517d6cba",
    "lastmod": "2026-12-24",
-   "links": 16,
-   "name": "横浜の子連れイベント 2027年3月（12件）",
+   "links": 17,
+   "name": "横浜の子連れイベント 2027年3月（13件）",
    "type": "CollectionPage"
   },
   "gakudo/": {
@@ -18649,17 +18667,17 @@
   },
   "matome/": {
    "chars": 1176,
-   "hash": "1e88a9dc7338",
+   "hash": "10b315b36a52",
    "lastmod": "2026-12-24",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 21235,
-   "hash": "5afc6e1acde9",
+   "chars": 21395,
+   "hash": "f0f03246cc62",
    "lastmod": "2026-12-24",
-   "links": 141,
+   "links": 142,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
@@ -18680,10 +18698,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 52156,
-   "hash": "64e60507ca44",
+   "chars": 52478,
+   "hash": "ceb361e419cb",
    "lastmod": "2026-12-24",
-   "links": 378,
+   "links": 380,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -18696,10 +18714,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 117013,
-   "hash": "cb76e8bcc82e",
+   "chars": 117335,
+   "hash": "0029dbd3a45a",
    "lastmod": "2026-12-24",
-   "links": 786,
+   "links": 788,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -19696,6 +19714,7 @@
   "1f8ran6": "a51f311cd96d",
   "1fa42v7": "328587d04aaa",
   "1fhdsn3": "83e05a892c78",
+  "1fht3e7": "9ca9836e862e",
   "1fnxmjc": "2712f22d4b49",
   "1fp5viv": "d3190fed5ad7",
   "1fqr8rz": "22b917668fff",
@@ -20044,7 +20063,7 @@
   "21nb8w": "6b44f4c7327b",
   "22j0d2": "cc84f37fff5f",
   "22kbhd": "435e5bd1af08",
-  "25qwzt": "3718025f2c9f",
+  "25qwzt": "36f91dc3f7b5",
   "26vja4": "6578f94a9da0",
   "29bnsd": "14052670dc99",
   "2ait6p": "51f21ff69796",
@@ -20592,6 +20611,7 @@
   "tg6hzc": "d01f997de199",
   "tjvopw": "2f8e7bffb288",
   "tk1x6a": "bba68bbbaa3f",
+  "tlnyd8": "89fe8be6206c",
   "tloqus": "273b2426fccd",
   "tm7nyd": "1364985c0fa6",
   "tng7q8": "f2df1f43e6e0",
@@ -20674,7 +20694,7 @@
   "xgwfzi": "61505aba2f1b",
   "xheh92": "11347b533757",
   "xhm3yt": "009d19503294",
-  "xjo7m4": "89406dbe579e",
+  "xjo7m4": "ede583c8156e",
   "xkcchp": "2cfee0ba53a7",
   "xkggpz": "ef82222b14b5",
   "xolurh": "4903b9c9aa3b",
@@ -22899,8 +22919,8 @@
   },
   "11oz04n": {
    "added": "2026-12-22",
-   "chars": 1912,
-   "hash": "ada4879c121f",
+   "chars": 1901,
+   "hash": "66320581a26e",
    "lastmod": "2026-12-24",
    "links": 21,
    "name": "やうやう（綱島・ヨーヨー専門店と駄菓子屋）",
@@ -23212,10 +23232,10 @@
   },
   "12s9kad": {
    "added": "2026-12-22",
-   "chars": 1658,
-   "hash": "c94af3ba3986",
-   "lastmod": "2026-12-23",
-   "links": 18,
+   "chars": 1727,
+   "hash": "bb78947661d5",
+   "lastmod": "2026-12-24",
+   "links": 19,
    "name": "眼鏡市場 横浜日吉店",
    "thin": true,
    "type": "Store"
@@ -23360,8 +23380,8 @@
   },
   "13f8bvt": {
    "added": "2026-12-22",
-   "chars": 1802,
-   "hash": "f29e3dcf5b29",
+   "chars": 1829,
+   "hash": "8ac0a236c30c",
    "lastmod": "2026-12-24",
    "links": 20,
    "name": "クリエイトエス・ディー 港北日吉本町店",
@@ -24794,8 +24814,8 @@
   },
   "18u60vf": {
    "added": "2026-12-22",
-   "chars": 1752,
-   "hash": "5049bf30169c",
+   "chars": 1765,
+   "hash": "5a800367d8d0",
    "lastmod": "2026-12-24",
    "links": 21,
    "name": "セブン-イレブン 横浜綱島西6丁目店",
@@ -28473,9 +28493,9 @@
   },
   "1o3v626": {
    "added": "2026-12-12",
-   "chars": 1817,
-   "hash": "e20e7d0b865d",
-   "lastmod": "2026-12-23",
+   "chars": 1835,
+   "hash": "b6e471341e60",
+   "lastmod": "2026-12-24",
    "links": 21,
    "name": "スタジオアリス アピタテラス横浜綱島店（写真館）",
    "type": "ShoppingCenter"
@@ -28615,10 +28635,10 @@
   },
   "1oyegd4": {
    "added": "2026-12-22",
-   "chars": 1538,
-   "hash": "042f24ee32e4",
+   "chars": 1614,
+   "hash": "3347052a8aae",
    "lastmod": "2026-12-24",
-   "links": 19,
+   "links": 20,
    "name": "セブン-イレブン 横浜日吉本町3丁目店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -29997,10 +30017,10 @@
   },
   "1vguwk9": {
    "added": "2026-12-22",
-   "chars": 1405,
-   "hash": "26ad2f3a7a5b",
+   "chars": 1510,
+   "hash": "cd636529ef7a",
    "lastmod": "2026-12-24",
-   "links": 17,
+   "links": 19,
    "name": "JA横浜 日吉支店（ATMあり）",
    "type": "Place"
   },
@@ -30570,10 +30590,10 @@
   },
   "1y16npk": {
    "added": "2026-12-22",
-   "chars": 1264,
-   "hash": "624a582be723",
+   "chars": 1369,
+   "hash": "e2d2bae241fc",
    "lastmod": "2026-12-24",
-   "links": 15,
+   "links": 17,
    "name": "大口時計店（高田東）",
    "type": "Place"
   },
@@ -31594,10 +31614,10 @@
   },
   "5jmmn7": {
    "added": "2026-12-12",
-   "chars": 1733,
-   "hash": "5861e8dc8cd9",
+   "chars": 1786,
+   "hash": "9f80531d7a26",
    "lastmod": "2026-12-24",
-   "links": 19,
+   "links": 20,
    "name": "こんぺいとう（日吉本町・親と子のつどいの広場）",
    "type": "Place"
   },
@@ -31988,8 +32008,8 @@
   },
   "73ez66": {
    "added": "2026-12-22",
-   "chars": 1424,
-   "hash": "7fa7261c8d3e",
+   "chars": 1415,
+   "hash": "56c8562cc656",
    "lastmod": "2026-12-24",
    "links": 20,
    "name": "こじま寝装（日吉本町・ふとん）",
@@ -35372,10 +35392,10 @@
   },
   "kypagv": {
    "added": "2026-12-05",
-   "chars": 1353,
-   "hash": "849ae1c8043d",
+   "chars": 1458,
+   "hash": "5c6100128331",
    "lastmod": "2026-12-24",
-   "links": 17,
+   "links": 19,
    "name": "まつみ医院（日吉本町・小児科も）",
    "type": "Place"
   },
@@ -35698,9 +35718,9 @@
   },
   "mcor61": {
    "added": "2026-12-22",
-   "chars": 1744,
-   "hash": "d97e067cfd69",
-   "lastmod": "2026-12-23",
+   "chars": 1762,
+   "hash": "0799b1cd7d83",
+   "lastmod": "2026-12-24",
    "links": 21,
    "name": "POLA THE BEAUTY アピタテラス横浜綱島（化粧品・エステ）",
    "type": "HealthAndBeautyBusiness"
@@ -36403,10 +36423,10 @@
   },
   "pewuoh": {
    "added": "2026-12-09",
-   "chars": 1302,
-   "hash": "d4850d5ab6fb",
+   "chars": 1407,
+   "hash": "451e8f1d99b5",
    "lastmod": "2026-12-24",
-   "links": 10,
+   "links": 12,
    "name": "市営地下鉄 日吉本町駅のベビーケアルーム（mamaro）",
    "type": "Place"
   },
@@ -38080,10 +38100,10 @@
   },
   "wn0p1": {
    "added": "2026-11-12",
-   "chars": 2299,
-   "hash": "a203699e31e3",
-   "lastmod": "2026-12-23",
-   "links": 20,
+   "chars": 2352,
+   "hash": "43a98e75c6f1",
+   "lastmod": "2026-12-24",
+   "links": 21,
    "name": "アピタテラス横浜綱島",
    "type": "ShoppingCenter"
   },
@@ -38810,8 +38830,8 @@
   },
   "zr6a99": {
    "added": "2026-12-22",
-   "chars": 1619,
-   "hash": "e2f366f48f89",
+   "chars": 1630,
+   "hash": "2296df36f85e",
    "lastmod": "2026-12-24",
    "links": 19,
    "name": "こどもの本のみせ ともだち（日吉本町）",
