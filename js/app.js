@@ -1067,7 +1067,7 @@ function placeAds(){
       const x = s.x;
       html = `<aside class="spon" data-sp="${esc(x.id || x.name)}" aria-label="広告"><span class="pr">PR</span><a href="${esc(x.url)}" target="_blank" rel="sponsored noopener">${x.logo ? `<img src="${esc(x.logo)}" alt="" width="48" height="48" loading="lazy">` : ""}<span class="spt"><b>${esc(x.name)}</b>${x.text ? `<small>${esc(x.text)}</small>` : ""}</span></a></aside>`;
     } else {
-      html = `<aside class="spon adsl" aria-label="広告"><span class="pr">広告</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-7209833957289637" data-ad-slot="${esc(s.ads)}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
+      html = `<aside class="spon adsl" aria-label="広告"><span class="pr">広告</span><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-6853210574264022" data-ad-slot="${esc(s.ads)}" data-ad-format="auto" data-full-width-responsive="true"></ins></aside>`;
     }
     c.insertAdjacentHTML("afterend", html);
     if (s.ads) { try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (_) {} }
