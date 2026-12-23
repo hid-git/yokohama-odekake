@@ -482,7 +482,7 @@ def related_ids(e, d):
 
 
 # スーパー銭湯・温泉（/matome/sento/ に集める施設と、そこへ戻るリンクを出す施設。2026年12月12日）
-SENTO_RE = r"温泉|銭湯|浴場|おふろの王様|極楽湯|万葉倶楽部|ユーランド|満天の湯"
+SENTO_RE = r"温泉|銭湯|浴場|おふろの王様|おふろの国|極楽湯|万葉倶楽部|ユーランド|満天の湯"
 SENTO_SPOT_NG = r"食事処|山水草木|ホテル|海水浴|海の公園"
 SENTO_LINK = '<p class="sentolink"><a class="btn" href="/matome/sento/" data-act="related">♨ 横浜の子連れで行けるスーパー銭湯・温泉をくらべる（おむつ替え・お湯・何歳から）</a></p>'
 
