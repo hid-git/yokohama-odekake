@@ -8299,6 +8299,15 @@
    "name": "育児講座 親子でクッキング（二ツ橋保育園）",
    "type": "Event"
   },
+  "1vgfjc0": {
+   "added": "2026-12-23",
+   "chars": 2959,
+   "hash": "15f4c8dda920",
+   "lastmod": "2026-12-23",
+   "links": 24,
+   "name": "えらぶ！ポケモン イルミネーション 1025（横浜赤レンガ倉庫）",
+   "type": "TouristAttraction"
+  },
   "1vlv7c1": {
    "added": "2026-12-07",
    "chars": 1828,
@@ -11185,6 +11194,15 @@
    "links": 20,
    "name": "12月生まれさんおめでとう♪（kitsch・12月生まれの子は無料・フォトブース）",
    "type": "Event"
+  },
+  "94d4ls": {
+   "added": "2026-12-23",
+   "chars": 1776,
+   "hash": "507d5e2ab91f",
+   "lastmod": "2026-12-23",
+   "links": 15,
+   "name": "クリスマス迷路（青葉台東急スクエア More Lucky! More Joy!）",
+   "type": "TouristAttraction"
   },
   "95o4z": {
    "added": "2026-11-17",
@@ -18215,17 +18233,17 @@
  "gakudo": {
   "area/": {
    "chars": 3338,
-   "hash": "f83040ca5d65",
+   "hash": "66922c141216",
    "lastmod": "2026-12-23",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
   "area/aoba/": {
-   "chars": 27345,
-   "hash": "1953968c4247",
+   "chars": 27462,
+   "hash": "8a4b95297740",
    "lastmod": "2026-12-23",
-   "links": 189,
+   "links": 190,
    "name": "青葉区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -18310,10 +18328,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 21591,
-   "hash": "1bc9f9acb0bd",
+   "chars": 21698,
+   "hash": "2651280ad75d",
    "lastmod": "2026-12-23",
-   "links": 237,
+   "links": 238,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -18575,7 +18593,7 @@
   },
   "matome/": {
    "chars": 1176,
-   "hash": "c5e3c53d2601",
+   "hash": "f5ab2fd2ff42",
    "lastmod": "2026-12-23",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -18598,10 +18616,10 @@
    "type": "CollectionPage"
   },
   "matome/christmas/": {
-   "chars": 17919,
-   "hash": "c5b6dd01049b",
+   "chars": 18280,
+   "hash": "66105d335c21",
    "lastmod": "2026-12-23",
-   "links": 98,
+   "links": 100,
    "name": "横浜のクリスマスイベントまとめ【子連れ・親子向け】",
    "type": "CollectionPage"
   },
@@ -18622,10 +18640,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 119603,
-   "hash": "eb9b4d88ea39",
+   "chars": 119964,
+   "hash": "9312b3196e33",
    "lastmod": "2026-12-23",
-   "links": 809,
+   "links": 811,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -19804,6 +19822,7 @@
   "1v2d5mb": "ab86e690f4db",
   "1v4ipbw": "22e76d247d7c",
   "1ve897q": "4dffcfe9796d",
+  "1vgfjc0": "7e9d179aa4da",
   "1vlv7c1": "5fbb5c5ecd50",
   "1vnv7jf": "0c674908743d",
   "1vq87bs": "697b8d30c62d",
@@ -20022,6 +20041,7 @@
   "8lz8cg": "2576ade7ed32",
   "8pj1g7": "7918aff6bf50",
   "8ruore": "1c9c08466075",
+  "94d4ls": "51f9024d24cc",
   "95o4z": "fbba2cc2cf96",
   "961k3c": "c03816baee16",
   "97vfpp": "f7ba0359322e",
@@ -23283,10 +23303,10 @@
   },
   "15y8507": {
    "added": "2026-12-12",
-   "chars": 1605,
-   "hash": "022f04d82544",
+   "chars": 1656,
+   "hash": "85d1a1a61bba",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "セブン-イレブン 横浜青葉台駅前店（青葉区）",
    "thin": true,
    "type": "ConvenienceStore"
@@ -23348,10 +23368,10 @@
   },
   "166qfwo": {
    "added": "2026-12-06",
-   "chars": 1705,
-   "hash": "b9e038bbecc3",
+   "chars": 1756,
+   "hash": "3e2f7c5d3d96",
    "lastmod": "2026-12-23",
-   "links": 14,
+   "links": 15,
    "name": "青葉台 辻デンタルクリニック プラス kids（子どもの歯医者）",
    "type": "MedicalClinic"
   },
@@ -24480,10 +24500,10 @@
   },
   "1c5uc31": {
    "added": "2026-12-12",
-   "chars": 1721,
-   "hash": "eba8f209b9d3",
+   "chars": 1772,
+   "hash": "21fd1065f4a8",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "あらかわ整骨院（青葉台駅）",
    "type": "Place"
   },
@@ -26416,10 +26436,10 @@
   },
   "1lg80bo": {
    "added": "2026-12-12",
-   "chars": 1581,
-   "hash": "978bf1637c55",
+   "chars": 1632,
+   "hash": "1b7544e20548",
    "lastmod": "2026-12-23",
-   "links": 15,
+   "links": 16,
    "name": "青葉台コミュニティハウス（本の家・青葉区）",
    "type": "CivicStructure"
   },
@@ -27629,10 +27649,10 @@
   },
   "1sj8qol": {
    "added": "2026-12-12",
-   "chars": 1667,
-   "hash": "5ce81477de41",
+   "chars": 1718,
+   "hash": "5bc4e5f587e6",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "コート・ダジュール 青葉台店（カラオケ）",
    "type": "EntertainmentBusiness"
   },
@@ -29577,10 +29597,10 @@
   },
   "5qiczw": {
    "added": "2026-12-12",
-   "chars": 1434,
-   "hash": "57d347a4add6",
+   "chars": 1485,
+   "hash": "178961604517",
    "lastmod": "2026-12-23",
-   "links": 15,
+   "links": 16,
    "name": "ジョルニカフェ 玄（青葉台・しらとり台）",
    "type": "Place"
   },
@@ -29595,10 +29615,10 @@
   },
   "5qvu9q": {
    "added": "2026-12-12",
-   "chars": 1727,
-   "hash": "424336ae3765",
+   "chars": 1778,
+   "hash": "72ce0730d88b",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "青葉台リオ歯科・矯正歯科・こども歯科",
    "type": "Dentist"
   },
@@ -30523,10 +30543,10 @@
   },
   "9tryyg": {
    "added": "2026-11-12",
-   "chars": 1545,
-   "hash": "b4ae648e5866",
+   "chars": 1596,
+   "hash": "24e16a260fe4",
    "lastmod": "2026-12-23",
-   "links": 14,
+   "links": 15,
    "name": "青葉台東急スクエア",
    "type": "ShoppingCenter"
   },
@@ -30745,10 +30765,10 @@
   },
   "b5ino0": {
    "added": "2026-12-12",
-   "chars": 1538,
-   "hash": "f116e3b76a8a",
+   "chars": 1589,
+   "hash": "416429f078f8",
    "lastmod": "2026-12-23",
-   "links": 15,
+   "links": 16,
    "name": "美容室 HEART 青葉台店",
    "type": "HairSalon"
   },
@@ -31552,10 +31572,10 @@
   },
   "fgewtr": {
    "added": "2026-11-30",
-   "chars": 1605,
-   "hash": "18f76a618468",
+   "chars": 1656,
+   "hash": "5743a2a21434",
    "lastmod": "2026-12-23",
-   "links": 14,
+   "links": 15,
    "name": "東急 青葉台駅",
    "thin": true,
    "type": "Place"
@@ -32215,10 +32235,10 @@
   },
   "iatr7i": {
    "added": "2026-12-12",
-   "chars": 1698,
-   "hash": "36c34058aa7f",
+   "chars": 1749,
+   "hash": "80c1aa724581",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "美容室 Y21 青葉台店",
    "type": "HairSalon"
   },
@@ -32572,10 +32592,10 @@
   },
   "k5z3sl": {
    "added": "2026-12-12",
-   "chars": 1624,
-   "hash": "c8f5bb451974",
+   "chars": 1675,
+   "hash": "10db0e98783e",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "セブン-イレブン 横浜青葉台1丁目店（青葉区）",
    "thin": true,
    "type": "ConvenienceStore"
@@ -33120,10 +33140,10 @@
   },
   "mgkfhq": {
    "added": "2026-12-12",
-   "chars": 1667,
-   "hash": "53c9f8510479",
+   "chars": 1718,
+   "hash": "d75ce9dcd344",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "しゃぶしゃぶ温野菜 青葉台店",
    "type": "Place"
   },
@@ -33251,10 +33271,10 @@
   },
   "no2z48": {
    "added": "2026-12-12",
-   "chars": 1608,
-   "hash": "a29a3f13fb18",
+   "chars": 1659,
+   "hash": "5ef076e6fcb6",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "ヤマハ 山響楽器店 青葉台センター（音楽教室）",
    "type": "Place"
   },
@@ -33428,10 +33448,10 @@
   },
   "o95uzo": {
    "added": "2026-12-12",
-   "chars": 1673,
-   "hash": "2e9f60c432a9",
+   "chars": 1724,
+   "hash": "823f08a6d6e4",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "青葉台地域ケアプラザ（青葉区）",
    "type": "CivicStructure"
   },
@@ -34995,10 +35015,10 @@
   },
   "w6ng1t": {
    "added": "2026-12-12",
-   "chars": 1678,
-   "hash": "cc2325cae2b3",
+   "chars": 1729,
+   "hash": "5c03ee74d70e",
    "lastmod": "2026-12-23",
-   "links": 16,
+   "links": 17,
    "name": "新妻歯科クリニック（青葉台駅）",
    "type": "MedicalClinic"
   },
@@ -35117,10 +35137,10 @@
   },
   "wqyist": {
    "added": "2026-12-12",
-   "chars": 1662,
-   "hash": "18824782fa4f",
+   "chars": 1713,
+   "hash": "aa3261f1d158",
    "lastmod": "2026-12-23",
-   "links": 14,
+   "links": 15,
    "name": "青葉区民文化センター フィリアホール",
    "type": "PerformingArtsTheater"
   },
@@ -35144,10 +35164,10 @@
   },
   "wtcfmj": {
    "added": "2026-12-12",
-   "chars": 1604,
-   "hash": "2f8881b724e8",
+   "chars": 1655,
+   "hash": "29a5e42e6550",
    "lastmod": "2026-12-23",
-   "links": 15,
+   "links": 16,
    "name": "味の民芸 青葉台店",
    "type": "Place"
   },
