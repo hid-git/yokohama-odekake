@@ -1073,7 +1073,7 @@ ABOUT_BODY = """<p class="crumb"><a href="/">トップ</a> ＞ このサイト�
 <li>主催者・施設の方から、掲載内容を直したい・掲載をやめたいというご連絡をいただいたときは、確かめたうえで対応します。</li>
 </ul>
 <h2>広告・協賛について</h2>
-<p>このサイトでは、今後、広告や企業の協賛の枠を設けることがあります。そのときは、本文と分けて「広告」「PR」と分かるように表示します。イベントや施設を載せるかどうか、どう書くかは、広告や協賛の有無で変えません。</p>
+<p>このサイトでは、今後、広告や企業の協賛の枠を設けることがあります。そのときは、本文と分けて「広告」「PR」と分かるように表示します。イベントや施設を載せるかどうか、どう書くかは、広告や協賛の有無で変えません。広告・協賛の枠については<a href="/ad/">広告・協賛の掲載のご案内</a>をご覧ください。</p>
 <h2>内容について</h2>
 <p>各ページの文章は、元のページをもとにこのサイトが短くまとめたものです。必ず元のページへのリンクを付けています。内容は予告なく変わったり、中止になったりすることがあります。出かける前に、必ず公式ページで最新の情報を確かめてください。免責については<a href="/privacy/">プライバシーポリシー</a>の「5. 免責」をご覧ください。</p>
 <h2>運営者</h2>
@@ -1822,6 +1822,68 @@ def matome_pages(d, track_url):
         cards.append((path, h1, desc3, n_sp + len(bc_sh)))
         MATOME_COUNT[path] = n_sp + len(bc_sh)
 
+    # おむつを忘れたときに買える所（2026年12月24日、利用者と決めた。データの文に「おむつの自販機」「おむつが買える」などとある施設を自動で集める）
+    OM_DIA = r"(紙?おむつ|紙?オムツ|おしりふき|ウェットシート)(?!交換|替え|がえ|用|台|の交換|を替|をかえ)"
+    OM_BUY = r"自販機|自動販売機|販売|小分け|買え|売って|売り場|ばら売り"
+    def _om_text(*parts):
+        for t in parts:
+            for seg in re.split(r"[。／\n]", t or ""):
+                if re.search(OM_DIA, seg) and re.search(OM_BUY, seg) and not re.search(r"記載なし|なし|ない|ゴミ箱|ごみ箱|飲み物", seg):
+                    for _ in range(3):
+                        seg = re.sub(r"[（(][^（）()]*(利用者|公式|確認|ページ|パマトコ|画面|\d{4}年)[^（）()]*[）)]", "", seg)
+                    seg = seg.strip()
+                    while seg.count("（") > seg.count("）"): seg = seg[:seg.rindex("（")].rstrip()
+                    return seg[:100]
+        return ""
+    DRUG = r"クリエイト|ドラッグ|薬局|ウエルシア|マツモトキヨシ|マツキヨ|ツルハ|サンドラッグ|スギ薬局|ココカラ|トモズ"
+    om_sp, om_drug = {}, {}
+    for area, lst in d["baby"].items():
+        if area == "hoji":
+            continue
+        for b in lst:
+            t = _om_text(b.get("where"), *(b.get("ex") or []), b.get("note"))
+            if t:
+                (om_drug if re.search(DRUG, b["n"]) else om_sp).setdefault(area, []).append((b, t))
+    n_om = sum(len(v) for v in om_sp.values()); n_dr = sum(len(v) for v in om_drug.values())
+    if n_om + n_dr >= 10:
+        sids = {b["n"]: hash_id(b["n"]) for lst in d["baby"].values() for b in lst}
+        _first = ["横浜駅", "みなとみらい", "新横浜", "新港", "関内", "山下公園", "八景島", "三溪園", "センター北", "トレッサ"]
+        def _ord2(a, src):
+            nm = d["areas"].get(a, "") or ""
+            for i, k in enumerate(_first):
+                if nm.startswith(k):
+                    return (0, i, 0)
+            return (2, 0, 0) if (a == "other" or nm.startswith("そのほか")) else (1, -len(src[a]), 0)
+        def _li3(b, t):
+            return f'<li><a href="/spot/{sids[b["n"]]}/"><b>{E(short(b["n"]))}</b></a>：{E(t)}</li>'
+        sec = "".join(f'<h3>{E(d["areas"].get(a, "") or "そのほか")}（{len(om_sp[a])}か所）</h3><ul class="links">' + "".join(_li3(b, t) for b, t in om_sp[a]) + "</ul>"
+                      for a in sorted(om_sp, key=lambda a: _ord2(a, om_sp)))
+        dsec = "".join(f'<details class="fold"><summary><h3 class="fsum">{E(d["areas"].get(a, "") or "そのほか")}（{len(om_drug[a])}店）</h3></summary><ul class="links">' + "".join(_li3(b, t) for b, t in om_drug[a]) + "</ul></details>"
+                       for a in sorted(om_drug, key=lambda a: _ord2(a, om_drug)))
+        h1 = "おむつを忘れた！横浜でおむつ・おしりふきが買える所（自販機・売店・ドラッグストア）"
+        lead = (f"<p>出かけた先でおむつが足りなくなったときのために、横浜市内で紙おむつ・おしりふきが買える所を{n_om + n_dr}か所まとめました。モール・動物園・区役所などの、授乳室の近くにあるおむつの自販機や、館内の売店・小分けパックを売っているお店が{n_om}か所、おむつ替えの台があるドラッグストアが{n_dr}店です。</p>"
+                "<p>施設やお店の公式ページ、横浜市の子育て応援アプリ「パマトコ」の掲載、利用者から教えてもらった情報をもとにしています。自販機は売り切れや入れ替えもあるので、心配なときは予備を1〜2枚持っていくと安心です。</p>")
+        path = "matome/omutsu/"
+        ch4, cld4 = crumbs([("トップ", "/"), ("特集・まとめ", "/matome/"), ("おむつが買える所", "")])
+        body4 = f"""{ch4}
+<article class="card"><h1>{E(h1)}</h1>
+<details class="mlead" open><summary>この特集について</summary>{lead}</details>
+<h2>授乳室の近くの自販機・館内の売店で買える所（{n_om}か所）</h2>{sec}
+{f'<h2>おむつが買えるドラッグストア（{n_dr}店・エリア別）</h2><p class="small">見たいエリアを押すと開きます。</p>' + dsec if dsec else ''}
+<p class="small">ほかにもおむつが買える所を知っていたら、<a href="/contact/">お問い合わせ</a>から教えてください。</p>
+<div class="btns"><a class="btn main" href="/spot/">授乳室・おむつ替えのある施設</a><a class="btn" href="/eki/">駅のおむつ替え</a><a class="btn" href="/matome/">ほかの特集</a></div>
+{note}</article>"""
+        title4 = f"おむつを忘れたら｜横浜でおむつ・おしりふきが買える所{n_om + n_dr}か所（自販機・売店）｜KidsTrip"
+        desc4 = f"横浜でおむつを忘れたときに。紙おむつ・おしりふきの自販機や売店がある施設{n_om}か所と、おむつ替えの台があるドラッグストア{n_dr}店をエリア別に。授乳室の近くで買える所も。"
+        urls4 = [(f"{SITE}spot/{sids[b['n']]}/", short(b["n"])) for src in (om_sp, om_drug) for a in src for b, _ in src[a]]
+        ld4 = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld4,
+               {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": len(urls4),
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u, "name": n} for i, (u, n) in enumerate(urls4)]}]
+        out.append((path, page(title4, desc4, path, body4, ld4, track_url=track_url, tpage=path)))
+        MATOME_LINKS.append((path, h1))
+        cards.append((path, h1, desc4, n_om + n_dr))
+        MATOME_COUNT[path] = n_om + n_dr
+
     # 入口 /matome/
     ch, cld = crumbs([("トップ", "/"), ("特集・まとめ", "")])
     lis = "".join(f'<li><a href="/{p_}"><b>{E(h)}</b></a>（{n}件）<div class="small">{E(ds)}</div></li>' for p_, h, ds, n in cards)
@@ -2117,10 +2179,46 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
 <p>個人で運営しているため、返事までに時間がかかることがあります。すべてのお問い合わせに返事ができないこともありますが、いただいた内容はすべて読んでいます。</p>
 <h3>個人の情報は書いたほうがいいですか？</h3>
 <p>情報の訂正だけなら、お名前などは書かなくてかまいません。サイトには、送ってくださった方のお名前やメールアドレスは載せません。</p>
-<div class="btns"><a class="btn main" href="{E(form_url)}" target="_blank" rel="noopener">お問い合わせフォームを開く</a><a class="btn" href="mailto:info@kidstrip.jp">メールで送る</a><a class="btn" href="/about/">このサイトについて</a></div></article>"""
+<div class="btns"><a class="btn main" href="{E(form_url)}" target="_blank" rel="noopener">お問い合わせフォームを開く</a><a class="btn" href="mailto:info@kidstrip.jp">メールで送る</a><a class="btn" href="/about/">このサイトについて</a><a class="btn" href="/ad/">広告・協賛の掲載のご案内</a></div></article>"""
     out.append(("contact/", page("お問い合わせ｜KidsTrip（キッズトリップ）", "KidsTrip（キッズトリップ）へのお問い合わせ。イベント・授乳室などの情報の間違い、掲載内容の修正・掲載の取りやめの依頼は、お問い合わせフォームからどうぞ。",
                                  "contact/", body, [{"@context": "https://schema.org", "@type": "ContactPage", "name": "お問い合わせ｜KidsTrip", "url": SITE + "contact/", "inLanguage": "ja"}, cld],
                                  track_url=track_url, tpage="contact/")))
+    # 広告・協賛の掲載のご案内（2026年12月24日、利用者と決めた。企業の枠の最初の2社に見せる入口。料金・数字は載せず「お問い合わせ」で）
+    n_ev = len([e for e in d["events"] if e.get("kind") == "limited" and _up_days(e)]); n_sp = len(spots)
+    ch, cld = crumbs([("トップ", "/"), ("広告・協賛の掲載のご案内", "")])
+    body = f"""{ch}
+<article class="card"><h1>広告・協賛の掲載のご案内</h1>
+<p>KidsTrip（キッズトリップ）は、横浜市内の0歳〜小学生の親子に向けて、授乳室・おむつ替えのある施設と、子連れで行けるイベントをまとめているサイトです。いまは、これから開かれる親子向けのイベント{n_ev}件と、授乳室・おむつ替えのある施設{n_sp}か所を載せています。毎日、施設・主催者の公式ページをもとに更新しています。</p>
+<p>見に来るのは、横浜で赤ちゃん・小さな子を育てているお母さん・お父さんが中心です。「横浜駅 授乳室」「今日 イベント 横浜」のように、出かける前や出かけた先で調べて来る人が多いサイトです。週末のおでかけ情報は、LINE・Instagram・X・YouTubeでも毎週お届けしています。</p>
+<h2>掲載できる枠</h2>
+<ul class="links">
+<li><b>イベント一覧の中の企業の枠</b>：トップのイベント一覧で、イベントとイベントの間に、ロゴ・会社名・ひとことを入れた帯を出します。左上に「PR」と表示し、1ページに出るのは2社までです。</li>
+<li><b>特集ページの枠</b>：「今週末のおでかけ」「雨の日」などの特集ページの途中や終わりに入れる枠です。</li>
+<li><b>週末のお試し枠</b>：週末だけ短い期間で出す枠です。はじめての方向けです。</li>
+</ul>
+<p>表示の回数・押された回数は記録していて、掲載のあとにお伝えできます。料金・期間・いまのサイトの数字は、お問い合わせいただいたときにお伝えします。</p>
+<h2>広告の出し方の決まり</h2>
+<ul class="links">
+<li>広告は本文と分けて、「広告」「PR」と分かるように出します。リンクには広告であることを示す印（rel="sponsored"）を付けます。</li>
+<li>画面いっぱいに出る広告、画面の下に張りつく広告は使いません。授乳室の場所・イベントの日時など、探しに来た情報より上には置きません。</li>
+<li>イベントや施設を載せるかどうか、どう書くかは、広告や協賛の有無で変えません。</li>
+<li>「このサイトについて」「プライバシーポリシー」「お問い合わせ」のページには広告を置きません。</li>
+</ul>
+<h2>お受けしていないもの</h2>
+<ul class="links">
+<li>商品の紹介記事を書いてほしいという依頼、アフィリエイト・アンバサダー制度へのお誘い（紹介する人を集める形のもの）</li>
+<li>ペットを連れた方向けの催しなど、親子で参加できないもの</li>
+<li>事実と違う内容、ほかの人の権利を傷つける内容、子どもに向かない内容</li>
+</ul>
+<h2>広告ではなく、無料で載せられるもの</h2>
+<p>親子向けのイベントを開く方、キッズメニュー・離乳食の温め・授乳室など子連れ向けのサービスがあるお店・施設の方は、広告でなくても載せられます（料金はかかりません）。公式ページで日時・内容を確かめたうえで、ほかのイベント・施設と同じ決まりで載せます。くわしくは<a href="/contact/">お問い合わせ</a>のページをご覧ください。</p>
+<h2>お申し込み・ご相談の流れ</h2>
+<ol><li>お問い合わせフォームかメールで、会社名・ご担当の方・載せたい内容（何を・いつからいつまで）・会社やサービスの公式ページを送ってください。</li><li>内容を確かめて、枠・期間・料金をご案内します。</li><li>ロゴの画像と文を送っていただき、決めた期間に掲載します。終わったら、表示と押された回数をお知らせします。</li></ol>
+<p>個人で運営しているため、お返事までに数日かかることがあります。</p>
+<div class="btns"><a class="btn main" href="{E(form_url)}" target="_blank" rel="noopener">お問い合わせフォームを開く</a><a class="btn" href="mailto:info@kidstrip.jp">メールで送る</a><a class="btn" href="/about/">このサイトについて</a></div></article>"""
+    out.append(("ad/", page("広告・協賛の掲載のご案内｜KidsTrip（キッズトリップ）", "横浜の子連れおでかけ・授乳室のサイト KidsTrip（キッズトリップ）への広告・協賛の掲載のご案内。イベント一覧の中の企業の枠、特集ページの枠、週末のお試し枠。親子向けイベント・子連れ向けのお店の掲載は無料です。",
+                            "ad/", body, [{"@context": "https://schema.org", "@type": "WebPage", "name": "広告・協賛の掲載のご案内｜KidsTrip", "url": SITE + "ad/", "inLanguage": "ja"}, cld],
+                            track_url=track_url, tpage="ad/")))
     return out
 
 
@@ -2318,7 +2416,7 @@ def main():
         src = re.sub(r'data-src="/tools/facilities\.json\?v=[0-9a-f]*"', f'data-src="/tools/facilities.json?v={fcv}"', src)
     src = re.sub(r"<!--PLAY:START-->.*?<!--PLAY:END-->", lambda _: f"<!--PLAY:START-->{playhtml}<!--PLAY:END-->", src, flags=re.S)
     # トップの「📰 特集」：まとめ記事への入口（横にスクロールする丸いボタン）
-    MSHORT = {"today": "今日", "weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる"}
+    MSHORT = {"today": "今日", "weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる", "omutsu": "おむつが買える所"}
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
         f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in MATOME_LINKS) + "</ul></section>")
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
