@@ -745,7 +745,7 @@ def spot_page(b, area, d, spot_ids, track_url):
     pp0 = sx0.get("papa") or {}
     desc = (f"【{nm}の授乳室・おむつ替え】{b['where']}。" if b.get("where") else f"{nm}の赤ちゃん設備。") + ("・".join(has) + "あり。" if has else "") + (f"パパ：{re.sub(r'^[^ぁ-んァ-ン一-龥A-Za-z]+', '', pp0['label']).strip()}。" if pp0.get("label") and "未確認" not in pp0["label"] else "")
     desc = desc[:150]
-    ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), (short(b["n"]), "")])
+    ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/")] + ([(SPOT_AREA_PAGES[area], f"/spot/area/{area}/")] if area in SPOT_AREA_PAGES else []) + [(short(b["n"]), "")])
     se = d.get("_ev_of_spot", {}).get(b["n"])
     same_ev = (f'<p class="tip">🎟 {E(short(b["n"]))}の料金・開いている時間・遊び方・行き方は、<a href="/event/{se["id"]}/">{E(se["t"])}のページ</a>にまとめています。</p>') if se else ""
     evs = [x for x in d["events"] if x.get("area") == area][:10]
@@ -1361,6 +1361,7 @@ def area_pages(d, track_url, spots=None, spot_ids=None):
 
 
 # ---- 特集・まとめ記事（/matome/）：毎日 EVENTS から自動で作り直す。文は決まった形で、データにないことは書かない（2026年11月）
+SPOT_AREA_PAGES = {}  # エリアのキー → 名前（spot/area/キー/ を作ったエリア）
 MATOME_COUNT = {}  # path → 件数（トップの「📰 特集」に出す）
 MATOME_LINKS = []  # (path, 題名)。matome_pages が埋め、index.html のページ一覧に使う
 PRICE_JA = {"free": "無料", "admission": "入園料・入館料のみ", "paid": "有料", "unknown": "料金は要確認"}
@@ -1990,7 +1991,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
             if w_ in WARD_SLUG: cnt[w_] = cnt.get(w_, 0) + 1
         ws = [w_ for w_, c in sorted(cnt.items(), key=lambda x: -x[1]) if c >= 2][:3]
         return ('<p class="small">区ごとの施設・遊び場：' + "・".join(f'<a href="/area/{WARD_SLUG[w_]}/">{w_}</a>' for w_ in ws) + '</p>') if ws else ""
-    sec = '<p class="small">見たいエリアを押すと開きます。</p>' + "".join(f'<details class="fold"><summary><h2 class="fsum">{E(d["areas"].get(a, "") or "そのほか")}（{len(by_area[a])}か所）</h2></summary>' + _area_wards(a) + ('<p class="small">子どもを連れてお葬式・法事に行くときのために。ふだんのエリアの一覧や近くの施設には出していません。</p>' if a == "hoji" else "") + matrix(by_area[a], spot_ids) + "</details>" for a in order if by_area.get(a))
+    sec = '<p class="small">見たいエリアを押すと開きます。</p>' + "".join(f'<details class="fold"><summary><h2 class="fsum">{E(d["areas"].get(a, "") or "そのほか")}（{len(by_area[a])}か所）</h2></summary>' + (f'<p class="small"><a href="/spot/area/{a}/">{E(SPOT_AREA_PAGES[a])}の授乳室・おむつ替えのページ（何階のどこか）を開く</a></p>' if a in SPOT_AREA_PAGES else "") + _area_wards(a) + ('<p class="small">子どもを連れてお葬式・法事に行くときのために。ふだんのエリアの一覧や近くの施設には出していません。</p>' if a == "hoji" else "") + matrix(by_area[a], spot_ids) + "</details>" for a in order if by_area.get(a))
     nw = sum(1 for b, _ in spots.values() if b.get("w") is True)
     nmw = sum(1 for b, _ in spots.values() if b.get("mw") is True)
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "")])
@@ -2005,6 +2006,49 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
                               "spot/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜の授乳室・おむつ替えのある施設一覧", "url": SITE + "spot/", "inLanguage": "ja"}, cld,
                                               {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の授乳室・おむつ替えのある施設", "numberOfItems": len(items), "itemListElement": items}],
                               track_url=track_url, tpage="spot/")))
+    # エリアごとの授乳室のページ（spot/area/キー/。2026年12月24日、利用者と決めた。「横浜 授乳室」の検索で横浜駅などの答えになるページがなかったため）
+    thin_sp = d.get("_thin", {}).get("spot", set())
+    for a in order:
+        xs = by_area.get(a) or []
+        nm_full = d["areas"].get(a, "") or ""
+        if a not in SPOT_AREA_PAGES: continue
+        nm = re.sub(r"（.*?）", "", nm_full).strip()
+        path = f"spot/area/{a}/"
+        nf = sum(1 for b in xs if b.get("f") is True); nd = sum(1 for b in xs if b.get("d") is True)
+        nw_ = sum(1 for b in xs if b.get("w") is True); nmw_ = sum(1 for b in xs if b.get("mw") is True)
+        def _papa(b):
+            lb = (((d.get("extra") or {}).get("sp") or {}).get(b["n"]) or {}).get("papa") or {}
+            return re.sub(r'^[^ぁ-んァ-ン一-龥A-Za-z]+', '', lb.get("label") or "").strip() if lb.get("label") and "未確認" not in lb.get("label") else ""
+        # 何階のどこかが分かる授乳室を先に（授乳室あり→お湯→レンジ→名前の順）
+        main_ = sorted([b for b in xs if b.get("where") and (b.get("f") is True or b.get("d") is True) and not re.match(r"公式ページに記載なし", b.get("where") or "")],
+                       key=lambda b: (bool(re.search(r"保育園|こども園|幼稚園|クリニック|歯科|医院|整骨院|鍼灸|NPO|法人|薬局|美容|サロン", b["n"])),  # 近所の人向けの所は後に
+                                      not re.search(r"\d\s*[FＦ階]|[BＢ]\d|改札", b.get("where") or ""),  # 何階・改札が書いてある（モール・駅・百貨店）を先に
+                                      b.get("f") is not True, b.get("w") is not True, b.get("mw") is not True, short(b["n"])))[:40]
+        def _li(b):
+            tags = [t for t, ok in (("授乳室", b.get("f")), ("おむつ替え", b.get("d")), ("お湯", b.get("w")), ("電子レンジ", b.get("mw"))) if ok is True]
+            pp = _papa(b)
+            return (f'<li><a href="/spot/{spot_ids[b["n"]]}/"><b>{E(short(b["n"]))}</b></a>：{E(b["where"][:120])}'
+                    + (f'<div class="small">{"・".join(tags)}あり' + (f'。パパ：{E(pp)}' if pp else "") + '</div>' if tags or pp else "") + "</li>")
+        lst = "".join(_li(b) for b in main_)
+        others = [a2 for a2 in order if a2 != a and a2 in SPOT_AREA_PAGES]
+        nav = "・".join(f'<a href="/spot/area/{a2}/">{E(re.sub(r"（.*?）", "", d["areas"].get(a2, "")))}</a>' for a2 in others)
+        ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), (nm, "")])
+        body = f"""{ch}
+<article class="card"><h1>{E(nm)}の授乳室・おむつ替え・ベビー休憩室（{len(xs)}か所）</h1>
+<p>{E(nm_full)}のあたりで、授乳室・おむつ替え・調乳のお湯・離乳食を温める電子レンジが使える施設{len(xs)}か所をまとめました。授乳室が確かめられたのは{nf}か所、おむつ替えは{nd}か所、お湯は{nw_}か所、電子レンジは{nmw_}か所です。はじめに、何階のどこにあるかが分かる施設を、授乳室・お湯・電子レンジがそろっている順に並べています。名前を押すと、パパも使えるか、近くのごはん・子ども服のお店、近くのイベントが見られます。</p>
+<div class="btns"><a class="btn main" href="/spot/">ほかのエリアの授乳室</a><a class="btn" href="/eki/">駅のおむつ替え一覧</a><a class="btn" href="/matome/today/">今日の子連れイベント</a></div>
+{_area_wards(a)}
+{f'<h2>何階のどこにある？（{len(main_)}か所）</h2><ul class="links">{lst}</ul>' if lst else ''}
+<h2>{E(nm)}の授乳室・おむつ替えの一覧（{len(xs)}か所）</h2>
+{matrix(xs, spot_ids)}
+<p class="small">○×は施設の公式ページや横浜市のバリアフリー情報などで確かめたもので、「？」は調べた範囲で確認できなかったものです。設備は工事などで変わることがあるので、出かける前に各施設の案内も見てください。間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p>
+<h2>ほかのエリアの授乳室・おむつ替え</h2><p>{nav}</p></article>"""
+        items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[b['n']]}/", "name": short(b["n"])} for i, b in enumerate([b for b in xs if spot_ids[b["n"]] not in thin_sp])]
+        title = f"{nm}の授乳室・おむつ替え・ベビー休憩室 {len(xs)}か所｜何階・お湯・電子レンジ｜KidsTrip"
+        desc = f"{nm}の授乳室・おむつ替え{len(xs)}か所。何階のどこにあるか、調乳のお湯（{nw_}か所）・電子レンジ（{nmw_}か所）・パパも使えるかを一覧で。モール・駅・百貨店・公共施設の赤ちゃん休憩室。"
+        out.append((path, page(title, desc, path, body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{nm}の授乳室・おむつ替え", "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld,
+                                                          {"@context": "https://schema.org", "@type": "ItemList", "name": f"{nm}の授乳室・おむつ替えのある施設", "numberOfItems": len(items), "itemListElement": items}],
+                               track_url=track_url, tpage=path)))
     # 子連れで泊まれるホテル（BABY の stay があるもの）
     stays = [(n, b) for n, (b, _) in spots.items() if b.get("stay")]
     if stays:
@@ -2090,6 +2134,12 @@ def main():
     for e in d["events"]:
         path, htmltext, name = event_page(e, d, spot_ids, track_url)
         built["event"][e["id"]] = (path, htmltext, name)
+    _cnt = {}
+    for n, (b, area) in spots.items(): _cnt[area] = _cnt.get(area, 0) + 1
+    for a, c in _cnt.items():
+        nm_ = d["areas"].get(a, "") or ""
+        if a != "hoji" and c >= 3 and nm_ and not nm_.startswith("そのほか"):
+            SPOT_AREA_PAGES[a] = re.sub(r"（.*?）", "", nm_).strip()
     for n, (b, area) in spots.items():
         path, htmltext, name = spot_page(b, area, d, spot_ids, track_url)
         built["spot"][spot_ids[n]] = (path, htmltext, name)
