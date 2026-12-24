@@ -2030,22 +2030,46 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
             return (f'<li><a href="/spot/{spot_ids[b["n"]]}/"><b>{E(short(b["n"]))}</b></a>：{E(b["where"][:120])}'
                     + (f'<div class="small">{"・".join(tags)}あり' + (f'。パパ：{E(pp)}' if pp else "") + '</div>' if tags or pp else "") + "</li>")
         lst = "".join(_li(b) for b in main_)
+        # パパも使える・電子レンジがある所（2026年12月24日、利用者と決めた。「横浜駅 授乳室 男性可」「電子レンジ」のような条件の検索に合わせる）
+        def _papa_full(b):
+            return (((d.get("extra") or {}).get("sp") or {}).get(b["n"]) or {}).get("papa") or {}
+        papa_ok = [b for b in xs if re.search(r"OK|ベビールーム", _papa_full(b).get("label") or "")]
+        papa_ok.sort(key=lambda b: (not re.search(r"\d\s*[FＦ階]|[BＢ]\d|改札", b.get("where") or ""), short(b["n"])))
+        _sn = [short(b["n"]) for b in papa_ok]
+        papa_li = "".join(f'<li><a href="/spot/{spot_ids[b["n"]]}/"><b>{E(short(b["n"]) if _sn.count(short(b["n"])) == 1 else b["n"])}</b></a>：{E(re.sub(r"^[^ぁ-んァ-ン一-龥A-Za-z]+", "", _papa_full(b)["label"]).strip())}' + (f'<div class="small">{E((_papa_full(b).get("t") or "")[:100])}</div>' if _papa_full(b).get("t") else "") + "</li>" for b in papa_ok)
+        mw_ok = sorted([b for b in xs if b.get("mw") is True], key=lambda b: short(b["n"]))
+        def _mwt(t):
+            t = t or ""
+            for _ in range(3):
+                t = re.sub(r"[（(][^（）()]*(確認|出典|公式|情報|画面|ページ|パマトコ|利用者|\d{4}年)[^（）()]*[）)]", "", t).strip()
+            while t.count("）") > t.count("（"): t = t[::-1].replace("）", "", 1)[::-1]
+            while t.count(")") > t.count("("): t = t[::-1].replace(")", "", 1)[::-1]
+            return t
+        mw_li = "".join(f'<li><a href="/spot/{spot_ids[b["n"]]}/"><b>{E(short(b["n"]))}</b></a>' + (f'：{E(_mwt(b.get("mwText"))[:100])}' if _mwt(b.get("mwText")) else "") + "</li>" for b in mw_ok)
+        toc = "・".join(x for x in [
+            f'<a href="#where">何階のどこにある？（{len(main_)}）</a>' if lst else "",
+            f'<a href="#papa">パパも使える（{len(papa_ok)}）</a>' if papa_ok else "",
+            f'<a href="#mw">電子レンジがある（{len(mw_ok)}）</a>' if mw_ok else "",
+            f'<a href="#all">一覧の表（{len(xs)}）</a>'] if x)
         others = [a2 for a2 in order if a2 != a and a2 in SPOT_AREA_PAGES]
         nav = "・".join(f'<a href="/spot/area/{a2}/">{E(re.sub(r"（.*?）", "", d["areas"].get(a2, "")))}</a>' for a2 in others)
         ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), (nm, "")])
         body = f"""{ch}
 <article class="card"><h1>{E(nm)}の授乳室・おむつ替え・ベビー休憩室（{len(xs)}か所）</h1>
-<p>{E(nm_full)}のあたりで、授乳室・おむつ替え・調乳のお湯・離乳食を温める電子レンジが使える施設{len(xs)}か所をまとめました。授乳室が確かめられたのは{nf}か所、おむつ替えは{nd}か所、お湯は{nw_}か所、電子レンジは{nmw_}か所です。はじめに、何階のどこにあるかが分かる施設を、授乳室・お湯・電子レンジがそろっている順に並べています。名前を押すと、パパも使えるか、近くのごはん・子ども服のお店、近くのイベントが見られます。</p>
+<p>{E(nm_full)}のあたりで、授乳室・おむつ替え（おむつ交換台）・調乳のお湯・離乳食を温める電子レンジが使える施設{len(xs)}か所をまとめました。授乳室が確かめられたのは{nf}か所、おむつ替えは{nd}か所、お湯は{nw_}か所、電子レンジは{nmw_}か所、パパも使えるのは{len(papa_ok)}か所です。はじめに、何階のどこにあるかが分かる施設を、授乳室・お湯・電子レンジがそろっている順に並べています。名前を押すと、パパも使えるか、近くのごはん・子ども服のお店、近くのイベントが見られます。</p>
 <div class="btns"><a class="btn main" href="/spot/">ほかのエリアの授乳室</a><a class="btn" href="/eki/">駅のおむつ替え一覧</a><a class="btn" href="/matome/today/">今日の子連れイベント</a></div>
 {_area_wards(a)}
-{f'<h2>何階のどこにある？（{len(main_)}か所）</h2><ul class="links">{lst}</ul>' if lst else ''}
-<h2>{E(nm)}の授乳室・おむつ替えの一覧（{len(xs)}か所）</h2>
+<p class="small">目次：{toc}</p>
+{f'<h2 id="where">何階のどこにある？（{len(main_)}か所）</h2><ul class="links">{lst}</ul>' if lst else ''}
+{f'<h2 id="papa">{E(nm)}でパパも使える授乳室・おむつ替え（{len(papa_ok)}か所）</h2><p>男性トイレや多機能トイレにおむつ交換台がある、またはパパも入れるベビールームがある施設です。授乳のための個室は女性だけの所が多いので、くわしくは各施設のページで。</p><ul class="links">{papa_li}</ul>' if papa_ok else ''}
+{f'<h2 id="mw">{E(nm)}で離乳食を温める電子レンジがある所（{len(mw_ok)}か所）</h2><ul class="links">{mw_li}</ul>' if mw_ok else ''}
+<h2 id="all">{E(nm)}の授乳室・おむつ替えの一覧（{len(xs)}か所）</h2>
 {matrix(xs, spot_ids)}
 <p class="small">○×は施設の公式ページや横浜市のバリアフリー情報などで確かめたもので、「？」は調べた範囲で確認できなかったものです。設備は工事などで変わることがあるので、出かける前に各施設の案内も見てください。間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p>
 <h2>ほかのエリアの授乳室・おむつ替え</h2><p>{nav}</p></article>"""
         items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[b['n']]}/", "name": short(b["n"])} for i, b in enumerate([b for b in xs if spot_ids[b["n"]] not in thin_sp])]
         title = f"{nm}の授乳室・おむつ替え・ベビー休憩室 {len(xs)}か所｜何階・お湯・電子レンジ｜KidsTrip"
-        desc = f"{nm}の授乳室・おむつ替え{len(xs)}か所。何階のどこにあるか、調乳のお湯（{nw_}か所）・電子レンジ（{nmw_}か所）・パパも使えるかを一覧で。モール・駅・百貨店・公共施設の赤ちゃん休憩室。"
+        desc = f"{nm}の授乳室・おむつ交換台（おむつ替え）{len(xs)}か所。何階のどこにあるか、パパも使える所（{len(papa_ok)}か所）、調乳のお湯（{nw_}か所）・電子レンジ（{nmw_}か所）を一覧で。モール・駅・百貨店のベビー休憩室。"
         out.append((path, page(title, desc, path, body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{nm}の授乳室・おむつ替え", "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld,
                                                           {"@context": "https://schema.org", "@type": "ItemList", "name": f"{nm}の授乳室・おむつ替えのある施設", "numberOfItems": len(items), "itemListElement": items}],
                                track_url=track_url, tpage=path)))
