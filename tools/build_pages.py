@@ -1506,6 +1506,31 @@ def matome_pages(d, track_url):
         nf = sum(1 for e in xs if e.get("price") == "free"); nr = sum(1 for e in xs if e.get("rain") == "ok")
         return f"無料のものは{nf}件、雨でも開かれるものは{nr}件です。"
 
+    # 0) 今日（2026年12月24日、利用者と決めた。「今日 イベント 横浜 子供」で探す人の入口。毎朝の build で作り直す）
+    def _open_on(e, day):
+        md = re.findall(r"(\d{1,2})/(\d{1,2})", str(e.get("period") or ""))
+        if len(md) < 2: return False
+        try: return iso(f"{md[0][0]}/{md[0][1]}") <= day <= iso(f"{md[-1][0]}/{md[-1][1]}")
+        except Exception: return False
+    tk = f"{TODAY.month}/{TODAY.day}"
+    nx = TODAY + datetime.timedelta(days=1); nk = f"{nx.month}/{nx.day}"
+    t_items = [e for e in lim if tk in (e.get("days") or [])]
+    n_items = [e for e in lim if nk in (e.get("days") or [])]
+    sec_t, nt = _by_day(lim, [tk])
+    sec_n, _ = _by_day(lim, [nk])
+    if not t_items:
+        sec_t = f'<h2 id="s{tk.replace("/", "-")}">{jp_date(tk)}（0件）</h2><p>今日開かれる日にち限定のイベントは、いま載せているなかにはありません。下の「期間中ならいつでも行けるイベント」や、あしたのイベントを見てください。</p>'
+    sea_t = [e for e in seasonal if _open_on(e, TODAY) and e not in t_items][:20]
+    extra = (f'<h2 id="sseason">今日も開かれている期間中のイベント（{len(sea_t)}件）</h2><ul class="links">' + "".join(matome_item(e) for e in sea_t) + "</ul>") if sea_t else ""
+    if n_items:
+        extra += f'<p class="small">ここから下は、あした（{jp_date(nk)}）のイベントです。</p>' + sec_n
+    lead = (f"<p>今日（{jp_date(tk)}）に横浜市内で開かれる0歳〜小学生の親子向けイベントを{nt}件、始まる時間の順にまとめました。{count_line(t_items) if t_items else ''}"
+            "そのあとに、会期中ならいつでも行けるイベント（イルミネーション・スケートなど）と、あしたのイベントも並べています。"
+            "名前を押すと、時間・料金・予約・雨の日の扱いと、近くの授乳室・ごはんが見られます。</p><p>このページは毎朝作り直しています。当日の中止・整理券の終了もあるので、出かける前に各イベントの公式ページで確かめてください。</p>")
+    emit("today", f"今日（{jp_date(tk)}）の横浜 子連れおでかけ・イベント", f"今日の横浜 子連れイベント（{jp_date(tk)}・{nt}件）｜KidsTrip",
+         f"今日{jp_date(tk)}に横浜市内で開かれる親子向けイベント{nt}件を時間順に。開催中のイルミネーションなど・あしたの予定も。無料・雨でもOK・対象年齢も一目で。",
+         lead, sec_t, t_items + sea_t + n_items, extra, count=nt)
+
     # 1) 今週末
     wk = next((w for w in d.get("weekends") or [] if iso(w["ds"][-1]) >= TODAY), None)
     if wk:
@@ -1801,11 +1826,11 @@ def matome_pages(d, track_url):
     lis = "".join(f'<li><a href="/{p_}"><b>{E(h)}</b></a>（{n}件）<div class="small">{E(ds)}</div></li>' for p_, h, ds, n in cards)
     body = f"""{ch}
 <article class="card"><h1>横浜の子連れおでかけ 特集・まとめ</h1>
-<p>KidsTripに載せている横浜市内の親子向けイベントを、テーマごとにまとめた特集です。今週末のイベント、クリスマス、雨の日、無料、赤ちゃんと行けるものなど。どの特集も毎日の更新に合わせて自動で作り直すので、いつ開いてもこれから開かれるものだけが並びます。</p>
+<p>KidsTripに載せている横浜市内の親子向けイベントを、テーマごとにまとめた特集です。今日のイベント、今週末のイベント、クリスマス、雨の日、無料、赤ちゃんと行けるものなど。どの特集も毎日の更新に合わせて自動で作り直すので、いつ開いてもこれから開かれるものだけが並びます。</p>
 <p>日にち・区・無料かどうかなどで自由に絞り込むときは<a href="/">トップの一覧</a>、いつでも行ける施設・公園は<a href="/area/">区ごとの施設・遊び場</a>からどうぞ。</p>
 <h2>特集の一覧</h2><ul class="links">{lis}</ul>
 {note}</article>"""
-    out.append(("matome/", page("横浜の子連れおでかけ 特集・まとめ｜KidsTrip", "横浜の親子向けイベントをテーマ別に。今週末のイベント、クリスマス、雨の日、無料、赤ちゃんと行けるイベントなど。毎日更新。", "matome/", body,
+    out.append(("matome/", page("横浜の子連れおでかけ 特集・まとめ｜KidsTrip", "横浜の親子向けイベントをテーマ別に。今日・今週末のイベント、クリスマス、雨の日、無料、赤ちゃんと行けるイベントなど。毎日更新。", "matome/", body,
                                 [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜の子連れおでかけ 特集・まとめ", "url": SITE + "matome/", "inLanguage": "ja"}, cld,
                                  {"@context": "https://schema.org", "@type": "ItemList", "name": "特集・まとめ", "numberOfItems": len(cards),
                                   "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": SITE + c[0], "name": c[1]} for i, c in enumerate(cards)]}],
@@ -2219,7 +2244,7 @@ def main():
         src = re.sub(r'data-src="/tools/facilities\.json\?v=[0-9a-f]*"', f'data-src="/tools/facilities.json?v={fcv}"', src)
     src = re.sub(r"<!--PLAY:START-->.*?<!--PLAY:END-->", lambda _: f"<!--PLAY:START-->{playhtml}<!--PLAY:END-->", src, flags=re.S)
     # トップの「📰 特集」：まとめ記事への入口（横にスクロールする丸いボタン）
-    MSHORT = {"weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる"}
+    MSHORT = {"today": "今日", "weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる"}
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
         f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in MATOME_LINKS) + "</ul></section>")
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
