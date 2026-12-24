@@ -2021,7 +2021,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
             return re.sub(r'^[^ぁ-んァ-ン一-龥A-Za-z]+', '', lb.get("label") or "").strip() if lb.get("label") and "未確認" not in lb.get("label") else ""
         # 何階のどこかが分かる授乳室を先に（授乳室あり→お湯→レンジ→名前の順）
         main_ = sorted([b for b in xs if b.get("where") and (b.get("f") is True or b.get("d") is True) and not re.match(r"公式ページに記載なし", b.get("where") or "")],
-                       key=lambda b: (bool(re.search(r"保育園|こども園|幼稚園|クリニック|歯科|医院|整骨院|鍼灸|NPO|法人|薬局|美容|サロン", b["n"])),  # 近所の人向けの所は後に
+                       key=lambda b: (bool(re.search(r"保育園|こども園|幼稚園|クリニック|歯科|医院|整骨院|鍼灸|NPO|法人|薬局|美容|サロン|ホーム Visual|ショールーム|住宅", b["n"])),  # 近所の人向けの所は後に
                                       not re.search(r"\d\s*[FＦ階]|[BＢ]\d|改札", b.get("where") or ""),  # 何階・改札が書いてある（モール・駅・百貨店）を先に
                                       b.get("f") is not True, b.get("w") is not True, b.get("mw") is not True, short(b["n"])))[:40]
         def _li(b):
