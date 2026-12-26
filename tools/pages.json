@@ -4893,6 +4893,15 @@
    "name": "ヨコハマミライト2026（横浜駅東口〜みなとみらいのイルミネーション）",
    "type": "TouristAttraction"
   },
+  "1ipbghr": {
+   "added": "2026-12-27",
+   "chars": 2223,
+   "hash": "4b42fdd5641d",
+   "lastmod": "2026-12-27",
+   "links": 14,
+   "name": "パウ・パトロール コラボレーション（新横浜プリンスホテル・コラボメニュー）",
+   "type": "TouristAttraction"
+  },
   "1ipin62": {
    "added": "2026-11-17",
    "chars": 1799,
@@ -18558,7 +18567,7 @@
   },
   "area/": {
    "chars": 3437,
-   "hash": "32b702e62173",
+   "hash": "3c6763aa960c",
    "lastmod": "2026-12-27",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -18621,10 +18630,10 @@
    "type": "CollectionPage"
   },
   "area/kohoku/": {
-   "chars": 18289,
-   "hash": "a911235ae63c",
+   "chars": 18402,
+   "hash": "d34f0f26dd14",
    "lastmod": "2026-12-27",
-   "links": 273,
+   "links": 274,
    "name": "港北区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -18918,7 +18927,7 @@
   },
   "matome/": {
    "chars": 1408,
-   "hash": "3d630478c250",
+   "hash": "2868d7b57fee",
    "lastmod": "2026-12-27",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -18974,7 +18983,7 @@
   },
   "matome/rainy/": {
    "chars": 11017,
-   "hash": "0110ff5a8134",
+   "hash": "ca38ff89cfc1",
    "lastmod": "2026-12-27",
    "links": 60,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
@@ -19037,10 +19046,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/kohoku/": {
-   "chars": 8867,
-   "hash": "f09d5dea7394",
+   "chars": 9113,
+   "hash": "dbcd51321e32",
    "lastmod": "2026-12-27",
-   "links": 51,
+   "links": 52,
    "name": "港北区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -20357,6 +20366,7 @@
   "1iltiqi": "1227fbeb8ed8",
   "1imfx5f": "95ccce54c8dc",
   "1imqhxg": "2fece63291fa",
+  "1ipbghr": "d44668cbf4e6",
   "1is8uta": "c8d9175ce06b",
   "1iur6ph": "2eb326f1748e",
   "1ivxnbr": "ae735852aaa4",
@@ -23109,10 +23119,10 @@
   },
   "10ki2e7": {
    "added": "2026-12-22",
-   "chars": 1669,
-   "hash": "c1460bf06916",
-   "lastmod": "2026-12-26",
-   "links": 16,
+   "chars": 1724,
+   "hash": "d565a77277d4",
+   "lastmod": "2026-12-27",
+   "links": 17,
    "name": "セブン-イレブン 新横浜駅南口店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -23415,10 +23425,10 @@
   },
   "11n35fv": {
    "added": "2026-12-12",
-   "chars": 1763,
-   "hash": "74dfc6e82eb5",
-   "lastmod": "2026-12-24",
-   "links": 17,
+   "chars": 1818,
+   "hash": "0d1718bad64a",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "ルームズ大正堂 新横浜店（家具・インテリア）",
    "type": "Place"
   },
@@ -23998,10 +24008,10 @@
   },
   "13xsqg8": {
    "added": "2026-12-03",
-   "chars": 2889,
-   "hash": "724a4d748a5b",
-   "lastmod": "2026-12-26",
-   "links": 15,
+   "chars": 2944,
+   "hash": "97369c0a3bd9",
+   "lastmod": "2026-12-27",
+   "links": 16,
    "name": "新横浜プリンスホテル（新横浜プリンスペペ直結）",
    "type": "Hotel"
   },
@@ -24043,10 +24053,10 @@
   },
   "14366ql": {
    "added": "2026-12-22",
-   "chars": 1652,
-   "hash": "959de4375ee7",
-   "lastmod": "2026-12-24",
-   "links": 17,
+   "chars": 1707,
+   "hash": "fc3e5e765faa",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "デイリーヤマザキ 横浜アリーナ前店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -24943,10 +24953,10 @@
   },
   "17iregz": {
    "added": "2026-12-22",
-   "chars": 1803,
-   "hash": "6259497660bd",
-   "lastmod": "2026-12-26",
-   "links": 20,
+   "chars": 1858,
+   "hash": "9701abe256bb",
+   "lastmod": "2026-12-27",
+   "links": 21,
    "name": "セブン-イレブン 新横浜2丁目店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -25255,10 +25265,10 @@
   },
   "18n0q3q": {
    "added": "2026-11-30",
-   "chars": 1885,
-   "hash": "fd80020bb542",
-   "lastmod": "2026-12-26",
-   "links": 15,
+   "chars": 1940,
+   "hash": "bd253bd74f82",
+   "lastmod": "2026-12-27",
+   "links": 16,
    "name": "相鉄線 新横浜駅",
    "type": "Place"
   },
@@ -26014,10 +26024,10 @@
   },
   "1c3hr4w": {
    "added": "2026-12-22",
-   "chars": 1906,
-   "hash": "9d5b4821c7e9",
-   "lastmod": "2026-12-26",
-   "links": 15,
+   "chars": 1961,
+   "hash": "8a1fe9f0ce8a",
+   "lastmod": "2026-12-27",
+   "links": 16,
    "name": "ビックカメラ 新横浜店（新横浜駅ビル）",
    "type": "Place"
   },
@@ -26235,10 +26245,10 @@
   },
   "1d0x9al": {
    "added": "2026-11-13",
-   "chars": 1649,
-   "hash": "b50a1f89deb8",
-   "lastmod": "2026-12-24",
-   "links": 16,
+   "chars": 1704,
+   "hash": "69ce48de985e",
+   "lastmod": "2026-12-27",
+   "links": 17,
    "name": "横浜アリーナ",
    "type": "StadiumOrArena"
   },
@@ -28152,10 +28162,10 @@
   },
   "1kha96l": {
    "added": "2026-11-30",
-   "chars": 1719,
-   "hash": "56587c5f6f0a",
-   "lastmod": "2026-12-26",
-   "links": 15,
+   "chars": 1774,
+   "hash": "e84d942d4a8c",
+   "lastmod": "2026-12-27",
+   "links": 16,
    "name": "市営地下鉄 新横浜駅",
    "thin": true,
    "type": "Place"
@@ -28303,10 +28313,10 @@
   },
   "1l6eyy2": {
    "added": "2026-12-22",
-   "chars": 1653,
-   "hash": "69ee3304c355",
-   "lastmod": "2026-12-26",
-   "links": 20,
+   "chars": 1708,
+   "hash": "352a1f65e0ab",
+   "lastmod": "2026-12-27",
+   "links": 21,
    "name": "しんよこはま地域活動ホーム（おもちゃ文庫）",
    "type": "Museum"
   },
@@ -28590,10 +28600,10 @@
   },
   "1m9tfup": {
    "added": "2026-12-11",
-   "chars": 1698,
-   "hash": "4e6d6785acc5",
-   "lastmod": "2026-12-26",
-   "links": 16,
+   "chars": 1753,
+   "hash": "9f14f099bb30",
+   "lastmod": "2026-12-27",
+   "links": 17,
    "name": "コメダ珈琲店 新横浜店",
    "type": "Place"
   },
@@ -29801,10 +29811,10 @@
   },
   "1sidv1s": {
    "added": "2026-12-10",
-   "chars": 1532,
-   "hash": "13eb9064beeb",
-   "lastmod": "2026-12-26",
-   "links": 19,
+   "chars": 1587,
+   "hash": "67bcfd1b0f9c",
+   "lastmod": "2026-12-27",
+   "links": 20,
    "name": "横浜労災病院（新横浜）",
    "type": "Place"
   },
@@ -30666,10 +30676,10 @@
   },
   "1w957dg": {
    "added": "2026-12-22",
-   "chars": 1646,
-   "hash": "671062fd0939",
-   "lastmod": "2026-12-26",
-   "links": 16,
+   "chars": 1701,
+   "hash": "7d0849fb6fa0",
+   "lastmod": "2026-12-27",
+   "links": 17,
    "name": "デイリーヤマザキ F・マリノス通り店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -31616,10 +31626,10 @@
   },
   "3eqv9o": {
    "added": "2026-11-30",
-   "chars": 1713,
-   "hash": "0af61ff76fa5",
-   "lastmod": "2026-12-26",
-   "links": 16,
+   "chars": 1768,
+   "hash": "532c2d3b381f",
+   "lastmod": "2026-12-27",
+   "links": 17,
    "name": "JR新横浜駅",
    "thin": true,
    "type": "Place"
@@ -31654,10 +31664,10 @@
   },
   "3i908c": {
    "added": "2026-11-12",
-   "chars": 2412,
-   "hash": "30006a780497",
-   "lastmod": "2026-12-24",
-   "links": 17,
+   "chars": 2467,
+   "hash": "6a6153998861",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "新横浜プリンスペペ",
    "type": "ShoppingCenter"
   },
@@ -31803,10 +31813,10 @@
   },
   "42n5wu": {
    "added": "2026-12-12",
-   "chars": 1650,
-   "hash": "27fd0bc423e1",
-   "lastmod": "2026-12-26",
-   "links": 20,
+   "chars": 1705,
+   "hash": "f5521551b40a",
+   "lastmod": "2026-12-27",
+   "links": 21,
    "name": "横浜市港北スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -32328,10 +32338,10 @@
   },
   "6cmirq": {
    "added": "2026-12-22",
-   "chars": 1762,
-   "hash": "72a8281b4dfc",
-   "lastmod": "2026-12-26",
-   "links": 20,
+   "chars": 1817,
+   "hash": "a61f7b46ea86",
+   "lastmod": "2026-12-27",
+   "links": 21,
    "name": "セブン-イレブン 野村不動産新横浜ビル店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -32377,10 +32387,10 @@
   },
   "6ic4dy": {
    "added": "2026-11-29",
-   "chars": 1901,
-   "hash": "35b3a4e47587",
-   "lastmod": "2026-12-26",
-   "links": 15,
+   "chars": 1956,
+   "hash": "10c1a4322a4a",
+   "lastmod": "2026-12-27",
+   "links": 16,
    "name": "JR東海 新横浜駅",
    "type": "Place"
   },
@@ -33399,10 +33409,10 @@
   },
   "aktar0": {
    "added": "2026-12-22",
-   "chars": 1664,
-   "hash": "818e6fdcfb0f",
-   "lastmod": "2026-12-24",
-   "links": 17,
+   "chars": 1719,
+   "hash": "f8a73a663764",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "セブン-イレブン 新横浜駅東店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -34088,10 +34098,10 @@
   },
   "dnf1tc": {
    "added": "2026-12-04",
-   "chars": 2301,
-   "hash": "794821efb4d2",
-   "lastmod": "2026-12-26",
-   "links": 17,
+   "chars": 2356,
+   "hash": "58843afbc4ce",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "新横浜グレイスホテル",
    "type": "Hotel"
   },
@@ -35963,10 +35973,10 @@
   },
   "l5mpw3": {
    "added": "2026-11-13",
-   "chars": 1852,
-   "hash": "3bfe79d3d05d",
-   "lastmod": "2026-12-26",
-   "links": 15,
+   "chars": 1907,
+   "hash": "fe0100a9c67b",
+   "lastmod": "2026-12-27",
+   "links": 16,
    "name": "新横浜ラーメン博物館",
    "type": "Museum"
   },
@@ -36270,10 +36280,10 @@
   },
   "mvy3bw": {
    "added": "2026-12-22",
-   "chars": 1725,
-   "hash": "92bad1a45592",
-   "lastmod": "2026-12-26",
-   "links": 17,
+   "chars": 1780,
+   "hash": "593fd0b850ee",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "デイリーヤマザキ 新横浜駅前店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -36309,10 +36319,10 @@
   },
   "n0t3bq": {
    "added": "2026-12-22",
-   "chars": 1617,
-   "hash": "c78ec27ffd44",
-   "lastmod": "2026-12-26",
-   "links": 15,
+   "chars": 1672,
+   "hash": "76d00f85a5dc",
+   "lastmod": "2026-12-27",
+   "links": 16,
    "name": "ドコモショップ 新横浜駅前店",
    "type": "Place"
   },
@@ -36505,10 +36515,10 @@
   },
   "nynktr": {
    "added": "2026-12-22",
-   "chars": 1847,
-   "hash": "e4f7b7761bfc",
-   "lastmod": "2026-12-26",
-   "links": 20,
+   "chars": 1902,
+   "hash": "686f3019d3f3",
+   "lastmod": "2026-12-27",
+   "links": 21,
    "name": "フォトスタジオ エアライツ（新横浜）",
    "type": "Place"
   },
@@ -36674,10 +36684,10 @@
   },
   "ohmm05": {
    "added": "2026-12-22",
-   "chars": 1696,
-   "hash": "70f02380427e",
-   "lastmod": "2026-12-24",
-   "links": 17,
+   "chars": 1751,
+   "hash": "b6f139d5764c",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "フォトスタジオCocoa 新横浜店",
    "type": "Place"
   },
@@ -38787,10 +38797,10 @@
   },
   "xlgq60": {
    "added": "2026-12-22",
-   "chars": 1760,
-   "hash": "d1a56876d2ac",
-   "lastmod": "2026-12-26",
-   "links": 17,
+   "chars": 1815,
+   "hash": "876b502ac305",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "コート・ダジュール 新横浜駅前店（カラオケ）",
    "type": "EntertainmentBusiness"
   },
@@ -38879,10 +38889,10 @@
   },
   "xumbkg": {
    "added": "2026-11-12",
-   "chars": 2013,
-   "hash": "a052d9d15b4a",
-   "lastmod": "2026-12-26",
-   "links": 15,
+   "chars": 2068,
+   "hash": "edd1ea80f729",
+   "lastmod": "2026-12-27",
+   "links": 16,
    "name": "キュービックプラザ新横浜（新横浜駅直結）",
    "type": "ShoppingCenter"
   },
@@ -38970,10 +38980,10 @@
   },
   "yc7hps": {
    "added": "2026-11-30",
-   "chars": 1781,
-   "hash": "985b226bf67f",
-   "lastmod": "2026-12-26",
-   "links": 17,
+   "chars": 1836,
+   "hash": "8ab996e553ca",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "東急 新横浜駅",
    "type": "Place"
   },
@@ -39192,10 +39202,10 @@
   },
   "z9qcr": {
    "added": "2026-12-12",
-   "chars": 1812,
-   "hash": "becf1f60bf71",
-   "lastmod": "2026-12-24",
-   "links": 17,
+   "chars": 1867,
+   "hash": "3d3f88639f30",
+   "lastmod": "2026-12-27",
+   "links": 18,
    "name": "無印良品 新横浜プリンスぺぺ（3F）",
    "type": "Place"
   },
