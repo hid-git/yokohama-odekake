@@ -16873,6 +16873,15 @@
    "name": "交流保育「新年こども会」（洋光台第二保育園）",
    "type": "Event"
   },
+  "tpxpkp": {
+   "added": "2026-12-27",
+   "chars": 3183,
+   "hash": "c6b1a57b0028",
+   "lastmod": "2026-12-27",
+   "links": 24,
+   "name": "あそびパークPLUS みなとみらい東急スクエア店（屋内の遊び場・1/11で閉店）",
+   "type": "TouristAttraction"
+  },
   "tqc0hu": {
    "added": "2026-12-07",
    "chars": 1865,
@@ -18567,7 +18576,7 @@
   },
   "area/": {
    "chars": 3437,
-   "hash": "3c6763aa960c",
+   "hash": "186d20ff9e96",
    "lastmod": "2026-12-27",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -18670,10 +18679,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 15152,
-   "hash": "d709a834a076",
+   "chars": 15268,
+   "hash": "2c816b478790",
    "lastmod": "2026-12-27",
-   "links": 179,
+   "links": 180,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -18927,7 +18936,7 @@
   },
   "matome/": {
    "chars": 1408,
-   "hash": "2868d7b57fee",
+   "hash": "5802e720d294",
    "lastmod": "2026-12-27",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -18966,10 +18975,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 47231,
-   "hash": "0c7cf2fa4ddc",
+   "chars": 47313,
+   "hash": "0684564c06d1",
    "lastmod": "2026-12-27",
-   "links": 606,
+   "links": 607,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -18983,7 +18992,7 @@
   },
   "matome/rainy/": {
    "chars": 11017,
-   "hash": "ca38ff89cfc1",
+   "hash": "dacfe02937dd",
    "lastmod": "2026-12-27",
    "links": 60,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
@@ -19086,10 +19095,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/nishi/": {
-   "chars": 13156,
-   "hash": "50ec407788b7",
+   "chars": 13404,
+   "hash": "5f8ba8b009a0",
    "lastmod": "2026-12-27",
-   "links": 63,
+   "links": 64,
    "name": "西区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -21143,6 +21152,7 @@
   "tng7q8": "f2df1f43e6e0",
   "to2c5y": "dae8ae3db027",
   "tpirrs": "ccd70ca3b46b",
+  "tpxpkp": "1d858e0620d7",
   "tqc0hu": "f27718072ee2",
   "tsyvoz": "a240393b4988",
   "ttl1wg": "384d84ad405f",
@@ -32019,8 +32029,8 @@
   },
   "4tc2jy": {
    "added": "2026-11-13",
-   "chars": 2566,
-   "hash": "27e427039c05",
+   "chars": 2576,
+   "hash": "91daabb9e45a",
    "lastmod": "2026-12-27",
    "links": 25,
    "name": "横浜みなとみらいホール",
@@ -32120,8 +32130,8 @@
   },
   "5ja5s4": {
    "added": "2026-11-13",
-   "chars": 2700,
-   "hash": "c964d9fb6e83",
+   "chars": 2705,
+   "hash": "6644afb87330",
    "lastmod": "2026-12-27",
    "links": 25,
    "name": "横浜みなと博物館（帆船日本丸）",
@@ -33834,8 +33844,8 @@
   },
   "csr15z": {
    "added": "2026-11-12",
-   "chars": 2818,
-   "hash": "ba1083bd3871",
+   "chars": 2828,
+   "hash": "cd49d3a67fcc",
    "lastmod": "2026-12-27",
    "links": 25,
    "name": "クイーンズスクエア横浜（みなとみらい東急スクエア）",
@@ -34080,8 +34090,8 @@
   },
   "dlyuk8": {
    "added": "2026-11-12",
-   "chars": 2549,
-   "hash": "fa844e048920",
+   "chars": 2559,
+   "hash": "648c0e5fbbdb",
    "lastmod": "2026-12-27",
    "links": 25,
    "name": "みなとみらい東急スクエア",
