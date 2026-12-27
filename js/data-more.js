@@ -977,6 +977,19 @@ const CLOTHES = [
 // 番地まで揃ったときだけ書く（「みなとみらい2-3」のような途中までの住所は入れない）。名前で自動に突き合わせない（1件ずつ目で確かめる）。郵便番号も公式にあるものだけ。
 // ward＝区、st＝区より後ろ（番地・建物名）、zip＝郵便番号、src＝確かめたページ、checked＝確かめた日、via＝利用者が送ってくれた内容のときに書く
 const SPOT_ADDR = {
+  "横浜市青少年育成センター（関内ホール地下1階）": { ward:"中区", st:"住吉町4-42-1", sub:"関内ホール地下1階", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "セブン-イレブン 横浜長者町店": { ward:"中区", st:"長者町3-8-8", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "セブン-イレブン 伊勢佐木長者町駅前店": { ward:"中区", st:"長者町4-11-7", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "ドコモショップ 伊勢佐木町店": { ward:"中区", st:"羽衣町2-8-3", sub:"ザ・パークハビオ横浜関内1F", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "不二家 横浜センター店（伊勢佐木町）": { ward:"中区", st:"伊勢佐木町1-6-2", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "パタゴニア 横浜・関内": { ward:"中区", st:"日本大通18", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "HairRoomSnug（石川町・美容室）": { ward:"中区", st:"石川町2-73-2", sub:"タークオイスビル3F", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "aimable aime（元町）": { ward:"中区", st:"元町5-190", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "酵素風呂&ヨガスタジオ by lmg（元町）": { ward:"中区", st:"元町2-84-2", sub:"パサージュ元町4F-A", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "ORIHICA HOME'S新山下店": { ward:"中区", st:"新山下2-12-34", sub:"ホームズ新山下2F", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "スタジオキャラット みなとみらい店（横浜ワールドポーターズ6F）": { ward:"中区", st:"新港2-2-1", sub:"横浜ワールドポーターズ6F", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "エクセルコ ダイヤモンド みなとみらい店（コレットマーレ2F）": { ward:"中区", st:"桜木町1-1-7", sub:"コレットマーレ2F", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
+  "本牧中学校コミュニティハウス": { ward:"中区", st:"本牧和田32-1", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
   "ドコモショップ 戸塚店（トツカーナ3F）": { ward:"戸塚区", st:"戸塚町16-1", sub:"戸塚西口共同ビル（トツカーナ）3F", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
   "バゲット マジシェンヌ（上矢部町・パン屋）": { ward:"戸塚区", st:"上矢部町771-4", sub:"カディス6ビル1F", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
   "ガスト 戸塚駅東口店": { ward:"戸塚区", st:"上倉田町481-1", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-27）", checked:"2026-12-27" },
