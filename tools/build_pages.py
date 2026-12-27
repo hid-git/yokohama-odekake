@@ -48,7 +48,7 @@ def load_data():
           // 2か月より先の日（js/app.js の RANGE_END で laterDays に分けたもの）も個別ページ・構造化データには戻す（2026年12月9日。先の日だけのイベントが通年施設あつかいになっていたため）
           events: EVENTS.map(e => Object.assign({}, e, { area: FOOD_OF[e.t] || "", days: (e.days || []).concat(e.laterDays || []) })),
           baby: BABY,
-          shops: KIDS_SHOPS.map(x => ({ n: x.n, gen: x.gen || "", k: x.k || "", tags: x.tags || [], src: x.src || "", ward: x.ward || "", url: x.url || "", d: x.d || "" })),
+          shops: KIDS_SHOPS.map(x => ({ n: x.n, gen: x.gen || "", k: x.k || "", tags: x.tags || [], src: x.src || "", ward: x.ward || "", url: x.url || "", d: x.d || "", g: x.g || null })),
           areas: Object.assign(Object.fromEntries(FOOD_AREAS.map(a => [a.k, (FOOD[a.k] && FOOD[a.k].name) || a.name || ""])), { hoji: "法事・お葬式のとき（葬祭ホール）" }),
           rain: RAIN_LABEL,
           weekends: WEEKENDS,
@@ -2152,6 +2152,102 @@ EKI_LINES = [
 ]
 
 
+STATION_NAV = []
+
+
+def eki_station_pages(d, spots, spot_ids, track_url):
+    """駅ごとのページ（/eki/ID/）：駅から歩いて約10分（直線800m）の授乳室・おむつ替え、キッズスペース・遊び場、子連れランチのお店、これからのイベント。
+    2026年12月27日、利用者と決めた（「○○駅 授乳室」「○○駅 キッズスペース」のような駅名の検索の入口を作るため）。中身が少ない駅は作らない。"""
+    import math
+    STATION_NAV.clear()
+    def dist(a, b):
+        dy = (a[0] - b[0]) * 111000; dx = (a[1] - b[1]) * 111000 * math.cos(math.radians(a[0]))
+        return math.hypot(dx, dy)
+    wmin = lambda m: max(1, round(m * 1.3 / 70))
+    sp = d["extra"]["sp"]; evx = d["extra"]["ev"]
+    names, seen = [], set()
+    for _, _, lines in EKI_LINES:
+        for _, sts in lines:
+            for st in sts.split():
+                if st not in seen:
+                    seen.add(st); names.append(st)
+    def st_geo(st):
+        gs = [sp[n]["geo"] for n in spots if sp.get(n, {}).get("geo") and re.search(rf"(^|[ ・　]){re.escape(st)}駅", n.replace("冨", "富"))]
+        if not gs: return None
+        return [sum(g[0] for g in gs) / len(gs), sum(g[1] for g in gs) / len(gs)]
+    today = TODAY
+    def upcoming(e):
+        for x in e.get("days") or []:
+            m = re.match(r"(\d+)/(\d+)", x)
+            if not m: continue
+            mo, dd = int(m.group(1)), int(m.group(2))
+            y = today.year + (1 if mo < today.month - 3 else 0)
+            try:
+                if datetime.date(y, mo, dd) >= today: return True
+            except ValueError: pass
+        return False
+    LF2 = [("キッズメニュー", r"キッズメニュー|お子様メニュー|お子さまメニュー|キッズセット"), ("離乳食持ち込みOK", r"離乳食.{0,4}持ち込み|^持ち込みOK"),
+           ("お湯", r"^お湯|お湯あり"), ("ベビーチェア", r"ベビーチェア|キッズチェア|お子さまシート"), ("お座敷", r"お座敷|小上がり"),
+           ("キッズスペース", r"キッズスペース|キッズルーム|キッズコーナー"), ("おむつ替え", r"おむつ交換台|おむつ替え")]
+    out, made = [], []
+    for st in names:
+        g = st_geo(st)
+        if not g: continue
+        R = 800
+        bab = sorted([(dist(g, sp[n]["geo"]), n) for n in spots if sp.get(n, {}).get("geo") and (spots[n][0].get("d") is True or spots[n][0].get("f") is True) and dist(g, sp[n]["geo"]) <= R])
+        plays = sorted([(dist(g, evx[e["id"]]["geo"]), e) for e in d["events"] if e.get("kind") == "ongoing" and (e.get("freeplay") or e.get("paidplay")) and evx.get(e["id"], {}).get("geo") and dist(g, evx[e["id"]]["geo"]) <= R], key=lambda t: t[0])
+        shops = []
+        for x in d.get("shops", []):
+            if not x.get("g"): continue
+            dm = dist(g, x["g"])
+            if dm > R: continue
+            tg = [t for t in (x.get("tags") or []) if not re.search(r"なし|記載なし|不可", t)]
+            fl = [lab for lab, rx in LF2 if any(re.search(rx, t) for t in tg)]
+            if fl: shops.append((dm, x, fl))
+        shops.sort(key=lambda t: t[0])
+        evs = sorted([(dist(g, evx[e["id"]]["geo"]), e) for e in d["events"] if e.get("kind") == "limited" and evx.get(e["id"], {}).get("geo") and dist(g, evx[e["id"]]["geo"]) <= R and upcoming(e)], key=lambda t: t[0])
+        if len(bab) < 5 or (len(plays) + len(shops)) < 2:
+            continue
+        sid = hash_id("駅:" + st); path = f"eki/{sid}/"
+        nf = sum(1 for _, n in bab if spots[n][0].get("f") is True); nw = sum(1 for _, n in bab if spots[n][0].get("w") is True); nmw = sum(1 for _, n in bab if spots[n][0].get("mw") is True)
+        def bli(dm, n):
+            b = spots[n][0]
+            tags = [t for t, ok in (("授乳室", b.get("f")), ("おむつ替え", b.get("d")), ("お湯", b.get("w")), ("電子レンジ", b.get("mw"))) if ok is True]
+            wh = re.sub(r"（[^）]*(公式|確認|利用者|パマトコ)[^）]*）", "", b.get("where") or "")[:80]
+            return (f'<li><a href="/spot/{spot_ids[n]}/"><b>{E(short(n))}</b></a>（歩いて約{wmin(dm)}分）<div class="small">{"・".join(tags)}' + (f'：{E(wh)}' if wh and not wh.startswith("公式ページに記載なし") else "") + "</div></li>")
+        sec = f'<h2 id="baby">{E(st)}駅の近くの授乳室・おむつ替え（{len(bab)}か所）</h2><p class="small">授乳室{nf}か所・ミルクのお湯{nw}か所・電子レンジ{nmw}か所。近い順。</p><ul class="links">' + "".join(bli(dm, n) for dm, n in bab[:30]) + "</ul>"
+        if len(bab) > 30: sec += f'<p class="small">ほかに{len(bab) - 30}か所あります。</p>'
+        if plays:
+            sec += (f'<h2 id="play">{E(st)}駅の近くのキッズスペース・遊び場（{len(plays)}か所）</h2><ul class="links">'
+                    + "".join(f'<li><a href="/event/{e["id"]}/"><b>{E(e["t"])}</b></a>（歩いて約{wmin(dm)}分・{"無料" if e.get("price") == "free" else "有料"}）<div class="small">{E(str(e.get("time", ""))[:50])}</div></li>' for dm, e in plays[:15]) + "</ul>")
+        if shops:
+            sec += (f'<h2 id="lunch">{E(st)}駅の近くの子連れランチ・キッズメニューのお店（{len(shops)}軒）</h2><ul class="links">'
+                    + "".join(f'<li><b>{E(x["n"])}</b>' + (f'（{E(x["gen"])}）' if x.get("gen") else "") + f'（歩いて約{wmin(dm)}分）<div class="small">{"・".join(fl)}</div></li>' for dm, x, fl in shops[:20]) + "</ul>")
+        if evs:
+            sec += (f'<h2 id="event">{E(st)}駅の近くでこれから開かれる親子イベント（{len(evs)}件）</h2><ul class="links">'
+                    + "".join(f'<li><a href="/event/{e["id"]}/"><b>{E(e["t"])}</b></a><div class="small">{E(when_text(e)[:40])}・歩いて約{wmin(dm)}分</div></li>' for dm, e in evs[:12]) + "</ul>")
+        toc = "・".join(x for x in [f'<a href="#baby">授乳室・おむつ替え（{len(bab)}）</a>', f'<a href="#play">キッズスペース・遊び場（{len(plays)}）</a>' if plays else "",
+                                     f'<a href="#lunch">子連れランチ（{len(shops)}）</a>' if shops else "", f'<a href="#event">イベント（{len(evs)}）</a>' if evs else ""] if x)
+        ch, cld = crumbs([("トップ", "/"), ("駅のおむつ替え一覧", "/eki/"), (f"{st}駅", "")])
+        h1 = f"{st}駅の近くの授乳室・おむつ替え・キッズスペース・子連れランチ"
+        body = f"""{ch}
+<article class="card"><h1>{E(h1)}</h1>
+<p>{E(st)}駅から歩いて約10分（直線で800mまで）の、授乳室・おむつ替えのある施設{len(bab)}か所、キッズスペース・遊び場{len(plays)}か所、キッズメニューや離乳食の持ち込みができるお店{len(shops)}軒、これから開かれる親子イベント{len(evs)}件をまとめました。歩く時間は直線の距離からのめやすです。</p>
+<p class="small">目次：{toc}</p>
+{sec}
+<p class="small">設備やメニューは変わることがあるので、出かける前に各施設・お店の案内も見てください。間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p>
+<div class="btns"><a class="btn main" href="/eki/">ほかの駅</a><a class="btn" href="/spot/">エリアごとの授乳室</a><a class="btn" href="/matome/kidsspace/">キッズスペース</a><a class="btn" href="/matome/lunch/">子連れランチ</a></div></article>"""
+        title = f"{st}駅の授乳室・おむつ替え・キッズスペース・子連れランチ（歩いて10分）｜KidsTrip"
+        desc = f"{st}駅の近くの授乳室・おむつ替え（オムツ替え）{len(bab)}か所、キッズスペース・遊び場{len(plays)}か所、キッズメニューのある子連れランチ{len(shops)}軒、親子イベント{len(evs)}件。何階のどこか・お湯・電子レンジも。"
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld]
+        out.append((path, page(title, desc, path, body, ld, track_url=track_url, tpage=path)))
+        made.append((st, path, len(bab)))
+    if made:
+        STATION_NAV.append(f'<h2 id="stations">駅ごとのページ（授乳室・キッズスペース・子連れランチ・{len(made)}駅）</h2><p class="small">駅から歩いて約10分の所をまとめたページです。</p><p>'
+                           + "・".join(f'<a href="/{p_}">{E(st)}</a>' for st, p_, _ in made) + "</p>")
+    return out
+
+
 def eki_page(d, spots, spot_ids, track_url):
     """駅のおむつ替え一覧（/eki/）。BABY の駅の項目を、会社・路線ごとに駅の順に並べる"""
     names = list(spots.keys())
@@ -2206,6 +2302,7 @@ def eki_page(d, spots, spot_ids, track_url):
 <div class="btns"><a class="btn main" href="/spot/">授乳室のある施設の一覧</a><a class="btn" href="/#foodall">近くのおむつ替えを地図で探す</a></div>
 <p class="small">見たい鉄道会社を押すと開きます。</p>
 {"".join(secs)}
+{STATION_NAV[0] if STATION_NAV else ""}
 <p class="small">間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
     title = f"横浜市内の駅のおむつ替え一覧（路線別・{total}駅）｜KidsTrip"
     desc = f"横浜市内の駅{total}か所のトイレにおむつ替えの台があるかを、JR・京急・相鉄・東急・市営地下鉄・みなとみらい線・シーサイドラインの路線ごとに。トイレがない駅、改札の外にある駅も。"
@@ -2528,7 +2625,7 @@ def main():
     # 本文が薄くて noindex になるページ（sitemap から外すもの）。一覧ページの ItemList からも外して、sitemap と数を揃える
     d["_thin"] = thin_sets(built)
     gk_man = {}
-    for gp, gh in gakudo_pages(track_url) + area_pages(d, track_url, spots, spot_ids) + matome_pages(d, track_url) + index_pages(d, spots, spot_ids, track_url, fm.group(1) if fm else "/") + eki_page(d, spots, spot_ids, track_url):
+    for gp, gh in gakudo_pages(track_url) + area_pages(d, track_url, spots, spot_ids) + matome_pages(d, track_url) + index_pages(d, spots, spot_ids, track_url, fm.group(1) if fm else "/") + eki_station_pages(d, spots, spot_ids, track_url) + eki_page(d, spots, spot_ids, track_url):
         os.makedirs(os.path.join(ROOT, gp), exist_ok=True)
         open(os.path.join(ROOT, gp, "index.html"), "w", encoding="utf-8").write(gh)
         hh = hashlib.sha1(gh.encode()).hexdigest()[:12]
