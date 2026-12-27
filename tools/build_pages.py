@@ -1886,7 +1886,7 @@ def matome_pages(d, track_url):
             rent_html = (f'<h2 id="rent">ベビーカーの貸し出しがある所（{len(rent)}か所・エリア別）</h2><p>モール・博物館・動物園などで、ベビーカーを借りられる所です。台数に限りがあり、ほとんどは館内だけで使えます（外に持ち出せない）。</p>'
                          + "".join(f'<details class="fold"><summary><h3 class="fsum">{E(d["areas"].get(a_, "") or "そのほか")}（{len(rg[a_])}か所）</h3></summary><ul class="links">'
                                    + "".join(f'<li><a href="/spot/{sids[b["n"]]}/"><b>{E(short(b["n"]))}</b></a><div class="small">{E(t)}</div></li>' for b, t in rg[a_]) + "</ul></details>" for a_ in sorted(rg, key=lambda a_: -len(rg[a_]))))
-        h1 = "横浜 ベビーカーで入りやすい施設・お店まとめ（授乳室・おむつ替えつき）"
+        h1 = "横浜 ベビーカーで行ける・入れる施設・お店まとめ（授乳室・おむつ替えつき）"
         lead = (f"<p>横浜市内で「ベビーカーのまま入れる」「ベビーカーごと入店OK」と、施設やお店が書いている場所を{n_sp + len(bc_sh)}か所まとめました（施設{n_sp}か所・お店{len(bc_sh)}軒）。授乳室・おむつ替え・お湯があるかも一緒に並べています。</p>"
                 "<p>多くは横浜市の子育て応援アプリ「パマトコ」のハマハグ協賛店舗・施設のページや、各施設の公式ページに書いてあることからです。混む時間や売り場によってはたたむようお願いされることもあるので、行く前にお店に確かめてください。</p>")
         path = "matome/babycar/"
@@ -1900,8 +1900,8 @@ def matome_pages(d, track_url):
 {shop_html}
 <div class="btns"><a class="btn" href="/spot/">授乳室・おむつ替えのある施設の一覧</a><a class="btn" href="/eki/">駅のおむつ替え</a><a class="btn" href="/matome/">ほかの特集</a></div>
 {note}</article>"""
-        title3 = f"横浜 ベビーカーで入りやすい施設・お店{n_sp + len(bc_sh)}か所・ベビーカーの貸し出し{len(rent)}か所｜KidsTrip"
-        desc3 = f"横浜市内でベビーカーのまま入れる施設{n_sp}か所・お店{len(bc_sh)}軒と、ベビーカーの貸し出し（レンタル）がある所{len(rent)}か所。授乳室・おむつ替え・ミルクのお湯があるかもエリア別に一覧に。"
+        title3 = f"横浜 ベビーカーOKで行ける施設・お店{n_sp + len(bc_sh)}か所・ベビーカー貸し出し{len(rent)}か所｜KidsTrip"
+        desc3 = f"横浜市内でベビーカーOK（ベビーカーのまま行ける・入れる）施設{n_sp}か所・お店{len(bc_sh)}軒と、ベビーカーの貸し出し（レンタル）がある所{len(rent)}か所。授乳室・おむつ替え・ミルクのお湯があるかもエリア別に一覧に。"
         urls3 = [(f"{SITE}spot/{sids[b['n']]}/", short(b["n"])) for a in order for b, _ in bc_sp[a]]
         ld3 = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld3,
                {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": len(urls3),
