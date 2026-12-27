@@ -999,9 +999,9 @@
   },
   "13x8dnq": {
    "added": "2026-12-15",
-   "chars": 2400,
-   "hash": "785b5adcbd43",
-   "lastmod": "2026-12-24",
+   "chars": 2402,
+   "hash": "570d5f4ad57d",
+   "lastmod": "2026-12-27",
    "links": 28,
    "name": "はじめての歯ぴか教室（戸塚区役所・4〜6か月児）",
    "type": "Event"
@@ -1531,9 +1531,9 @@
   },
   "166laq": {
    "added": "2026-11-14",
-   "chars": 2117,
-   "hash": "5f16a8948696",
-   "lastmod": "2026-12-24",
+   "chars": 2116,
+   "hash": "912e0e7e1591",
+   "lastmod": "2026-12-27",
    "links": 20,
    "name": "親と子の休憩室 はあとハウス（戸塚駅・サクラス戸塚1階）",
    "type": "TouristAttraction"
@@ -18445,9 +18445,9 @@
   },
   "zm4ert": {
    "added": "2026-12-15",
-   "chars": 2340,
-   "hash": "33462dd6655c",
-   "lastmod": "2026-12-24",
+   "chars": 2342,
+   "hash": "2a9600c98b0f",
+   "lastmod": "2026-12-27",
    "links": 30,
    "name": "離乳食教室（戸塚区役所・7〜8か月児）",
    "type": "Event"
@@ -18482,9 +18482,9 @@
   },
   "zss5vz": {
    "added": "2026-12-15",
-   "chars": 2412,
-   "hash": "e4269b7a828a",
-   "lastmod": "2026-12-26",
+   "chars": 2414,
+   "hash": "93d6fed0e03d",
+   "lastmod": "2026-12-27",
    "links": 30,
    "name": "1歳からの食事と歯みがきレッスン（戸塚区役所）",
    "type": "Event"
@@ -18577,7 +18577,7 @@
  "gakudo": {
   "ad/": {
    "chars": 1366,
-   "hash": "19371e7c19ea",
+   "hash": "8437775c6e6e",
    "lastmod": "2026-12-27",
    "links": 0,
    "name": "広告・協賛の掲載のご案内",
@@ -18712,10 +18712,10 @@
    "type": "CollectionPage"
   },
   "area/totsuka/": {
-   "chars": 9600,
-   "hash": "94485072e3a0",
+   "chars": 9628,
+   "hash": "c0f2116b997e",
    "lastmod": "2026-12-27",
-   "links": 144,
+   "links": 146,
    "name": "戸塚区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -19177,7 +19177,7 @@
   },
   "spot/": {
    "chars": 1737,
-   "hash": "845537f27e4a",
+   "hash": "dc815ac6f407",
    "lastmod": "2026-12-27",
    "links": 6,
    "name": "横浜の授乳室・おむつ替えのある施設一覧（エリア別）",
@@ -19217,7 +19217,7 @@
   },
   "spot/area/higashitotsuka/": {
    "chars": 2324,
-   "hash": "c46dbf6f860f",
+   "hash": "51d3248f8c2d",
    "lastmod": "2026-12-27",
    "links": 29,
    "name": "東戸塚の授乳室・おむつ替え・ベビー休憩室（29か所）",
@@ -19328,11 +19328,11 @@
    "type": "CollectionPage"
   },
   "spot/area/totsuka/": {
-   "chars": 4310,
-   "hash": "bbc5e12a1db5",
+   "chars": 4338,
+   "hash": "d8f8c42773ae",
    "lastmod": "2026-12-27",
-   "links": 73,
-   "name": "戸塚の授乳室・おむつ替え・ベビー休憩室（73か所）",
+   "links": 75,
+   "name": "戸塚の授乳室・おむつ替え・ベビー休憩室（75か所）",
    "type": "CollectionPage"
   },
   "spot/area/tressa/": {
@@ -19533,6 +19533,7 @@
    "アピタ戸塚店（戸塚駅東口）"
   ],
   "35.4000,139.5328": [
+   "ドコモショップ 戸塚店（トツカーナ3F）",
    "NOB Hair Design 戸塚店（トツカーナモール3F）",
    "さくらプラザ（戸塚区民文化センター・戸塚区総合庁舎4F）",
    "東急プラザ戸塚・トツカーナ（戸塚駅直結）"
@@ -21382,6 +21383,7 @@
   "12fbjbq": "d63910d92e47",
   "12fj1t1": "77c02a757473",
   "12h7kr9": "5b5f9794e1bf",
+  "12hervg": "e5857686ea2b",
   "12ir31d": "e76ca9f34788",
   "12jx1pm": "2f1b91cfdaa3",
   "12k3tyz": "4563073add10",
@@ -21675,6 +21677,7 @@
   "1dbga9q": "abe9301ae79d",
   "1dc3nfz": "0562fecd27d6",
   "1dd9igx": "abf3b8980b5b",
+  "1dez2ib": "24ffb2135de4",
   "1dfrlxr": "e86fe5b30253",
   "1dfz5m": "0005b0733e4a",
   "1di56c8": "df2175ea0a7c",
@@ -23400,8 +23403,8 @@
   },
   "11b34s3": {
    "added": "2026-12-24",
-   "chars": 1373,
-   "hash": "837905828c6c",
+   "chars": 1418,
+   "hash": "776e3c545f3b",
    "lastmod": "2026-12-27",
    "links": 19,
    "name": "踊場地区センター（戸塚区）",
@@ -23428,8 +23431,8 @@
   },
   "11fxo57": {
    "added": "2026-12-24",
-   "chars": 1991,
-   "hash": "425c9dce513a",
+   "chars": 1985,
+   "hash": "553cbf2d7855",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "こまちカフェ（戸塚町・子育てのカフェ）",
@@ -23565,8 +23568,8 @@
   },
   "11vekjp": {
    "added": "2026-11-14",
-   "chars": 1970,
-   "hash": "9e1166c49f30",
+   "chars": 1969,
+   "hash": "77a14c2e246e",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "戸塚区役所 子育て応援ルーム「とことこ」（戸塚区総合庁舎・戸塚駅直結）",
@@ -23729,8 +23732,8 @@
   },
   "12bhlkg": {
    "added": "2026-12-27",
-   "chars": 1386,
-   "hash": "011b7a59734c",
+   "chars": 1382,
+   "hash": "66d5b323e009",
    "lastmod": "2026-12-27",
    "links": 17,
    "name": "上矢部地域ケアプラザ（戸塚区）",
@@ -23772,6 +23775,15 @@
    "lastmod": "2026-12-25",
    "links": 14,
    "name": "男女共同参画センター横浜南フォーラム南太田",
+   "type": "Place"
+  },
+  "12hervg": {
+   "added": "2026-12-27",
+   "chars": 1024,
+   "hash": "1b4e9e32b517",
+   "lastmod": "2026-12-27",
+   "links": 11,
+   "name": "バゲット マジシェンヌ（上矢部町・パン屋）",
    "type": "Place"
   },
   "12ir31d": {
@@ -24120,12 +24132,11 @@
   },
   "13vas8y": {
    "added": "2026-12-24",
-   "chars": 1900,
-   "hash": "78512a14b049",
+   "chars": 1998,
+   "hash": "78b811f0f298",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "美容室HEART 東戸塚店2nd",
-   "thin": true,
    "type": "HairSalon"
   },
   "13xsqg8": {
@@ -24412,8 +24423,8 @@
   },
   "14vzqz1": {
    "added": "2026-11-29",
-   "chars": 2146,
-   "hash": "ca2603b99499",
+   "chars": 2148,
+   "hash": "5dd69f513af6",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "JR戸塚駅 ベビー休憩室（橋上改札内）",
@@ -24824,8 +24835,8 @@
   },
   "16gq4wu": {
    "added": "2026-12-12",
-   "chars": 2000,
-   "hash": "9aabf05083db",
+   "chars": 2004,
+   "hash": "608fe1224d19",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "フォトスタジオCocoa 横浜戸塚店（写真館）",
@@ -25376,10 +25387,10 @@
   },
   "18lyj9n": {
    "added": "2026-12-24",
-   "chars": 1318,
-   "hash": "2a6aa8266538",
+   "chars": 1364,
+   "hash": "099ef3347821",
    "lastmod": "2026-12-27",
-   "links": 15,
+   "links": 14,
    "name": "カラオケ館 戸塚上矢部店",
    "thin": true,
    "type": "EntertainmentBusiness"
@@ -25803,8 +25814,8 @@
   },
   "1arde2v": {
    "added": "2026-12-11",
-   "chars": 1915,
-   "hash": "88c54e1fa4cb",
+   "chars": 1919,
+   "hash": "6d2841497c7e",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "コメダ珈琲店 戸塚西口店",
@@ -25990,8 +26001,8 @@
   },
   "1bflyfj": {
    "added": "2026-12-12",
-   "chars": 1781,
-   "hash": "b32267a374a7",
+   "chars": 1783,
+   "hash": "d77774d99502",
    "lastmod": "2026-12-27",
    "links": 16,
    "name": "極楽湯 横浜芹が谷店（温浴施設）",
@@ -26502,6 +26513,15 @@
    "thin": true,
    "type": "Place"
   },
+  "1dez2ib": {
+   "added": "2026-12-27",
+   "chars": 1970,
+   "hash": "638b41eb9857",
+   "lastmod": "2026-12-27",
+   "links": 21,
+   "name": "ドコモショップ 戸塚店（トツカーナ3F）",
+   "type": "ShoppingCenter"
+  },
   "1dfrlxr": {
    "added": "2026-11-30",
    "chars": 1259,
@@ -26570,8 +26590,8 @@
   },
   "1dp97a9": {
    "added": "2026-12-04",
-   "chars": 2124,
-   "hash": "f8a764c1e35b",
+   "chars": 2177,
+   "hash": "bc6a08e8cbb7",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "男女共同参画センター横浜フォーラム",
@@ -27655,8 +27675,8 @@
   },
   "1hl8y8y": {
    "added": "2026-12-24",
-   "chars": 1943,
-   "hash": "da2df6902802",
+   "chars": 1940,
+   "hash": "0d14a68ef78b",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "喫茶モネ（戸塚駅前）",
@@ -28012,8 +28032,8 @@
   },
   "1j8ipvz": {
    "added": "2026-12-24",
-   "chars": 1318,
-   "hash": "f8ff96db75a0",
+   "chars": 1363,
+   "hash": "e77e7a3e48a0",
    "lastmod": "2026-12-27",
    "links": 19,
    "name": "大正地区センター（戸塚区）",
@@ -28078,12 +28098,11 @@
   },
   "1jfws9y": {
    "added": "2026-12-24",
-   "chars": 1627,
-   "hash": "34dd32f2136e",
+   "chars": 1725,
+   "hash": "b1b3907750ff",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "美容室HEART 東戸塚店1st",
-   "thin": true,
    "type": "HairSalon"
   },
   "1jg6voq": {
@@ -28387,8 +28406,8 @@
   },
   "1kzzsqn": {
    "added": "2026-12-24",
-   "chars": 1462,
-   "hash": "b25938b90919",
+   "chars": 1466,
+   "hash": "de2f17dec1af",
    "lastmod": "2026-12-27",
    "links": 16,
    "name": "セブン-イレブン 横浜戸塚吉田町店",
@@ -28675,8 +28694,8 @@
   },
   "1m2kk6f": {
    "added": "2026-12-24",
-   "chars": 1487,
-   "hash": "58072983ee71",
+   "chars": 1532,
+   "hash": "e1ff8adea5da",
    "lastmod": "2026-12-27",
    "links": 16,
    "name": "コミュニティカフェ 夢みん（俣野町）",
@@ -28852,10 +28871,10 @@
   },
   "1mnpz87": {
    "added": "2026-12-27",
-   "chars": 996,
-   "hash": "8a1e975d210b",
+   "chars": 997,
+   "hash": "24d71d46a9c6",
    "lastmod": "2026-12-27",
-   "links": 13,
+   "links": 12,
    "name": "名瀬地域ケアプラザ（戸塚区）",
    "thin": true,
    "type": "CivicStructure"
@@ -29030,8 +29049,8 @@
   },
   "1na3f6l": {
    "added": "2026-12-27",
-   "chars": 1539,
-   "hash": "4ea617be8a4a",
+   "chars": 1584,
+   "hash": "02c3047c838c",
    "lastmod": "2026-12-27",
    "links": 18,
    "name": "ユーコープ ハーモス深谷",
@@ -29442,8 +29461,8 @@
   },
   "1pfhd5i": {
    "added": "2026-11-14",
-   "chars": 2307,
-   "hash": "6d8aa3dc3427",
+   "chars": 2304,
+   "hash": "50326a48d4ee",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "戸塚モディ（戸塚駅前）",
@@ -29525,8 +29544,8 @@
   },
   "1pv2jia": {
    "added": "2026-12-24",
-   "chars": 1472,
-   "hash": "0adc58d49264",
+   "chars": 1517,
+   "hash": "789731c024fc",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "舞岡地区センター（戸塚区）",
@@ -30267,8 +30286,8 @@
   },
   "1tlfksq": {
    "added": "2026-12-12",
-   "chars": 1456,
-   "hash": "7c266647ccdf",
+   "chars": 1501,
+   "hash": "93a9597bf509",
    "lastmod": "2026-12-27",
    "links": 17,
    "name": "ドコモショップ 戸塚深谷店",
@@ -30276,8 +30295,8 @@
   },
   "1ttvq5r": {
    "added": "2026-12-24",
-   "chars": 1418,
-   "hash": "c2cb51a7e718",
+   "chars": 1459,
+   "hash": "b05fe6b8c90d",
    "lastmod": "2026-12-27",
    "links": 17,
    "name": "上矢部地区センター（戸塚区）",
@@ -31040,8 +31059,8 @@
   },
   "1wm4tfh": {
    "added": "2026-12-24",
-   "chars": 1839,
-   "hash": "fa13fd58e7e5",
+   "chars": 1884,
+   "hash": "e202ef283107",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "湘南とつかYMCA（上倉田町）",
@@ -32299,8 +32318,8 @@
   },
   "567km8": {
    "added": "2026-12-12",
-   "chars": 1742,
-   "hash": "1a45798ddec9",
+   "chars": 1842,
+   "hash": "c07bec566857",
    "lastmod": "2026-12-27",
    "links": 19,
    "name": "ヤッピーみんなのカフェ by humhum（戸塚・矢部町）",
@@ -33112,8 +33131,8 @@
   },
   "89qw7s": {
    "added": "2026-12-24",
-   "chars": 1176,
-   "hash": "45f8408b1564",
+   "chars": 1183,
+   "hash": "ca500030b143",
    "lastmod": "2026-12-27",
    "links": 14,
    "name": "デイリーヤマザキ 戸塚秋葉町店",
@@ -33239,12 +33258,11 @@
   },
   "8s5h1i": {
    "added": "2026-12-24",
-   "chars": 1965,
-   "hash": "70e6470d2c33",
+   "chars": 2018,
+   "hash": "d4e53cb08d86",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "横浜市戸塚スポーツセンター",
-   "thin": true,
    "type": "SportsActivityLocation"
   },
   "8spscs": {
@@ -33477,8 +33495,8 @@
   },
   "9r2ms3": {
    "added": "2026-12-13",
-   "chars": 1877,
-   "hash": "23ee3eb9f2df",
+   "chars": 1882,
+   "hash": "7ed484574703",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "さくらプラザ（戸塚区民文化センター・戸塚区総合庁舎4F）",
@@ -34813,8 +34831,8 @@
   },
   "fufp03": {
    "added": "2026-12-27",
-   "chars": 1205,
-   "hash": "5a0d361a8f56",
+   "chars": 1216,
+   "hash": "08cbbcfe2219",
    "lastmod": "2026-12-27",
    "links": 11,
    "name": "クリエイトエス・ディー 戸塚秋葉町店",
@@ -36409,9 +36427,9 @@
   },
   "lw2ofl": {
    "added": "2026-11-14",
-   "chars": 1872,
-   "hash": "63edd3d2569e",
-   "lastmod": "2026-12-24",
+   "chars": 1877,
+   "hash": "75e1bf63d801",
+   "lastmod": "2026-12-27",
    "links": 21,
    "name": "サクラス戸塚（戸塚駅西口）",
    "type": "ShoppingCenter"
@@ -37094,8 +37112,8 @@
   },
   "osty2h": {
    "added": "2026-12-24",
-   "chars": 1874,
-   "hash": "313711ff0a3c",
+   "chars": 1919,
+   "hash": "646beae6bfe5",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "東戸塚地区センター",
@@ -37131,9 +37149,9 @@
   },
   "p14e9k": {
    "added": "2026-12-24",
-   "chars": 1957,
-   "hash": "a288c6e3606b",
-   "lastmod": "2026-12-24",
+   "chars": 1950,
+   "hash": "82f818a7755e",
+   "lastmod": "2026-12-27",
    "links": 21,
    "name": "麺屋空海 サクラス戸塚店",
    "thin": true,
@@ -37438,8 +37456,8 @@
   },
   "q8qtoz": {
    "added": "2026-12-24",
-   "chars": 1953,
-   "hash": "e8df2f5bb693",
+   "chars": 1957,
+   "hash": "59c5db2a5a5e",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "tom tam 茶房（戸塚駅前）",
@@ -38295,8 +38313,8 @@
   },
   "tuypjz": {
    "added": "2026-12-24",
-   "chars": 1985,
-   "hash": "66e802e6de00",
+   "chars": 2035,
+   "hash": "54ec9b2ba51a",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "NOB Hair Design 戸塚店（トツカーナモール3F）",
@@ -38667,8 +38685,8 @@
   },
   "vhrq7z": {
    "added": "2026-11-12",
-   "chars": 2235,
-   "hash": "cda60b075b5f",
+   "chars": 2240,
+   "hash": "45b90c7f2913",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "東急プラザ戸塚・トツカーナ（戸塚駅直結）",
@@ -38939,8 +38957,8 @@
   },
   "wno9v1": {
    "added": "2026-11-30",
-   "chars": 1959,
-   "hash": "43fc501a9434",
+   "chars": 1956,
+   "hash": "25a9611673ba",
    "lastmod": "2026-12-27",
    "links": 21,
    "name": "市営地下鉄 戸塚駅",
@@ -39594,8 +39612,8 @@
   },
   "zg4gin": {
    "added": "2026-12-24",
-   "chars": 1148,
-   "hash": "a0191811d3ab",
+   "chars": 1158,
+   "hash": "ed86ce80d9b2",
    "lastmod": "2026-12-27",
    "links": 10,
    "name": "美容室アンジェリック（上矢部町）",
