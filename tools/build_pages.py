@@ -960,7 +960,8 @@ def en_links(d, spots, spot_ids):
             '<a href="/event/" hreflang="ja">All family events by month</a> <span class="jp">JP</span> · '
             '<a href="/area/" hreflang="ja">Places to go with kids, by ward</a> <span class="jp">JP</span> · '
             '<a href="/eki/" hreflang="ja">Diaper changing at stations</a> <span class="jp">JP</span> · '
-            '<a href="/matome/weekend/" hreflang="ja">This weekend</a> <span class="jp">JP</span></p>')
+            '<a href="/matome/weekend/" hreflang="ja">This weekend</a> <span class="jp">JP</span></p>'
+            + ('<p class="jahubs">Nursing rooms &amp; diaper changing by area (JP): ' + " · ".join(f'<a href="/spot/area/{k}/" hreflang="ja">{v}</a>' for k, v in EN_SPOT_AREAS if k in SPOT_AREA_PAGES) + '</p>'))
     block = ('<!--JA:START--><section id="ja-pages">' + hubs + '<details class="fold"><summary><h2 class="fsum">More details (in Japanese)'
              f'<span class="sub">{len(found)} pages by area — tap to open</span></h2></summary>'
              '<p>Each page below (marked <span class="jp">JP</span>) is in Japanese, with the official link, access, nearby family restaurants, and nursing rooms / diaper changing within walking distance. Use your browser\'s translate feature.</p>'
@@ -1314,9 +1315,15 @@ def area_pages(d, track_url, spots=None, spot_ids=None):
             if a_ == "hoji" or nm_ not in (spot_ids or {}): continue
             if ((((d.get("extra") or {}).get("sp") or {}).get(nm_) or {}).get("addr") or {}).get("ward") == w: bws.append(b_)
         if bws:
+            _ac = {}
+            for nm_, (b_, a_) in (spots or {}).items():
+                if a_ in SPOT_AREA_PAGES and ((((d.get("extra") or {}).get("sp") or {}).get(nm_) or {}).get("addr") or {}).get("ward") == w: _ac[a_] = _ac.get(a_, 0) + 1
+            _aks = [k for k, c in sorted(_ac.items(), key=lambda x: (x[0] == "other", -x[1])) if c >= 2]
+            if _aks:
+                sec += f'<h2>{w}のあたりの授乳室・おむつ替え（エリアごと）</h2><p>何階のどこにあるか・パパも使えるか・電子レンジがある所は、エリアのページで：{spot_area_links(_aks)}</p>'
             bws.sort(key=lambda b_: (0 if b_.get("f") is True else 1 if b_.get("d") is True else 2, b_["n"]))
             sec += (f'<details class="fold"><summary><h2 class="fsum">{w}の授乳室・おむつ替えのある施設（{len(bws)}か所）</h2></summary>'
-                    f'<p class="small">住所が{w}と確かめられた施設・お店だけです（授乳室のある所を先に）。エリアごとの一覧は<a href="/spot/">授乳室・おむつ替えのある施設</a>で。</p>' + matrix(bws, spot_ids) + "</details>")
+                    f'<p class="small">住所が{w}と確かめられた施設・お店だけです（授乳室のある所を先に）。エリアごとの一覧は<a href="/spot/">授乳室・おむつ替えのある施設（エリア別）</a>で。</p>' + matrix(bws, spot_ids) + "</details>")
         fsec, fn = fac_sections(w, xs)
         sec += fsec
         fac_n[w] = fn
@@ -1352,6 +1359,7 @@ def area_pages(d, track_url, spots=None, spot_ids=None):
 <p>雨の日は屋内の地区センターのプレイルームや子育て支援拠点、晴れた日は公園やこどもログハウスが便利です。開館日・時間は施設ごとに違うので、各施設のページから公式ページで確かめてください。</p>
 <h2>区ごとの件数と特徴</h2>
 <ul class="links">{"".join(wline(*r) for r in rows)}</ul>
+<h2>エリアごとの授乳室・おむつ替え</h2><p>おでかけ先の授乳室・おむつ替え・お湯・電子レンジは、エリアごとのページで探せます：{spot_area_links()}</p>
 <p class="small">情報の時点：{TODAY.year}年{TODAY.month}月{TODAY.day}日（毎日更新）。件数はこのサイトに載せているものだけで、区内のすべての施設ではありません。</p></article>"""
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}area/{r[1]}/", "name": f"{r[0]}の子連れで行ける施設・遊び場"} for i, r in enumerate(rows)]
     out.append(("area/", page(f"横浜市の区ごとの子連れで行ける施設・遊び場・公園（{len(rows)}区・{tn + tfac}か所）｜KidsTrip", f"横浜市18区ごとに、子どもと行ける施設・遊び場・公園{tn + tfac}か所（遊び場・施設{tn}か所のうち無料{tf}か所）と、これから開かれる親子イベントをまとめました。", "area/", body,
@@ -1362,6 +1370,17 @@ def area_pages(d, track_url, spots=None, spot_ids=None):
 
 # ---- 特集・まとめ記事（/matome/）：毎日 EVENTS から自動で作り直す。文は決まった形で、データにないことは書かない（2026年11月）
 SPOT_AREA_PAGES = {}  # エリアのキー → 名前（spot/area/キー/ を作ったエリア）
+
+
+EN_SPOT_AREAS = [("yokohama", "Yokohama Station"), ("mm", "Minato Mirai / Sakuragicho"), ("akarenga", "Red Brick Warehouse / Shinko"), ("yamashita", "Yamashita Park / Chinatown / Motomachi"),
+                 ("kannai", "Kannai / Bashamichi"), ("honmoku", "Sankeien"), ("shinyokohama", "Shin-Yokohama"), ("zoorasia", "Zoorasia"), ("kanazawa", "Hakkeijima / Kanazawa"),
+                 ("kodomonokuni", "Kodomo no Kuni"), ("lalaport", "LaLaport Yokohama"), ("centerkita", "Center-Kita"), ("tressa", "Tressa Yokohama")]
+
+
+def spot_area_links(keys=None, sep="・"):
+    """エリアごとの授乳室のページ（spot/area/キー/）へのリンク。区・/area/・/matome/・トップ・英語版から入口を増やすため（外部の点検、2026年12月27日）"""
+    ks = [k for k in (keys if keys is not None else SPOT_AREA_PAGES) if k in SPOT_AREA_PAGES]
+    return sep.join(f'<a href="/spot/area/{k}/">{E(SPOT_AREA_PAGES[k])}</a>' for k in ks)
 MATOME_COUNT = {}  # path → 件数（トップの「📰 特集」に出す）
 MATOME_LINKS = []  # (path, 題名)。matome_pages が埋め、index.html のページ一覧に使う
 PRICE_JA = {"free": "無料", "admission": "入園料・入館料のみ", "paid": "有料", "unknown": "料金は要確認"}
@@ -1939,6 +1958,7 @@ def matome_pages(d, track_url):
 <p>KidsTripに載せている横浜市内の親子向けイベントを、テーマごとにまとめた特集です。今日のイベント、今週末のイベント、クリスマス、雨の日、無料、赤ちゃんと行けるものなど。どの特集も毎日の更新に合わせて自動で作り直すので、いつ開いてもこれから開かれるものだけが並びます。</p>
 <p>日にち・区・無料かどうかなどで自由に絞り込むときは<a href="/">トップの一覧</a>、いつでも行ける施設・公園は<a href="/area/">区ごとの施設・遊び場</a>からどうぞ。</p>
 <h2>特集の一覧</h2><ul class="links">{lis}</ul>
+<h2>エリアごとの授乳室・おむつ替え</h2><p>{spot_area_links()}</p>
 {note}</article>"""
     out.append(("matome/", page("横浜の子連れおでかけ 特集・まとめ｜KidsTrip", "横浜の親子向けイベントをテーマ別に。今日・今週末のイベント、クリスマス、雨の日、無料、赤ちゃんと行けるイベントなど。毎日更新。", "matome/", body,
                                 [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜の子連れおでかけ 特集・まとめ", "url": SITE + "matome/", "inLanguage": "ja"}, cld,
@@ -2199,7 +2219,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
         title = f"{nm}の授乳室・おむつ替え・ベビー休憩室 {len(xs)}か所｜何階・お湯・電子レンジ｜KidsTrip"
         desc = f"{nm}の授乳室・おむつ交換台（おむつ替え）{len(xs)}か所。何階のどこにあるか、パパも使える所（{len(papa_ok)}か所）、調乳のお湯（{nw_}か所）・電子レンジ（{nmw_}か所）を一覧で。モール・駅・百貨店のベビー休憩室。"
         out.append((path, page(title, desc, path, body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{nm}の授乳室・おむつ替え", "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld,
-                                                          {"@context": "https://schema.org", "@type": "ItemList", "name": f"{nm}の授乳室・おむつ替えのある施設", "numberOfItems": len(items), "itemListElement": items}],
+                                                          {"@context": "https://schema.org", "@type": "ItemList", "name": f"{nm}の授乳室・おむつ替えのある施設（説明のくわしい{len(items)}か所）", "numberOfItems": len(items), "itemListElement": items}],
                                track_url=track_url, tpage=path)))
     # 子連れで泊まれるホテル（BABY の stay があるもの）
     stays = [(n, b) for n, (b, _) in spots.items() if b.get("stay")]
@@ -2437,7 +2457,8 @@ def main():
     links = ('<details class="fold pagelinks"><summary>ページ一覧</summary><div class="fbody"><ul class="plinks">'
              + "".join(f'<li><a href="{u}">{E(t)}</a></li>' for u, t in hubs) + "</ul>"
              '<h3 class="fsum-static">特集・まとめ</h3><ul class="plinks">' + "".join(f'<li><a href="/{mp}">{E(mt)}</a></li>' for mp, mt in MATOME_LINKS) + "</ul>"
-             '<h3 class="fsum-static">区ごとの施設・遊び場</h3><ul class="plinks">' + "".join(f'<li><a href="/area/{sl}/">{w}</a></li>' for w, sl in WARD_SLUG.items() if os.path.exists(os.path.join(ROOT, "area", sl))) + "</ul></div></details>")
+             '<h3 class="fsum-static">区ごとの施設・遊び場</h3><ul class="plinks">' + "".join(f'<li><a href="/area/{sl}/">{w}</a></li>' for w, sl in WARD_SLUG.items() if os.path.exists(os.path.join(ROOT, "area", sl))) + "</ul>"
+             '<h3 class="fsum-static">エリアごとの授乳室・おむつ替え</h3><ul class="plinks">' + "".join(f'<li><a href="/spot/area/{k}/">{E(v)}</a></li>' for k, v in SPOT_AREA_PAGES.items()) + "</ul></div></details>")
     org = {"@context": "https://schema.org", "@type": "Organization", "name": "KidsTrip", "alternateName": "キッズトリップ", "url": SITE, "logo": SITE + "img/logo.webp", "sameAs": ["https://www.instagram.com/kidstrip_yokohama/", "https://x.com/KidsTrip_Y", "https://www.youtube.com/@kidstrip_yokohama", "https://line.me/R/ti/p/@402izwka"]}
     # 新着イベント（載せた日が新しい順に20件）：トップから個別ページへの静的リンク
     def dlabel(e):
