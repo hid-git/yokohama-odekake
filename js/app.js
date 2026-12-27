@@ -1013,7 +1013,7 @@ function render(){
       secs.push([dkey(d), `<section class="group" data-k="${dkey(d)}"><h2>${isWe ? "" : "平日 "}${m}月${dd}日(${yb})<small>${byDay[d].length}件・${isWe ? "この日のイベント" : "平日だけのイベント"}</small></h2><div class="list">${byDay[d].map(e => card(e, [d])).join("")}</div></section>`]);
     }
   }
-  if (["12/26","12/27","1/1","1/2","1/3"].includes(state.day)) html += `<p class="note">年末年始は休館・休園や営業時間の変更が多い時期です。分かっている休みの日は外していますが、出かける前に各施設の公式ページで確認してください。</p>`;
+  if (["12/28","12/29","12/30","12/31","1/1","1/2","1/3"].includes(state.day)) html += `<p class="note">年末年始は休館・休園や営業時間の変更が多い時期です。分かっている休みの日は外していますが、出かける前に各施設の公式ページで確認してください。</p>`;
   html += secs.sort((x, y) => x[0] - y[0]).map(x => x[1]).join("");
   const on = hit.filter(e => e.kind === "ongoing").sort((a,b) => sortKey(a) - sortKey(b));
   if (on.length) html += `<section class="group"><h2>会期中ずっとやっているもの<small>${on.length}件・選んだ日も開催中</small></h2><div class="list">${on.map(card).join("")}</div></section>`;
