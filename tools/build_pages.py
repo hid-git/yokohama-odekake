@@ -743,7 +743,7 @@ def spot_page(b, area, d, spot_ids, track_url):
     # 検索結果で答え（どこにあるか）が先に見えるように、場所から書く（エリア名のかっこは入れない）
     sx0 = d["extra"]["sp"].get(b["n"], {})
     pp0 = sx0.get("papa") or {}
-    desc = (f"【{nm}の授乳室・おむつ替え】{b['where']}。" if b.get("where") else f"{nm}の赤ちゃん設備。") + ("・".join(has) + "あり。" if has else "") + (f"パパ：{re.sub(r'^[^ぁ-んァ-ン一-龥A-Za-z]+', '', pp0['label']).strip()}。" if pp0.get("label") and "未確認" not in pp0["label"] else "")
+    desc = (f"【{nm}の授乳室・おむつ替え】{b['where']}。" if b.get("where") else f"{nm}の赤ちゃん設備。") + ("・".join("おむつ替え（オムツ交換台）" if x == "おむつ替え" else x for x in has) + "あり。" if has else "") + (f"パパ：{re.sub(r'^[^ぁ-んァ-ン一-龥A-Za-z]+', '', pp0['label']).strip()}。" if pp0.get("label") and "未確認" not in pp0["label"] else "")
     desc = desc[:150]
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/")] + ([(SPOT_AREA_PAGES[area], f"/spot/area/{area}/")] if area in SPOT_AREA_PAGES else []) + [(short(b["n"]), "")])
     se = d.get("_ev_of_spot", {}).get(b["n"])
@@ -2136,12 +2136,12 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "")])
     body = f"""{ch}
 <article class="card"><h1>横浜の授乳室・おむつ替えのある施設一覧（エリア別）</h1>
-<p>横浜市内の、おむつ替え・授乳室・調乳のお湯・離乳食を温める電子レンジがある施設{len(spots)}か所を、エリアごとのページに分けてまとめました（お湯が確かめられた施設は{nw}か所、電子レンジは{nmw}か所）。エリアのページで施設の名前を押すと、何階のどこにあるか、パパも使えるか、近くのごはん・子ども服のお店が見られます。○×は施設の公式ページなどで確かめたもので、「？」は調べた範囲で確認できなかったものです。</p>
+<p>横浜市内の、おむつ替え（オムツ替え・おむつ交換台）・授乳室・調乳のお湯・離乳食を温める電子レンジがある施設{len(spots)}か所を、エリアごとのページに分けてまとめました（お湯が確かめられた施設は{nw}か所、電子レンジは{nmw}か所）。エリアのページで施設の名前を押すと、何階のどこにあるか、パパも使えるか、近くのごはん・子ども服のお店が見られます。○×は施設の公式ページなどで確かめたもので、「？」は調べた範囲で確認できなかったものです。</p>
 <div class="btns"><a class="btn main" href="/#foodall">近くのごはん・おむつを地図で探す</a><a class="btn" href="/eki/">駅のおむつ替え一覧（路線別）</a><a class="btn" href="/stay/">子連れで泊まるホテル</a><a class="btn" href="/matome/sento/">子連れで行けるスーパー銭湯・温泉</a></div>
 {sec}
 <p class="small">設備は工事などで変わることがあります。間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
     items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/area/{a}/", "name": f"{SPOT_AREA_PAGES[a]}の授乳室・おむつ替え"} for i, a in enumerate([a for a in order if a in SPOT_AREA_PAGES and by_area.get(a)])]
-    out.append(("spot/", page(f"横浜の授乳室・おむつ替えのある施設一覧（{len(spots)}か所・エリア別）｜KidsTrip", f"横浜市内の授乳室・おむつ替え・調乳のお湯・電子レンジがある施設{len(spots)}か所をエリア別に。みなとみらい・横浜駅・中華街・新横浜などのモール・駅・博物館の何階にあるか、パパも使えるか。",
+    out.append(("spot/", page(f"横浜の授乳室・おむつ替えのある施設一覧（{len(spots)}か所・エリア別）｜KidsTrip", f"横浜市内の授乳室・おむつ替え（オムツ交換台）・調乳のお湯・電子レンジがある施設{len(spots)}か所をエリア別に。みなとみらい・横浜駅・中華街・新横浜などのモール・駅・博物館の何階にあるか、パパも使えるか。",
                               "spot/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜の授乳室・おむつ替えのある施設一覧", "url": SITE + "spot/", "inLanguage": "ja"}, cld,
                                               {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の授乳室・おむつ替えのある施設", "numberOfItems": len(items), "itemListElement": items}],
                               track_url=track_url, tpage="spot/")))
@@ -2218,7 +2218,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
         ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), (nm, "")])
         body = f"""{ch}
 <article class="card"><h1>{E(nm)}の授乳室・おむつ替え・ベビー休憩室（{len(xs)}か所）</h1>
-<p>{E(nm_full)}のあたりで、授乳室・おむつ替え（おむつ交換台）・調乳のお湯・離乳食を温める電子レンジが使える施設{len(xs)}か所をまとめました。授乳室が確かめられたのは{nf}か所、おむつ替えは{nd}か所、お湯は{nw_}か所、電子レンジは{nmw_}か所、パパも使えるのは{len(papa_ok)}か所です。はじめに、何階のどこにあるかが分かる施設を、授乳室・お湯・電子レンジがそろっている順に並べています。名前を押すと、パパも使えるか、近くのごはん・子ども服のお店、近くのイベントが見られます。</p>
+<p>{E(nm_full)}のあたりで、授乳室・おむつ替え（オムツ替え・おむつ交換台）・調乳のお湯・離乳食を温める電子レンジが使える施設{len(xs)}か所をまとめました。授乳室が確かめられたのは{nf}か所、おむつ替えは{nd}か所、お湯は{nw_}か所、電子レンジは{nmw_}か所、パパも使えるのは{len(papa_ok)}か所です。はじめに、何階のどこにあるかが分かる施設を、授乳室・お湯・電子レンジがそろっている順に並べています。名前を押すと、パパも使えるか、近くのごはん・子ども服のお店、近くのイベントが見られます。</p>
 <div class="btns"><a class="btn main" href="/spot/">ほかのエリアの授乳室</a><a class="btn" href="/eki/">駅のおむつ替え一覧</a><a class="btn" href="/matome/today/">今日の子連れイベント</a></div>
 {_area_wards(a)}
 <p class="small">目次：{toc}</p>
@@ -2232,7 +2232,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
 <h2>ほかのエリアの授乳室・おむつ替え</h2><p>{nav}</p></article>"""
         items = [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[b['n']]}/", "name": short(b["n"])} for i, b in enumerate([b for b in xs if spot_ids[b["n"]] not in thin_sp])]
         title = f"{nm}の授乳室・おむつ替え・ベビー休憩室 {len(xs)}か所｜何階・お湯・電子レンジ｜KidsTrip"
-        desc = f"{nm}の授乳室・おむつ交換台（おむつ替え）{len(xs)}か所。何階のどこにあるか、パパも使える所（{len(papa_ok)}か所）、調乳のお湯（{nw_}か所）・電子レンジ（{nmw_}か所）を一覧で。モール・駅・百貨店のベビー休憩室。"
+        desc = f"{nm}の授乳室・おむつ替え（オムツ替え・おむつ交換台）{len(xs)}か所。何階のどこにあるか、パパも使える所（{len(papa_ok)}か所）、調乳のお湯（{nw_}か所）・電子レンジ（{nmw_}か所）を一覧で。モール・駅・百貨店のベビー休憩室。"
         out.append((path, page(title, desc, path, body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": f"{nm}の授乳室・おむつ替え", "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld,
                                                           {"@context": "https://schema.org", "@type": "ItemList", "name": f"{nm}の授乳室・おむつ替えのある施設（説明のくわしい{len(items)}か所）", "numberOfItems": len(items), "itemListElement": items}],
                                track_url=track_url, tpage=path)))
