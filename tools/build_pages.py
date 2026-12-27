@@ -2020,9 +2020,12 @@ def matome_pages(d, track_url):
         wards_ = list(WARD_SLUG.keys())
         ks_ = sorted(lunch, key=lambda w: wards_.index(w) if w in wards_ else 99)
         cnt = {lab: sum(1 for v in lunch.values() for _, fl in v if lab in fl) for lab, _ in LF}
+        _spn = {b["n"]: hash_id(b["n"]) for lst in d["baby"].values() for b in lst}
         def _li_l(x, fl):
             nm_ = f'<b>{E(x["n"])}</b>' + (f'（{E(x["gen"])}）' if x.get("gen") else "")
-            if x.get("url", "").startswith("http"):
+            if x["n"] in _spn:  # 同じ名前の施設ページ（授乳室・おむつ替え）があればそちらへ
+                nm_ = f'<a href="/spot/{_spn[x["n"]]}/">{nm_}</a>'
+            elif x.get("url", "").startswith("http"):
                 nm_ = f'<a href="{E(x["url"])}" target="_blank" rel="noopener nofollow">{nm_}</a>'
             first = re.split(r"(?<=。)", x.get("k") or x.get("d") or "")[0][:70]
             return f'<li>{nm_}<div class="small">{"・".join(E(f_) for f_ in fl)}</div>' + (f'<div class="small">{E(first)}</div>' if first else "") + "</li>"
@@ -2041,7 +2044,13 @@ def matome_pages(d, track_url):
 {note}</article>"""
         title5 = f"横浜の子連れランチ・キッズメニューのお店 {nl}軒（離乳食持ち込み・お座敷・キッズスペース）｜KidsTrip"
         desc5 = f"横浜市内の子連れで入りやすいお店{nl}軒を区ごとに。キッズメニュー{cnt['キッズメニュー']}軒、離乳食の持ち込みOK{cnt['離乳食の持ち込みOK']}軒、ベビーチェア、お座敷・小上がり、キッズスペース、おむつ替えの有無も。"
-        ld5 = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld5]
+        _li5 = []
+        for w in ks_:
+            for x, _ in lunch[w]:
+                u = f"{SITE}spot/{_spn[x['n']]}/" if x["n"] in _spn else (x.get("url") if (x.get("url") or "").startswith("http") else "")
+                _li5.append({"@type": "ListItem", "position": len(_li5) + 1, "name": x["n"], **({"url": u} if u else {})})
+        ld5 = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld5,
+               {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": len(_li5), "itemListElement": _li5}]
         out.append((path, page(title5, desc5, path, body5, ld5, track_url=track_url, tpage=path)))
         MATOME_LINKS.append((path, h1))
         cards.append((path, h1, desc5, nl))
@@ -2239,12 +2248,17 @@ def eki_station_pages(d, spots, spot_ids, track_url):
 <div class="btns"><a class="btn main" href="/eki/">ほかの駅</a><a class="btn" href="/spot/">エリアごとの授乳室</a><a class="btn" href="/matome/kidsspace/">キッズスペース</a><a class="btn" href="/matome/lunch/">子連れランチ</a></div></article>"""
         title = f"{st}駅の授乳室・おむつ替え・キッズスペース・子連れランチ（歩いて10分）｜KidsTrip"
         desc = f"{st}駅の近くの授乳室・おむつ替え（オムツ替え）{len(bab)}か所、キッズスペース・遊び場{len(plays)}か所、キッズメニューのある子連れランチ{len(shops)}軒、親子イベント{len(evs)}件。何階のどこか・お湯・電子レンジも。"
-        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld]
+        _it = [(f"{SITE}spot/{spot_ids[n]}/", short(n)) for _, n in bab[:30]] + [(f"{SITE}event/{e['id']}/", e["t"]) for _, e in plays[:15]]
+        ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld,
+              {"@context": "https://schema.org", "@type": "ItemList", "name": f"{st}駅の近くの授乳室・おむつ替え・遊び場", "numberOfItems": len(_it),
+               "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": u, "name": n} for i, (u, n) in enumerate(_it)]}]
         out.append((path, page(title, desc, path, body, ld, track_url=track_url, tpage=path)))
         made.append((st, path, len(bab)))
     if made:
         STATION_NAV.append(f'<h2 id="stations">駅ごとのページ（授乳室・キッズスペース・子連れランチ・{len(made)}駅）</h2><p class="small">駅から歩いて約10分の所をまとめたページです。</p><p>'
-                           + "・".join(f'<a href="/{p_}">{E(st)}</a>' for st, p_, _ in made) + "</p>")
+                           + "・".join(f'<a href="/{p_}">{E(st)}</a>' for st, p_, _ in made) + "</p>"
+                           + f'<p class="small">駅ごとの案内は、駅から歩いて約10分以内に授乳室・おむつ替えが5か所以上あり、遊び場か子連れで入りやすいお店もある{len(made)}駅だけ作っています（上の表の{len(names)}駅のうち、まわりの施設が少ない駅は表だけ）。</p>')
+        STATION_NAV.append(len(made))
     return out
 
 
@@ -2304,7 +2318,7 @@ def eki_page(d, spots, spot_ids, track_url):
 {"".join(secs)}
 {STATION_NAV[0] if STATION_NAV else ""}
 <p class="small">間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
-    title = f"横浜市内の駅のおむつ替え一覧（路線別・{total}駅）｜KidsTrip"
+    title = (f"横浜市内の駅のおむつ替え一覧（路線別{total}駅・駅ごとの案内{STATION_NAV[1]}駅）｜KidsTrip" if STATION_NAV else f"横浜市内の駅のおむつ替え一覧（路線別・{total}駅）｜KidsTrip")
     desc = f"横浜市内の駅{total}か所のトイレにおむつ替えの台があるかを、JR・京急・相鉄・東急・市営地下鉄・みなとみらい線・シーサイドラインの路線ごとに。トイレがない駅、改札の外にある駅も。"
     return [("eki/", page(title, desc, "eki/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜市内の駅のおむつ替え一覧", "url": SITE + "eki/", "inLanguage": "ja"}, cld,
         {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜市内の駅のおむつ替え一覧", "numberOfItems": len(listed),
@@ -2404,7 +2418,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
     # エリアごとの授乳室のページ（spot/area/キー/。2026年12月24日、利用者と決めた。「横浜 授乳室」の検索で横浜駅などの答えになるページがなかったため）
     thin_sp = d.get("_thin", {}).get("spot", set())
     for a in order:
-        xs = by_area.get(a) or []
+        xs = list({b["n"]: b for b in reversed(by_area.get(a) or [])}.values())[::-1]  # 同じ名前の施設が2つあるときは1つに（題名の数とリンクの数を揃える。2026年12月27日、点検から）
         nm_full = d["areas"].get(a, "") or ""
         if a not in SPOT_AREA_PAGES: continue
         nm = re.sub(r"（.*?）", "", nm_full).strip()
