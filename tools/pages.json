@@ -19142,8 +19142,8 @@
    "type": "CollectionPage"
   },
   "matome/": {
-   "chars": 1584,
-   "hash": "1be68d3e4d82",
+   "chars": 1713,
+   "hash": "61c74a99830a",
    "lastmod": "2026-12-27",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -19179,6 +19179,14 @@
    "lastmod": "2026-12-27",
    "links": 361,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
+   "type": "CollectionPage"
+  },
+  "matome/kidsspace/": {
+   "chars": 30195,
+   "hash": "6460526d2ae4",
+   "lastmod": "2026-12-27",
+   "links": 597,
+   "name": "横浜のキッズスペース・室内の遊び場（無料・有料）区ごとの一覧",
    "type": "CollectionPage"
   },
   "matome/newyear/": {
