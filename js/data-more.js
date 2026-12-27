@@ -1233,6 +1233,8 @@ const SPOT_ADDR = {
   "中野地域ケアプラザ（栄区）": { ward:"栄区", st:"中野町400-2", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-23）", checked:"2026-12-23" },
   "笠間地域ケアプラザ（栄区）": { ward:"栄区", st:"笠間1-1-1", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-23）", checked:"2026-12-23" },
   "野七里地域ケアプラザ（栄区）": { ward:"栄区", st:"野七里1-2-31", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-23）", checked:"2026-12-23" },
+  "通所介護 すずらん（本郷台・高齢者デイサービス）": { ward:"栄区", st:"桂町279-4", src:"http://chiiki-support-niji.com/niji_space/Kaigo/Suzuran/suzuran1.htm", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った本文、2026-12-27）", checked:"2026-12-27" },
+  "cafe&bar Tamo（本郷台駅前・カフェ）": { ward:"栄区", st:"小菅ケ谷1-4-8", src:"https://www.tamo-hongoudai.com/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った本文、2026-12-27）", checked:"2026-12-27" },
   "美容室 Littlewood（小菅ケ谷・美容室）": { ward:"栄区", st:"小菅ケ谷1-15-2", sub:"201", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-23）", checked:"2026-12-23" },
   "飯島コミュニティハウス（栄区）": { ward:"栄区", st:"飯島町1863-5", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-23）", checked:"2026-12-23" },
   "豊田地区センター（栄区）": { ward:"栄区", st:"飯島町1368-1", src:"https://pamatoco.city.yokohama.lg.jp/", via:"パマトコのハマハグ協賛店舗・施設のページ（利用者が送った画面、2026-12-23）", checked:"2026-12-23" },
