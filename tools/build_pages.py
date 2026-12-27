@@ -2186,9 +2186,23 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
             while t.count(")") > t.count("("): t = t[::-1].replace(")", "", 1)[::-1]
             return t
         mw_li = "".join(f'<li><a href="/spot/{spot_ids[b["n"]]}/"><b>{E(short(b["n"]))}</b></a>' + (f'：{E(_mwt(b.get("mwText"))[:100])}' if _mwt(b.get("mwText")) else "") + "</li>" for b in mw_ok)
+        # 調乳のお湯がある所（2026年12月27日。「近く お湯 ミルク」の検索で、ママパパマップの「調乳用のお湯がある施設」のページが上位だったため）
+        _CVS = r"セブン|ローソン|ファミリーマート|ミニストップ|デイリーヤマザキ|NewDays|ニューデイズ"
+        w_all = [b for b in xs if b.get("w") is True]
+        w_cvs = [b for b in w_all if re.search(_CVS, b["n"])]
+        w_ok = sorted([b for b in w_all if b not in w_cvs],
+                      key=lambda b: (bool(re.search(r"保育園|こども園|幼稚園|クリニック|歯科|医院|薬局|美容|サロン|ショールーム|住宅", b["n"])),
+                                     not re.search(r"\d\s*[FＦ階]|[BＢ]\d|改札", b.get("where") or ""), b.get("mw") is not True, short(b["n"])))
+        _wn = [short(b["n"]) for b in w_ok]
+        w_li = "".join(f'<li><a href="/spot/{spot_ids[b["n"]]}/"><b>{E(short(b["n"]) if _wn.count(short(b["n"])) == 1 else b["n"])}</b></a>'
+                       + (f'：{E((b.get("where") or "")[:100])}' if b.get("where") and not re.match(r"公式ページに記載なし", b.get("where") or "") else "")
+                       + ('<div class="small">電子レンジもあり</div>' if b.get("mw") is True else "") + "</li>" for b in w_ok[:40])
+        w_more = (f'<p class="small">ほかに{len(w_ok) - 40}か所。下の一覧の表の「お湯」の欄で見られます。</p>' if len(w_ok) > 40 else "")
+        w_cvs_p = (f'<p class="small">コンビニ{len(w_cvs)}か所でも、粉ミルク用のお湯がもらえます（店員さんに声をかける）。下の一覧の表に入っています。</p>' if w_cvs else "")
         toc = "・".join(x for x in [
             f'<a href="#where">何階のどこにある？（{len(main_)}）</a>' if lst else "",
             f'<a href="#papa">パパも使える（{len(papa_ok)}）</a>' if papa_ok else "",
+            f'<a href="#oyu">ミルクのお湯がある（{len(w_all)}）</a>' if w_all else "",
             f'<a href="#mw">電子レンジがある（{len(mw_ok)}）</a>' if mw_ok else "",
             f'<a href="#all">一覧の表（{len(xs)}）</a>'] if x)
         def _all_tbl(xs):
@@ -2210,6 +2224,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
 <p class="small">目次：{toc}</p>
 {f'<h2 id="where">何階のどこにある？（{len(main_)}か所）</h2><ul class="links">{lst}</ul>' if lst else ''}
 {f'<h2 id="papa">{E(nm)}でパパも使える授乳室・おむつ替え（{len(papa_ok)}か所）</h2><p>男性トイレや多機能トイレにおむつ交換台がある、またはパパも入れるベビールームがある施設です。授乳のための個室は女性だけの所が多いので、くわしくは各施設のページで。</p><ul class="links">{papa_li}</ul>' if papa_ok else ''}
+{f'<h2 id="oyu">{E(nm)}で粉ミルクの調乳のお湯がある所（{len(w_all)}か所）</h2><p>赤ちゃん休憩室の調乳用の給湯器・ポットや、お湯をもらえる施設です。施設の時間外は使えないので、夜は営業時間を確かめてから。</p>' + (f'<ul class="links">{w_li}</ul>' if w_ok else '') + w_more + w_cvs_p if w_all else ''}
 {f'<h2 id="mw">{E(nm)}で離乳食を温める電子レンジがある所（{len(mw_ok)}か所）</h2><ul class="links">{mw_li}</ul>' if mw_ok else ''}
 <h2 id="all">{E(nm)}の授乳室・おむつ替えの一覧（{len(xs)}か所）</h2>
 {_all_tbl(xs) if len(xs) > 150 else matrix(xs, spot_ids)}
