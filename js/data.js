@@ -6823,7 +6823,7 @@ EVENTS.push(
     price:"paid", priceText:"シート1枚100円（ペグシル・景品つき）＋入園料", place:"屋外", rain:"check", rainText:"雨の日の扱いは公式ページに記載なし",
     resv:false, resvText:"予約不要（正面入口案内所でシートを買う）", age:[3,12], ageText:"対象年齢は公式ページに記載なし", kind:"limited", start:570,
     sum:"園内のクイズを解いて、ひみつの言葉を探すお正月のラリー。12/27〜1/11は正面の陸橋下に高さ約2.5mのジャンボ鏡もちも。",
-    tip:"12/31・1/1と水曜（12/30・1/6）は休園", url:"https://www.kodomonokuni.org/event_topics/detail.html?id=189", src:"こどもの国 公式", asof:"2026年12月18日" },
+    tip:"ジャンボ鏡もちは開園中ずっと見られ、記念撮影できる（最終日の1/11だけ16:00まで）。12/31・1/1と水曜（12/30・1/6）は休園", url:"https://www.kodomonokuni.org/event_topics/detail.html?id=189", src:"こどもの国 公式（ジャンボ鏡もちのお知らせは利用者が送った本文、2026年12月28日）", asof:"2026年12月28日" },
   { t:"こどもの国 ジャンボカルタとり大会", days:["1/2","1/3"], time:"11:00／13:30", ward:"青葉区", venue:"こどもの国 中央広場（雨天は平成記念館）",
     price:"admission", priceText:"入園料のみ（参加費は公式ページに記載なし）", place:"屋外", rain:"ok", rainText:"雨天は平成記念館で。強風時は中止",
     resv:false, resvText:"受付なし・出入り自由", age:[3,12], ageText:"対象年齢は公式ページに記載なし", kind:"limited", start:660,
