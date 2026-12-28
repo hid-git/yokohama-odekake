@@ -409,8 +409,8 @@
   },
   "11h9he5": {
    "added": "2026-12-06",
-   "chars": 2314,
-   "hash": "7b48bda0f9fc",
+   "chars": 2312,
+   "hash": "79b7b3c2f8bc",
    "lastmod": "2026-12-28",
    "links": 30,
    "name": "絵本をよんであげますよー（都筑図書館）",
@@ -436,9 +436,9 @@
   },
   "11lm464": {
    "added": "2026-12-26",
-   "chars": 2600,
-   "hash": "10dd0c58df26",
-   "lastmod": "2026-12-26",
+   "chars": 2598,
+   "hash": "a96f45f05a61",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "うそ探偵トマントのオリジナルタンブラーづくり（ららぽーと横浜・キッズクラブ会員）",
    "type": "Event"
@@ -1094,10 +1094,10 @@
   },
   "14395q9": {
    "added": "2026-11-17",
-   "chars": 1983,
-   "hash": "a348fa0b3067",
-   "lastmod": "2026-12-26",
-   "links": 30,
+   "chars": 1678,
+   "hash": "936e252efa6b",
+   "lastmod": "2026-12-28",
+   "links": 25,
    "name": "おはなしのへや（能見台地区センター）",
    "type": "Event"
   },
@@ -1226,10 +1226,10 @@
   },
   "14d8uk6": {
    "added": "2026-11-13",
-   "chars": 1471,
-   "hash": "d012e50e4189",
-   "lastmod": "2026-12-23",
-   "links": 19,
+   "chars": 1519,
+   "hash": "011b2edfb197",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "とことこ（金沢区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -1386,8 +1386,8 @@
   },
   "155haqm": {
    "added": "2026-12-12",
-   "chars": 2067,
-   "hash": "42b22bab70c9",
+   "chars": 2071,
+   "hash": "88f22d27f988",
    "lastmod": "2026-12-28",
    "links": 25,
    "name": "こどもの国 初心者早朝スケート教室（幼児・小学生）",
@@ -1521,6 +1521,15 @@
    "lastmod": "2026-12-28",
    "links": 28,
    "name": "凧作り教室（北山田地区センター・作る日と揚げる日の2回）",
+   "type": "Event"
+  },
+  "15wqeir": {
+   "added": "2026-12-28",
+   "chars": 2040,
+   "hash": "e9ce39ac2876",
+   "lastmod": "2026-12-28",
+   "links": 30,
+   "name": "新春＆節分おはなし会スペシャル〜豆まきで鬼をやっつけよう！（能見台地区センター）",
    "type": "Event"
   },
   "163c9p3": {
@@ -2195,9 +2204,9 @@
   },
   "18agcb5": {
    "added": "2026-11-17",
-   "chars": 1789,
-   "hash": "d0261e12c261",
-   "lastmod": "2026-12-26",
+   "chars": 1791,
+   "hash": "a08779b0d1b7",
+   "lastmod": "2026-12-28",
    "links": 25,
    "name": "おもちゃの病院（立場地区センター）",
    "type": "Event"
@@ -2483,8 +2492,8 @@
   "197t0om": {
    "added": "2026-12-17",
    "chars": 2263,
-   "hash": "28c652151737",
-   "lastmod": "2026-12-27",
+   "hash": "ef35c9c08c20",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "Baseball5 日本選手権の無料体験会（横浜武道館・小3〜中学生）",
    "type": "Event"
@@ -2761,9 +2770,9 @@
   },
   "1a6lfno": {
    "added": "2026-12-13",
-   "chars": 2108,
-   "hash": "4e502f31a658",
-   "lastmod": "2026-12-27",
+   "chars": 2114,
+   "hash": "3e172c19bbdf",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "松本町すくすくかめっ子（12月は松本上町自治会館）",
    "type": "Event"
@@ -3434,8 +3443,8 @@
   },
   "1d17eel": {
    "added": "2026-12-09",
-   "chars": 1855,
-   "hash": "b79e6672e125",
+   "chars": 1857,
+   "hash": "70e069c701ee",
    "lastmod": "2026-12-28",
    "links": 27,
    "name": "にいはる里山おはなし会（旧奥津邸の和室）",
@@ -3528,8 +3537,8 @@
   },
   "1dceu5w": {
    "added": "2026-12-07",
-   "chars": 1831,
-   "hash": "74c8d5a0d8fe",
+   "chars": 1835,
+   "hash": "75a6f9f40677",
    "lastmod": "2026-12-28",
    "links": 25,
    "name": "こどもの国【工作教室】シンプル凧",
@@ -3780,9 +3789,9 @@
   },
   "1egspng": {
    "added": "2026-12-07",
-   "chars": 1595,
-   "hash": "5e1847f68ece",
-   "lastmod": "2026-12-26",
+   "chars": 1605,
+   "hash": "94bda8f56999",
+   "lastmod": "2026-12-28",
    "links": 26,
    "name": "子どもと若者の広場 アソViva!!（寺尾地区センター）",
    "type": "Event"
@@ -3863,9 +3872,9 @@
   },
   "1epu1v": {
    "added": "2026-12-14",
-   "chars": 1935,
-   "hash": "87bef40d0b31",
-   "lastmod": "2026-12-26",
+   "chars": 1957,
+   "hash": "be5e9af5fd48",
+   "lastmod": "2026-12-28",
    "links": 28,
    "name": "海の公園のどんど焼き（お団子焼き・獅子舞・シーパラシー太・白バイの展示）",
    "type": "Event"
@@ -4204,8 +4213,8 @@
   "1fyuuph": {
    "added": "2026-12-07",
    "chars": 2734,
-   "hash": "5aab21414668",
-   "lastmod": "2026-12-27",
+   "hash": "7583635e3f02",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "子どものための音楽堂「せかいはともだち！」（紅葉ケ丘・神奈川県立音楽堂ほか）",
    "type": "Event"
@@ -4623,8 +4632,8 @@
   },
   "1hgwiis": {
    "added": "2026-11-29",
-   "chars": 1820,
-   "hash": "0c1845a6751f",
+   "chars": 1824,
+   "hash": "cb3e5eb10ec7",
    "lastmod": "2026-12-28",
    "links": 25,
    "name": "こどもの国 竹馬・フラフープであそぼう",
@@ -4729,8 +4738,8 @@
   "1hruhiv": {
    "added": "2026-11-17",
    "chars": 1805,
-   "hash": "7c3f77ea4b81",
-   "lastmod": "2026-12-26",
+   "hash": "c449fcb8283a",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "たけのこリトミック（竹之丸地区センター）",
    "type": "Event"
@@ -6149,8 +6158,8 @@
   "1n25nb4": {
    "added": "2026-11-30",
    "chars": 1963,
-   "hash": "43e8c338d917",
-   "lastmod": "2026-12-26",
+   "hash": "042ca4cb3eb2",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "ことりの会のおはなし・おはなし（中図書館）",
    "type": "Event"
@@ -6521,9 +6530,9 @@
   },
   "1o74ajm": {
    "added": "2026-11-17",
-   "chars": 1827,
-   "hash": "08290aa2cf72",
-   "lastmod": "2026-12-26",
+   "chars": 1825,
+   "hash": "363e6f50c8c4",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "ロクマル食堂パンじいちゃんのパン作り体験会（仲町台地区センター）",
    "type": "Event"
@@ -6567,9 +6576,9 @@
   },
   "1o8ratl": {
    "added": "2026-12-21",
-   "chars": 1698,
-   "hash": "25ab87ad98f8",
-   "lastmod": "2026-12-26",
+   "chars": 1700,
+   "hash": "539113667428",
+   "lastmod": "2026-12-28",
    "links": 22,
    "name": "スコーン＆手作りバター体験（ゆめが丘ソラトス）",
    "type": "Event"
@@ -7147,9 +7156,9 @@
   },
   "1q111ei": {
    "added": "2026-12-07",
-   "chars": 1712,
-   "hash": "9088bcd88280",
-   "lastmod": "2026-12-26",
+   "chars": 1710,
+   "hash": "f8c6c9d099c1",
+   "lastmod": "2026-12-28",
    "links": 28,
    "name": "冬の天体観測（東山田中学校コミュニティハウス）",
    "type": "Event"
@@ -8781,9 +8790,9 @@
   },
   "1wbgz7c": {
    "added": "2026-11-17",
-   "chars": 2091,
-   "hash": "8c05b75f2444",
-   "lastmod": "2026-12-26",
+   "chars": 2101,
+   "hash": "f3ad6c4a684f",
+   "lastmod": "2026-12-28",
    "links": 29,
    "name": "つるみプレイパーク（鶴見区）",
    "type": "Event"
@@ -9459,10 +9468,10 @@
   },
   "1yxqd8y": {
    "added": "2026-11-17",
-   "chars": 1544,
-   "hash": "9eff60e2a486",
-   "lastmod": "2026-12-23",
-   "links": 19,
+   "chars": 1592,
+   "hash": "78af327c3817",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "能見台地区センターのプレイルーム（金沢区）",
    "type": "TouristAttraction"
   },
@@ -10805,9 +10814,9 @@
   },
   "64cku0": {
    "added": "2026-12-07",
-   "chars": 1602,
-   "hash": "5f26b305fc6a",
-   "lastmod": "2026-12-26",
+   "chars": 1612,
+   "hash": "5f36b28513c4",
+   "lastmod": "2026-12-28",
    "links": 26,
    "name": "おもちゃ病院（寺尾地区センター）",
    "type": "Event"
@@ -12032,8 +12041,8 @@
   "alshgk": {
    "added": "2026-11-21",
    "chars": 2662,
-   "hash": "359b717ad7de",
-   "lastmod": "2026-12-26",
+   "hash": "e6d46a5da329",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "横浜北仲マルシェ（1月 Gochisou Marche）",
    "type": "Event"
@@ -12126,8 +12135,8 @@
   "axy64e": {
    "added": "2026-12-18",
    "chars": 2680,
-   "hash": "5ed123b38a8b",
-   "lastmod": "2026-12-26",
+   "hash": "09a890f48713",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "おもちゃの病院（師岡コミュニティハウス・トレッサ横浜南棟3階）",
    "type": "Event"
@@ -12935,9 +12944,9 @@
   },
   "dvdz65": {
    "added": "2026-12-07",
-   "chars": 1592,
-   "hash": "3a0ff35f017c",
-   "lastmod": "2026-12-27",
+   "chars": 1594,
+   "hash": "0a630c17c278",
+   "lastmod": "2026-12-28",
    "links": 28,
    "name": "キッズクラブ 万華鏡を作ろう（踊場地区センター）",
    "type": "Event"
@@ -14879,9 +14888,9 @@
   },
   "kalh48": {
    "added": "2026-11-17",
-   "chars": 1770,
-   "hash": "9d884895c5e9",
-   "lastmod": "2026-12-26",
+   "chars": 1768,
+   "hash": "7add78c8ed8f",
+   "lastmod": "2026-12-28",
    "links": 28,
    "name": "おもちゃドクター（北山田地区センター）",
    "type": "Event"
@@ -15734,9 +15743,9 @@
   },
   "oc32ky": {
    "added": "2026-11-17",
-   "chars": 2262,
-   "hash": "d6a0e50d862c",
-   "lastmod": "2026-12-26",
+   "chars": 2266,
+   "hash": "df21e56f7187",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "しらとり台公園プレイパーク（青葉区）",
    "type": "Event"
@@ -16397,9 +16406,9 @@
   },
   "qrcyoc": {
    "added": "2026-12-27",
-   "chars": 2137,
-   "hash": "f17d76e2bab9",
-   "lastmod": "2026-12-27",
+   "chars": 2139,
+   "hash": "11508b982767",
+   "lastmod": "2026-12-28",
    "links": 25,
    "name": "はぴふぁみ「野菜の収穫」（こっころサテライト・仏向原ふれあい公園で大根掘り）",
    "type": "Event"
@@ -16744,9 +16753,9 @@
   },
   "s5m4le": {
    "added": "2026-12-07",
-   "chars": 2305,
-   "hash": "3195bda6f2b4",
-   "lastmod": "2026-12-26",
+   "chars": 2303,
+   "hash": "998973a46880",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "南京玉すだれ実演見学（都筑民家園）",
    "type": "Event"
@@ -17769,8 +17778,8 @@
   "w62d5a": {
    "added": "2026-11-18",
    "chars": 2505,
-   "hash": "a816f00bfbec",
-   "lastmod": "2026-12-27",
+   "hash": "54440255ffd6",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "大きな紙で白い森をつくろう（横浜市民ギャラリー）",
    "type": "Event"
@@ -18298,9 +18307,9 @@
   },
   "xpy37g": {
    "added": "2026-12-07",
-   "chars": 2084,
-   "hash": "7b8ef9f91398",
-   "lastmod": "2026-12-27",
+   "chars": 2086,
+   "hash": "90e4b025f542",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "午前の音楽会vol.161 コントラバスの名手 高杉健人の世界（岩間市民プラザ・3歳から）",
    "type": "Event"
@@ -18903,7 +18912,7 @@
  "gakudo": {
   "ad/": {
    "chars": 1366,
-   "hash": "15b9f5a60870",
+   "hash": "e4e58df9d847",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "広告・協賛の掲載のご案内",
@@ -18911,7 +18920,7 @@
   },
   "area/": {
    "chars": 3632,
-   "hash": "661f4883ba83",
+   "hash": "83c2f0e16f23",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -18966,8 +18975,8 @@
    "type": "CollectionPage"
   },
   "area/kanazawa/": {
-   "chars": 14283,
-   "hash": "103c48141021",
+   "chars": 14288,
+   "hash": "3e8b9411a096",
    "lastmod": "2026-12-28",
    "links": 173,
    "name": "金沢区の子連れで行ける施設・遊び場",
@@ -19286,10 +19295,10 @@
    "type": "CollectionPage"
   },
   "eki/1mp57s2/": {
-   "chars": 1872,
-   "hash": "88323e9f8f29",
+   "chars": 1918,
+   "hash": "d66ebea08d23",
    "lastmod": "2026-12-28",
-   "links": 22,
+   "links": 23,
    "name": "能見台駅の近くの授乳室・おむつ替え・キッズスペース・子連れランチ",
    "type": "CollectionPage"
   },
@@ -19831,7 +19840,7 @@
   },
   "event/": {
    "chars": 2720,
-   "hash": "86087e53852e",
+   "hash": "5d69103bb97f",
    "lastmod": "2026-12-28",
    "links": 44,
    "name": "横浜の子連れイベント一覧（月ごと・日にち順）",
@@ -19839,31 +19848,31 @@
   },
   "event/2026-12/": {
    "chars": 2334,
-   "hash": "f1020261306d",
+   "hash": "b20c3354a9d2",
    "lastmod": "2026-12-28",
    "links": 38,
    "name": "横浜の子連れイベント 2026年12月（34件）",
    "type": "CollectionPage"
   },
   "event/2027-01/": {
-   "chars": 28290,
-   "hash": "0cad441f7bd4",
+   "chars": 28294,
+   "hash": "2ff60d46c92b",
    "lastmod": "2026-12-28",
    "links": 606,
    "name": "横浜の子連れイベント 2027年1月（602件）",
    "type": "CollectionPage"
   },
   "event/2027-02/": {
-   "chars": 3246,
-   "hash": "87d8714889f8",
+   "chars": 3287,
+   "hash": "59112118ee68",
    "lastmod": "2026-12-28",
-   "links": 71,
-   "name": "横浜の子連れイベント 2027年2月（67件）",
+   "links": 72,
+   "name": "横浜の子連れイベント 2027年2月（68件）",
    "type": "CollectionPage"
   },
   "event/2027-03/": {
    "chars": 982,
-   "hash": "750a6302381a",
+   "hash": "e42e657e9145",
    "lastmod": "2026-12-28",
    "links": 17,
    "name": "横浜の子連れイベント 2027年3月（13件）",
@@ -20023,7 +20032,7 @@
   },
   "matome/": {
    "chars": 2088,
-   "hash": "77784fc3fa3c",
+   "hash": "934c55cb6415",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -20054,8 +20063,8 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 49618,
-   "hash": "5b590c18289f",
+   "chars": 49609,
+   "hash": "9752b5149bf6",
    "lastmod": "2026-12-28",
    "links": 353,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
@@ -20078,10 +20087,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 49036,
-   "hash": "7df35673e8b3",
+   "chars": 49172,
+   "hash": "6abcd1bcaac0",
    "lastmod": "2026-12-28",
-   "links": 622,
+   "links": 623,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -20095,7 +20104,7 @@
   },
   "matome/rainy/": {
    "chars": 8543,
-   "hash": "7adb48920faf",
+   "hash": "88d52bbd08d7",
    "lastmod": "2026-12-28",
    "links": 44,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
@@ -20150,10 +20159,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/kanazawa/": {
-   "chars": 4992,
-   "hash": "a75fbcae9e21",
+   "chars": 5119,
+   "hash": "401a0400aef1",
    "lastmod": "2026-12-28",
-   "links": 30,
+   "links": 31,
    "name": "金沢区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -21319,7 +21328,7 @@
   "13xtnz5": "7e0060c503ba",
   "13yopf6": "16d79182a74c",
   "13zwxcq": "fb3536d6a3dd",
-  "14395q9": "4633d9c47dd3",
+  "14395q9": "9ca68994b76c",
   "143i0w4": "1408a122e65b",
   "14409go": "4b5e24f26fbe",
   "145y170": "659fe8d74db4",
@@ -21348,6 +21357,7 @@
   "15vgfxs": "b520bdc44509",
   "15w4yl7": "0a0afa08f3eb",
   "15wcyk2": "81bc9050eba6",
+  "15wqeir": "7c156976d26a",
   "163c9p3": "f197ed13154b",
   "1641wp7": "1b640e259bc3",
   "1644lbq": "1b18daf2d618",
@@ -24815,10 +24825,10 @@
   },
   "11jrmc4": {
    "added": "2026-12-21",
-   "chars": 1490,
-   "hash": "b333d7575561",
-   "lastmod": "2026-12-24",
-   "links": 20,
+   "chars": 1531,
+   "hash": "60ea758e0c37",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "NOB Hair Design 能見台（美容室）",
    "type": "HairSalon"
   },
@@ -27439,10 +27449,10 @@
   },
   "1b23ozu": {
    "added": "2026-12-05",
-   "chars": 1354,
-   "hash": "c4a222369aee",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1395,
+   "hash": "620cda21ff4f",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "YMCAナギ保育園（金沢区・あかちゃんの駅）",
    "thin": true,
    "type": "Place"
@@ -29055,10 +29065,10 @@
   },
   "1gnu26x": {
    "added": "2026-12-21",
-   "chars": 1355,
-   "hash": "d8eea922ec00",
-   "lastmod": "2026-12-24",
-   "links": 20,
+   "chars": 1396,
+   "hash": "c8d117131140",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "セブン-イレブン 横浜能見台東店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -29222,9 +29232,9 @@
   },
   "1h9okfu": {
    "added": "2026-12-05",
-   "chars": 1590,
-   "hash": "7cd27ed97d4c",
-   "lastmod": "2026-12-27",
+   "chars": 1581,
+   "hash": "a29602de1dd7",
+   "lastmod": "2026-12-28",
    "links": 21,
    "name": "アイグラン保育園富岡東（金沢区・あかちゃんの駅）",
    "type": "Place"
@@ -29989,10 +29999,10 @@
   },
   "1kfhvy6": {
    "added": "2026-12-21",
-   "chars": 1422,
-   "hash": "26abb8dd2097",
-   "lastmod": "2026-12-24",
-   "links": 20,
+   "chars": 1463,
+   "hash": "4bd8368c0218",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "美容室 Free Size（能見台）",
    "type": "HairSalon"
   },
@@ -30856,20 +30866,20 @@
   },
   "1ngc9wj": {
    "added": "2026-12-05",
-   "chars": 1353,
-   "hash": "a9fe6ad78c72",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1394,
+   "hash": "6b1de076ae1b",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "マミングステーション（金沢区・あかちゃんの駅）",
    "thin": true,
    "type": "Place"
   },
   "1nhzjwy": {
    "added": "2026-12-09",
-   "chars": 1455,
-   "hash": "ff4ac8b50bb9",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1496,
+   "hash": "d67698eec3e8",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "YMCAマナ保育園（金沢区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -31478,10 +31488,10 @@
   },
   "1qbs1kz": {
    "added": "2026-12-05",
-   "chars": 1461,
-   "hash": "4670244ad76e",
-   "lastmod": "2026-12-27",
-   "links": 17,
+   "chars": 1502,
+   "hash": "409fd7ed77f0",
+   "lastmod": "2026-12-28",
+   "links": 18,
    "name": "きらら子どもの家（金沢区・あかちゃんの駅）",
    "type": "Place"
   },
@@ -32207,10 +32217,10 @@
   },
   "1tdma8t": {
    "added": "2026-12-21",
-   "chars": 1384,
-   "hash": "fdb2eea7ea0a",
-   "lastmod": "2026-12-27",
-   "links": 20,
+   "chars": 1425,
+   "hash": "dcedf18f1729",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "能見台地域ケアプラザ（金沢区）",
    "type": "CivicStructure"
   },
@@ -33448,10 +33458,10 @@
   },
   "1ybg3do": {
    "added": "2026-12-21",
-   "chars": 1504,
-   "hash": "f008319f6bae",
-   "lastmod": "2026-12-27",
-   "links": 18,
+   "chars": 1545,
+   "hash": "236bdcf13f50",
+   "lastmod": "2026-12-28",
+   "links": 19,
    "name": "清明はり灸院（富岡西）",
    "type": "Place"
   },
@@ -35263,10 +35273,10 @@
   },
   "87h9kr": {
    "added": "2026-12-05",
-   "chars": 1390,
-   "hash": "45f8b32fe86c",
-   "lastmod": "2026-12-27",
-   "links": 20,
+   "chars": 1431,
+   "hash": "516f402fdfe6",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "きらら保育園（金沢区・あかちゃんの駅）",
    "thin": true,
    "type": "Place"
@@ -35791,10 +35801,10 @@
   },
   "a67riw": {
    "added": "2026-12-21",
-   "chars": 1413,
-   "hash": "1a17d07f948b",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1454,
+   "hash": "19c06305f89c",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "富岡地域ケアプラザ（金沢区）",
    "type": "CivicStructure"
   },
@@ -35977,10 +35987,10 @@
   },
   "b17esn": {
    "added": "2026-12-05",
-   "chars": 1360,
-   "hash": "405dbb3487bb",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1401,
+   "hash": "a53e1c61a2e7",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "アイン能見台駅前保育園（金沢区・あかちゃんの駅）",
    "thin": true,
    "type": "Place"
@@ -37940,10 +37950,10 @@
   },
   "ix0npx": {
    "added": "2026-11-29",
-   "chars": 1420,
-   "hash": "aad6254f09c8",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1461,
+   "hash": "181bf5e74321",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "京急 能見台駅",
    "type": "Place"
   },
@@ -38311,10 +38321,10 @@
   },
   "k7kdak": {
    "added": "2026-12-21",
-   "chars": 1563,
-   "hash": "25542af49c85",
-   "lastmod": "2026-12-24",
-   "links": 20,
+   "chars": 1604,
+   "hash": "8b0854300f01",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "ラボ・パーティ 能見台教室（英語）",
    "type": "Place"
   },
@@ -39300,10 +39310,10 @@
   },
   "nrpss1": {
    "added": "2026-12-05",
-   "chars": 1406,
-   "hash": "668f432a56cd",
-   "lastmod": "2026-12-27",
-   "links": 20,
+   "chars": 1447,
+   "hash": "f13820cf30cc",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "金沢ぴよっこ保育園（金沢区・あかちゃんの駅）",
    "thin": true,
    "type": "Place"
