@@ -1843,7 +1843,10 @@ function renderMeal(){
   const areaName = k => (typeof FOOD !== "undefined" && FOOD[k] && FOOD[k].name) || ((FOOD_AREAS.find(a => a.k === k) || {}).name) || "";
   // 「授乳室・おむつ替えは公式ページに記載なし」のような文で引っかからないよう、記載なしの文は探す対象から外す
   const noNeg = v => String(v || "").split(/(?<=[。．])/).filter(x => !/記載なし|未確認/.test(x)).join("");
-  const tokMatch = (hay, t) => hay.includes(t) || (t.length > 2 && t.endsWith("駅") && hay.includes(t.slice(0, -1)));
+  // 同じものを指す書き方の違い（「もちつき」で「餅つき」も出す。キーワードでさがすの記録から、2026年12月28日）
+  const SYN = [["餅つき", "もちつき", "餅搗き", "もち搗き", "おもちつき"], ["書き初め", "書初め", "書初", "かきぞめ", "書道", "習字", "書きぞめ"], ["ハイハイ", "はいはい"], ["プラレール", "ぷらレール"], ["どんど焼き", "どんど焼", "どんと焼き", "左義長", "さいと焼き", "さいとやき"], ["初詣", "はつもうで"], ["凧", "たこあげ", "凧あげ", "凧揚げ"]];
+  const synOf = t => { const g = SYN.find(a => a.includes(t)); return g || [t]; };
+  const tokMatch = (hay, t) => synOf(t).some(w => hay.includes(w)) || (t.length > 2 && t.endsWith("駅") && hay.includes(t.slice(0, -1)));
   const todayN = (() => { const t = new Date(); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); })();
   let IDX = null, FCL = null, fcLoading = false;
   // 後から読むデータ（js/data-more.js）が届いたら、索引を作り直して、入力中なら探し直す
