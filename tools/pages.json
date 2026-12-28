@@ -749,6 +749,15 @@
    "name": "あこがれinかなっく vol.5 オペラ「ヘンゼルとグレーテル」（かなっくホール）",
    "type": "Event"
   },
+  "12legng": {
+   "added": "2026-12-28",
+   "chars": 3335,
+   "hash": "8205ed15dc5a",
+   "lastmod": "2026-12-28",
+   "links": 24,
+   "name": "スカイダック横浜 みなとハイカラコース（水陸両用バスで海へ）",
+   "type": "TouristAttraction"
+  },
   "12n8468": {
    "added": "2026-11-16",
    "chars": 1473,
@@ -18847,7 +18856,7 @@
   },
   "area/": {
    "chars": 3632,
-   "hash": "1e5121003de7",
+   "hash": "2508fa520cd3",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -18950,10 +18959,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 15492,
-   "hash": "214136065ae1",
+   "chars": 15598,
+   "hash": "7651c9735429",
    "lastmod": "2026-12-28",
-   "links": 188,
+   "links": 189,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -19959,7 +19968,7 @@
   },
   "matome/": {
    "chars": 2088,
-   "hash": "bb183e9a7dc7",
+   "hash": "12043c8b59c0",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -20014,10 +20023,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 48187,
-   "hash": "f1eace617b4d",
+   "chars": 48263,
+   "hash": "e23346361b58",
    "lastmod": "2026-12-28",
-   "links": 616,
+   "links": 617,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -20399,7 +20408,7 @@
   },
   "spot/area/yamashita/": {
    "chars": 5465,
-   "hash": "3d19ede88c3b",
+   "hash": "54b26c066a58",
    "lastmod": "2026-12-28",
    "links": 53,
    "name": "山下公園・中華街・元町・山手の授乳室・おむつ替え・ベビー休憩室（53か所）",
@@ -21234,6 +21243,7 @@
   "12eaicr": "cd1076090e36",
   "12eoa52": "42ffb36be632",
   "12gkgnt": "821e70c6eade",
+  "12legng": "de314861b70c",
   "12n8o01": "ad06eb954c63",
   "12ob24e": "0ea3092fa538",
   "12r987n": "b82ec968b7a4",
@@ -24937,9 +24947,9 @@
   },
   "124no52": {
    "added": "2026-11-29",
-   "chars": 2694,
-   "hash": "44198622f2a5",
-   "lastmod": "2026-12-27",
+   "chars": 2701,
+   "hash": "61b59cfead2e",
+   "lastmod": "2026-12-28",
    "links": 25,
    "name": "県民共済プラザビル（桜木町）",
    "type": "Place"
@@ -26747,8 +26757,8 @@
   },
   "18ge06x": {
    "added": "2026-11-12",
-   "chars": 3032,
-   "hash": "32066bd15fda",
+   "chars": 3039,
+   "hash": "63485904d01e",
    "lastmod": "2026-12-28",
    "links": 24,
    "name": "横浜ランドマークプラザ",
@@ -32014,12 +32024,11 @@
   },
   "1sxo28u": {
    "added": "2026-11-13",
-   "chars": 1609,
-   "hash": "670c5b7418db",
+   "chars": 1843,
+   "hash": "48379193654f",
    "lastmod": "2026-12-28",
    "links": 23,
    "name": "日本郵船氷川丸",
-   "thin": true,
    "type": "Museum"
   },
   "1sy0l7l": {
@@ -34446,8 +34455,8 @@
   },
   "5ja5s4": {
    "added": "2026-11-13",
-   "chars": 2696,
-   "hash": "0e863d6485df",
+   "chars": 2708,
+   "hash": "8b4005c88dce",
    "lastmod": "2026-12-28",
    "links": 25,
    "name": "横浜みなと博物館（帆船日本丸）",
@@ -34647,9 +34656,9 @@
   },
   "68b4v": {
    "added": "2026-12-12",
-   "chars": 2405,
-   "hash": "6644a7ea0e7c",
-   "lastmod": "2026-12-27",
+   "chars": 2412,
+   "hash": "dd509723a24d",
+   "lastmod": "2026-12-28",
    "links": 24,
    "name": "ジャストカーテン 横浜ランドマーク店（ランドマークプラザ2F）",
    "type": "ShoppingCenter"
@@ -42385,9 +42394,9 @@
   },
   "zgi032": {
    "added": "2026-11-23",
-   "chars": 2295,
-   "hash": "9543f309a87b",
-   "lastmod": "2026-12-26",
+   "chars": 2302,
+   "hash": "552a2f97f67b",
+   "lastmod": "2026-12-28",
    "links": 24,
    "name": "セブン-イレブン 横浜ランドマークプラザ店",
    "type": "ConvenienceStore"
