@@ -1871,8 +1871,8 @@
   },
   "1727p0x": {
    "added": "2026-12-12",
-   "chars": 2072,
-   "hash": "b39dc02b2775",
+   "chars": 2065,
+   "hash": "0640c8746037",
    "lastmod": "2026-12-28",
    "links": 30,
    "name": "2027 弘明寺 初詣マルシェ（三が日の屋台）",
@@ -3226,10 +3226,10 @@
   },
   "1c1xkor": {
    "added": "2026-11-17",
-   "chars": 1487,
-   "hash": "31757711c404",
+   "chars": 1535,
+   "hash": "1579382bc803",
    "lastmod": "2026-12-28",
-   "links": 13,
+   "links": 14,
    "name": "さくらザウルス中里ひろば（南区・親と子のつどいの広場）",
    "type": "TouristAttraction"
   },
@@ -6548,10 +6548,10 @@
   },
   "1o7nmsf": {
    "added": "2026-11-13",
-   "chars": 1906,
-   "hash": "ea5f774d0399",
+   "chars": 1953,
+   "hash": "ac6977bac702",
    "lastmod": "2026-12-28",
-   "links": 23,
+   "links": 24,
    "name": "はぐはぐの樹（南区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -6830,10 +6830,10 @@
   },
   "1p48qip": {
    "added": "2026-11-14",
-   "chars": 2041,
-   "hash": "b06c38bcfe88",
+   "chars": 2088,
+   "hash": "a7c61a32b671",
    "lastmod": "2026-12-28",
-   "links": 23,
+   "links": 24,
    "name": "永田みなみ台公園こどもログハウス「わんぱくハウス」（南区）",
    "type": "TouristAttraction"
   },
@@ -8037,8 +8037,8 @@
   },
   "1szfmm6": {
    "added": "2026-12-18",
-   "chars": 2236,
-   "hash": "120a196b235d",
+   "chars": 2249,
+   "hash": "b2bbd36b6843",
    "lastmod": "2026-12-28",
    "links": 24,
    "name": "のりものミニチュアギャラリー（鉄道ジオラマ模型博物館・弘明寺）",
@@ -11060,8 +11060,8 @@
   },
   "6w1gb5": {
    "added": "2026-12-12",
-   "chars": 2360,
-   "hash": "cd8407a1a5f5",
+   "chars": 2353,
+   "hash": "abb3982424fa",
    "lastmod": "2026-12-28",
    "links": 30,
    "name": "弘明寺（弘明寺観音）の初詣と新年初護摩",
@@ -11617,6 +11617,15 @@
    "lastmod": "2026-12-23",
    "links": 20,
    "name": "12月生まれさんおめでとう♪（kitsch・12月生まれの子は無料・フォトブース）",
+   "type": "Event"
+  },
+  "946agp": {
+   "added": "2026-12-28",
+   "chars": 1922,
+   "hash": "5d0de2a20b9e",
+   "lastmod": "2026-12-28",
+   "links": 30,
+   "name": "町っ子囃子とお正月の獅子舞（弘明寺かんのん通り商店街・観音橋）",
    "type": "Event"
   },
   "94d4ls": {
@@ -12915,6 +12924,15 @@
    "name": "新春和楽器コンサート2027（港南台地区センター）",
    "type": "Event"
   },
+  "dp2h1g": {
+   "added": "2026-12-28",
+   "chars": 1885,
+   "hash": "d0a82be0e506",
+   "lastmod": "2026-12-28",
+   "links": 24,
+   "name": "弘明寺商店街の開運お年玉プレゼント（買い物のレシートで応募）",
+   "type": "TouristAttraction"
+  },
   "dqd0ig": {
    "added": "2026-12-12",
    "chars": 1630,
@@ -13944,10 +13962,10 @@
   },
   "hb65ta": {
    "added": "2026-11-17",
-   "chars": 1694,
-   "hash": "c0befd76c44a",
+   "chars": 1742,
+   "hash": "290a56bd6ce0",
    "lastmod": "2026-12-28",
-   "links": 19,
+   "links": 20,
    "name": "さくらザウルス六ツ川ひろば（南区・親と子のつどいの広場）",
    "type": "TouristAttraction"
   },
@@ -14491,10 +14509,10 @@
   },
   "j45vh": {
    "added": "2026-11-12",
-   "chars": 1546,
-   "hash": "80666806450b",
+   "chars": 1593,
+   "hash": "6ce888ed441b",
    "lastmod": "2026-12-28",
-   "links": 21,
+   "links": 22,
    "name": "弘明寺公園（大型遊具と電車が見える陸橋）",
    "type": "Park"
   },
@@ -15435,10 +15453,10 @@
   },
   "n1wfiq": {
    "added": "2026-11-13",
-   "chars": 2001,
-   "hash": "4a527a377357",
+   "chars": 2049,
+   "hash": "e50ae5457390",
    "lastmod": "2026-12-28",
-   "links": 21,
+   "links": 22,
    "name": "大岡地区センターのプレイルーム（南区）",
    "type": "TouristAttraction"
   },
@@ -18129,10 +18147,10 @@
   },
   "x4x5ar": {
    "added": "2026-11-17",
-   "chars": 1310,
-   "hash": "cb9a5044e856",
+   "chars": 1358,
+   "hash": "fdadb427a20b",
    "lastmod": "2026-12-28",
-   "links": 14,
+   "links": 15,
    "name": "つどいの広場えの木（南区）",
    "type": "TouristAttraction"
   },
@@ -18930,7 +18948,7 @@
  "gakudo": {
   "ad/": {
    "chars": 1366,
-   "hash": "6b2c285d8fbe",
+   "hash": "8db14d899b94",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "広告・協賛の掲載のご案内",
@@ -18938,7 +18956,7 @@
   },
   "area/": {
    "chars": 3632,
-   "hash": "6a089a88e665",
+   "hash": "bfeccaa9f1f3",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -19025,10 +19043,10 @@
    "type": "CollectionPage"
   },
   "area/minami/": {
-   "chars": 14855,
-   "hash": "c9bb5f929b29",
+   "chars": 14967,
+   "hash": "6f56ef2ec191",
    "lastmod": "2026-12-28",
-   "links": 109,
+   "links": 110,
    "name": "南区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -19233,10 +19251,10 @@
    "type": "CollectionPage"
   },
   "eki/1ez8jx6/": {
-   "chars": 1587,
-   "hash": "dc8b8ce14f8b",
+   "chars": 1635,
+   "hash": "4a3b9ce643d4",
    "lastmod": "2026-12-28",
-   "links": 22,
+   "links": 23,
    "name": "弘明寺駅の近くの授乳室・おむつ替え・キッズスペース・子連れランチ",
    "type": "CollectionPage"
   },
@@ -19465,10 +19483,10 @@
    "type": "CollectionPage"
   },
   "eki/6aqp5/": {
-   "chars": 1884,
-   "hash": "14dfd510c716",
+   "chars": 1930,
+   "hash": "e6ce5d74ee2d",
    "lastmod": "2026-12-28",
-   "links": 25,
+   "links": 26,
    "name": "井土ヶ谷駅の近くの授乳室・おむつ替え・キッズスペース・子連れランチ",
    "type": "CollectionPage"
   },
@@ -19858,7 +19876,7 @@
   },
   "event/": {
    "chars": 2720,
-   "hash": "8d2a1a73067a",
+   "hash": "3817d8d8e220",
    "lastmod": "2026-12-28",
    "links": 44,
    "name": "横浜の子連れイベント一覧（月ごと・日にち順）",
@@ -19866,23 +19884,23 @@
   },
   "event/2026-12/": {
    "chars": 2334,
-   "hash": "6d8f143d219e",
+   "hash": "35e4ae5efcee",
    "lastmod": "2026-12-28",
    "links": 38,
    "name": "横浜の子連れイベント 2026年12月（34件）",
    "type": "CollectionPage"
   },
   "event/2027-01/": {
-   "chars": 28370,
-   "hash": "815fb7a041f0",
+   "chars": 28413,
+   "hash": "7a9d98b5d5d1",
    "lastmod": "2026-12-28",
-   "links": 608,
-   "name": "横浜の子連れイベント 2027年1月（604件）",
+   "links": 609,
+   "name": "横浜の子連れイベント 2027年1月（605件）",
    "type": "CollectionPage"
   },
   "event/2027-02/": {
    "chars": 3287,
-   "hash": "dc5f0c1bdf50",
+   "hash": "44b372230857",
    "lastmod": "2026-12-28",
    "links": 72,
    "name": "横浜の子連れイベント 2027年2月（68件）",
@@ -19890,7 +19908,7 @@
   },
   "event/2027-03/": {
    "chars": 982,
-   "hash": "aa32fdbdaba3",
+   "hash": "2ec9be740980",
    "lastmod": "2026-12-28",
    "links": 17,
    "name": "横浜の子連れイベント 2027年3月（13件）",
@@ -20050,7 +20068,7 @@
   },
   "matome/": {
    "chars": 2088,
-   "hash": "da16256f882a",
+   "hash": "9bdf912551bc",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -20081,10 +20099,10 @@
    "type": "CollectionPage"
   },
   "matome/free/": {
-   "chars": 49732,
-   "hash": "2994a2768871",
+   "chars": 49847,
+   "hash": "e851c433a34d",
    "lastmod": "2026-12-28",
-   "links": 354,
+   "links": 355,
    "name": "無料で参加できる 横浜の子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -20105,10 +20123,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 49445,
-   "hash": "e13dfc0b7521",
+   "chars": 49625,
+   "hash": "ad86045aad94",
    "lastmod": "2026-12-28",
-   "links": 625,
+   "links": 627,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -20121,8 +20139,8 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 8543,
-   "hash": "88d52bbd08d7",
+   "chars": 8549,
+   "hash": "48a8634c591c",
    "lastmod": "2026-12-28",
    "links": 44,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
@@ -20209,10 +20227,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/minami/": {
-   "chars": 3248,
-   "hash": "38b016b52784",
+   "chars": 3445,
+   "hash": "525dbdd5622b",
    "lastmod": "2026-12-28",
-   "links": 18,
+   "links": 19,
    "name": "南区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -20297,10 +20315,10 @@
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 19182,
-   "hash": "5315db5a5304",
+   "chars": 19289,
+   "hash": "52ca991c6069",
    "lastmod": "2026-12-28",
-   "links": 74,
+   "links": 75,
    "name": "今週末（2027年1月1日(金・祝)〜3日(日)　お正月）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -22006,6 +22024,7 @@
   "8pj1g7": "7918aff6bf50",
   "8poqlh": "899cd06d83c6",
   "8ruore": "7c7b79e7fb0e",
+  "946agp": "7c53806997e2",
   "95o4z": "fbba2cc2cf96",
   "961k3c": "c03816baee16",
   "99trtk": "981fa6df771a",
@@ -22099,6 +22118,7 @@
   "dhkfqp": "af46580ace04",
   "dmcmn5": "804925aa6a2f",
   "dozoiz": "aa4366680d41",
+  "dp2h1g": "4faa1a07efb7",
   "dqd0ig": "9a365987bbc2",
   "dvajzg": "f2fce0abd936",
   "dvdz65": "593d275723b5",
@@ -25363,8 +25383,8 @@
   },
   "134927x": {
    "added": "2026-11-29",
-   "chars": 1562,
-   "hash": "f4a8933163eb",
+   "chars": 1565,
+   "hash": "75548e45b219",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "京急 弘明寺駅",
@@ -26217,8 +26237,8 @@
   },
   "163zyt1": {
    "added": "2026-12-27",
-   "chars": 1484,
-   "hash": "45a936b9aca2",
+   "chars": 1483,
+   "hash": "5830c7fcf210",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "モスバーガー 弘明寺店",
@@ -26339,8 +26359,8 @@
   },
   "16ism0b": {
    "added": "2026-12-27",
-   "chars": 1485,
-   "hash": "96762c732edd",
+   "chars": 1488,
+   "hash": "44b450fcac5d",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "セブン-イレブン 横浜弘明寺口店",
@@ -30962,8 +30982,8 @@
   },
   "1o2ujcq": {
    "added": "2026-12-27",
-   "chars": 1479,
-   "hash": "059cef7dccee",
+   "chars": 1498,
+   "hash": "bd7b18f793ab",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "セブン-イレブン 横浜弘明寺町店",
@@ -31517,8 +31537,8 @@
   },
   "1qd7phj": {
    "added": "2026-12-27",
-   "chars": 1452,
-   "hash": "c6466cbd1985",
+   "chars": 1434,
+   "hash": "18bf7075b6b2",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "ローソン 横浜永田南一丁目店",
@@ -31563,8 +31583,8 @@
   },
   "1qiqkki": {
    "added": "2026-12-27",
-   "chars": 1611,
-   "hash": "a7212315ca43",
+   "chars": 1593,
+   "hash": "a62c5e29b958",
    "lastmod": "2026-12-28",
    "links": 20,
    "name": "大岡地区センター（南区）",
@@ -34330,8 +34350,8 @@
   },
   "4gl7bf": {
    "added": "2026-11-30",
-   "chars": 1530,
-   "hash": "4f9b1c23171f",
+   "chars": 1512,
+   "hash": "c35b8408a5d9",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "市営地下鉄 弘明寺駅",
@@ -37410,8 +37430,8 @@
   },
   "gsoi6g": {
    "added": "2026-12-27",
-   "chars": 1347,
-   "hash": "7793ef34cdd6",
+   "chars": 1329,
+   "hash": "df18434dc498",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "コーヒーショップぽれぽれ（永田南）",
@@ -39734,8 +39754,8 @@
   },
   "p0pgs4": {
    "added": "2026-12-27",
-   "chars": 1500,
-   "hash": "eeaccbbb2174",
+   "chars": 1482,
+   "hash": "d0f6218a5613",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "POLA 弘明寺中央",
@@ -40749,8 +40769,8 @@
   },
   "sqptyf": {
    "added": "2026-12-27",
-   "chars": 1517,
-   "hash": "82851626ecfb",
+   "chars": 1499,
+   "hash": "f39ab897084c",
    "lastmod": "2026-12-28",
    "links": 20,
    "name": "横浜市南スポーツセンター",
@@ -40974,8 +40994,8 @@
   },
   "tufz6q": {
    "added": "2026-12-27",
-   "chars": 1486,
-   "hash": "8690c62dceb4",
+   "chars": 1489,
+   "hash": "9e80d4209d4d",
    "lastmod": "2026-12-28",
    "links": 21,
    "name": "エール薬局 弘明寺",
