@@ -268,9 +268,9 @@
   },
   "111k4q4": {
    "added": "2026-12-14",
-   "chars": 2083,
-   "hash": "276b13efba5c",
-   "lastmod": "2026-12-27",
+   "chars": 2087,
+   "hash": "ba6bcb0a76dc",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "菊名神社の初詣（2027年）",
    "type": "Event"
@@ -1862,8 +1862,8 @@
   },
   "1727p0x": {
    "added": "2026-12-12",
-   "chars": 2096,
-   "hash": "a1455f813093",
+   "chars": 2072,
+   "hash": "b39dc02b2775",
    "lastmod": "2026-12-28",
    "links": 30,
    "name": "2027 弘明寺 初詣マルシェ（三が日の屋台）",
@@ -2583,10 +2583,10 @@
   },
   "19oag5y": {
    "added": "2026-12-21",
-   "chars": 2496,
-   "hash": "0c0cc1ef150d",
-   "lastmod": "2026-12-27",
-   "links": 29,
+   "chars": 2531,
+   "hash": "f36204978374",
+   "lastmod": "2026-12-28",
+   "links": 30,
    "name": "獅子舞の練り歩き（トレッサ横浜・元日）",
    "type": "Event"
   },
@@ -3733,10 +3733,10 @@
   },
   "1eaa2in": {
    "added": "2026-12-12",
-   "chars": 2445,
-   "hash": "62b2a97ab638",
-   "lastmod": "2026-12-27",
-   "links": 27,
+   "chars": 2496,
+   "hash": "1ff27f90f086",
+   "lastmod": "2026-12-28",
+   "links": 28,
    "name": "大本山總持寺の初詣と除夜の鐘（鶴見）",
    "type": "Event"
   },
@@ -4605,8 +4605,8 @@
   },
   "1heonde": {
    "added": "2026-12-28",
-   "chars": 3048,
-   "hash": "14ccdb75cf62",
+   "chars": 3052,
+   "hash": "5485e9073356",
    "lastmod": "2026-12-28",
    "links": 30,
    "name": "横浜ベイホテル東急のお正月イベント2027（元日だけ・獅子舞・お餅つき・昔あそび）",
@@ -6766,9 +6766,9 @@
   },
   "1oxnxlp": {
    "added": "2026-12-21",
-   "chars": 2921,
-   "hash": "76f2905ad7ce",
-   "lastmod": "2026-12-23",
+   "chars": 2907,
+   "hash": "dfab11d67482",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "横浜ベイクォーターのお正月（和太鼓・獅子舞・餅つき体験・豚汁のふるまい）",
    "type": "Event"
@@ -7034,10 +7034,10 @@
   },
   "1ptdeth": {
    "added": "2026-11-13",
-   "chars": 1066,
-   "hash": "7a97adfacb06",
-   "lastmod": "2026-12-24",
-   "links": 11,
+   "chars": 1144,
+   "hash": "0db666fa80cb",
+   "lastmod": "2026-12-28",
+   "links": 12,
    "name": "わっくんひろばサテライト（鶴見区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -9137,8 +9137,8 @@
   },
   "1xik2et": {
    "added": "2026-12-03",
-   "chars": 2718,
-   "hash": "991a3dc5c1ad",
+   "chars": 2694,
+   "hash": "1636eeb24bac",
    "lastmod": "2026-12-28",
    "links": 30,
    "name": "横浜マリンタワーで初日の出（2027年元日・展望フロアの早朝営業）",
@@ -10337,9 +10337,9 @@
   },
   "4fzjwl": {
    "added": "2026-12-21",
-   "chars": 2838,
-   "hash": "4803a2ff2fba",
-   "lastmod": "2026-12-27",
+   "chars": 2842,
+   "hash": "069c56c93e17",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "トレッサ横浜のお正月（野菜の宝船・干支とれおんステッカー）",
    "type": "Event"
@@ -11042,8 +11042,8 @@
   },
   "6w1gb5": {
    "added": "2026-12-12",
-   "chars": 2384,
-   "hash": "c58b8b2745a0",
+   "chars": 2360,
+   "hash": "cd8407a1a5f5",
    "lastmod": "2026-12-28",
    "links": 30,
    "name": "弘明寺（弘明寺観音）の初詣と新年初護摩",
@@ -13879,6 +13879,15 @@
    "name": "ちきゅうのにわ 港北店",
    "type": "TouristAttraction"
   },
+  "h77u0a": {
+   "added": "2026-12-28",
+   "chars": 1950,
+   "hash": "75009e4e6dae",
+   "lastmod": "2026-12-28",
+   "links": 28,
+   "name": "新春！もちつきイベント（RAKU SPA 鶴見）",
+   "type": "Event"
+  },
   "h891v3": {
    "added": "2026-11-17",
    "chars": 1453,
@@ -15614,8 +15623,8 @@
   },
   "nsdjkf": {
    "added": "2026-12-07",
-   "chars": 2374,
-   "hash": "f4f8375966a3",
+   "chars": 2356,
+   "hash": "5093b45b0ffb",
    "lastmod": "2026-12-28",
    "links": 26,
    "name": "三溪園で過ごすお正月 〜鶴翔閣公開〜（2027年）",
@@ -18885,7 +18894,7 @@
  "gakudo": {
   "ad/": {
    "chars": 1366,
-   "hash": "360997e7ace8",
+   "hash": "977cf5dfc95d",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "広告・協賛の掲載のご案内",
@@ -18893,7 +18902,7 @@
   },
   "area/": {
    "chars": 3632,
-   "hash": "4617497bc3a6",
+   "hash": "1f2643b455c2",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -19028,8 +19037,8 @@
    "type": "CollectionPage"
   },
   "area/tsurumi/": {
-   "chars": 9787,
-   "hash": "71cd2b750aa6",
+   "chars": 9788,
+   "hash": "e3dc5bb8e0c6",
    "lastmod": "2026-12-28",
    "links": 132,
    "name": "鶴見区の子連れで行ける施設・遊び場",
@@ -19813,7 +19822,7 @@
   },
   "event/": {
    "chars": 2720,
-   "hash": "1667dff1a9cf",
+   "hash": "72ed52b3dec1",
    "lastmod": "2026-12-28",
    "links": 44,
    "name": "横浜の子連れイベント一覧（月ごと・日にち順）",
@@ -19821,23 +19830,23 @@
   },
   "event/2026-12/": {
    "chars": 2334,
-   "hash": "772d261ab36d",
+   "hash": "f789f47a3ccb",
    "lastmod": "2026-12-28",
    "links": 38,
    "name": "横浜の子連れイベント 2026年12月（34件）",
    "type": "CollectionPage"
   },
   "event/2027-01/": {
-   "chars": 28196,
-   "hash": "b1c0fbcedea9",
+   "chars": 28247,
+   "hash": "45394c5f1841",
    "lastmod": "2026-12-28",
-   "links": 604,
-   "name": "横浜の子連れイベント 2027年1月（600件）",
+   "links": 605,
+   "name": "横浜の子連れイベント 2027年1月（601件）",
    "type": "CollectionPage"
   },
   "event/2027-02/": {
    "chars": 3246,
-   "hash": "90d3dc3c0c96",
+   "hash": "9784b37e00e3",
    "lastmod": "2026-12-28",
    "links": 71,
    "name": "横浜の子連れイベント 2027年2月（67件）",
@@ -19845,7 +19854,7 @@
   },
   "event/2027-03/": {
    "chars": 982,
-   "hash": "55f3f9f2a59e",
+   "hash": "754f1503635f",
    "lastmod": "2026-12-28",
    "links": 17,
    "name": "横浜の子連れイベント 2027年3月（13件）",
@@ -20005,7 +20014,7 @@
   },
   "matome/": {
    "chars": 2088,
-   "hash": "92396b552cdc",
+   "hash": "ac848e071e01",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -20060,10 +20069,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 48773,
-   "hash": "1f5f01fabc5b",
+   "chars": 48921,
+   "hash": "55a5e2b7d0ca",
    "lastmod": "2026-12-28",
-   "links": 620,
+   "links": 621,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -20076,10 +20085,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 8395,
-   "hash": "d0541922194e",
+   "chars": 8543,
+   "hash": "7adb48920faf",
    "lastmod": "2026-12-28",
-   "links": 43,
+   "links": 44,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -20212,10 +20221,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/tsurumi/": {
-   "chars": 4572,
-   "hash": "43a34768b2ec",
+   "chars": 4720,
+   "hash": "ef60d326f315",
    "lastmod": "2026-12-28",
-   "links": 31,
+   "links": 32,
    "name": "鶴見区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -20252,10 +20261,10 @@
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 18810,
-   "hash": "828bb7ae1a07",
+   "chars": 19182,
+   "hash": "5315db5a5304",
    "lastmod": "2026-12-28",
-   "links": 73,
+   "links": 74,
    "name": "今週末（2027年1月1日(金・祝)〜3日(日)　お正月）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -22113,6 +22122,7 @@
   "h577yk": "48a7ab65ed70",
   "h5y5ts": "e7bdfcf3b0cd",
   "h71c3n": "5d619b7641a2",
+  "h77u0a": "71b5ae9020b1",
   "h891v3": "32a043d8dc4a",
   "haudxx": "dc3b2ea91158",
   "hb65ta": "273af8a795e2",
@@ -25135,10 +25145,10 @@
   },
   "12ir31d": {
    "added": "2026-12-12",
-   "chars": 1349,
-   "hash": "9b0d92015e2d",
-   "lastmod": "2026-12-27",
-   "links": 13,
+   "chars": 1396,
+   "hash": "b3a74c115473",
+   "lastmod": "2026-12-28",
+   "links": 14,
    "name": "横浜市鶴見スポーツセンター",
    "type": "SportsActivityLocation"
   },
@@ -27457,10 +27467,10 @@
   },
   "1b4i65a": {
    "added": "2026-12-24",
-   "chars": 1223,
-   "hash": "ec2996827b57",
-   "lastmod": "2026-12-27",
-   "links": 13,
+   "chars": 1270,
+   "hash": "74aab6dcc42a",
+   "lastmod": "2026-12-28",
+   "links": 14,
    "name": "鶴見市場地域ケアプラザ",
    "thin": true,
    "type": "CivicStructure"
@@ -33692,10 +33702,10 @@
   },
   "2kqrzl": {
    "added": "2026-12-05",
-   "chars": 1399,
-   "hash": "b7a717baeb37",
-   "lastmod": "2026-12-27",
-   "links": 14,
+   "chars": 1446,
+   "hash": "016c029a36fa",
+   "lastmod": "2026-12-28",
+   "links": 15,
    "name": "ヨコヤマ・ユーランド鶴見（天然温泉）",
    "type": "Place"
   },
@@ -36645,10 +36655,10 @@
   },
   "ds0caw": {
    "added": "2026-12-10",
-   "chars": 1309,
-   "hash": "3d5c75a460bc",
-   "lastmod": "2026-12-27",
-   "links": 12,
+   "chars": 1356,
+   "hash": "6ad8734e2e24",
+   "lastmod": "2026-12-28",
+   "links": 13,
    "name": "済生会横浜市東部病院（鶴見）",
    "type": "Place"
   },
@@ -38523,10 +38533,10 @@
   },
   "kuvi5f": {
    "added": "2026-12-24",
-   "chars": 1080,
-   "hash": "00dd833752b2",
-   "lastmod": "2026-12-27",
-   "links": 13,
+   "chars": 1127,
+   "hash": "59e61737ec3d",
+   "lastmod": "2026-12-28",
+   "links": 14,
    "name": "クリエイトエス・ディー 鶴見元宮店",
    "thin": true,
    "type": "Pharmacy"
@@ -40802,10 +40812,10 @@
   },
   "tb96po": {
    "added": "2026-12-24",
-   "chars": 1085,
-   "hash": "bf308e55cc23",
-   "lastmod": "2026-12-27",
-   "links": 11,
+   "chars": 1132,
+   "hash": "1ec3b3788a10",
+   "lastmod": "2026-12-28",
+   "links": 12,
    "name": "市場小学校コミュニティハウス（鶴見区）",
    "thin": true,
    "type": "CivicStructure"
@@ -41436,10 +41446,10 @@
   },
   "vvsyle": {
    "added": "2026-12-24",
-   "chars": 1438,
-   "hash": "f5146becaf61",
-   "lastmod": "2026-12-27",
-   "links": 14,
+   "chars": 1485,
+   "hash": "d0e0b123119d",
+   "lastmod": "2026-12-28",
+   "links": 15,
    "name": "ファンタジースパ おふろの国（下末吉・温浴施設）",
    "type": "Place"
   },
