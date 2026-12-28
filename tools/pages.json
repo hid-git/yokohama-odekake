@@ -1853,9 +1853,9 @@
   },
   "171n4oz": {
    "added": "2026-12-07",
-   "chars": 1983,
-   "hash": "5def733dcb35",
-   "lastmod": "2026-12-27",
+   "chars": 1989,
+   "hash": "9c16bf3cfca7",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "パパと遊ぼう〜ひつじさんになって遊ぼう（中区の子育て支援拠点 のんびりんこ）",
    "type": "Event"
@@ -3386,9 +3386,9 @@
   },
   "1cta162": {
    "added": "2026-12-17",
-   "chars": 2304,
-   "hash": "fa90904a8794",
-   "lastmod": "2026-12-27",
+   "chars": 2310,
+   "hash": "08db468fe301",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "新春人形劇まつり2027（横浜人形の家 あかいくつ劇場）",
    "type": "Event"
@@ -3872,8 +3872,8 @@
   },
   "1epu1v": {
    "added": "2026-12-14",
-   "chars": 1957,
-   "hash": "be5e9af5fd48",
+   "chars": 1980,
+   "hash": "d7c446587954",
    "lastmod": "2026-12-28",
    "links": 28,
    "name": "海の公園のどんど焼き（お団子焼き・獅子舞・シーパラシー太・白バイの展示）",
@@ -6615,9 +6615,9 @@
   },
   "1ocasyn": {
    "added": "2026-12-01",
-   "chars": 2369,
-   "hash": "0506ccdab8f2",
-   "lastmod": "2026-12-27",
+   "chars": 2375,
+   "hash": "8e2d5780f367",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "中区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
@@ -12472,6 +12472,15 @@
    "name": "新春もちつき大会（横浜駅西口・横浜ビブレ広場）",
    "type": "Event"
   },
+  "bv71x8": {
+   "added": "2026-12-28",
+   "chars": 1828,
+   "hash": "571c9f776393",
+   "lastmod": "2026-12-28",
+   "links": 29,
+   "name": "新年もちつき大会（望洋自治会・YC&ACグランド）",
+   "type": "Event"
+  },
   "bvfbj9": {
    "added": "2026-12-16",
    "chars": 2076,
@@ -12768,9 +12777,9 @@
   },
   "dappap": {
    "added": "2026-11-15",
-   "chars": 1901,
-   "hash": "de73b9cd3b96",
-   "lastmod": "2026-12-27",
+   "chars": 1912,
+   "hash": "fd7384b8af40",
+   "lastmod": "2026-12-28",
    "links": 30,
    "name": "めぐみ座のおはなし会（中図書館）",
    "type": "Event"
@@ -18912,7 +18921,7 @@
  "gakudo": {
   "ad/": {
    "chars": 1366,
-   "hash": "e4e58df9d847",
+   "hash": "c09217d38950",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "広告・協賛の掲載のご案内",
@@ -18920,7 +18929,7 @@
   },
   "area/": {
    "chars": 3632,
-   "hash": "83c2f0e16f23",
+   "hash": "a7d7c59ceca7",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -19016,7 +19025,7 @@
   },
   "area/naka/": {
    "chars": 20559,
-   "hash": "aac5d42610e1",
+   "hash": "03e9324f0473",
    "lastmod": "2026-12-28",
    "links": 241,
    "name": "中区の子連れで行ける施設・遊び場",
@@ -19840,7 +19849,7 @@
   },
   "event/": {
    "chars": 2720,
-   "hash": "5d69103bb97f",
+   "hash": "2dd147b108ac",
    "lastmod": "2026-12-28",
    "links": 44,
    "name": "横浜の子連れイベント一覧（月ごと・日にち順）",
@@ -19848,23 +19857,23 @@
   },
   "event/2026-12/": {
    "chars": 2334,
-   "hash": "b20c3354a9d2",
+   "hash": "2f1b968ab3fb",
    "lastmod": "2026-12-28",
    "links": 38,
    "name": "横浜の子連れイベント 2026年12月（34件）",
    "type": "CollectionPage"
   },
   "event/2027-01/": {
-   "chars": 28294,
-   "hash": "2ff60d46c92b",
+   "chars": 28331,
+   "hash": "6a505fd1f69c",
    "lastmod": "2026-12-28",
-   "links": 606,
-   "name": "横浜の子連れイベント 2027年1月（602件）",
+   "links": 607,
+   "name": "横浜の子連れイベント 2027年1月（603件）",
    "type": "CollectionPage"
   },
   "event/2027-02/": {
    "chars": 3287,
-   "hash": "59112118ee68",
+   "hash": "33e0e3968538",
    "lastmod": "2026-12-28",
    "links": 72,
    "name": "横浜の子連れイベント 2027年2月（68件）",
@@ -19872,7 +19881,7 @@
   },
   "event/2027-03/": {
    "chars": 982,
-   "hash": "e42e657e9145",
+   "hash": "d43342f9da45",
    "lastmod": "2026-12-28",
    "links": 17,
    "name": "横浜の子連れイベント 2027年3月（13件）",
@@ -20032,7 +20041,7 @@
   },
   "matome/": {
    "chars": 2088,
-   "hash": "934c55cb6415",
+   "hash": "6799f21cf4e0",
    "lastmod": "2026-12-28",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -20087,10 +20096,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 49172,
-   "hash": "6abcd1bcaac0",
+   "chars": 49322,
+   "hash": "c273c728926d",
    "lastmod": "2026-12-28",
-   "links": 623,
+   "links": 624,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -22047,6 +22056,7 @@
   "bpd866": "b9682dbc7fcc",
   "buqggh": "dc91488be9d6",
   "buskca": "9ebdfdd52e86",
+  "bv71x8": "17c8d5b1a5e4",
   "bvfbj9": "3c70f06e556b",
   "bwtfuo": "693e050e1fac",
   "c21njq": "5c51a79eef5b",
@@ -24807,10 +24817,10 @@
   },
   "11hk0oh": {
    "added": "2026-11-23",
-   "chars": 1073,
-   "hash": "dcfcd0e09e3c",
-   "lastmod": "2026-12-27",
-   "links": 12,
+   "chars": 1107,
+   "hash": "955ed2d4ddbc",
+   "lastmod": "2026-12-28",
+   "links": 13,
    "name": "セブン-イレブン 横浜根岸3丁目店",
    "type": "ConvenienceStore"
   },
@@ -25821,10 +25831,10 @@
   },
   "14uic51": {
    "added": "2026-11-23",
-   "chars": 1593,
-   "hash": "c320c05abaca",
-   "lastmod": "2026-12-27",
-   "links": 20,
+   "chars": 1627,
+   "hash": "c9a4c2f259fe",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "横浜山手キッズデンタルパーク（小児歯科）",
    "type": "Dentist"
   },
@@ -28515,10 +28525,10 @@
   },
   "1eytbpp": {
    "added": "2026-11-23",
-   "chars": 1316,
-   "hash": "a448e15fd895",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1350,
+   "hash": "858bdff7c1a3",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "杉本家（山手駅前・着物のお手入れ）",
    "type": "Store"
   },
@@ -32292,10 +32302,10 @@
   },
   "1tu0i12": {
    "added": "2026-11-23",
-   "chars": 1263,
-   "hash": "1544e9a6bb17",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1297,
+   "hash": "9424b2a7c1d5",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "セブン-イレブン 横浜山手駅前店",
    "thin": true,
    "type": "ConvenienceStore"
@@ -35377,10 +35387,10 @@
   },
   "8kk2m5": {
    "added": "2026-11-23",
-   "chars": 1306,
-   "hash": "9d435f0c785c",
-   "lastmod": "2026-12-27",
-   "links": 19,
+   "chars": 1340,
+   "hash": "d2bef9e53bfe",
+   "lastmod": "2026-12-28",
+   "links": 20,
    "name": "さゆり堂（山手駅前・タオルと印刷）",
    "type": "Store"
   },
@@ -36467,10 +36477,10 @@
   },
   "d5u06k": {
    "added": "2026-11-23",
-   "chars": 1257,
-   "hash": "2c364f1d5385",
-   "lastmod": "2026-12-27",
-   "links": 20,
+   "chars": 1291,
+   "hash": "2b7a8a4cb5b5",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "トップ パルケ 山手店（スーパー）",
    "thin": true,
    "type": "GroceryStore"
@@ -38136,9 +38146,9 @@
   },
   "jjq0l": {
    "added": "2026-12-27",
-   "chars": 1436,
-   "hash": "302dfe76c6e4",
-   "lastmod": "2026-12-27",
+   "chars": 1439,
+   "hash": "6c701307eba1",
+   "lastmod": "2026-12-28",
    "links": 18,
    "name": "本牧中学校コミュニティハウス",
    "thin": true,
@@ -41570,10 +41580,10 @@
   },
   "wan1jc": {
    "added": "2026-11-30",
-   "chars": 1479,
-   "hash": "41adafef03cd",
-   "lastmod": "2026-12-27",
-   "links": 20,
+   "chars": 1513,
+   "hash": "27234c302b5b",
+   "lastmod": "2026-12-28",
+   "links": 21,
    "name": "JR山手駅",
    "thin": true,
    "type": "Place"
@@ -42175,9 +42185,9 @@
   },
   "yghspw": {
    "added": "2026-11-23",
-   "chars": 1445,
-   "hash": "993b7a78f768",
-   "lastmod": "2026-12-27",
+   "chars": 1430,
+   "hash": "c3045f3e3805",
+   "lastmod": "2026-12-28",
    "links": 19,
    "name": "本牧和田地域ケアプラザ",
    "type": "CivicStructure"
