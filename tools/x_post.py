@@ -373,7 +373,7 @@ def pick_long(events, ids, today, posted_ids, st):
     return cands[0] if cands and cands[0][0] > 0 else None
 
 
-def pick_daily(events, ids, today, posted_ids, st=None):
+def pick_daily(events, ids, today, posted_ids, st=None, bonus=None):
     bases, recent = seen(events, ids, st, today) if st else (set(), set())
     cands = []
     for e in events:
@@ -397,6 +397,7 @@ def pick_daily(events, ids, today, posted_ids, st=None):
             sc += 2 if (e.get("age") or [0, 99])[-1] <= 12 else 0   # 子ども向けのものを優先
             sc += 1 if e.get("place", "").startswith("屋内") else 0
             sc += pull(e) + popular(e, ids)
+            sc += bonus(e) if bonus else 0
             sc -= 8 if big_key(e) in recent else 0     # 7日以内に紹介した会場は、ほかになければ
             cands.append((sc, random.random(), x, md, e))
             break

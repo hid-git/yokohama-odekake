@@ -12,6 +12,7 @@
 """
 import datetime as dt, json, os, shutil, subprocess, sys, tempfile
 from pathlib import Path
+import re as _re
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
@@ -25,6 +26,20 @@ FONT_R = "/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc"
 ACC = [(232, 93, 74), (58, 123, 213), (47, 158, 110), (212, 160, 23), (138, 92, 209), (224, 116, 43)]
 DURS = [2.0, 4.8, 2.8]   # ①は3.2秒だった。1回あたり約3.6秒しか見られていなかったので、場所・時間・料金を早く出す（利用者の希望、2026年12月21日から試し中）
 KEEP_DAYS = 7
+
+
+# ショートで見られやすい題材（1枚目でぱっと伝わる動物・キャラクター・作って持ち帰れるもの・見て楽しいもの）を少し上げ、
+# 説明が要る小さな実験・講座は少し下げる（12/26 シーパラの干支・光るスライム77回、馬48回に対し、12/27 の15分のミニ実験は1日で1回。利用者と見た、2026年12月28日）
+HOOK_UP = _re.compile(r"動物|ズーラシア|野毛山|金沢動物園|牧場|馬|ポニー|うさぎ|干支|水族館|シーパラ|スライム|スクイーズ|キーホルダー|作り|づくり|工作|大道芸|獅子舞|餅つき|もちつき|ショー|パフォーマンス|スケート|凧|サンタ|キャラクター")
+HOOK_DOWN = _re.compile(r"ミニ実験|実験|講座|講演|相談|説明会|教室（大人|赤ちゃん学級|おはなし会")
+
+
+def short_hook(e):
+    t = e.get("t", "")
+    sc = (3 if HOOK_UP.search(t) else 0) - (3 if HOOK_DOWN.search(t) else 0)
+    # 1〜2日だけの催しは「あしたがチャンス」が伝わるので少し上げる（何週間も続くものは急ぐ理由が弱い。ただしシーパラの干支展示（約2週間）も77回見られたので小さく。2026年12月28日）
+    sc += 1 if len(e.get("days") or []) <= 2 else 0
+    return sc
 
 
 def F(size, bold=True):
@@ -440,7 +455,7 @@ def main():
                         ds = []
                 if ds:
                     v2 = dict(v); v2["days"] = ds; only.append(v2)
-            c = X.pick_daily(only, ids, today, posted, yst)
+            c = X.pick_daily(only, ids, today, posted, yst, bonus=short_hook)
             if not c:
                 break
             e = next(v for v in events if v["t"] == c[4]["t"])
