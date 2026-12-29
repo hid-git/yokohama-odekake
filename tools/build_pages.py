@@ -760,6 +760,9 @@ def spot_page(b, area, d, spot_ids, track_url):
     near = [x for x in d["baby"].get(area, []) if x["n"] != b["n"]]
     # 同じエリアの表は、この施設から近い順に10か所まで（エリア全部を並べると、どのページの終わりも同じ長い表になるため。2026年12月13日）
     _g = sx.get("geo")
+    if _g and area == "other":
+        # 「そのほかの地域」の施設（病院など）は、エリアを問わず近くの施設から探す（法事の施設は除く。2026年12月30日、点検で近くの表が出ていなかったため）
+        near = [x for a2, xs in d["baby"].items() if a2 != "hoji" for x in xs if x["n"] != b["n"]]
     if _g:
         import math
         def _km(x):
@@ -964,7 +967,7 @@ def en_links(d, spots, spot_ids):
             '<a href="/matome/weekend/" hreflang="ja">This weekend</a> <span class="jp">JP</span></p>'
             + ('<p class="jahubs">Nursing rooms &amp; diaper changing by area (JP): ' + " · ".join(f'<a href="/spot/area/{k}/" hreflang="ja">{v}</a>' for k, v in EN_SPOT_AREAS if k in SPOT_AREA_PAGES) + '</p>'))
     block = ('<!--JA:START--><section id="ja-pages">' + hubs + '<details class="fold"><summary><h2 class="fsum">More details (in Japanese)'
-             f'<span class="sub">{len(found)} pages by area — tap to open</span></h2></summary>'
+             f'<span class="sub">{len(found)} Japanese pages (spots &amp; events), grouped by area — tap to open</span></h2></summary>'
              '<p>Each page below (marked <span class="jp">JP</span>) is in Japanese, with the official link, access, nearby family restaurants, and nursing rooms / diaper changing within walking distance. Use your browser\'s translate feature.</p>'
              f'{items}</details></section><!--JA:END-->')
     if "<!--JA:START-->" in src:
@@ -2005,8 +2008,9 @@ def matome_pages(d, track_url):
 {sh_html}
 <div class="btns"><a class="btn main" href="/matome/rainy/">雨の日の屋内の遊び場（区ごと）</a><a class="btn" href="/area/">区ごとの施設・遊び場</a><a class="btn" href="/spot/">授乳室・おむつ替え</a><a class="btn" href="/matome/">ほかの特集</a></div>
 {note}</article>"""
-        title4 = f"横浜のキッズスペース・室内の遊び場 {tot}か所（無料・有料・区ごと）｜KidsTrip"
-        desc4 = f"横浜市内のキッズスペース・キッズコーナー・室内の遊び場{tot}か所。無料のプレイルーム・子育て支援拠点{len(ks_free)}か所、有料のキッズパーク{len(ks_paid)}か所、モールのキッズスペース、お店を区・エリア別に。"
+        n_pl = tot - len(ks_sh)  # 題名の数は施設だけにして、お店は別に書く（点検で、題名の数と見出しの合計が合わないと言われたため。2026年12月30日）
+        title4 = f"横浜のキッズスペース・室内の遊び場 {n_pl}か所＋お店{len(ks_sh)}軒（無料・有料・区ごと）｜KidsTrip"
+        desc4 = f"横浜市内のキッズスペース・キッズコーナー・室内の遊び場{tot - len(ks_sh)}か所とお店{len(ks_sh)}軒。無料のプレイルーム・子育て支援拠点{len(ks_free)}か所、有料のキッズパーク{len(ks_paid)}か所、モールのキッズスペース、お店を区・エリア別に。"
         urls4 = [(f"{SITE}event/{e['id']}/", e["t"]) for e in ks_free + ks_paid] + [(f"{SITE}spot/{sids[b['n']]}/", short(b["n"])) for a in ks_sp for b, _ in ks_sp[a]]
         ld4 = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld4,
                {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": len(urls4),
