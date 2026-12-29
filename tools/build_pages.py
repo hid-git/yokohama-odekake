@@ -1384,6 +1384,22 @@ def spot_area_links(keys=None, sep="・"):
     return sep.join(f'<a href="/spot/area/{k}/">{E(SPOT_AREA_PAGES[k])}</a>' for k in ks)
 MATOME_COUNT = {}  # path → 件数（トップの「📰 特集」に出す）
 MATOME_LINKS = []  # (path, 題名)。matome_pages が埋め、index.html のページ一覧に使う
+
+def _matome_order():
+    """トップの「📰 特集」の並び。12/26〜1/11 は「お正月・休館日」を「今日」の次に出し、
+    クリスマスの特集は後ろに回す（年末年始は「今開いている所」が一番探されるため。利用者の希望、2026年12月30日）。"""
+    links = list(MATOME_LINKS)
+    md = (TODAY.month, TODAY.day)
+    if md >= (12, 26) or md <= (1, 11):
+        key = lambda c: c.split("/")[1] if "/" in c else c
+        ny = [x for x in links if key(x[0]) == "newyear"]
+        xm = [x for x in links if key(x[0]) == "christmas"]
+        rest = [x for x in links if x not in ny and x not in xm]
+        head = [x for x in rest if key(x[0]) == "today"]
+        rest = [x for x in rest if x not in head]
+        links = head + ny + rest + xm
+    return links
+
 PRICE_JA = {"free": "無料", "admission": "入園料・入館料のみ", "paid": "有料", "unknown": "料金は要確認"}
 
 
@@ -2856,7 +2872,7 @@ def main():
     # トップの「📰 特集」：まとめ記事への入口（横にスクロールする丸いボタン）
     MSHORT = {"today": "今日", "weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる", "kidsspace": "キッズスペース", "lunch": "子連れランチ", "rinyushoku": "離乳食", "omutsu": "おむつが買える所"}
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
-        f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in MATOME_LINKS) + "</ul></section>")
+        f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in _matome_order()) + "</ul></section>")
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
     # トップの構造化データの ItemList は、画面に出ている新着イベント（20件）と同じものにする
     item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れイベント（新しく載せたもの）", "numberOfItems": len(newest),
