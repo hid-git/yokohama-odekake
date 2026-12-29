@@ -2794,6 +2794,10 @@ def main():
     urls = [(SITE, today, "daily"), (SITE + "en/", man.get("_en", today), "weekly"), (SITE + "about/", "2026-11-16", "monthly"), (SITE + "privacy/", "2026-11-16", "yearly")]
     for gp, v in sorted(gk_man.items()):
         urls.append((SITE + gp, v["lastmod"], "monthly"))
+    # 英語版の専用ページ（/en/nursing-rooms/ など。tools/en_pages.py。2026年12月30日）
+    import en_pages
+    for u, lm_ in en_pages.build(ROOT):
+        urls.append((u, lm_, "weekly"))
     for kind in ("event", "spot"):
         for pid, v in sorted(new_man[kind].items()):
             if not v.get("ended") and not v.get("thin"):
