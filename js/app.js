@@ -432,7 +432,7 @@ function chkHtml(e){
   const m = /(\d{4})年(\d+)月(\d+)日/.exec(e.asof || "");
   if (!m) return "";
   const days = Math.floor((Date.now() - new Date(+m[1], m[2] - 1, +m[3])) / 864e5);
-  const old = days > (e.kind === "limited" ? 14 : 30);  // イベントは2週間、通年施設は30日を過ぎたら色を変える
+  const old = days > (e.kind === "limited" ? 21 : 60);  // イベントは21日、通年施設は60日を過ぎたら色を変える（2026年12月30日、利用者と決めた。前は14日・30日）
   return `<p class="chk${old ? " old" : ""}">✓ ${+m[2]}/${+m[3]} に公式で確認${old ? "（少し前の情報です）" : ""}</p>`;
 }
 function asofHtml(name){
@@ -597,9 +597,8 @@ function renderEvPoints(){
   const W = WEEKENDS[0], wk = EVENTS.filter(e => e.days.some(d => W.ds.includes(d)));
   const n = f => wk.filter(f).length;
   const chip = (v, label, c) => `<button type="button" class="pchip" data-flag="${v}" aria-pressed="${state.flags.has(v)}" title="${c}件">${label}</button>`;
-  box.innerHTML = `<li><span class="pi">📅</span><span>直近の週末（${esc(W.h.replace(/\s.*$/, ""))}）は <b>${wk.length}件</b>。<br>下の日にちボタンで日を選べます。</span></li>
-    <li><span class="pi">👆</span><span>よく使う条件（全期間で絞ります）<span class="pchips">${(n => n ? chip("fav", "★ お気に入り", n) : "")(EVENTS.filter(e => FAVS.has(e.id)).length)}${chip("rain", "☔ 雨でもOK", EVENTS.filter(e => e.rain === "ok").length)}${chip("free", "🆓 完全無料", EVENTS.filter(e => e.price === "free").length)}${chip("noresv", "🎟 予約なし", EVENTS.filter(e => e.resv === false).length)}</span></span></li>
-    <li><span class="pi">🍼</span><span>各カードの「くわしく」に、近くのおむつ替え・授乳室・ごはんがあります。</span></li>`;
+  box.innerHTML = `<li><span class="pi">📅</span><span>直近の週末（${esc(W.h.replace(/\s.*$/, ""))}）は <b>${wk.length}件</b>。下のボタンで日を選べます。</span></li>
+    <li><span class="pi">👆</span><span>よく使う条件（全期間で絞ります）<span class="pchips">${(n => n ? chip("fav", "★ お気に入り", n) : "")(EVENTS.filter(e => FAVS.has(e.id)).length)}${chip("rain", "☔ 雨でもOK", EVENTS.filter(e => e.rain === "ok").length)}${chip("free", "🆓 完全無料", EVENTS.filter(e => e.price === "free").length)}${chip("noresv", "🎟 予約なし", EVENTS.filter(e => e.resv === false).length)}</span></span></li>`;  // 3行目（各カードの「くわしく」に近くのおむつ替え…）は、1画面目にカードを出すため外した（2026年12月30日）
   const sel = document.getElementById("more-sel"); if (sel) { const k = state.flags.size + (state.area !== "all" ? 1 : 0); sel.textContent = k ? `（${k}個選択中）` : ""; }
 }
 document.addEventListener("click", ev => {
@@ -975,6 +974,14 @@ function applyDefaultDay(){
     b.textContent = (dnum(k) === tk ? "今日 " : "") + dlabel(k);
     const all = box.querySelector('.opt[data-v="all"]'); all.insertAdjacentElement("afterend", b);
   } else if (dnum(k) === tk && !/今日/.test(b.textContent)) b.textContent = "今日 " + b.textContent;
+  // 次にイベントがある日もボタンがない平日（年末の12/31など）なら、そのボタンも隣に足す（2026年12月30日、利用者の希望）
+  const k2 = [...seen].filter(d => dnum(d) > dnum(k)).sort((a, b) => dnum(a) - dnum(b))[0];
+  if (k2 && !box.querySelector(`.opt[data-v="${CSS.escape(k2)}"]`)) {
+    const t2 = new Date(t.getFullYear(), t.getMonth(), t.getDate() + 1), tk2 = t2.getFullYear() * 10000 + (t2.getMonth() + 1) * 100 + t2.getDate();
+    const b2 = document.createElement("button"); b2.className = "opt"; b2.dataset.v = k2; b2.id = "f-day-next";
+    b2.textContent = (dnum(k2) === tk2 ? "明日 " : "") + dlabel(k2);
+    b.insertAdjacentElement("afterend", b2);
+  }
   state.day = k; state.dayAuto = true;  // 自動で選んだ日は「前回の条件」として保存しない
   box.querySelectorAll(".opt").forEach(o => o.setAttribute("aria-pressed", String(o === b)));
 }
@@ -1769,7 +1776,7 @@ function mwListHtml(){
 // カードの「くわしく見る」を開いた回数（どのイベントが気になられたか）
 document.addEventListener("toggle", ev => { const d = ev.target; if (d && d.classList && d.classList.contains("evmore") && d.open) { const c = d.closest(".card"); track("card_open", "くわしく見る", c ? c.dataset.ev : ""); } }, true);
 
-// 日にちボタン：「すべて」の隣に月のボタンを並べ、押した月の日にちだけ下に出す（はじめは最初の月）
+// 日にちボタン：「すべて」の隣に月のボタンを並べ、押した月の日にちだけ下に出す（はじめはたたむ）
 (function(){
   const box = document.querySelector('.opts[data-key="day"]'); if (!box) return;
   const rows = [...box.querySelectorAll(".mrow")]; if (!rows.length) return;
@@ -1786,7 +1793,8 @@ document.addEventListener("toggle", ev => { const d = ev.target; if (d && d.clas
   tabs.forEach((t, i) => t.addEventListener("click", () => { show(t.getAttribute("aria-expanded") === "true" ? -1 : i); }));
   box.addEventListener("click", () => setTimeout(mark, 0));
   const sel = rows.findIndex(r => r.querySelector('.opt[aria-pressed="true"]'));
-  show(sel >= 0 ? sel : 0); mark();
+  show(sel);  // 選ばれた日がない（「今日」だけ・すべて）ときは月をたたんでおく（1画面目にカードを出すため。2026年12月30日、利用者と決めた。前ははじめの月を開いていた）
+  mark();
 })();
 
 // ---- 🍙 食事の目安（月齢・年齢を選ぶと、その時期の目安・注意と、合うお店・施設を出す。選んだ年齢はこの端末に保存） ----

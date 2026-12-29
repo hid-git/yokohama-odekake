@@ -116,9 +116,9 @@
   },
   "10h2v7j": {
    "added": "2026-12-27",
-   "chars": 1969,
-   "hash": "3031d7036a6d",
-   "lastmod": "2026-12-29",
+   "chars": 1955,
+   "hash": "67b70a46296a",
+   "lastmod": "2026-12-30",
    "links": 27,
    "name": "えほんの日（ちゅーりっぷカフェ・港南区）",
    "type": "Event"
@@ -196,6 +196,7 @@
   "10p47f2": {
    "added": "2026-12-18",
    "chars": 2211,
+   "ended": true,
    "hash": "d2d467715221",
    "lastmod": "2026-12-30",
    "links": 25,
@@ -268,9 +269,9 @@
   },
   "111k4q4": {
    "added": "2026-12-14",
-   "chars": 2104,
-   "hash": "453f79ad8d47",
-   "lastmod": "2026-12-29",
+   "chars": 2108,
+   "hash": "795e8d391513",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "菊名神社の初詣（2027年）",
    "type": "Event"
@@ -419,9 +420,9 @@
   },
   "11j3jlx": {
    "added": "2026-12-16",
-   "chars": 1582,
-   "hash": "063fa0952f27",
-   "lastmod": "2026-12-29",
+   "chars": 1584,
+   "hash": "d870500043e6",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "けん玉教室（大正地区センター）",
    "type": "Event"
@@ -1104,9 +1105,9 @@
   },
   "143i0w4": {
    "added": "2026-12-07",
-   "chars": 1728,
-   "hash": "2f8233d33367",
-   "lastmod": "2026-12-28",
+   "chars": 1739,
+   "hash": "8515bc328b06",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "英語で親子おはなし会（今井地区センター）",
    "type": "Event"
@@ -1342,8 +1343,9 @@
   "14yujdq": {
    "added": "2026-11-17",
    "chars": 3194,
+   "ended": true,
    "hash": "49e275612499",
-   "lastmod": "2026-12-29",
+   "lastmod": "2026-12-30",
    "links": 24,
    "name": "すすめ！ぼくらのアンパンマンごう！（アンパンマンこどもミュージアムの冬のステージ）",
    "type": "TouristAttraction"
@@ -1619,9 +1621,9 @@
   },
   "16bi5ff": {
    "added": "2026-12-17",
-   "chars": 2277,
-   "hash": "4174f0842562",
-   "lastmod": "2026-12-26",
+   "chars": 2272,
+   "hash": "efe09c166286",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "【つくってみよう】ミニだるまの絵付け（横浜人形の家）",
    "type": "Event"
@@ -1724,9 +1726,9 @@
   },
   "16n9ju1": {
    "added": "2026-12-19",
-   "chars": 2768,
-   "hash": "93ee0cb257b8",
-   "lastmod": "2026-12-28",
+   "chars": 2763,
+   "hash": "cc9337395465",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "ハーフバースデー・1歳バースデーパーティ（トイザらス・ベビーザらス 港北ニュータウン店）",
    "type": "Event"
@@ -1872,9 +1874,9 @@
   },
   "1727p0x": {
    "added": "2026-12-12",
-   "chars": 2089,
-   "hash": "626b33eafae1",
-   "lastmod": "2026-12-29",
+   "chars": 2097,
+   "hash": "f104fa509fa3",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "2027 弘明寺 初詣マルシェ（三が日の屋台）",
    "type": "Event"
@@ -1949,9 +1951,9 @@
   },
   "17ao3b8": {
    "added": "2026-12-07",
-   "chars": 1755,
-   "hash": "9476ea20ad2f",
-   "lastmod": "2026-12-28",
+   "chars": 1750,
+   "hash": "288cd6d8b7f6",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "赤ちゃんとスキンシップ（上矢部地区センター）",
    "type": "Event"
@@ -2051,18 +2053,18 @@
   },
   "17iqovk": {
    "added": "2026-12-13",
-   "chars": 2593,
-   "hash": "e5fb9c4fc8ee",
-   "lastmod": "2026-12-28",
+   "chars": 2588,
+   "hash": "b64885af41ef",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "はじめてのバレエ（うさぎの会・ミズキーホール）",
    "type": "Event"
   },
   "17iz3cs": {
    "added": "2026-12-13",
-   "chars": 2998,
-   "hash": "e73cf2cd46c5",
-   "lastmod": "2026-12-28",
+   "chars": 2980,
+   "hash": "ed4085f8640a",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "京急百貨店・ウィング上大岡の新春「寿獅子舞い」（寺前囃子保存会）",
    "type": "Event"
@@ -2097,9 +2099,9 @@
   },
   "17pfm5x": {
    "added": "2026-12-24",
-   "chars": 2571,
-   "hash": "bebaaac0f2b4",
-   "lastmod": "2026-12-29",
+   "chars": 2560,
+   "hash": "91b3836c2a10",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "年初めの運試し 1000本引き抽選会（ららぽーと横浜）",
    "type": "Event"
@@ -2410,9 +2412,9 @@
   },
   "18xhipc": {
    "added": "2026-12-07",
-   "chars": 1689,
-   "hash": "21bad65091a0",
-   "lastmod": "2026-12-29",
+   "chars": 1684,
+   "hash": "3dc8ff88e1f0",
+   "lastmod": "2026-12-30",
    "links": 27,
    "name": "交流保育「新年の集い」（原宿保育園）",
    "type": "Event"
@@ -2501,9 +2503,9 @@
   },
   "1997z2t": {
    "added": "2026-12-07",
-   "chars": 2757,
-   "hash": "9f98ea9cb0b2",
-   "lastmod": "2026-12-28",
+   "chars": 2752,
+   "hash": "8ccdb91f1e6c",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "子育て支援者会場「あいちゃんひろば」（都筑区役所1階）",
    "type": "Event"
@@ -2593,9 +2595,9 @@
   },
   "19oag5y": {
    "added": "2026-12-21",
-   "chars": 2548,
-   "hash": "f1353928dd3a",
-   "lastmod": "2026-12-29",
+   "chars": 2552,
+   "hash": "bc4630c974ae",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "獅子舞の練り歩き（トレッサ横浜・元日）",
    "type": "Event"
@@ -2828,9 +2830,9 @@
   },
   "1ae73lb": {
    "added": "2026-11-12",
-   "chars": 3337,
-   "hash": "ca579b2f02d3",
-   "lastmod": "2026-12-29",
+   "chars": 3327,
+   "hash": "03411654c679",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "Winter Wonder Park Yokohama 2026-27（山下公園のスケートリンク）",
    "type": "Event"
@@ -3181,7 +3183,7 @@
   "1bwbhbq": {
    "added": "2026-12-21",
    "chars": 2407,
-   "hash": "0c4b100eee8f",
+   "hash": "a3fd1422d3f4",
    "lastmod": "2026-12-30",
    "links": 23,
    "name": "千本引き（トレッサ横浜・年末の運だめし）",
@@ -3444,10 +3446,10 @@
   },
   "1d0kq6j": {
    "added": "2026-12-12",
-   "chars": 2819,
-   "hash": "ec0585137b19",
-   "lastmod": "2026-12-28",
-   "links": 26,
+   "chars": 2782,
+   "hash": "8d5a16c9b242",
+   "lastmod": "2026-12-30",
+   "links": 25,
    "name": "横浜成田山（野毛のお不動さま）の初詣と大火焚",
    "type": "Event"
   },
@@ -3575,9 +3577,9 @@
   },
   "1dfb3y5": {
    "added": "2026-12-07",
-   "chars": 1753,
-   "hash": "dea777d111de",
-   "lastmod": "2026-12-23",
+   "chars": 1767,
+   "hash": "71ec7f50c550",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "雲のひろばであそぼう！（横浜きりん学園・栄区庄戸）",
    "type": "Event"
@@ -3623,9 +3625,9 @@
   },
   "1dmhz3j": {
    "added": "2026-12-14",
-   "chars": 2286,
-   "hash": "4ed8cc731f52",
-   "lastmod": "2026-12-28",
+   "chars": 2284,
+   "hash": "b21555dd3868",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "神明社（保土ケ谷総鎮守）の初詣（2027年・先着2027名に長寿箸）",
    "type": "Event"
@@ -3669,9 +3671,9 @@
   },
   "1duxkp4": {
    "added": "2026-11-30",
-   "chars": 2425,
-   "hash": "a5029fd80f74",
-   "lastmod": "2026-12-28",
+   "chars": 2414,
+   "hash": "609c8b765834",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "都筑太鼓 新春初打ち（たまプラーザ テラス）",
    "type": "Event"
@@ -3763,9 +3765,9 @@
   },
   "1eaa2in": {
    "added": "2026-12-12",
-   "chars": 2496,
-   "hash": "1ff27f90f086",
-   "lastmod": "2026-12-29",
+   "chars": 2477,
+   "hash": "6545e24c4fcf",
+   "lastmod": "2026-12-30",
    "links": 28,
    "name": "大本山總持寺の初詣と除夜の鐘（鶴見）",
    "type": "Event"
@@ -3781,9 +3783,9 @@
   },
   "1eefcmb": {
    "added": "2026-11-17",
-   "chars": 1899,
-   "hash": "d0667fd23153",
-   "lastmod": "2026-12-28",
+   "chars": 1890,
+   "hash": "354774ed6066",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "金沢はれはれプレイパーク（金沢区）",
    "type": "Event"
@@ -3838,9 +3840,9 @@
   },
   "1ekuw0h": {
    "added": "2026-12-06",
-   "chars": 2462,
-   "hash": "d03c18085112",
-   "lastmod": "2026-12-28",
+   "chars": 2457,
+   "hash": "2c9c4a238c88",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "不動原公園であそぼう（都筑区・ポポラサテライトの外あそび）",
    "type": "Event"
@@ -3932,10 +3934,10 @@
   },
   "1evnz5y": {
    "added": "2026-11-28",
-   "chars": 3306,
-   "hash": "44b2d960080f",
+   "chars": 3275,
+   "hash": "54691b39e945",
    "lastmod": "2026-12-30",
-   "links": 25,
+   "links": 24,
    "name": "シーバス ヨルノヨクルーズ（夜の港の光を船から）",
    "type": "Event"
   },
@@ -3961,10 +3963,10 @@
   },
   "1ey2rbz": {
    "added": "2026-12-17",
-   "chars": 2284,
-   "hash": "fc37779accaa",
-   "lastmod": "2026-12-29",
-   "links": 26,
+   "chars": 2247,
+   "hash": "32270eb76ebb",
+   "lastmod": "2026-12-30",
+   "links": 25,
    "name": "大吉！BASEGATEみくじ（BASEGATE横浜関内・はずれなしのガチャ）",
    "type": "Event"
   },
@@ -4644,18 +4646,18 @@
   },
   "1heonde": {
    "added": "2026-12-28",
-   "chars": 3055,
-   "hash": "b3158e1d35d5",
-   "lastmod": "2026-12-29",
+   "chars": 3041,
+   "hash": "9f84e5a265cd",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "横浜ベイホテル東急のお正月イベント2027（元日だけ・獅子舞・お餅つき・昔あそび）",
    "type": "Event"
   },
   "1hgrj08": {
    "added": "2026-12-27",
-   "chars": 1855,
-   "hash": "d0c12f8be9ff",
-   "lastmod": "2026-12-28",
+   "chars": 1852,
+   "hash": "de7a9aa9a51b",
+   "lastmod": "2026-12-30",
    "links": 22,
    "name": "宮ノ前テラスのお正月（ぜんざい・わたあめ・おみくじ付き駄菓子）",
    "type": "Event"
@@ -4855,9 +4857,9 @@
   },
   "1i0zit5": {
    "added": "2026-12-01",
-   "chars": 1772,
-   "hash": "7c8d263269be",
-   "lastmod": "2026-12-28",
+   "chars": 1761,
+   "hash": "f3c7010fa8b3",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "南区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
@@ -4884,9 +4886,9 @@
   },
   "1i645tt": {
    "added": "2026-12-16",
-   "chars": 2007,
-   "hash": "481d3719b12d",
-   "lastmod": "2026-12-28",
+   "chars": 1998,
+   "hash": "e1d2239b7687",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "おうちプラネタリウム＆光る缶バッジ（宇宙科学館）",
    "type": "Event"
@@ -4988,9 +4990,9 @@
   },
   "1if88pe": {
    "added": "2026-12-11",
-   "chars": 1788,
-   "hash": "b2343e390dae",
-   "lastmod": "2026-12-27",
+   "chars": 1802,
+   "hash": "b6881b6fdb29",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "昔ながらのお正月あそび（桂山公園こどもログハウス「ロッキー」）",
    "type": "Event"
@@ -5139,10 +5141,10 @@
   },
   "1ivz1h3": {
    "added": "2026-11-12",
-   "chars": 2971,
-   "hash": "a3c86386d5e0",
+   "chars": 2934,
+   "hash": "46d124bbc897",
    "lastmod": "2026-12-30",
-   "links": 25,
+   "links": 24,
    "name": "ヨルノヨ YOKOHAMA NIGHT FLOWERS 2026（夜景の光と音の演出）",
    "type": "Event"
   },
@@ -5207,9 +5209,9 @@
   },
   "1j59d59": {
    "added": "2026-12-07",
-   "chars": 1892,
-   "hash": "ca7887d1b566",
-   "lastmod": "2026-12-28",
+   "chars": 1890,
+   "hash": "ae905cadb225",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "冬休み親子陶芸体験（横浜市陶芸センター）",
    "type": "Event"
@@ -5349,9 +5351,9 @@
   },
   "1jlbir5": {
    "added": "2026-12-20",
-   "chars": 2829,
-   "hash": "3d85ba921586",
-   "lastmod": "2026-12-28",
+   "chars": 2847,
+   "hash": "790aee566c1b",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "あそラボ「高崎だるまの絵付け体験」（シァル桜木町）",
    "type": "Event"
@@ -5501,9 +5503,9 @@
   },
   "1k4i45s": {
    "added": "2026-12-28",
-   "chars": 2595,
-   "hash": "bd5056f1769e",
-   "lastmod": "2026-12-28",
+   "chars": 2590,
+   "hash": "ebee57c13d42",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "てあそびうた＆お誕生日会＆パネルシアター（ノースポート・モール のすぽひろば）",
    "type": "Event"
@@ -5708,9 +5710,9 @@
   },
   "1l386e4": {
    "added": "2026-12-27",
-   "chars": 1864,
-   "hash": "48e6476dfeff",
-   "lastmod": "2026-12-27",
+   "chars": 1856,
+   "hash": "f95f15452396",
+   "lastmod": "2026-12-30",
    "links": 24,
    "name": "すくすくとよだ（豊田地区センターのプレイルームの特別な日）",
    "type": "Event"
@@ -5784,9 +5786,9 @@
   },
   "1lcs0ht": {
    "added": "2026-12-20",
-   "chars": 1869,
-   "hash": "dc69fafbf30b",
-   "lastmod": "2026-12-27",
+   "chars": 1860,
+   "hash": "7b8198ee4639",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "ののはな教室「はじめての野鳥ウォッチング」（金沢動物園）",
    "type": "Event"
@@ -5899,9 +5901,9 @@
   },
   "1lvhwnw": {
    "added": "2026-11-16",
-   "chars": 1878,
-   "hash": "780fd152d6e5",
-   "lastmod": "2026-12-28",
+   "chars": 1869,
+   "hash": "72900376adca",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "こどもの国 ビジターセンター「みにおはなし会」",
    "type": "Event"
@@ -5955,8 +5957,8 @@
   "1m90bdt": {
    "added": "2026-12-23",
    "chars": 2162,
-   "hash": "c4abfe19437a",
-   "lastmod": "2026-12-23",
+   "hash": "4ff953a2faa4",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "お正月遊び（港南台北公園こどもログハウス・羽根つき・こま回し・プラ板）",
    "type": "Event"
@@ -6096,9 +6098,9 @@
   },
   "1mp2mq5": {
    "added": "2026-12-09",
-   "chars": 1893,
-   "hash": "268f48f36076",
-   "lastmod": "2026-12-28",
+   "chars": 1907,
+   "hash": "b6507874403e",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "キッズぽこぽこひろば（上笹下地域ケアプラザ）",
    "type": "Event"
@@ -6263,9 +6265,9 @@
   },
   "1n5vv7m": {
    "added": "2026-11-28",
-   "chars": 1741,
-   "hash": "a520ba682737",
-   "lastmod": "2026-12-27",
+   "chars": 1733,
+   "hash": "3f66191a089b",
+   "lastmod": "2026-12-30",
    "links": 27,
    "name": "紙芝居の会（栄図書館）",
    "type": "Event"
@@ -6588,10 +6590,10 @@
   },
   "1o85ooh": {
    "added": "2026-12-12",
-   "chars": 1560,
-   "hash": "b43963761126",
-   "lastmod": "2026-12-29",
-   "links": 11,
+   "chars": 1482,
+   "hash": "f9447b66a12a",
+   "lastmod": "2026-12-30",
+   "links": 10,
    "name": "八景島シーパラダイスのお正月（干支「未」の展示・うおみくじ）",
    "type": "TouristAttraction"
   },
@@ -6712,10 +6714,10 @@
   },
   "1ojcaa9": {
    "added": "2026-12-12",
-   "chars": 3122,
-   "hash": "cd1f64279cc1",
-   "lastmod": "2026-12-27",
-   "links": 24,
+   "chars": 3085,
+   "hash": "a0582d56af0f",
+   "lastmod": "2026-12-30",
+   "links": 23,
    "name": "2026〜2027カウントダウンクルーズ（リザーブドクルーズ・ぷかりさん橋発）",
    "type": "Event"
   },
@@ -6758,9 +6760,9 @@
   },
   "1orxqws": {
    "added": "2026-12-07",
-   "chars": 2013,
-   "hash": "192bf7601d3f",
-   "lastmod": "2026-12-27",
+   "chars": 2025,
+   "hash": "69dd86b25c6b",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "かながわこどもひろば おはなし会（あーすぷらざ・毎週木曜）",
    "type": "Event"
@@ -7413,9 +7415,9 @@
   },
   "1qrfhpy": {
    "added": "2026-12-02",
-   "chars": 2760,
-   "hash": "e58679a64423",
-   "lastmod": "2026-12-28",
+   "chars": 2755,
+   "hash": "830b54724012",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "赤ちゃん学級（中区・0歳の赤ちゃんと保護者）",
    "type": "Event"
@@ -7881,9 +7883,9 @@
   },
   "1sj8dbh": {
    "added": "2026-12-18",
-   "chars": 2044,
-   "hash": "961553fcba7c",
-   "lastmod": "2026-12-28",
+   "chars": 2058,
+   "hash": "e33d44cb9b7e",
+   "lastmod": "2026-12-30",
    "links": 27,
    "name": "栄おもちゃ病院（SAKAESTA・本郷地区センター）",
    "type": "Event"
@@ -8087,10 +8089,10 @@
   },
   "1t3fmrz": {
    "added": "2026-11-12",
-   "chars": 2035,
-   "hash": "5bc7d0a99020",
+   "chars": 1998,
+   "hash": "bf542a8d99e7",
    "lastmod": "2026-12-30",
-   "links": 25,
+   "links": 24,
    "name": "こどもの国 お正月クイズラリー＆ジャンボ鏡もち",
    "type": "Event"
   },
@@ -8237,9 +8239,9 @@
   },
   "1tjylgz": {
    "added": "2026-12-07",
-   "chars": 2151,
-   "hash": "b68d9f83731e",
-   "lastmod": "2026-12-28",
+   "chars": 2136,
+   "hash": "b18d27c03aec",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "親子ふれあい体操 第3期（富岡並木地区センター・全5回）",
    "type": "Event"
@@ -8265,9 +8267,9 @@
   },
   "1tlf6ph": {
    "added": "2026-12-27",
-   "chars": 2865,
-   "hash": "d230591ad611",
-   "lastmod": "2026-12-28",
+   "chars": 2860,
+   "hash": "c857482087a5",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "赤ちゃん保健室（ノースポート・モール のすぽっと ママパパ学校・助産師さんに相談）",
    "type": "Event"
@@ -8461,10 +8463,10 @@
   },
   "1ubfhez": {
    "added": "2026-11-12",
-   "chars": 2093,
-   "hash": "64026388ecbf",
+   "chars": 2056,
+   "hash": "590bb402e556",
    "lastmod": "2026-12-30",
-   "links": 25,
+   "links": 24,
    "name": "こどもの国 アイススケート（屋外リンク）",
    "type": "Event"
   },
@@ -8574,10 +8576,10 @@
   },
   "1uvv7su": {
    "added": "2026-12-03",
-   "chars": 1669,
-   "hash": "998d29dc156a",
-   "lastmod": "2026-12-29",
-   "links": 11,
+   "chars": 1598,
+   "hash": "2329d507a702",
+   "lastmod": "2026-12-30",
+   "links": 10,
    "name": "シロイルカ水中パフォーマンス（八景島シーパラダイス・平日だけ）",
    "type": "TouristAttraction"
   },
@@ -8651,10 +8653,10 @@
   },
   "1ve897q": {
    "added": "2026-12-12",
-   "chars": 2901,
-   "hash": "0f6c6c59e3bf",
-   "lastmod": "2026-12-29",
-   "links": 26,
+   "chars": 2864,
+   "hash": "df7b0bb046b6",
+   "lastmod": "2026-12-30",
+   "links": 25,
    "name": "伊勢山皇大神宮の初詣（2027年・元日は夜通しお参りできる）",
    "type": "Event"
   },
@@ -8795,9 +8797,9 @@
   },
   "1w5nood": {
    "added": "2026-12-14",
-   "chars": 2277,
-   "hash": "f119424d2f6c",
-   "lastmod": "2026-12-28",
+   "chars": 2263,
+   "hash": "166b2d1c803b",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "王子神社（長津田）の初詣（2027年）",
    "type": "Event"
@@ -8813,9 +8815,9 @@
   },
   "1w9sop": {
    "added": "2026-11-30",
-   "chars": 2397,
-   "hash": "5d777877c765",
-   "lastmod": "2026-12-28",
+   "chars": 2388,
+   "hash": "061a4f007614",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "獅子舞披露（たまプラーザ テラス）",
    "type": "Event"
@@ -9075,9 +9077,9 @@
   },
   "1x9zdq4": {
    "added": "2026-12-01",
-   "chars": 1954,
-   "hash": "98fd8157f94c",
-   "lastmod": "2026-12-27",
+   "chars": 1946,
+   "hash": "82a8b4dcf764",
+   "lastmod": "2026-12-30",
    "links": 27,
    "name": "栄区消防出初式（令和9年・一斉放水・車両展示）",
    "type": "Event"
@@ -9187,9 +9189,9 @@
   },
   "1xik2et": {
    "added": "2026-12-03",
-   "chars": 2704,
-   "hash": "77d77795e79b",
-   "lastmod": "2026-12-29",
+   "chars": 2712,
+   "hash": "3c8c247b3f7b",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "横浜マリンタワーで初日の出（2027年元日・展望フロアの早朝営業）",
    "type": "Event"
@@ -9396,10 +9398,10 @@
   },
   "1yjjx6r": {
    "added": "2026-12-13",
-   "chars": 1822,
-   "hash": "56ad478dbe1b",
-   "lastmod": "2026-12-29",
-   "links": 11,
+   "chars": 1751,
+   "hash": "fb5eb19a8544",
+   "lastmod": "2026-12-30",
+   "links": 10,
    "name": "シーパラキッズランド（八景島シーパラダイスの屋内キッズパーク・0〜9歳）",
    "type": "TouristAttraction"
   },
@@ -9911,9 +9913,9 @@
   },
   "2zkry1": {
    "added": "2026-12-13",
-   "chars": 2830,
-   "hash": "c1151589b179",
-   "lastmod": "2026-12-28",
+   "chars": 2819,
+   "hash": "63162db955c7",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "高崎だるま絵付け体験（ノースポート・モール）",
    "type": "Event"
@@ -9958,9 +9960,9 @@
   },
   "35xuhr": {
    "added": "2026-12-19",
-   "chars": 2841,
-   "hash": "5ed365362347",
-   "lastmod": "2026-12-28",
+   "chars": 2836,
+   "hash": "5f656a004eb7",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "ハーフバースデー・1歳バースデーパーティ（トイザらス・ベビーザらス トレッサ横浜店）",
    "type": "Event"
@@ -10147,9 +10149,9 @@
   },
   "3oh5y4": {
    "added": "2026-11-12",
-   "chars": 3281,
-   "hash": "1c1aa29bc86e",
-   "lastmod": "2026-12-29",
+   "chars": 3270,
+   "hash": "b7daefa9616e",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "トーマスと出会う、ウィンターホリデー（原鉄道模型博物館）",
    "type": "Event"
@@ -10388,9 +10390,9 @@
   },
   "4fzjwl": {
    "added": "2026-12-21",
-   "chars": 2859,
-   "hash": "315590a99842",
-   "lastmod": "2026-12-29",
+   "chars": 2863,
+   "hash": "b8199555080e",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "トレッサ横浜のお正月（野菜の宝船・干支とれおんステッカー）",
    "type": "Event"
@@ -10434,10 +10436,10 @@
   },
   "4i4aa4": {
    "added": "2026-12-18",
-   "chars": 1913,
-   "hash": "aa1cea2d5466",
-   "lastmod": "2026-12-27",
-   "links": 21,
+   "chars": 1867,
+   "hash": "069a5682c1c4",
+   "lastmod": "2026-12-30",
+   "links": 20,
    "name": "みんなでバードウォッチング・ガイドウォーク「季節の森を歩こう」（横浜自然観察の森）",
    "type": "Event"
   },
@@ -10453,9 +10455,9 @@
   },
   "4nahhf": {
    "added": "2026-12-21",
-   "chars": 2383,
-   "hash": "69ffc0963ebf",
-   "lastmod": "2026-12-29",
+   "chars": 2372,
+   "hash": "57a37f2da971",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "新春 獅子舞（ららぽーと横浜）",
    "type": "Event"
@@ -10593,18 +10595,18 @@
   },
   "5ctfuy": {
    "added": "2026-12-07",
-   "chars": 1614,
-   "hash": "2f3048993dd2",
-   "lastmod": "2026-12-27",
+   "chars": 1616,
+   "hash": "8e0dc2269940",
+   "lastmod": "2026-12-30",
    "links": 24,
    "name": "イングリッシュ英語ひろば（舞岡地区センター）",
    "type": "Event"
   },
   "5gx1mi": {
    "added": "2026-12-21",
-   "chars": 2010,
-   "hash": "b3bd718f72c5",
-   "lastmod": "2026-12-29",
+   "chars": 2001,
+   "hash": "73446b89f341",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "光の体験展示（宇宙科学館・太陽系パターゴルフと光るおえかき）",
    "type": "Event"
@@ -10865,18 +10867,18 @@
   },
   "65mqof": {
    "added": "2026-12-14",
-   "chars": 2486,
-   "hash": "75c5082e1b4a",
-   "lastmod": "2026-12-28",
+   "chars": 2457,
+   "hash": "fb3b0a477553",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "横浜金澤七福神めぐり（元日〜1/8の御開帳・1/9は八景島がゴールの1DAYスタンプラリー）",
    "type": "Event"
   },
   "668v3l": {
    "added": "2026-12-07",
-   "chars": 1593,
-   "hash": "3166f95d4c08",
-   "lastmod": "2026-12-28",
+   "chars": 1607,
+   "hash": "fd3409212209",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "多目的ホール開放デー（屏風ヶ浦地域ケアプラザ）",
    "type": "Event"
@@ -10957,9 +10959,9 @@
   },
   "6hmcvt": {
    "added": "2026-11-12",
-   "chars": 1851,
-   "hash": "effa6461f4d7",
-   "lastmod": "2026-12-28",
+   "chars": 1842,
+   "hash": "522034ca288a",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "ふりこのカーテン（宇宙科学館）",
    "type": "Event"
@@ -11039,18 +11041,18 @@
   },
   "6oyugl": {
    "added": "2026-12-07",
-   "chars": 1973,
-   "hash": "9f4f58596c30",
-   "lastmod": "2026-12-27",
+   "chars": 1959,
+   "hash": "b3832850fd65",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "あーすぷらざ 冬休み子ども上映（1月：『ビッケ』『KUBO/クボ 二本の弦の秘密』『ムーミン谷の冬』）",
    "type": "Event"
   },
   "6q3m11": {
    "added": "2026-12-16",
-   "chars": 2054,
-   "hash": "612583607cf6",
-   "lastmod": "2026-12-29",
+   "chars": 2045,
+   "hash": "f33af6f1f359",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "光る砂のスノードーム作り（宇宙科学館）",
    "type": "Event"
@@ -11093,9 +11095,9 @@
   },
   "6w1gb5": {
    "added": "2026-12-12",
-   "chars": 2377,
-   "hash": "8ec901d151a0",
-   "lastmod": "2026-12-29",
+   "chars": 2385,
+   "hash": "0e49a15e313c",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "弘明寺（弘明寺観音）の初詣と新年初護摩",
    "type": "Event"
@@ -11161,8 +11163,8 @@
   },
   "70qhqy": {
    "added": "2026-12-27",
-   "chars": 1866,
-   "hash": "b9df25a56175",
+   "chars": 1854,
+   "hash": "d3c9dbf75b45",
    "lastmod": "2026-12-30",
    "links": 22,
    "name": "願いを込めてつくるくつ下トムテ（宮ノ前テラス 冬休みワークショップ）",
@@ -11189,9 +11191,9 @@
   },
   "748prg": {
    "added": "2026-12-28",
-   "chars": 1865,
-   "hash": "b72486916c16",
-   "lastmod": "2026-12-29",
+   "chars": 1854,
+   "hash": "e8426ff7e067",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "新春書初め教室（南スポーツセンター・小学3〜6年生）",
    "type": "Event"
@@ -11587,9 +11589,9 @@
   },
   "8poqlh": {
    "added": "2026-12-27",
-   "chars": 2232,
-   "hash": "14ff54e5868a",
-   "lastmod": "2026-12-28",
+   "chars": 2218,
+   "hash": "92ae0e092b37",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "新年こども会（丸山台保育園・獅子舞とお正月あそび）",
    "type": "Event"
@@ -11655,9 +11657,9 @@
   },
   "946agp": {
    "added": "2026-12-28",
-   "chars": 1943,
-   "hash": "f2ecc9bc73cd",
-   "lastmod": "2026-12-29",
+   "chars": 1934,
+   "hash": "55889243957b",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "町っ子囃子とお正月の獅子舞（弘明寺かんのん通り商店街・観音橋）",
    "type": "Event"
@@ -12036,9 +12038,9 @@
   },
   "adgpgi": {
    "added": "2026-11-12",
-   "chars": 1740,
-   "hash": "c1dabaaf8c21",
-   "lastmod": "2026-12-28",
+   "chars": 1729,
+   "hash": "68b08627d8a1",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "こどもの国 ジャンボカルタとり大会",
    "type": "Event"
@@ -12347,9 +12349,9 @@
   },
   "bdoype": {
    "added": "2026-11-24",
-   "chars": 1792,
-   "hash": "2ad0f11fb7e5",
-   "lastmod": "2026-12-28",
+   "chars": 1783,
+   "hash": "0fbc63501570",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "金沢動物園 2027年ポスターカレンダープレゼント",
    "type": "Event"
@@ -12404,9 +12406,9 @@
   },
   "bi7qeu": {
    "added": "2026-12-28",
-   "chars": 2100,
-   "hash": "d8a7aab8bf68",
-   "lastmod": "2026-12-28",
+   "chars": 2091,
+   "hash": "05b257f977bb",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "まきばツアー（こどもの国牧場・乳しぼりと仔牛の哺乳体験）",
    "type": "Event"
@@ -12451,9 +12453,9 @@
   },
   "bo9pyp": {
    "added": "2026-12-07",
-   "chars": 2484,
-   "hash": "ab80c6fee5ea",
-   "lastmod": "2026-12-28",
+   "chars": 2495,
+   "hash": "4fa360a787b2",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "親子のひろば（青少年育成センター・中区の子育て支援者と主任児童委員）",
    "type": "Event"
@@ -12535,9 +12537,9 @@
   },
   "bvfbj9": {
    "added": "2026-12-16",
-   "chars": 1999,
-   "hash": "312afdc16759",
-   "lastmod": "2026-12-29",
+   "chars": 1990,
+   "hash": "4e0d81c832e2",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "スーパーギャラクシースライム（宇宙科学館）",
    "type": "Event"
@@ -12588,17 +12590,17 @@
   },
   "c64uvi": {
    "added": "2026-12-07",
-   "chars": 1885,
-   "hash": "b94e98cb074f",
-   "lastmod": "2026-12-28",
+   "chars": 1886,
+   "hash": "48f73867b765",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "空とぶじゅうたん えほんとかたり 金曜日の親子おはなし会（山内図書館）",
    "type": "Event"
   },
   "c6x1pi": {
    "added": "2026-12-16",
-   "chars": 1553,
-   "hash": "7b4858bd348a",
+   "chars": 1541,
+   "hash": "3085e5774e03",
    "lastmod": "2026-12-30",
    "links": 19,
    "name": "食品サンプル工房 ふわふわひつじスイーツを作ろう（ゆめが丘ソラトス）",
@@ -12697,10 +12699,10 @@
   },
   "cp1t6k": {
    "added": "2026-12-11",
-   "chars": 1709,
-   "hash": "50e988837dee",
-   "lastmod": "2026-12-29",
-   "links": 12,
+   "chars": 1605,
+   "hash": "2cbc92ef0988",
+   "lastmod": "2026-12-30",
+   "links": 10,
    "name": "深海生物まつり（八景島シーパラダイス）",
    "type": "TouristAttraction"
   },
@@ -12781,10 +12783,10 @@
   },
   "d1dgxr": {
    "added": "2026-11-12",
-   "chars": 3448,
-   "hash": "20c1b6aed88b",
-   "lastmod": "2026-12-29",
-   "links": 31,
+   "chars": 3411,
+   "hash": "301becbb1671",
+   "lastmod": "2026-12-30",
+   "links": 30,
    "name": "横浜ナイトフラワーズ（花火）",
    "type": "Event"
   },
@@ -13023,10 +13025,10 @@
   },
   "dwhery": {
    "added": "2026-11-12",
-   "chars": 2132,
-   "hash": "2217f8600bfa",
-   "lastmod": "2026-12-29",
-   "links": 11,
+   "chars": 2061,
+   "hash": "0596b0663fda",
+   "lastmod": "2026-12-30",
+   "links": 10,
    "name": "横浜・八景島シーパラダイス（水族館・ふれあいラグーン）",
    "type": "TouristAttraction"
   },
@@ -13690,9 +13692,9 @@
   },
   "g9f1v0": {
    "added": "2026-12-24",
-   "chars": 2187,
-   "hash": "010c216dccd6",
-   "lastmod": "2026-12-28",
+   "chars": 2185,
+   "hash": "89ca68843b49",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "杉田八幡宮の初詣（磯子区・令和9年）",
    "type": "Event"
@@ -13932,9 +13934,9 @@
   },
   "h577yk": {
    "added": "2026-12-14",
-   "chars": 2307,
-   "hash": "b951819f8c29",
-   "lastmod": "2026-12-29",
+   "chars": 2293,
+   "hash": "4e0198d54fb9",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "中山杉山神社の初詣（2027年・一番太鼓とキッチンカー）",
    "type": "Event"
@@ -13970,9 +13972,9 @@
   },
   "h77u0a": {
    "added": "2026-12-28",
-   "chars": 1955,
-   "hash": "1fda35476239",
-   "lastmod": "2026-12-29",
+   "chars": 1953,
+   "hash": "73b0eb3d8e56",
+   "lastmod": "2026-12-30",
    "links": 28,
    "name": "新春！もちつきイベント（RAKU SPA 鶴見）",
    "type": "Event"
@@ -14111,9 +14113,9 @@
   },
   "hyblin": {
    "added": "2026-11-17",
-   "chars": 1849,
-   "hash": "795c18028ecb",
-   "lastmod": "2026-12-28",
+   "chars": 1860,
+   "hash": "c566f0b00791",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "すくすく子育て応援クラブ（竹之丸地区センター）",
    "type": "Event"
@@ -14516,9 +14518,9 @@
   },
   "j0i3wh": {
    "added": "2026-12-28",
-   "chars": 3238,
-   "hash": "8d9fa0354a88",
-   "lastmod": "2026-12-29",
+   "chars": 3228,
+   "hash": "e26a9cc05bb4",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "お正月特別周遊クルーズ 2027（リザーブドクルーズ・ピア赤レンガ桟橋発）",
    "type": "Event"
@@ -14873,10 +14875,10 @@
   },
   "k1zt5t": {
    "added": "2026-12-12",
-   "chars": 2981,
-   "hash": "1b2b76b36b62",
-   "lastmod": "2026-12-27",
-   "links": 24,
+   "chars": 2944,
+   "hash": "4f93cbbf252e",
+   "lastmod": "2026-12-30",
+   "links": 23,
    "name": "大晦日の花火鑑賞クルーズ（横浜ナイトフラワーズを船から・ぷかりさん橋発）",
    "type": "Event"
   },
@@ -15043,9 +15045,9 @@
   },
   "kpi1u9": {
    "added": "2026-12-16",
-   "chars": 2026,
-   "hash": "2241cc38082c",
-   "lastmod": "2026-12-29",
+   "chars": 2017,
+   "hash": "82d701d22d1b",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "がちゃふれんず（宇宙科学館）",
    "type": "Event"
@@ -15391,10 +15393,10 @@
   },
   "mgsaw7": {
    "added": "2026-12-03",
-   "chars": 1845,
-   "hash": "498d38d8b625",
-   "lastmod": "2026-12-29",
-   "links": 11,
+   "chars": 1774,
+   "hash": "c3b0f0a74f81",
+   "lastmod": "2026-12-30",
+   "links": 10,
    "name": "シロイルカごはん＆サイン出し体験（八景島シーパラダイス・土日祝）",
    "type": "TouristAttraction"
   },
@@ -15574,9 +15576,9 @@
   },
   "ndoy5x": {
    "added": "2026-12-07",
-   "chars": 2042,
-   "hash": "d826af0f2f92",
-   "lastmod": "2026-12-27",
+   "chars": 2033,
+   "hash": "34647453a2ac",
+   "lastmod": "2026-12-30",
    "links": 27,
    "name": "迎春！お相撲さんがやって来る『南部市場場所』（ブランチ横浜南部市場）",
    "type": "Event"
@@ -15731,9 +15733,9 @@
   },
   "nsdjkf": {
    "added": "2026-12-07",
-   "chars": 2598,
-   "hash": "0a0c5647fc31",
-   "lastmod": "2026-12-29",
+   "chars": 2588,
+   "hash": "aad082052eba",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "三溪園で過ごすお正月 〜鶴翔閣公開〜（2027年）",
    "type": "Event"
@@ -15804,9 +15806,9 @@
   },
   "o8zy0w": {
    "added": "2026-12-18",
-   "chars": 2738,
-   "hash": "35b2ff9a55b1",
-   "lastmod": "2026-12-29",
+   "chars": 2727,
+   "hash": "40337d2ac54e",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "手作りスノードーム（ららぽーと横浜・新春のスノードーム作り）",
    "type": "Event"
@@ -15860,10 +15862,10 @@
   },
   "odn1jq": {
    "added": "2026-12-07",
-   "chars": 3107,
-   "hash": "50822959e9cb",
+   "chars": 3070,
+   "hash": "bdeb6f621754",
    "lastmod": "2026-12-30",
-   "links": 25,
+   "links": 24,
    "name": "フクオトカラダ「Are You ALICE?」（象の鼻テラス・不思議の国のアリスのダンス公演とワークショップ）",
    "type": "Event"
   },
@@ -15981,9 +15983,9 @@
   },
   "oob9np": {
    "added": "2026-11-16",
-   "chars": 1801,
-   "hash": "2785526b5f75",
-   "lastmod": "2026-12-28",
+   "chars": 1812,
+   "hash": "cfd68c5d2127",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "プレイルームでお話会（藤棚地区センター）",
    "type": "Event"
@@ -16047,9 +16049,9 @@
   },
   "p98c9c": {
    "added": "2026-12-21",
-   "chars": 2148,
-   "hash": "354206a86e71",
-   "lastmod": "2026-12-27",
+   "chars": 2150,
+   "hash": "58f96ad0593d",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "1日だけの短期水泳教室（スポーツプラザホウトク金沢）",
    "type": "Event"
@@ -16114,19 +16116,19 @@
   },
   "pgvus3": {
    "added": "2026-12-23",
-   "chars": 1914,
-   "hash": "1340398b45c9",
-   "lastmod": "2026-12-28",
+   "chars": 1900,
+   "hash": "0ed8b93fa62a",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "本の福袋（港南図書館・子ども向け）",
    "type": "Event"
   },
   "pkaun2": {
    "added": "2026-11-28",
-   "chars": 2219,
-   "hash": "7db4a8819113",
-   "lastmod": "2026-12-28",
-   "links": 24,
+   "chars": 2182,
+   "hash": "ca48cff2cea8",
+   "lastmod": "2026-12-30",
+   "links": 23,
    "name": "シーバス カウントダウンクルーズ（船の上で年越し）",
    "type": "Event"
   },
@@ -16209,8 +16211,9 @@
   "ps1ch6": {
    "added": "2026-12-18",
    "chars": 1707,
+   "ended": true,
    "hash": "db98b3936b4e",
-   "lastmod": "2026-12-29",
+   "lastmod": "2026-12-30",
    "links": 12,
    "name": "深海生物まつり（八景島シーパラダイス・深海生物タッチ）",
    "type": "TouristAttraction"
@@ -16346,18 +16349,18 @@
   },
   "q2i3ml": {
    "added": "2026-12-29",
-   "chars": 2991,
-   "hash": "54531d14f835",
-   "lastmod": "2026-12-29",
+   "chars": 2999,
+   "hash": "5dfce101f3e3",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "新春の書道パフォーマンスと干支の貯金箱の絵付け（ワールドポーターズ・元日）",
    "type": "Event"
   },
   "q2lbwz": {
    "added": "2026-12-02",
-   "chars": 1803,
-   "hash": "58b4e90cea7d",
-   "lastmod": "2026-12-28",
+   "chars": 1796,
+   "hash": "7abc69ec223e",
+   "lastmod": "2026-12-30",
    "links": 21,
    "name": "あかちゃん教室（栄区・0歳の第1子と保護者）",
    "type": "Event"
@@ -16691,9 +16694,9 @@
   },
   "rmeec4": {
    "added": "2026-12-16",
-   "chars": 2048,
-   "hash": "4a2a8a6ee59c",
-   "lastmod": "2026-12-28",
+   "chars": 2039,
+   "hash": "129d4d153e52",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "雪の結晶万華鏡（宇宙科学館）",
    "type": "Event"
@@ -16814,9 +16817,9 @@
   },
   "s2s3hm": {
    "added": "2026-12-09",
-   "chars": 1993,
-   "hash": "98651afab9e1",
-   "lastmod": "2026-12-28",
+   "chars": 2004,
+   "hash": "cd1c5b799f00",
+   "lastmod": "2026-12-30",
    "links": 28,
    "name": "スマイル写真館（初音が丘地区センター・赤ちゃんの写真を無料で）",
    "type": "Event"
@@ -16833,9 +16836,9 @@
   },
   "s3d8d3": {
    "added": "2026-12-18",
-   "chars": 2239,
-   "hash": "c342a131aa50",
-   "lastmod": "2026-12-29",
+   "chars": 2228,
+   "hash": "e7e4963d0841",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "ジオラマ制作体験教室 2026冬（のりものミニチュアギャラリー・弘明寺）",
    "type": "Event"
@@ -16994,9 +16997,9 @@
   },
   "sobd14": {
    "added": "2026-12-07",
-   "chars": 1712,
-   "hash": "d0fe7897a6a9",
-   "lastmod": "2026-12-27",
+   "chars": 1698,
+   "hash": "bb0a8ae98fe6",
+   "lastmod": "2026-12-30",
    "links": 28,
    "name": "わいわい広場 子育てサークル「あそび・隊!」と遊ぼう（磯子地域ケアプラザ）",
    "type": "Event"
@@ -17476,9 +17479,9 @@
   },
   "u9pned": {
    "added": "2026-12-06",
-   "chars": 2124,
-   "hash": "39082b6b365d",
-   "lastmod": "2026-12-29",
+   "chars": 2113,
+   "hash": "3d9e075760ee",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "おひざにだっこのおはなし会（金沢図書館・0〜2歳）",
    "type": "Event"
@@ -17640,9 +17643,9 @@
   },
   "uwbt6l": {
    "added": "2026-12-12",
-   "chars": 2148,
-   "hash": "de3aca41b813",
-   "lastmod": "2026-12-28",
+   "chars": 2159,
+   "hash": "8a4525aa13fe",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "おでかけ広場（はぐはぐの樹・中村地区センター）",
    "type": "Event"
@@ -18006,7 +18009,7 @@
   "wg73tj": {
    "added": "2026-11-26",
    "chars": 2416,
-   "hash": "d974fdf02d17",
+   "hash": "d73854a879bc",
    "lastmod": "2026-12-30",
    "links": 22,
    "name": "都筑大道芸のパフォーマンスとはじめてのバルーンアート教室（ノースポート・モール 12月）",
@@ -18043,9 +18046,9 @@
   },
   "wihxlh": {
    "added": "2026-12-16",
-   "chars": 2132,
-   "hash": "1c3fdd9a99e8",
-   "lastmod": "2026-12-27",
+   "chars": 2120,
+   "hash": "a924a47c1d1b",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "マリオたちのクイズ大会＆撮影会（三井アウトレットパーク 横浜ベイサイド）",
    "type": "Event"
@@ -18173,9 +18176,9 @@
   },
   "wxskh1": {
    "added": "2026-12-16",
-   "chars": 1996,
-   "hash": "932534e7c623",
-   "lastmod": "2026-12-28",
+   "chars": 1987,
+   "hash": "60aecb49f3c5",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "スペシャル☆ウミホタルショウ（宇宙科学館）",
    "type": "Event"
@@ -18533,9 +18536,9 @@
   },
   "y7soyy": {
    "added": "2026-12-07",
-   "chars": 2071,
-   "hash": "2df49d562442",
-   "lastmod": "2026-12-27",
+   "chars": 2069,
+   "hash": "95e550d4d32b",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "かわぴよday（0歳の日のホール開放・川上保育園）",
    "type": "Event"
@@ -18774,9 +18777,9 @@
   },
   "z8b7og": {
    "added": "2026-12-01",
-   "chars": 2216,
-   "hash": "8703e7373a02",
-   "lastmod": "2026-12-23",
+   "chars": 2214,
+   "hash": "4818ee7c8656",
+   "lastmod": "2026-12-30",
    "links": 30,
    "name": "金沢区消防出初式（一斉放水・消防音楽隊の演奏）",
    "type": "Event"
@@ -18793,10 +18796,10 @@
   },
   "zceu": {
    "added": "2026-12-18",
-   "chars": 2690,
-   "hash": "1e202b696d64",
+   "chars": 2653,
+   "hash": "8b76b9eeb8b0",
    "lastmod": "2026-12-30",
-   "links": 30,
+   "links": 29,
    "name": "ロードトレインに乗ろう！（ららぽーと横浜・ドクターイエローのロードトレイン）",
    "type": "Event"
   },
@@ -18840,9 +18843,9 @@
   },
   "zfvbin": {
    "added": "2026-12-07",
-   "chars": 2150,
-   "hash": "2fd25c3ebf4f",
-   "lastmod": "2026-12-28",
+   "chars": 2141,
+   "hash": "32c8cc3d62d2",
+   "lastmod": "2026-12-30",
    "links": 26,
    "name": "動物園でお正月（金沢動物園）",
    "type": "Event"
@@ -18972,18 +18975,18 @@
   },
   "zwhw5x": {
    "added": "2026-12-07",
-   "chars": 1668,
-   "hash": "4d2be296ef6b",
-   "lastmod": "2026-12-28",
+   "chars": 1653,
+   "hash": "54fca3a22f09",
+   "lastmod": "2026-12-30",
    "links": 29,
    "name": "親子で楽しむおはなし会（六浦地区センター）",
    "type": "Event"
   },
   "zwyvoj": {
    "added": "2026-12-12",
-   "chars": 2078,
-   "hash": "cdff17e8d601",
-   "lastmod": "2026-12-28",
+   "chars": 2069,
+   "hash": "9a09120152f2",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "シー太くんのあけましておメェ〜でとうクルージング（八景島シーパラダイス）",
    "type": "Event"
@@ -19020,7 +19023,7 @@
  "gakudo": {
   "ad/": {
    "chars": 1366,
-   "hash": "977cf5dfc95d",
+   "hash": "360997e7ace8",
    "lastmod": "2026-12-30",
    "links": 0,
    "name": "広告・協賛の掲載のご案内",
@@ -19028,7 +19031,7 @@
   },
   "area/": {
    "chars": 3646,
-   "hash": "179789ee5af4",
+   "hash": "d4f4defd9f26",
    "lastmod": "2026-12-30",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -19083,10 +19086,10 @@
    "type": "CollectionPage"
   },
   "area/kanazawa/": {
-   "chars": 14288,
-   "hash": "9114a60202dc",
-   "lastmod": "2026-12-29",
-   "links": 173,
+   "chars": 14171,
+   "hash": "819391ebed66",
+   "lastmod": "2026-12-30",
+   "links": 172,
    "name": "金沢区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -19131,10 +19134,10 @@
    "type": "CollectionPage"
   },
   "area/nishi/": {
-   "chars": 15536,
-   "hash": "a8a731e7846f",
-   "lastmod": "2026-12-29",
-   "links": 189,
+   "chars": 15434,
+   "hash": "7da24171e53b",
+   "lastmod": "2026-12-30",
+   "links": 188,
    "name": "西区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -19947,41 +19950,41 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 2719,
-   "hash": "b6933dca578a",
-   "lastmod": "2026-12-29",
+   "chars": 2717,
+   "hash": "426eaa4b295e",
+   "lastmod": "2026-12-30",
    "links": 44,
    "name": "横浜の子連れイベント一覧（月ごと・日にち順）",
    "type": "CollectionPage"
   },
   "event/2026-12/": {
-   "chars": 1566,
-   "hash": "aa9c2050e0f8",
-   "lastmod": "2026-12-29",
-   "links": 24,
-   "name": "横浜の子連れイベント 2026年12月（20件）",
+   "chars": 1498,
+   "hash": "e23ebc6fa5de",
+   "lastmod": "2026-12-30",
+   "links": 23,
+   "name": "横浜の子連れイベント 2026年12月（19件）",
    "type": "CollectionPage"
   },
   "event/2027-01/": {
    "chars": 29082,
-   "hash": "1d449a93a3b4",
-   "lastmod": "2026-12-29",
+   "hash": "5b075a2a28fb",
+   "lastmod": "2026-12-30",
    "links": 621,
    "name": "横浜の子連れイベント 2027年1月（617件）",
    "type": "CollectionPage"
   },
   "event/2027-02/": {
    "chars": 3287,
-   "hash": "c013cc9f19a0",
-   "lastmod": "2026-12-29",
+   "hash": "f5eb6f0733ab",
+   "lastmod": "2026-12-30",
    "links": 72,
    "name": "横浜の子連れイベント 2027年2月（68件）",
    "type": "CollectionPage"
   },
   "event/2027-03/": {
    "chars": 982,
-   "hash": "03af1e50fe4b",
-   "lastmod": "2026-12-29",
+   "hash": "10d5edd2f4e6",
+   "lastmod": "2026-12-30",
    "links": 17,
    "name": "横浜の子連れイベント 2027年3月（13件）",
    "type": "CollectionPage"
@@ -20140,7 +20143,7 @@
   },
   "matome/": {
    "chars": 2086,
-   "hash": "26cf911379b5",
+   "hash": "744faba2cf0d",
    "lastmod": "2026-12-30",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -20195,10 +20198,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 49848,
-   "hash": "a28da80ed42c",
+   "chars": 49674,
+   "hash": "8e06bddde343",
    "lastmod": "2026-12-30",
-   "links": 629,
+   "links": 628,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -20211,10 +20214,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 11971,
-   "hash": "d1aae3b26c0d",
+   "chars": 11798,
+   "hash": "a0ba6c6e1129",
    "lastmod": "2026-12-30",
-   "links": 72,
+   "links": 71,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -20267,10 +20270,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/kanazawa/": {
-   "chars": 5115,
-   "hash": "3f12f55ef599",
+   "chars": 4726,
+   "hash": "90ac450d4d4c",
    "lastmod": "2026-12-30",
-   "links": 31,
+   "links": 29,
    "name": "金沢区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -20315,10 +20318,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/nishi/": {
-   "chars": 13381,
-   "hash": "7fc5c6d345d1",
+   "chars": 13201,
+   "hash": "3d1bad9f1115",
    "lastmod": "2026-12-30",
-   "links": 63,
+   "links": 62,
    "name": "西区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -20379,18 +20382,18 @@
    "type": "CollectionPage"
   },
   "matome/today/": {
-   "chars": 6580,
-   "hash": "4d99efa356aa",
+   "chars": 6310,
+   "hash": "2f706366f226",
    "lastmod": "2026-12-30",
-   "links": 36,
+   "links": 35,
    "name": "今日（12月30日(水)）の横浜 子連れおでかけ・イベント",
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 20072,
-   "hash": "0695a4bb17fe",
+   "chars": 19667,
+   "hash": "a5f431f79847",
    "lastmod": "2026-12-30",
-   "links": 78,
+   "links": 77,
    "name": "今週末（2027年1月1日(金・祝)〜3日(日)　お正月）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -21381,7 +21384,6 @@
   "10j43mk": "fcb09f116e5a",
   "10kvuce": "fdc2bd92f5c4",
   "10os53p": "3eea25ca7259",
-  "10p47f2": "5ddb50b7e550",
   "10t99dt": "c12b7de3a22c",
   "10v520v": "34513aa6b34b",
   "10v9mt3": "3d124a6e9aa3",
@@ -21449,7 +21451,6 @@
   "14ut9yv": "6fa131c3f47a",
   "14vhbqr": "c3290fb1921c",
   "14xkcwd": "a91753dd4214",
-  "14yujdq": "d17afefde539",
   "152j8zt": "14cd5f339e33",
   "152s9o5": "867959fb4ced",
   "154i32r": "cb94efa55a33",
@@ -22389,7 +22390,6 @@
   "poukn4": "0d222105fc83",
   "ppr8h8": "88cb51a32ab5",
   "pq5yhd": "8ed12b311989",
-  "ps1ch6": "be64cc2180d6",
   "ps8tz6": "7db6dae92da1",
   "ptcbwy": "ef813f78e261",
   "pvmt8o": "fd13af6f39b1",
@@ -26966,9 +26966,9 @@
   },
   "18kwe75": {
    "added": "2026-11-22",
-   "chars": 3070,
-   "hash": "498b66296162",
-   "lastmod": "2026-12-27",
+   "chars": 3049,
+   "hash": "d1b8bd8ae49b",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "Kアリーナ横浜（公演の来場者向け）",
    "type": "StadiumOrArena"
@@ -31263,10 +31263,10 @@
   },
   "1otyhp": {
    "added": "2026-11-30",
-   "chars": 1551,
-   "hash": "c2e0ea83ff1c",
-   "lastmod": "2026-12-29",
-   "links": 18,
+   "chars": 1487,
+   "hash": "58c4488241f4",
+   "lastmod": "2026-12-30",
+   "links": 17,
    "name": "シーサイドライン 市大医学部駅",
    "type": "Place"
   },
@@ -32733,9 +32733,9 @@
   },
   "1uq0gt": {
    "added": "2026-12-03",
-   "chars": 3260,
-   "hash": "3d98481854f7",
-   "lastmod": "2026-12-27",
+   "chars": 3250,
+   "hash": "f08a2dd1e5dc",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "ヒルトン・ガーデン・イン横浜みなとみらい",
    "type": "Place"
@@ -35096,9 +35096,9 @@
   },
   "76uq3r": {
    "added": "2026-12-04",
-   "chars": 3092,
-   "hash": "8bd73f105a24",
-   "lastmod": "2026-12-27",
+   "chars": 3071,
+   "hash": "ce606ed13c73",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "ヒルトン横浜（Kアリーナ横浜となり）",
    "type": "StadiumOrArena"
@@ -35479,10 +35479,10 @@
   },
   "8g415g": {
    "added": "2026-11-13",
-   "chars": 2126,
-   "hash": "250a173f24ca",
-   "lastmod": "2026-12-29",
-   "links": 18,
+   "chars": 2062,
+   "hash": "44d4802d3e9a",
+   "lastmod": "2026-12-30",
+   "links": 17,
    "name": "横浜・八景島シーパラダイス",
    "type": "Aquarium"
   },
@@ -36514,9 +36514,9 @@
   },
   "cydgfi": {
    "added": "2026-11-22",
-   "chars": 2963,
-   "hash": "4fec7b190254",
-   "lastmod": "2026-12-27",
+   "chars": 2964,
+   "hash": "768435028476",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "三井ホーム Visual Presentation Center 横浜（横浜三井ビルディング27階）",
    "type": "Place"
@@ -36880,9 +36880,9 @@
   },
   "e9wxmu": {
    "added": "2026-12-05",
-   "chars": 1779,
-   "hash": "48f3beecb1a5",
-   "lastmod": "2026-12-28",
+   "chars": 1781,
+   "hash": "cc1f567415d3",
+   "lastmod": "2026-12-30",
    "links": 21,
    "name": "横浜ポートサイド整骨院（神奈川区栄町）",
    "type": "Place"
@@ -37057,9 +37057,9 @@
   },
   "fe7673": {
    "added": "2026-11-25",
-   "chars": 2838,
-   "hash": "a9805b8eb388",
-   "lastmod": "2026-12-27",
+   "chars": 2828,
+   "hash": "5db78f55f41a",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "オーケー みなとみらい店（スーパー）",
    "type": "GroceryStore"
@@ -38257,9 +38257,9 @@
   },
   "jkxs9v": {
    "added": "2026-12-19",
-   "chars": 2041,
-   "hash": "31c5b8e6ade3",
-   "lastmod": "2026-12-28",
+   "chars": 2043,
+   "hash": "ffab7014ebb7",
+   "lastmod": "2026-12-30",
    "links": 21,
    "name": "セブン-イレブン横浜ポートサイドプレイス店（大野町）",
    "thin": true,
@@ -38267,9 +38267,9 @@
   },
   "jlzno5": {
    "added": "2026-11-12",
-   "chars": 3544,
-   "hash": "5e877c1f7e3c",
-   "lastmod": "2026-12-27",
+   "chars": 3521,
+   "hash": "5d21021ccc2c",
+   "lastmod": "2026-12-30",
    "links": 25,
    "name": "横浜アンパンマンこどもミュージアム",
    "type": "Museum"
@@ -38294,9 +38294,9 @@
   },
   "jq8be7": {
    "added": "2026-12-05",
-   "chars": 1649,
-   "hash": "032795d9deac",
-   "lastmod": "2026-12-28",
+   "chars": 1651,
+   "hash": "41ec6efc7629",
+   "lastmod": "2026-12-30",
    "links": 21,
    "name": "こまつな保育園（神奈川区・あかちゃんの駅）",
    "type": "Place"

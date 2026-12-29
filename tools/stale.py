@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""2週間以上確かめ直していない（asof が古い）項目を、近く開かれる順に出す。
+"""しばらく確かめ直していない（asof が古い）項目を、近く開かれる順に出す。
 
-  python3 tools/stale.py            # 14日より古いもの（イベントは次に開かれる日が近い順、通年施設はあとに古い順）
+  python3 tools/stale.py            # イベントは21日・通年施設は60日より古いもの（カードの「少し前の情報です」と同じ。2026年12月30日、利用者と決めた）
   python3 tools/stale.py 7 --json   # 7日より古いもの、JSONで
 毎朝の更新で上から10件ずつ公式で開き直し、変わっていなければ asof だけ今日にする（CLAUDE.md の 3.5）。
 """
@@ -16,7 +16,8 @@ console.log(JSON.stringify(EVENTS.map(e => ({t: e.t, kind: e.kind, days: e.days 
 
 
 def main():
-    days_old = int(next((a for a in sys.argv[1:] if a.isdigit()), 14))
+    arg = next((a for a in sys.argv[1:] if a.isdigit()), None)
+    lim_old, ong_old = (int(arg), int(arg)) if arg else (21, 60)
     today = datetime.date.today()
     ev = json.loads(subprocess.run(["node", "-e", JS, os.path.join(ROOT, "js", "data.js")], capture_output=True, text=True, check=True).stdout)
 
@@ -42,7 +43,7 @@ def main():
     for e in ev:
         a = asof(e["asof"])
         age = (today - a).days if a else 999
-        if age <= days_old:
+        if age <= (lim_old if e["kind"] == "limited" else ong_old):
             continue
         nd = nextday(e["days"]) if e["kind"] == "limited" else None
         rows.append({**e, "age": age, "next": nd.isoformat() if nd else ""})
@@ -51,7 +52,7 @@ def main():
         print(json.dumps(rows, ensure_ascii=False, indent=1))
         return
     lim = [r for r in rows if r["kind"] == "limited"]
-    print(f"{days_old}日より古い：イベント{len(lim)}件・通年施設{len(rows) - len(lim)}件")
+    print(f"イベント{lim_old}日・通年施設{ong_old}日より古い：イベント{len(lim)}件・通年施設{len(rows) - len(lim)}件")
     for r in rows:
         print(f"{r['next'] or '通年':10} {r['age']:3}日前 {r['t'][:40]} | {r['url']}")
 

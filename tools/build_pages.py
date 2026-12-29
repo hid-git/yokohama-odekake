@@ -1387,7 +1387,7 @@ MATOME_LINKS = []  # (path, 題名)。matome_pages が埋め、index.html のペ
 
 def _matome_order():
     """トップの「📰 特集」の並び。12/26〜1/11 は「お正月・休館日」を「今日」の次に出し、
-    クリスマスの特集は後ろに回す（年末年始は「今開いている所」が一番探されるため。利用者の希望、2026年12月30日）。"""
+    クリスマスの特集はトップから外す（年末年始は「今開いている所」が一番探されるため。利用者の希望、2026年12月30日）。"""
     links = list(MATOME_LINKS)
     md = (TODAY.month, TODAY.day)
     if md >= (12, 26) or md <= (1, 11):
@@ -1397,7 +1397,7 @@ def _matome_order():
         rest = [x for x in links if x not in ny and x not in xm]
         head = [x for x in rest if key(x[0]) == "today"]
         rest = [x for x in rest if x not in head]
-        links = head + ny + rest + xm
+        links = head + ny + rest  # クリスマスの特集は12/26からトップに出さない（ページは残す。利用者の希望、2026年12月30日）
     return links
 
 PRICE_JA = {"free": "無料", "admission": "入園料・入館料のみ", "paid": "有料", "unknown": "料金は要確認"}
