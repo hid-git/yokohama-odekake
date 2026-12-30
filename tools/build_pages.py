@@ -838,7 +838,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 <a class="btn xbtn" data-act="x_share" href="{E(x_url(f"{b['n']}の授乳室・おむつ替え"[:90], SITE + path + "?ref=share"))}" target="_blank" rel="noopener">𝕏 Xで送る</a></div>
 </article>
 {SENTO_LINK if (re.search(SENTO_RE, b["n"]) and not re.search(SENTO_SPOT_NG, b["n"])) else ""}
-{stay_html(b.get("stay"))}
+{stay_html(b.get("stay"))}{rakuten_link(b["n"]) if b.get("stay") else ""}{'<p class="small"><a href="/stay/">子連れで泊まるホテルの一覧（ほかのホテルと比べる）</a></p>' if b.get("stay") else ""}
 {same_ev}
 {papa_html}
 {food_list(sx.get("food", []), sx.get("courts", [])) or far_food_html(sx.get("farFood", []))}

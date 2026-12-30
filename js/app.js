@@ -1941,6 +1941,8 @@ function renderMeal(){
     const bItem = x => { const b = x.b; const marks = [b.d ? "おむつ替え" : "", b.f ? "授乳室" : "", b.w ? "お湯" : "", b.mw === true ? "電子レンジ" : ""].filter(Boolean).join("・");
       return `<a href="/spot/${hashId(b.n)}/" data-gs="spot">${esc(b.n)}</a> <span class="gs-sub">${esc(x.an)}${marks ? "｜" + esc(marks) : ""}${b.mw === true && b.mwText ? "｜レンジ：" + esc(b.mwText) : ""}</span>`; };
     let html = "";
+    // 「ホテル」「泊まる」「宿」で探したら、子連れで泊まるホテルの一覧（予約のリンクつき）を先頭に出す（2026年12月30日、利用者がホテルの探し方が分からなかったため）
+    if (/ホテル|泊ま|宿泊|宿|旅館|hotel/i.test(raw)) html += `<p class="gs-note">🛏 <a href="/stay/" data-gs="stay"><b>子連れで泊まるホテルの一覧</b></a>（ベビーベッド・添い寝・電子レンジを比べられます）</p>`;
     if (eq.length) {
       html += section(`🍼 ${esc(eq.map(q => q.label).join("・"))}がある施設`, bHit.map(bItem));
       if (!bHit.length) html += `<p class="gs-note">${esc(words.join(" ") || "このあたり")}で「${esc(eq.map(q => q.label).join("・"))}」があると公式で確かめられた施設は、まだありません。</p>`;
