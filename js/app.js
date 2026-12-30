@@ -477,6 +477,12 @@ for (const e of EVENTS) {
 }
 // 対象期間（今日から2か月先まで）より先の日付は、トップの一覧に出さない。データ（days）には残してあり、期間に入ると自動で出る（利用者の方針、2026年12月8日）
 const RANGE_END = (() => { const t = new Date(); t.setMonth(t.getMonth() + 2); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); })();
+// 過ぎた日（昨日まで）は、毎朝の更新で外す前でも一覧・日付のチップに出さない（夜中〜朝の更新までのあいだに終わったものが残らないように。2026年12月30日、利用者と決めた）
+const TODAY_N = (() => { const t = new Date(); return t.getFullYear() * 10000 + (t.getMonth() + 1) * 100 + t.getDate(); })();
+for (const e of EVENTS) if (e.kind === "limited" && e.days && e.days.length) {
+  const fut = e.days.filter(d => dnum(d) >= TODAY_N);
+  if (fut.length < e.days.length) { e.pastDays = e.days.filter(d => dnum(d) < TODAY_N); e.days = fut; }
+}
 for (const e of EVENTS) if (e.kind === "limited" && e.days && e.days.length) {
   const keep = e.days.filter(d => dnum(d) <= RANGE_END);
   if (keep.length < e.days.length) { e.laterDays = e.days.filter(d => dnum(d) > RANGE_END); e.days = keep; }
@@ -831,7 +837,7 @@ function card(e, ctx){
   const priceChip = e.price === "free" ? `<li class="chip free">無料</li>`
     : e.price === "admission" ? `<li class="chip">入園料のみ</li>`
     : e.price === "paid" ? `<li class="chip">有料</li>` : `<li class="chip">料金要確認</li>`;
-  const resvChip = e.resv === true ? `<li class="chip resv">要予約</li>` : e.resv === false ? `<li class="chip">予約不要</li>` : `<li class="chip">予約は要確認</li>`;
+  const resvChip = e.resv === true ? `<li class="chip resv">要予約</li>` : e.resv === "some" ? `<li class="chip resv">一部要予約</li>` : e.resv === false ? `<li class="chip">予約不要</li>` : `<li class="chip">予約は要確認</li>`;
   // 中止が分かった日（e.stop = { "11/15":"雨で中止" }）は赤で表示する
   const stops = Object.entries(e.stop || {});
   const stopNote = stops.map(([k, why]) => `<p class="stopnote">⛔ ${dlabel(k)}は${esc(why)}</p>`).join("");
@@ -843,7 +849,7 @@ function card(e, ctx){
     ${stopNote}<h3>${e.officialOnly ? `<a data-act="official" href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.t)}</a>` : esc(e.t)}</h3>
     ${e.officialOnly ? `<p class="offonly">主催から「公式の情報を見てほしい」とのお願いがあります。くわしくは<a data-act="official" href="${esc(e.url)}" target="_blank" rel="noopener">主催の公式ページ</a>で確認してください。</p>` : ""}
     <p class="where">${esc(e.ward)}・${esc(e.venue)}</p>
-    <ul class="chips">${priceChip}<li class="chip">${esc(e.ageText)}</li><li class="chip">${esc(e.place)}</li>${resvChip}</ul>
+    <ul class="chips">${priceChip}${/記載なし|要確認/.test(e.ageText || "") || !e.ageText ? "" : `<li class="chip">${esc(e.ageText)}</li>`}<li class="chip">${esc(e.place)}</li>${resvChip}</ul>
     <p class="rain ${e.rain}">${RAIN_ICON[e.rain]}<span><b>${RAIN_LABEL[e.rain]}</b>${rainRest(e)}</span></p>
     <p class="sum">${esc(e.sum)}</p>
     <p class="where">料金：${esc(e.priceText)}／予約：${telify(esc(e.resvText))}</p>
@@ -864,7 +870,10 @@ function card(e, ctx){
   </article>`;
 }
 
-function sortKey(e, ds){ const vague = /確認/.test(e.time) ? 50000 : 0; const first = (ds ? e.days.filter(d => ds.includes(d)) : e.days)[0]; return vague + (DATE_IDX[first] || 0) * 2000 + e.start; }
+// 同じ日の中では、その日だけ・その日が最終日・2日以内のものを先に、何日も続くもの（スケートなど）はあとに（2026年12月30日、利用者と決めた。「今日だけ」「今日まで」が埋もれていたため）
+function sortKey(e, ds){ const vague = /確認/.test(e.time) ? 50000 : 0; const first = (ds ? e.days.filter(d => ds.includes(d)) : e.days)[0];
+  const last = e.days[e.days.length - 1], longRun = e.days.length > 2 && first !== last ? 1500 : 0;
+  return vague + (DATE_IDX[first] || 0) * 4000 + longRun + e.start; }
 const near = { c:null, label:"", r:1000 };
 function distM(a, b){ const R=6371000, t=x=>x*Math.PI/180, dLa=t(b[0]-a[0]), dLo=t(b[1]-a[1]);
   return 2*R*Math.asin(Math.sqrt(Math.sin(dLa/2)**2+Math.cos(t(a[0]))*Math.cos(t(b[0]))*Math.sin(dLo/2)**2)); }

@@ -604,7 +604,7 @@ def event_page(e, d, spot_ids, track_url):
     if len(_when) > 70:  # 長いときは文の切れ目で切る（数字の途中で切らない）
         _c = _when[:70]; _i = max(_c.rfind("。"), _c.rfind("）"), _c.rfind("、"))
         _when = _c[:_i + 1].rstrip("。、") if _i > 20 else _c + "…"
-    _resv = {True: "予約が必要", False: "予約なし"}.get(e.get("resv"), "")
+    _resv = {True: "予約が必要", False: "予約なし", "some": "一部は予約が必要"}.get(e.get("resv"), "")
     lead = "。".join(x for x in [f"{_when}", f"{e['ward']}の{re.sub(r'（.*?）', '', e['venue'])[:40]}", _price and f"料金：{_price}", e.get("ageText") and f"対象：{e['ageText'][:30]}", _resv, d['rain'].get(e['rain'], '') and f"雨の日：{d['rain'].get(e['rain'], '')}"] if x) + "。"
     # このあと見るもの（1ページで帰る人が84%だったため、近くの授乳室・同じ日のイベント・今週末の特集・区の遊び場へつなぐ。2026年12月12日）
     nb = len(spot_rows) if spot_rows else len(babies)
@@ -2880,7 +2880,7 @@ def main():
     # トップの「📰 特集」：まとめ記事への入口（横にスクロールする丸いボタン）
     MSHORT = {"today": "今日", "weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる", "kidsspace": "キッズスペース", "lunch": "子連れランチ", "rinyushoku": "離乳食", "omutsu": "おむつが買える所"}
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
-        f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in _matome_order()) + "</ul></section>")
+        f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in _matome_order()[:6]) + '<li><a href="/matome/" data-act="matome">ほかの特集 ›</a></li></ul></section>')  # トップは6つまで（多いと「今日」「お正月」が埋もれるため。2026年12月30日）
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
     # トップの構造化データの ItemList は、画面に出ている新着イベント（20件）と同じものにする
     item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れイベント（新しく載せたもの）", "numberOfItems": len(newest),
