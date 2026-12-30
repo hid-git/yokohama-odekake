@@ -728,6 +728,28 @@ def rakuten_href(name):
     return f"https://hb.afl.rakuten.co.jp/hgc/{RAKUTEN_AFF}/?pc={_u.quote(dest, safe='')}&link_type=text"
 
 
+def _hotel_official():
+    """英語版 en/index.html の HOTELS（公式と確かめたホテルのサイト）から、日本語名→公式サイト"""
+    try:
+        m = re.search(r"const HOTELS = (\[.*?\]);\n", open(os.path.join(ROOT, "en", "index.html"), encoding="utf-8").read(), re.S)
+        ja = lambda u: (u.replace("marriott.com/en-us/", "marriott.com/ja/").replace("hilton.com/en/", "hilton.com/ja/").replace("hyatt.com/hyatt-regency/en-US/", "hyatt.com/ja-JP/hotel/japan/hyatt-regency-yokohama/")
+                        .replace("hyatt.com/ja-JP/hotel/japan/hyatt-regency-yokohama/hndry-hyatt-regency-yokohama", "hyatt.com/ja-JP/hotel/japan/hyatt-regency-yokohama/hndry")
+                        .replace("://en.washington-hotels.jp/", "://www.washington-hotels.jp/"))  # 日本語版は日本語のページへ
+        return {h["ja"]: ja(h["url"]) for h in json.loads(m.group(1)) if h.get("url")}
+    except Exception:
+        return {}
+
+
+HOTEL_OFFICIAL = None
+
+
+def hotel_official(name):
+    global HOTEL_OFFICIAL
+    if HOTEL_OFFICIAL is None:
+        HOTEL_OFFICIAL = _hotel_official()
+    return next((u for k, u in HOTEL_OFFICIAL.items() if name.startswith(k) or k.startswith(name)), "")
+
+
 def rakuten_btn(name):
     """施設ページのボタンの並び（公式ページ・地図の横）に出す予約ボタン。目立たせすぎない白いボタン（利用者、2026年12月30日）"""
     href = rakuten_href(name)
@@ -735,10 +757,12 @@ def rakuten_btn(name):
 
 
 def rakuten_link(name):
-    href = rakuten_href(name)
-    if not href:
+    """予約の1行：公式サイト・楽天トラベル（PR）を並べる（利用者、2026年12月30日「公式・楽天・アゴダが並んでればいい」。アゴダは登録後に足す）"""
+    href, off = rakuten_href(name), hotel_official(name)
+    parts = ([f'<a href="{E(off)}" target="_blank" rel="noopener">公式サイト</a>'] if off else []) + ([f'<a href="{href}" target="_blank" rel="nofollow sponsored noopener">楽天トラベル</a>（PR）'] if href else [])
+    if not parts:
         return ""
-    return f'<p class="small" style="color:#6b7280;margin:2px 0 8px">予約：<a href="{href}" target="_blank" rel="nofollow sponsored noopener">楽天トラベル</a>（PR）</p>'
+    return f'<p class="small" style="color:#6b7280;margin:2px 0 8px">予約：{"・".join(parts)}</p>'
 
 
 def stay_html(st, h="h2", head=True):
@@ -846,7 +870,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 <p class="small">出典：{E(b.get('src'))}</p>
 <div class="btns"><a class="btn main" data-act="official" href="{E(b.get('url'))}" target="_blank" rel="noopener">公式ページで確認</a>
 <a class="btn" data-act="route" href="{E(map_url)}" target="_blank" rel="noopener">地図で見る</a>
-{rakuten_btn(b["n"]) if b.get("stay") else ""}<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>
+{(f'<a class="btn" data-act="official" href="{E(hotel_official(b["n"]))}" target="_blank" rel="noopener">🏨 公式サイトで予約</a>' + chr(10)) if b.get("stay") and hotel_official(b["n"]) else ""}{rakuten_btn(b["n"]) if b.get("stay") else ""}<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>
 <a class="btn line" href="{E(line_url(f"【{b['n']}】授乳室・おむつ替え" + chr(10) + SITE + path + "?ref=share"))}" target="_blank" rel="noopener">LINEで送る</a>
 <a class="btn xbtn" data-act="x_share" href="{E(x_url(f"{b['n']}の授乳室・おむつ替え"[:90], SITE + path + "?ref=share"))}" target="_blank" rel="noopener">𝕏 Xで送る</a></div>
 </article>
