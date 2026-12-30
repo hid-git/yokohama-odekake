@@ -705,6 +705,7 @@ def event_page(e, d, spot_ids, track_url):
 STAY_ROWS = (("bed", "ベビーベッド"), ("guard", "ベッドガード"), ("soine", "添い寝・子どもの料金"), ("amen", "子ども用アメニティ・貸し出し"), ("food", "子どもの食事"), ("mw", "電子レンジ・ポット"), ("park", "駐車場"))
 
 
+STAY_N = 0  # 子連れで泊まるホテルの数（トップの特集の「ホテル」に出す）
 # 楽天トラベルの予約リンク（楽天アフィリエイト。利用者と決めた、2026年12月30日。/stay/ だけに小さく出す）
 RAKUTEN_AFF = "5bac058d.d57dd962.5bac058e.bf980471"
 RAKUTEN_HOTEL = {  # BABY の名前の先頭 → 楽天トラベルの宿番号（楽天トラベルのページで確かめたもの）
@@ -2631,6 +2632,8 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
                                track_url=track_url, tpage=path)))
     # 子連れで泊まれるホテル（BABY の stay があるもの）
     stays = [(n, b) for n, (b, _) in spots.items() if b.get("stay")]
+    global STAY_N
+    STAY_N = len(stays)
     if stays:
         ch, cld = crumbs([("トップ", "/"), ("授乳室・おむつ替えのある施設", "/spot/"), ("子連れで泊まるホテル", "")])
         def cellv(v):
@@ -2918,7 +2921,7 @@ def main():
     # トップの「📰 特集」：まとめ記事への入口（横にスクロールする丸いボタン）
     MSHORT = {"today": "今日", "weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる", "kidsspace": "キッズスペース", "lunch": "子連れランチ", "rinyushoku": "離乳食", "omutsu": "おむつが買える所"}
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
-        f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in _matome_order()[:6]) + '<li><a href="/matome/" data-act="matome">ほかの特集 ›</a></li></ul></section>')  # トップは6つまで（多いと「今日」「お正月」が埋もれるため。2026年12月30日）
+        f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in _matome_order()[:6]) + (f'<li><a href="/stay/" data-act="matome">🛏 泊まるホテル<span>{STAY_N}軒</span></a></li>' if STAY_N else "") + '<li><a href="/matome/" data-act="matome">ほかの特集 ›</a></li></ul></section>')  # ホテルの入口がトップになかったため（利用者、2026年12月30日）  # トップは6つまで（多いと「今日」「お正月」が埋もれるため。2026年12月30日）
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
     # トップの構造化データの ItemList は、画面に出ている新着イベント（20件）と同じものにする
     item_list = {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れイベント（新しく載せたもの）", "numberOfItems": len(newest),
