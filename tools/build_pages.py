@@ -736,6 +736,19 @@ def stay_html(st, h="h2", head=True):
             f'<p class="small">出典：{E(st.get("src", ""))}（{E(st.get("checked", ""))}確認）。台数に限りがあるものは、予約のときにホテルへ頼んでおくと安心です。</p>')
 
 
+def _addr_src(ad, b):
+    """住所の出典。src がアドレスならリンク、文の中にアドレスがあればそれをリンク、ない（「○○公式（利用者が送った本文）」など）ときは施設の公式ページ（url）へ、それもなければ文だけ（2026年12月30日、利用者が開いたら「ページが見つかりません」になったため）"""
+    src = ad.get("src") or ""
+    m = re.search(r"https?://[^\s　）)」、。]+", src)
+    if re.match(r"https?://", src):
+        return f'<a href="{E(src)}" target="_blank" rel="noopener">公式ページ</a>'
+    if m:
+        return f'<a href="{E(m.group(0))}" target="_blank" rel="noopener">公式ページ</a>・{E(src)}'
+    if re.match(r"https?://", b.get("url") or ""):
+        return f'<a href="{E(b["url"])}" target="_blank" rel="noopener">公式ページ</a>・{E(src)}'
+    return E(src)
+
+
 def spot_page(b, area, d, spot_ids, track_url):
     sid = spot_ids[b["n"]]
     path = f"spot/{sid}/"
@@ -807,7 +820,7 @@ def spot_page(b, area, d, spot_ids, track_url):
     else:  # 座標が確かめられていないときは名前（＋公式の住所）で探す
         map_url = "https://www.google.com/maps/search/?api=1&query=" + quote(short(b["n"]) + (f" 横浜市{ad['ward']}{ad['st']}" if ad else " 横浜"))
     addr_row = (f'<tr><th>住所</th><td>{("〒" + E(ad["zip"]) + " ") if ad.get("zip") else ""}神奈川県横浜市{E(ad["ward"])}{E(ad["st"])}{("（" + E(ad["sub"]) + "）") if ad.get("sub") else ""}'
-                f'<div class="small">（<a href="{E(ad["src"])}" target="_blank" rel="noopener">公式ページ</a>{("・" + E(ad["via"])) if ad.get("via") else ""}・{E(ad["checked"])}確認）</div></td></tr>') if ad else ""
+                f'<div class="small">（{_addr_src(ad, b)}{("・" + E(ad["via"])) if ad.get("via") else ""}・{E(ad["checked"])}確認）</div></td></tr>') if ad else ""
     body = f"""{ch}
 <article class="card">
 <h1>{E(b['n'])}の授乳室・おむつ替え・お湯</h1>
