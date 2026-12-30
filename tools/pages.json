@@ -18153,6 +18153,15 @@
    "name": "よこはまPlayPlay 瀬谷本郷公園プレイパーク（瀬谷区）",
    "type": "Event"
   },
+  "vqnz6d": {
+   "added": "2026-12-31",
+   "chars": 3084,
+   "hash": "0074d45f3bf7",
+   "lastmod": "2026-12-31",
+   "links": 24,
+   "name": "VS PARK 横浜ワールドポーターズ店（バラエティ番組のような体を動かすアクティビティ）",
+   "type": "TouristAttraction"
+  },
   "vqtyy3": {
    "added": "2026-12-07",
    "chars": 1855,
@@ -19355,7 +19364,7 @@
   },
   "area/": {
    "chars": 3641,
-   "hash": "6b318a920634",
+   "hash": "82fada404fe8",
    "lastmod": "2026-12-31",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -19450,10 +19459,10 @@
    "type": "CollectionPage"
   },
   "area/naka/": {
-   "chars": 20893,
-   "hash": "ee9d6c43657e",
+   "chars": 21012,
+   "hash": "ba221becc259",
    "lastmod": "2026-12-31",
-   "links": 245,
+   "links": 246,
    "name": "中区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
   },
@@ -20467,7 +20476,7 @@
   },
   "matome/": {
    "chars": 2094,
-   "hash": "000093cb88c1",
+   "hash": "5e83a6275104",
    "lastmod": "2026-12-31",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
@@ -20506,10 +20515,10 @@
    "type": "CollectionPage"
   },
   "matome/kidsspace/": {
-   "chars": 30842,
-   "hash": "1fb7b1057b3b",
+   "chars": 30957,
+   "hash": "0d5a088332ea",
    "lastmod": "2026-12-31",
-   "links": 599,
+   "links": 600,
    "name": "横浜のキッズスペース・室内の遊び場（無料・有料）区ごとの一覧",
    "type": "CollectionPage"
   },
@@ -20539,7 +20548,7 @@
   },
   "matome/rainy/": {
    "chars": 15151,
-   "hash": "4eaa2359efef",
+   "hash": "e5bb13173373",
    "lastmod": "2026-12-31",
    "links": 96,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
@@ -20634,10 +20643,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/naka/": {
-   "chars": 11259,
-   "hash": "77ee63b995ce",
+   "chars": 11478,
+   "hash": "cc0786a9faad",
    "lastmod": "2026-12-31",
-   "links": 67,
+   "links": 68,
    "name": "中区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -22846,6 +22855,7 @@
   "vfy871": "2788f3e2cb55",
   "vjjm8g": "45217eaddd5d",
   "vq2lz8": "5b2839e284dc",
+  "vqnz6d": "0e29a9e33386",
   "vqtyy3": "0ca5cae29ab3",
   "vtp9pm": "159337104b4d",
   "w62d5a": "007bf057501a",
@@ -30022,9 +30032,9 @@
   },
   "1ikiitx": {
    "added": "2026-11-13",
-   "chars": 2843,
-   "hash": "6d1e3e1d7a41",
-   "lastmod": "2026-12-28",
+   "chars": 2851,
+   "hash": "9512c35b1674",
+   "lastmod": "2026-12-31",
    "links": 24,
    "name": "MARINE & WALK YOKOHAMA",
    "type": "ShoppingCenter"
@@ -41206,9 +41216,9 @@
   },
   "su1u2h": {
    "added": "2026-11-12",
-   "chars": 2598,
-   "hash": "b2b677aef434",
-   "lastmod": "2026-12-28",
+   "chars": 2600,
+   "hash": "fcfc6356d1d8",
+   "lastmod": "2026-12-31",
    "links": 24,
    "name": "横浜ハンマーヘッド",
    "type": "ShoppingCenter"
