@@ -705,6 +705,29 @@ def event_page(e, d, spot_ids, track_url):
 STAY_ROWS = (("bed", "ベビーベッド"), ("guard", "ベッドガード"), ("soine", "添い寝・子どもの料金"), ("amen", "子ども用アメニティ・貸し出し"), ("food", "子どもの食事"), ("mw", "電子レンジ・ポット"), ("park", "駐車場"))
 
 
+# 楽天トラベルの予約リンク（楽天アフィリエイト。利用者と決めた、2026年12月30日。/stay/ だけに小さく出す）
+RAKUTEN_AFF = "5bac058d.d57dd962.5bac058e.bf980471"
+RAKUTEN_HOTEL = {  # BABY の名前の先頭 → 楽天トラベルの宿番号（楽天トラベルのページで確かめたもの）
+    "横浜ベイホテル東急": "2003", "ヨコハマ グランド インターコンチネンタル": "5731", "ウェスティンホテル横浜": "183942",
+    "ヒルトン横浜": "187474", "ヒルトン・ガーデン・イン横浜": "198625", "ザ・カハラ・ホテル": "187395",
+    "三井ガーデンホテル横浜みなとみらいプレミア": "184792", "横浜東急REIホテル": "178443", "京急EXホテル みなとみらい横浜": "189139",
+    "ナビオス横浜": "14800", "横浜みなとみらい万葉倶楽部": "50200", "ニューオータニイン横浜プレミアム": "104678",
+    "横浜桜木町ワシントンホテル": "5242", "絹の湯 ホテルテラス横浜桜木町": "106151", "横浜マンダリンホテル": "239",
+    "横浜ベイシェラトン": "1598", "リッチモンドホテル横浜駅前": "165714", "ハイアット リージェンシー 横浜": "178689",
+    "ホテルJALシティ関内": "53714", "ダイワロイネットホテル横浜公園": "80777", "プロスタイル旅館 横浜馬車道": "167945",
+    "ホテルニューグランド": "2013", "ローズホテル横浜": "18148", "エスカル横浜": "18980", "新横浜プリンスホテル": "19191",
+    "新横浜グレイスホテル": "13847", "横浜テクノタワーホテル": "7587",
+}
+def rakuten_link(name):
+    import urllib.parse as _u
+    no = next((v for k, v in RAKUTEN_HOTEL.items() if name.startswith(k)), None)
+    if not no:
+        return ""
+    dest = f"https://travel.rakuten.co.jp/HOTEL/{no}/{no}.html?cid=tr_af_1632"
+    href = f"https://hb.afl.rakuten.co.jp/hgc/{RAKUTEN_AFF}/?pc={_u.quote(dest, safe='')}&link_type=text"
+    return f'<p class="small" style="color:#6b7280;margin:2px 0 8px">予約：<a href="{href}" target="_blank" rel="nofollow sponsored noopener">楽天トラベル</a>（PR）</p>'
+
+
 def stay_html(st, h="h2", head=True):
     """ホテルの「泊まるとき」（ベビーベッド・ベッドガード・添い寝など）。書いていないものは「公式ページに記載なし」"""
     if not st: return ""
@@ -1122,6 +1145,7 @@ PRIVACY_BODY = """<p class="crumb"><a href="/">トップ</a> ＞ プライバシ
 <li>Google がCookieを使って広告を配信するしくみ：<a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener">広告 – ポリシーと規約 – Google</a></li>
 <li>パーソナライズ広告は、<a href="https://adssettings.google.com/" target="_blank" rel="noopener">Google の広告設定</a>で無効にできます。また、<a href="https://www.aboutads.info/" target="_blank" rel="noopener">www.aboutads.info</a> で、第三者配信事業者のCookieを無効にできます。</li>
 </ul>
+<p>また、楽天アフィリエイト（楽天グループ株式会社のアフィリエイトプログラム）を利用しています。「子連れで泊まるホテル」のページの「予約：楽天トラベル（PR）」のリンクから予約があると、このサイトに紹介料が支払われます。予約する方の料金は変わりません。広告のリンクには「PR」と書いています。リンク先では楽天がCookieを使うことがあります。</p>
 <h2>4. 外部のサービスとリンク</h2>
 <p>お問い合わせにはGoogleフォームを、地図・経路にはGoogleマップへのリンクを使っています。これらのサービスでの情報の扱いは、各サービスの方針に従います。このサイトから移動した先のサイトの内容や情報の扱いについて、このサイトは責任を負いません。</p>
 <h2>5. 免責</h2>
@@ -2605,10 +2629,11 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
         body = f"""{ch}
 <article class="card"><h1>横浜の子連れで泊まるホテル（ベビーベッド・ベッドガード・添い寝）</h1>
 <p>横浜市内のホテルの、赤ちゃん・子ども向けの用意（ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジ）を、ホテルの公式ページで確かめてまとめました（{len(stays)}か所）。ホテルの名前を押すと、くわしい内容と、近くの授乳室・ごはん・イベントが出ます。？は公式ページに記載がないものです。ベビーベッドなどは数に限りがあるので、予約のときに頼んでおいてください。</p>
+<p class="small" style="color:#6b7280">一部のリンクは広告（PR）です。</p>
 <div class="btns"><a class="btn main" href="/spot/">授乳室・おむつ替えのある施設</a><a class="btn" href="/matome/weekend/">今週末のおでかけ</a></div>
 <table class="bm"><thead><tr><th>ホテル</th><th>ベビーベッド</th><th>ベッドガード</th><th>添い寝</th><th>電子レンジ</th></tr></thead><tbody>{trs}</tbody></table>
 <p class="legend">○ あり　△ 条件つき（客室にはなく、頼むと温めてくれるなど）　？ 公式ページに記載なし</p>
-{"".join(f'<h2>{E(short(n))}</h2>' + stay_html(b["stay"], head=False) + f'<p><a href="/spot/{spot_ids[n]}/">{E(short(n))}のページへ</a></p>' for n, b in stays)}
+{"".join(f'<h2>{E(short(n))}</h2>' + stay_html(b["stay"], head=False) + rakuten_link(n) + f'<p><a href="/spot/{spot_ids[n]}/">{E(short(n))}のページへ</a></p>' for n, b in stays)}
 <p class="small">間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
         out.append(("stay/", page(f"横浜の子連れで泊まるホテル（ベビーベッド・ベッドガード・添い寝）｜KidsTrip",
                                   f"横浜市内のホテル{len(stays)}か所の、ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジを、公式ページで確かめて一覧に。みなとみらい・桜木町・中華街の子連れの宿選びに。",
