@@ -719,13 +719,25 @@ RAKUTEN_HOTEL = {  # BABY の名前の先頭 → 楽天トラベルの宿番号�
     "ホテルニューグランド": "2013", "ローズホテル横浜": "18148", "エスカル横浜": "18980", "新横浜プリンスホテル": "19191",
     "新横浜グレイスホテル": "13847", "横浜テクノタワーホテル": "7587",
 }
-def rakuten_link(name):
+def rakuten_href(name):
     import urllib.parse as _u
     no = next((v for k, v in RAKUTEN_HOTEL.items() if name.startswith(k)), None)
     if not no:
         return ""
     dest = f"https://travel.rakuten.co.jp/HOTEL/{no}/{no}.html?cid=tr_af_1632"
-    href = f"https://hb.afl.rakuten.co.jp/hgc/{RAKUTEN_AFF}/?pc={_u.quote(dest, safe='')}&link_type=text"
+    return f"https://hb.afl.rakuten.co.jp/hgc/{RAKUTEN_AFF}/?pc={_u.quote(dest, safe='')}&link_type=text"
+
+
+def rakuten_btn(name):
+    """施設ページのボタンの並び（公式ページ・地図の横）に出す予約ボタン。目立たせすぎない白いボタン（利用者、2026年12月30日）"""
+    href = rakuten_href(name)
+    return f'<a class="btn" data-act="resv" href="{href}" target="_blank" rel="nofollow sponsored noopener">🛏 楽天トラベルで予約<span class="small">（PR）</span></a>\n' if href else ""
+
+
+def rakuten_link(name):
+    href = rakuten_href(name)
+    if not href:
+        return ""
     return f'<p class="small" style="color:#6b7280;margin:2px 0 8px">予約：<a href="{href}" target="_blank" rel="nofollow sponsored noopener">楽天トラベル</a>（PR）</p>'
 
 
@@ -834,7 +846,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 <p class="small">出典：{E(b.get('src'))}</p>
 <div class="btns"><a class="btn main" data-act="official" href="{E(b.get('url'))}" target="_blank" rel="noopener">公式ページで確認</a>
 <a class="btn" data-act="route" href="{E(map_url)}" target="_blank" rel="noopener">地図で見る</a>
-<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>
+{rakuten_btn(b["n"]) if b.get("stay") else ""}<button type="button" class="btn" data-share="1">🔗 リンクを送る・コピー</button>
 <a class="btn line" href="{E(line_url(f"【{b['n']}】授乳室・おむつ替え" + chr(10) + SITE + path + "?ref=share"))}" target="_blank" rel="noopener">LINEで送る</a>
 <a class="btn xbtn" data-act="x_share" href="{E(x_url(f"{b['n']}の授乳室・おむつ替え"[:90], SITE + path + "?ref=share"))}" target="_blank" rel="noopener">𝕏 Xで送る</a></div>
 </article>
