@@ -1407,10 +1407,10 @@
   },
   "154i32r": {
    "added": "2026-11-16",
-   "chars": 2107,
-   "hash": "8cf8c7709fe1",
-   "lastmod": "2026-12-28",
-   "links": 21,
+   "chars": 2265,
+   "hash": "ad7cccefa4bf",
+   "lastmod": "2026-12-31",
+   "links": 24,
    "name": "ほどがや地区センターのプレイルーム（保土ケ谷区）",
    "type": "TouristAttraction"
   },
@@ -1435,10 +1435,10 @@
   },
   "156nmc3": {
    "added": "2026-11-13",
-   "chars": 2159,
-   "hash": "f89907699d8e",
-   "lastmod": "2026-12-28",
-   "links": 21,
+   "chars": 2317,
+   "hash": "76b3dfee42db",
+   "lastmod": "2026-12-31",
+   "links": 24,
    "name": "こっころ（保土ケ谷区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -1472,9 +1472,9 @@
   },
   "157nd17": {
    "added": "2026-12-09",
-   "chars": 1890,
-   "hash": "96ef73d792be",
-   "lastmod": "2026-12-27",
+   "chars": 1903,
+   "hash": "c3755fc80449",
+   "lastmod": "2026-12-31",
    "links": 30,
    "name": "鬼のお面製作（横浜市鴨居保育園）",
    "type": "Event"
@@ -3690,8 +3690,8 @@
   },
   "1dmhz3j": {
    "added": "2026-12-14",
-   "chars": 2304,
-   "hash": "d20576dcd407",
+   "chars": 2295,
+   "hash": "c5c7d14eac34",
    "lastmod": "2026-12-31",
    "links": 30,
    "name": "神明社（保土ケ谷総鎮守）の初詣（2027年・先着2027名に長寿箸）",
@@ -5436,8 +5436,8 @@
   },
   "1jlbir5": {
    "added": "2026-12-20",
-   "chars": 2829,
-   "hash": "51301348d658",
+   "chars": 2853,
+   "hash": "f19c6ab10c16",
    "lastmod": "2026-12-31",
    "links": 30,
    "name": "あそラボ「高崎だるまの絵付け体験」（シァル桜木町）",
@@ -5745,6 +5745,15 @@
    "links": 20,
    "name": "子育て支援者の子育て相談（釜利谷地域ケアプラザ）",
    "type": "TouristAttraction"
+  },
+  "1kstqvm": {
+   "added": "2026-12-31",
+   "chars": 2660,
+   "hash": "47f3e091c96c",
+   "lastmod": "2026-12-31",
+   "links": 30,
+   "name": "ハイハイレースフェスティバル（イオン天王町ショッピングセンター・0〜2歳）",
+   "type": "Event"
   },
   "1ktoiqq": {
    "added": "2026-11-17",
@@ -6911,8 +6920,8 @@
   },
   "1oxnxlp": {
    "added": "2026-12-21",
-   "chars": 2975,
-   "hash": "90efb5aa145c",
+   "chars": 2970,
+   "hash": "a74bb1c4d2e6",
    "lastmod": "2026-12-31",
    "links": 30,
    "name": "横浜ベイクォーターのお正月（和太鼓・獅子舞・餅つき体験・豚汁のふるまい）",
@@ -7301,9 +7310,9 @@
   },
   "1q1huuc": {
    "added": "2026-12-09",
-   "chars": 2078,
-   "hash": "d2131aa1f0cf",
-   "lastmod": "2026-12-29",
+   "chars": 2091,
+   "hash": "ac00cd2be1f7",
+   "lastmod": "2026-12-31",
    "links": 30,
    "name": "よちよち園S（十日市場地域ケアプラザ・歩く前の赤ちゃん）",
    "type": "Event"
@@ -7881,10 +7890,10 @@
   },
   "1s2nms6": {
    "added": "2026-11-13",
-   "chars": 1900,
-   "hash": "762b16e44d5f",
-   "lastmod": "2026-12-27",
-   "links": 21,
+   "chars": 2061,
+   "hash": "5b6f49b0bea4",
+   "lastmod": "2026-12-31",
+   "links": 24,
    "name": "こっころサテライト（休館中・天王町駅南口の稲葉ビル4階で代わりのひろばを開設中）（保土ケ谷区の地域子育て支援拠点）",
    "type": "TouristAttraction"
   },
@@ -8304,9 +8313,9 @@
   },
   "1t9ol7y": {
    "added": "2026-12-12",
-   "chars": 1912,
-   "hash": "ecf91005a158",
-   "lastmod": "2026-12-30",
+   "chars": 1927,
+   "hash": "f6b5bb9f0314",
+   "lastmod": "2026-12-31",
    "links": 30,
    "name": "子育て中のリフレッシュタイム（ヨガと栄養のお話・日限山地域ケアプラザ）",
    "type": "Event"
@@ -8955,9 +8964,9 @@
   },
   "1w5nood": {
    "added": "2026-12-14",
-   "chars": 2263,
-   "hash": "166b2d1c803b",
-   "lastmod": "2026-12-30",
+   "chars": 2254,
+   "hash": "693e668b5d86",
+   "lastmod": "2026-12-31",
    "links": 30,
    "name": "王子神社（長津田）の初詣（2027年）",
    "type": "Event"
@@ -9156,6 +9165,15 @@
    "links": 24,
    "name": "LATTEST GREEN（伊勢佐木町の室内砂場）",
    "type": "TouristAttraction"
+  },
+  "1wv9ye9": {
+   "added": "2026-12-31",
+   "chars": 2423,
+   "hash": "7ec29faf66de",
+   "lastmod": "2026-12-31",
+   "links": 30,
+   "name": "キミとアイドルプリキュア♪ キュアアイドルがやってくる！（イオン天王町ショッピングセンター）",
+   "type": "Event"
   },
   "1ww92a3": {
    "added": "2026-12-07",
@@ -9779,6 +9797,15 @@
    "links": 16,
    "name": "親子のひろばにこにこパーク（泉区・親と子のつどいの広場）",
    "type": "TouristAttraction"
+  },
+  "23ra6a": {
+   "added": "2026-12-31",
+   "chars": 2375,
+   "hash": "b0a165280d55",
+   "lastmod": "2026-12-31",
+   "links": 30,
+   "name": "正月獅子舞パレード（イオン天王町ショッピングセンター）",
+   "type": "Event"
   },
   "25qwzt": {
    "added": "2026-12-18",
@@ -10501,9 +10528,9 @@
   },
   "453801": {
    "added": "2026-12-09",
-   "chars": 2159,
-   "hash": "d16124babecf",
-   "lastmod": "2026-12-27",
+   "chars": 2172,
+   "hash": "bf08cd34bc6e",
+   "lastmod": "2026-12-31",
    "links": 30,
    "name": "もくもくプラス 親子リトミック（霧が丘地域ケアプラザ）",
    "type": "Event"
@@ -12307,10 +12334,10 @@
   },
   "akns91": {
    "added": "2026-11-17",
-   "chars": 2150,
-   "hash": "d2139af041fb",
-   "lastmod": "2026-12-28",
-   "links": 22,
+   "chars": 2264,
+   "hash": "75b1b9f6c177",
+   "lastmod": "2026-12-31",
+   "links": 24,
    "name": "親子のフリースペース「ピア」（保土ケ谷区・親と子のつどいの広場）",
    "type": "TouristAttraction"
   },
@@ -13569,9 +13596,9 @@
   },
   "f1i340": {
    "added": "2026-12-12",
-   "chars": 2427,
-   "hash": "360488c445e9",
-   "lastmod": "2026-12-30",
+   "chars": 2442,
+   "hash": "082beadcb97c",
+   "lastmod": "2026-12-31",
    "links": 30,
    "name": "親子サークル体験会（ちっちゃいカンガルー）",
    "type": "Event"
@@ -14220,9 +14247,9 @@
   },
   "h577yk": {
    "added": "2026-12-14",
-   "chars": 2293,
-   "hash": "4e0198d54fb9",
-   "lastmod": "2026-12-30",
+   "chars": 2292,
+   "hash": "89b604eb68a8",
+   "lastmod": "2026-12-31",
    "links": 30,
    "name": "中山杉山神社の初詣（2027年・一番太鼓とキッチンカー）",
    "type": "Event"
@@ -15898,9 +15925,9 @@
   },
   "neurep": {
    "added": "2026-12-21",
-   "chars": 1862,
-   "hash": "293226b38bb4",
-   "lastmod": "2026-12-30",
+   "chars": 1877,
+   "hash": "8c34a8c6a288",
+   "lastmod": "2026-12-31",
    "links": 29,
    "name": "icoccaのこども食堂（港南区日野南）",
    "type": "Event"
@@ -15935,9 +15962,9 @@
   },
   "nhb479": {
    "added": "2026-12-09",
-   "chars": 1933,
-   "hash": "98ddf0d71b50",
-   "lastmod": "2026-12-30",
+   "chars": 1948,
+   "hash": "19d761d83088",
+   "lastmod": "2026-12-31",
    "links": 27,
    "name": "子育てサロン「ポケットパーク」（下永谷地域ケアプラザ・リトミックや手遊び）",
    "type": "Event"
@@ -17273,10 +17300,10 @@
   },
   "sgh58o": {
    "added": "2026-12-07",
-   "chars": 2485,
-   "hash": "7dda33d27c58",
-   "lastmod": "2026-12-28",
-   "links": 25,
+   "chars": 2643,
+   "hash": "994c8648ec0d",
+   "lastmod": "2026-12-31",
+   "links": 28,
    "name": "ほどっこひろば（ほどがや地区センター）",
    "type": "TouristAttraction"
   },
@@ -17860,10 +17887,10 @@
   },
   "uktg1z": {
    "added": "2026-11-17",
-   "chars": 1760,
-   "hash": "c53bcdfce690",
+   "chars": 1820,
+   "hash": "db40e46d08e8",
    "lastmod": "2026-12-31",
-   "links": 22,
+   "links": 23,
    "name": "ズーラシア オリジナルポスターカレンダープレゼント",
    "type": "Event"
   },
@@ -18060,9 +18087,9 @@
   },
   "v8203": {
    "added": "2026-12-07",
-   "chars": 1860,
-   "hash": "7655442cfa85",
-   "lastmod": "2026-12-25",
+   "chars": 1883,
+   "hash": "9f8c40db62e5",
+   "lastmod": "2026-12-31",
    "links": 25,
    "name": "赤ちゃんの日（左近山保育園・0歳の親子）",
    "type": "Event"
@@ -18878,10 +18905,10 @@
   },
   "y7usnh": {
    "added": "2026-12-14",
-   "chars": 2094,
-   "hash": "72b82cc15e6b",
+   "chars": 2154,
+   "hash": "b469cacb5c87",
    "lastmod": "2026-12-31",
-   "links": 22,
+   "links": 23,
    "name": "ズーラシアでお正月（インドゾウ・ニホンザル・ゴールデンターキンの特別ガイド）",
    "type": "Event"
   },
@@ -19374,7 +19401,7 @@
  "gakudo": {
   "ad/": {
    "chars": 1366,
-   "hash": "8b569bb055ef",
+   "hash": "cfaa7a2fe361",
    "lastmod": "2026-12-31",
    "links": 0,
    "name": "広告・協賛の掲載のご案内",
@@ -19382,7 +19409,7 @@
   },
   "area/": {
    "chars": 3641,
-   "hash": "4ada3ecd5f4e",
+   "hash": "3f1691ef9046",
    "lastmod": "2026-12-31",
    "links": 0,
    "name": "横浜市の区ごとの子連れで行ける施設・遊び場",
@@ -19405,9 +19432,9 @@
    "type": "CollectionPage"
   },
   "area/hodogaya/": {
-   "chars": 12191,
-   "hash": "79ce4571b74d",
-   "lastmod": "2026-12-30",
+   "chars": 12208,
+   "hash": "957f24cb6d76",
+   "lastmod": "2026-12-31",
    "links": 92,
    "name": "保土ケ谷区の子連れで行ける施設・遊び場",
    "type": "CollectionPage"
@@ -19693,10 +19720,10 @@
    "type": "CollectionPage"
   },
   "eki/1f0i5mi/": {
-   "chars": 2202,
-   "hash": "f331e9321619",
+   "chars": 2357,
+   "hash": "2f19d26a701f",
    "lastmod": "2026-12-31",
-   "links": 26,
+   "links": 29,
    "name": "星川駅の近くの授乳室・おむつ替え・キッズスペース・子連れランチ",
    "type": "CollectionPage"
   },
@@ -20261,10 +20288,10 @@
    "type": "CollectionPage"
   },
   "eki/xgods/": {
-   "chars": 2593,
-   "hash": "22b391255dcd",
+   "chars": 2751,
+   "hash": "d57c67cc2390",
    "lastmod": "2026-12-31",
-   "links": 31,
+   "links": 34,
    "name": "天王町駅の近くの授乳室・おむつ替え・キッズスペース・子連れランチ",
    "type": "CollectionPage"
   },
@@ -20301,8 +20328,8 @@
    "type": "CollectionPage"
   },
   "event/": {
-   "chars": 2698,
-   "hash": "5d35e112d6e4",
+   "chars": 2690,
+   "hash": "788296c889b2",
    "lastmod": "2026-12-31",
    "links": 44,
    "name": "横浜の子連れイベント一覧（月ごと・日にち順）",
@@ -20310,23 +20337,23 @@
   },
   "event/2026-12/": {
    "chars": 1036,
-   "hash": "be34ffd02893",
+   "hash": "04df003dd31f",
    "lastmod": "2026-12-31",
    "links": 15,
    "name": "横浜の子連れイベント 2026年12月（11件）",
    "type": "CollectionPage"
   },
   "event/2027-01/": {
-   "chars": 30484,
-   "hash": "90ad28b87936",
+   "chars": 30639,
+   "hash": "b8f0377bb8a2",
    "lastmod": "2026-12-31",
-   "links": 651,
-   "name": "横浜の子連れイベント 2027年1月（647件）",
+   "links": 654,
+   "name": "横浜の子連れイベント 2027年1月（650件）",
    "type": "CollectionPage"
   },
   "event/2027-02/": {
    "chars": 3463,
-   "hash": "388e996533ea",
+   "hash": "1b639707752b",
    "lastmod": "2026-12-31",
    "links": 76,
    "name": "横浜の子連れイベント 2027年2月（72件）",
@@ -20334,7 +20361,7 @@
   },
   "event/2027-03/": {
    "chars": 1026,
-   "hash": "90e499f140b4",
+   "hash": "47a88b273cbf",
    "lastmod": "2026-12-31",
    "links": 18,
    "name": "横浜の子連れイベント 2027年3月（14件）",
@@ -20494,17 +20521,17 @@
   },
   "matome/": {
    "chars": 2094,
-   "hash": "460d756905a0",
+   "hash": "49e541c9cad8",
    "lastmod": "2026-12-31",
    "links": 0,
    "name": "横浜の子連れおでかけ 特集・まとめ",
    "type": "CollectionPage"
   },
   "matome/baby/": {
-   "chars": 21288,
-   "hash": "8c180b25adc3",
+   "chars": 21474,
+   "hash": "541d6a85bead",
    "lastmod": "2026-12-31",
-   "links": 142,
+   "links": 143,
    "name": "赤ちゃん（0〜2歳）と行ける 横浜の親子イベントまとめ",
    "type": "CollectionPage"
   },
@@ -20549,10 +20576,10 @@
    "type": "CollectionPage"
   },
   "matome/newyear/": {
-   "chars": 50136,
-   "hash": "2964f8e91204",
+   "chars": 50271,
+   "hash": "1fe8f1189439",
    "lastmod": "2026-12-31",
-   "links": 632,
+   "links": 633,
    "name": "年末年始・お正月の横浜 子連れイベントと休館日まとめ",
    "type": "CollectionPage"
   },
@@ -20565,10 +20592,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/": {
-   "chars": 15151,
-   "hash": "e5bb13173373",
+   "chars": 15440,
+   "hash": "ea09909aec31",
    "lastmod": "2026-12-31",
-   "links": 96,
+   "links": 98,
    "name": "雨の日も行ける 横浜の屋内の遊び場・子連れイベントまとめ",
    "type": "CollectionPage"
   },
@@ -20589,10 +20616,10 @@
    "type": "CollectionPage"
   },
   "matome/rainy/hodogaya/": {
-   "chars": 4753,
-   "hash": "c1ea238cbcbb",
+   "chars": 5228,
+   "hash": "ca1c6b757b73",
    "lastmod": "2026-12-31",
-   "links": 28,
+   "links": 31,
    "name": "保土ケ谷区の雨の日も行ける 屋内の遊び場・子連れイベント",
    "type": "CollectionPage"
   },
@@ -20733,18 +20760,18 @@
    "type": "CollectionPage"
   },
   "matome/today/": {
-   "chars": 8368,
-   "hash": "093cdedebd0c",
+   "chars": 8495,
+   "hash": "4e468e3169ff",
    "lastmod": "2026-12-31",
-   "links": 49,
+   "links": 50,
    "name": "今日（12月31日(木)）の横浜 子連れおでかけ・イベント",
    "type": "CollectionPage"
   },
   "matome/weekend/": {
-   "chars": 20452,
-   "hash": "080e783a3e77",
+   "chars": 20725,
+   "hash": "3efe1d3e336a",
    "lastmod": "2026-12-31",
-   "links": 80,
+   "links": 82,
    "name": "今週末（2027年1月1日(金・祝)〜3日(日)　お正月）の横浜 子連れおでかけ・イベントまとめ",
    "type": "CollectionPage"
   },
@@ -22071,6 +22098,7 @@
   "1kmwo3m": "8328c984ca4c",
   "1kpr2zu": "fbd1c1561515",
   "1krgz9z": "17fedc80083d",
+  "1kstqvm": "bd487b597adb",
   "1kx7hg9": "d84d99275489",
   "1ky3b8y": "a7a49e9f1031",
   "1kyvg17": "8eb390c01c43",
@@ -22283,6 +22311,7 @@
   "1wo8oom": "6c3c372b7ec4",
   "1wp8e41": "e75d3a34c46a",
   "1wrswlp": "39ab44b13e30",
+  "1wv9ye9": "4ff46f2aa05a",
   "1wzfdet": "4c381e6dfc65",
   "1x27dg2": "e3bf59c4fbbf",
   "1x2esfi": "2b96192e7421",
@@ -22320,6 +22349,7 @@
   "1zlwk4": "8817889daeb2",
   "21nb8w": "6b44f4c7327b",
   "22kbhd": "435e5bd1af08",
+  "23ra6a": "ddd01110a11b",
   "25qwzt": "36f91dc3f7b5",
   "26vja4": "6578f94a9da0",
   "29bnsd": "14052670dc99",
@@ -25965,9 +25995,9 @@
   },
   "13km38m": {
    "added": "2026-12-04",
-   "chars": 1981,
-   "hash": "cda97aa072a1",
-   "lastmod": "2026-12-28",
+   "chars": 1966,
+   "hash": "8094af524f0e",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "保土ケ谷図書館",
    "type": "Library"
@@ -27208,9 +27238,9 @@
   },
   "182zo19": {
    "added": "2026-12-05",
-   "chars": 1840,
-   "hash": "68e9cff10baa",
-   "lastmod": "2026-12-28",
+   "chars": 1857,
+   "hash": "a401f6cb80a9",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "いわきや 横浜本店（天王町・呉服店）",
    "type": "Place"
@@ -27766,9 +27796,9 @@
   },
   "1a8u0m5": {
    "added": "2026-12-27",
-   "chars": 1794,
-   "hash": "bacdd803cefc",
-   "lastmod": "2026-12-28",
+   "chars": 1792,
+   "hash": "f89dcac1e9af",
+   "lastmod": "2026-12-31",
    "links": 20,
    "name": "一品香 保土ケ谷店（峰岡町・たんめん）",
    "thin": true,
@@ -31595,9 +31625,9 @@
   },
   "1okqkv1": {
    "added": "2026-12-27",
-   "chars": 1761,
-   "hash": "306b3321d18b",
-   "lastmod": "2026-12-28",
+   "chars": 1746,
+   "hash": "b89c074293eb",
+   "lastmod": "2026-12-31",
    "links": 20,
    "name": "横浜星川郵便局",
    "thin": true,
@@ -33199,9 +33229,9 @@
   },
   "1v5txfz": {
    "added": "2026-12-04",
-   "chars": 1859,
-   "hash": "9bd5d28df3e4",
-   "lastmod": "2026-12-28",
+   "chars": 1844,
+   "hash": "5379b940e226",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "保土ケ谷公会堂",
    "type": "Place"
@@ -33746,9 +33776,9 @@
   },
   "1xb9td9": {
    "added": "2026-11-13",
-   "chars": 2465,
-   "hash": "4c2c25f623da",
-   "lastmod": "2026-12-28",
+   "chars": 2448,
+   "hash": "66ebd903556b",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "イオン天王町ショッピングセンター",
    "type": "ShoppingCenter"
@@ -34602,9 +34632,9 @@
   },
   "3oidug": {
    "added": "2026-12-27",
-   "chars": 1783,
-   "hash": "e449d5fcf4bf",
-   "lastmod": "2026-12-28",
+   "chars": 1778,
+   "hash": "943e94a3b0c8",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "星川地域ケアプラザ（保土ケ谷区）",
    "thin": true,
@@ -37473,9 +37503,9 @@
   },
   "fh0k42": {
    "added": "2026-11-30",
-   "chars": 1818,
-   "hash": "58795d344a68",
-   "lastmod": "2026-12-30",
+   "chars": 1812,
+   "hash": "bab89369c648",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "相鉄線 星川駅",
    "type": "Place"
@@ -39580,9 +39610,9 @@
   },
   "mr1j11": {
    "added": "2026-12-27",
-   "chars": 1722,
-   "hash": "724081ab9284",
-   "lastmod": "2026-12-28",
+   "chars": 1716,
+   "hash": "e09941b1b80e",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "ガスト 星川駅前店",
    "thin": true,
@@ -41164,9 +41194,9 @@
   },
   "sdz85y": {
    "added": "2026-12-05",
-   "chars": 2014,
-   "hash": "d462eb28d495",
-   "lastmod": "2026-12-28",
+   "chars": 2003,
+   "hash": "64bdceb9ace9",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "日本調剤 星川薬局（保土ケ谷区）",
    "type": "Pharmacy"
@@ -42050,9 +42080,9 @@
   },
   "w8w43c": {
    "added": "2026-11-29",
-   "chars": 1864,
-   "hash": "0f94986a21ac",
-   "lastmod": "2026-12-30",
+   "chars": 1858,
+   "hash": "8734a644b9a6",
+   "lastmod": "2026-12-31",
    "links": 21,
    "name": "保土ケ谷区役所",
    "type": "GovernmentBuilding"
