@@ -787,6 +787,27 @@ def _addr_src(ad, b):
     return E(src)
 
 
+# お宮参り・七五三の神社・お寺（tools/shrines.json。各神社・お寺の公式ページで確かめたもの。2027年1月1日、利用者と決めた：
+# 祖父母が泊まりに来てお宮参り・七五三に行くとき、ホテルと神社を行き来できるように。初詣のイベントは1/3で終わるので、別のデータとして持つ）
+SHRINES = json.load(open(os.path.join(ROOT, "tools", "shrines.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "tools", "shrines.json")) else []
+def _geo_m(a, b):
+    import math
+    dy = (a[0] - b[0]) * 111000; dx = (a[1] - b[1]) * 111000 * math.cos(math.radians(a[0]))
+    return math.hypot(dx, dy)
+def shrine_id(s):
+    return "s" + hash_id("神社:" + s["n"])
+def _dist_txt(m):
+    return f"歩いて約{max(1, round(m * 1.3 / 70))}分" if m <= 1500 else f"直線で約{m / 1000:.1f}km"
+def shrine_near_html(g):
+    """ホテルのページに出す「近くのお宮参り・七五三の神社・お寺」（近い3か所、10km以内）"""
+    if not g or not SHRINES: return ""
+    xs = sorted(((_geo_m(g, x["g"]), x) for x in SHRINES if x.get("g")), key=lambda t: t[0])
+    xs = [t for t in xs if t[0] <= 10000][:3]
+    if not xs: return ""
+    li = "".join(f'<li><a href="/matome/omiyamairi/#{shrine_id(x)}">{E(x["n"])}</a>（{E(x["ward"])}・{_dist_txt(m)}）</li>' for m, x in xs)
+    return ('<h2>近くのお宮参り・七五三の神社・お寺</h2><p class="small">実家の家族が泊まりに来て、お宮参りや七五三に行くときに。ご祈祷の受付時間・初穂料・予約は'
+            '<a href="/matome/omiyamairi/">お宮参り・七五三の特集</a>にまとめています。</p><ul class="links">' + li + '</ul>')
+
 def spot_page(b, area, d, spot_ids, track_url):
     sid = spot_ids[b["n"]]
     path = f"spot/{sid}/"
@@ -877,6 +898,7 @@ def spot_page(b, area, d, spot_ids, track_url):
 </article>
 {SENTO_LINK if (re.search(SENTO_RE, b["n"]) and not re.search(SENTO_SPOT_NG, b["n"])) else ""}
 {stay_html(b.get("stay"))}{rakuten_link(b["n"]) if b.get("stay") else ""}{'<p class="small"><a href="/stay/">子連れで泊まるホテルの一覧（ほかのホテルと比べる）</a></p>' if b.get("stay") else ""}
+{shrine_near_html((d["extra"]["sp"].get(b["n"]) or {}).get("geo")) if b.get("stay") else ""}
 {same_ev}
 {papa_html}
 {food_list(sx.get("food", []), sx.get("courts", [])) or far_food_html(sx.get("farFood", []))}
@@ -2280,6 +2302,53 @@ def matome_pages(d, track_url):
         cards.append((path, h1, desc4, n_om + n_dr))
         MATOME_COUNT[path] = n_om + n_dr
 
+    # お宮参り・七五三の神社・お寺（2027年1月1日、利用者と決めた。祖父母が泊まりに来るときのホテル選びとつなぐ）
+    if SHRINES:
+        slug = "omiyamairi"; path = f"matome/{slug}/"
+        h1 = "横浜のお宮参り・七五三の神社・お寺（ご祈祷・初穂料・近くの授乳室とホテル）"
+        ch5, cld5 = crumbs([("トップ", "/"), ("特集・まとめ", "/matome/"), (h1, "")])
+        sp5 = d["extra"]["sp"]; sids5 = d.get("_spot_ids") or {}; byn = d.get("_spot_by_name") or {}
+        hotels = [(n, sp5[n]["geo"]) for n, b in byn.items() if b.get("stay") and sp5.get(n, {}).get("geo")]
+        babies = [(n, sp5[n]["geo"]) for n, b in byn.items() if (b.get("d") is True or b.get("f") is True) and sp5.get(n, {}).get("geo") and not b.get("stay")]
+        KO = re.compile(r"個室|お座敷|座敷|小上がり|掘りごたつ")
+        shops5 = [x for x in d["shops"] if x.get("g") and KO.search(" ".join(x.get("tags") or []) + " " + (x.get("k") or ""))]
+        row = lambda k, v: f'<tr><th>{k}</th><td>{E(v)}</td></tr>' if v else ""
+        parts, toc = [], []
+        for x in sorted(SHRINES, key=lambda x: x["kind"] != "神社"):
+            g = x["g"]; sid = shrine_id(x)
+            toc.append(f'<a href="#{sid}">{E(x["n"])}</a>（{E(x["ward"])}）')
+            ht = sorted((_geo_m(g, hg), n) for n, hg in hotels)[:3]
+            bb = sorted((_geo_m(g, bg), n) for n, bg in babies)
+            bb = [t for t in bb if t[0] <= 1000][:4]
+            fo = sorted((_geo_m(g, f["g"]), f["n"]) for f in shops5)
+            fo = [t for t in fo if t[0] <= 1500][:3]
+            lk = lambda n: f'<a href="/spot/{sids5[n]}/">{E(short(n))}</a>' if n in sids5 else E(short(n))
+            parts.append(f"""<section class="card" id="{sid}"><h2>{E(x["n"])}（{E(x["ward"])}・{E(x["kind"])}）</h2>
+<table class="info">{row("場所", x.get("addr"))}{row("お宮参り", x.get("miya"))}{row("七五三", x.get("shichi"))}{row("待合室・授乳", x.get("wait"))}{row("駐車場", x.get("park"))}{row("衣装・写真", x.get("photo"))}</table>
+{f'<p class="tip">💡 {E(x["note"])}</p>' if x.get("note") else ""}
+{('<p><b>🛏 泊まるホテル（近い順）</b>：' + "・".join(f'{lk(n)}（{_dist_txt(m)}）' for m, n in ht) + '</p>') if ht else ""}
+{('<p><b>🚼 近くの授乳室・おむつ替え</b>：' + "・".join(f'{lk(n)}（{_dist_txt(m)}）' for m, n in bb) + '</p>') if bb else ""}
+{('<p><b>🍽 個室・お座敷のあるお店（会食に）</b>：' + "・".join(f'{E(n)}（{_dist_txt(m)}）' for m, n in fo) + '</p>') if fo else ""}
+<p class="small">情報の時点：{E(x["asof"])}　出典：{E(x["src"])}</p>
+<div class="btns"><a class="btn main" data-act="official" href="{E(x["url"])}" target="_blank" rel="noopener">公式ページで確認</a></div></section>""")
+        n5 = len(SHRINES)
+        body5 = f"""{ch5}
+<article class="card"><h1>{E(h1)}</h1>
+<details class="mlead" open><summary>この特集について</summary><p>横浜市内の神社・お寺{n5}か所の、お宮参り（初宮詣）と七五三のご祈祷の受付時間・初穂料・予約を、それぞれの公式ページで確かめてまとめました。近くの授乳室・おむつ替えと、実家のおじいちゃん・おばあちゃんが泊まれるホテル（ベビーベッド・添い寝など）も一緒に出しています。公式ページに書いていないことは「公式ページに記載なし」としています。初穂料や受付は変わることがあるので、行く前に各公式ページで確かめてください。</p></details>
+<div class="btns"><a class="btn main" href="/stay/">子連れで泊まるホテルの一覧</a><a class="btn" href="/spot/">授乳室・おむつ替え</a><a class="btn" href="/matome/">ほかの特集</a></div>
+<p>{"・".join(toc)}</p></article>
+{"".join(parts)}
+<article class="card">{note}<p class="small">載っていない神社・お寺や、間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
+        title5 = f"横浜のお宮参り・七五三の神社・お寺{n5}か所｜初穂料・予約・近くの授乳室とホテル｜KidsTrip"
+        desc5 = f"横浜市内の神社・お寺{n5}か所のお宮参り（初宮詣）・七五三のご祈祷の受付時間・初穂料・予約を公式ページで確かめて一覧に。近くの授乳室・おむつ替え、祖父母が泊まれるホテル、会食のお店も。"
+        ld5 = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "url": SITE + path, "inLanguage": "ja", "dateModified": TODAY.isoformat()}, cld5,
+               {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": n5,
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}{path}#{shrine_id(x)}", "name": x["n"]} for i, x in enumerate(SHRINES)]}]
+        out.append((path, page(title5, desc5, path, body5, ld5, track_url=track_url, tpage=path)))
+        MATOME_LINKS.append((path, h1))
+        cards.append((path, h1, desc5, n5))
+        MATOME_COUNT[path] = n5
+
     # 入口 /matome/
     ch, cld = crumbs([("トップ", "/"), ("特集・まとめ", "")])
     lis = "".join(f'<li><a href="/{p_}"><b>{E(h)}</b></a>（{n}件）<div class="small">{E(ds)}</div></li>' for p_, h, ds, n in cards)
@@ -2684,7 +2753,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
 <article class="card"><h1>横浜の子連れで泊まるホテル（ベビーベッド・ベッドガード・添い寝）</h1>
 <p>横浜市内のホテルの、赤ちゃん・子ども向けの用意（ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジ）を、ホテルの公式ページで確かめてまとめました（{len(stays)}か所）。観光で横浜に来る家族だけでなく、お宮参りや七五三で実家のおじいちゃん・おばあちゃんが泊まりに来るときや、近場のホテルで1泊するときの宿選びにも使えます。ホテルの名前を押すと、くわしい内容と、近くの授乳室・ごはん・イベントが出ます。？は公式ページに記載がないものです。ベビーベッドなどは数に限りがあるので、予約のときに頼んでおいてください。</p>
 <p class="small" style="color:#6b7280">一部のリンクは広告（PR）です。</p>
-<div class="btns"><a class="btn main" href="/spot/">授乳室・おむつ替えのある施設</a><a class="btn" href="/matome/weekend/">今週末のおでかけ</a></div>
+<div class="btns"><a class="btn main" href="/spot/">授乳室・おむつ替えのある施設</a><a class="btn" href="/matome/omiyamairi/">お宮参り・七五三の神社・お寺</a><a class="btn" href="/matome/weekend/">今週末のおでかけ</a></div>
 <table class="bm"><thead><tr><th>ホテル</th><th>ベビーベッド</th><th>ベッドガード</th><th>添い寝</th><th>電子レンジ</th></tr></thead><tbody>{trs}</tbody></table>
 <p class="legend">○ あり　△ 条件つき（客室にはなく、頼むと温めてくれるなど）　？ 公式ページに記載なし</p>
 {"".join(f'<h2>{E(short(n))}</h2>' + stay_html(b["stay"], head=False) + rakuten_link(n) + f'<p><a href="/spot/{spot_ids[n]}/">{E(short(n))}のページへ</a></p>' for n, b in stays)}
@@ -2957,7 +3026,7 @@ def main():
         src = re.sub(r'data-src="/tools/facilities\.json\?v=[0-9a-f]*"', f'data-src="/tools/facilities.json?v={fcv}"', src)
     src = re.sub(r"<!--PLAY:START-->.*?<!--PLAY:END-->", lambda _: f"<!--PLAY:START-->{playhtml}<!--PLAY:END-->", src, flags=re.S)
     # トップの「📰 特集」：まとめ記事への入口（横にスクロールする丸いボタン）
-    MSHORT = {"today": "今日", "weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる", "kidsspace": "キッズスペース", "lunch": "子連れランチ", "rinyushoku": "離乳食", "omutsu": "おむつが買える所"}
+    MSHORT = {"today": "今日", "weekend": "今週末", "christmas": "クリスマス", "rainy": "雨の日", "free": "無料", "baby": "赤ちゃんと", "newyear": "お正月・休館日", "sento": "銭湯・温泉", "babycar": "ベビーカーで入れる", "kidsspace": "キッズスペース", "lunch": "子連れランチ", "rinyushoku": "離乳食", "omutsu": "おむつが買える所", "omiyamairi": "お宮参り・七五三"}
     mhtml = ('<section class="matome" aria-label="特集・まとめ"><h2>📰 特集<a href="/matome/" data-act="matome">すべての特集</a></h2><ul>' + "".join(
         f'<li><a href="/{c}" data-act="matome">{E(MSHORT.get(c.split("/")[1], t))}' + (f'<span>{MATOME_COUNT[c]}件</span>' if MATOME_COUNT.get(c) else "") + "</a></li>" for c, t in _matome_order()[:6]) + (f'<li><a href="/stay/" data-act="matome">🛏 泊まるホテル<span>{STAY_N}軒</span></a></li>' if STAY_N else "") + '<li><a href="/matome/" data-act="matome">ほかの特集 ›</a></li></ul></section>')  # ホテルの入口がトップになかったため（利用者、2026年12月30日）  # トップは6つまで（多いと「今日」「お正月」が埋もれるため。2026年12月30日）
     src = re.sub(r"<!--MATOME:START-->.*?<!--MATOME:END-->", lambda _: f"<!--MATOME:START-->{mhtml}<!--MATOME:END-->", src, flags=re.S)
