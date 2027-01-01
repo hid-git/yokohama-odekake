@@ -172,7 +172,7 @@ function dayOf_(v) { return v instanceof Date ? Utilities.formatDate(v, TZ, "yyy
 function updateSummary() {
   const ss = SpreadsheetApp.getActive();
   const months = ss.getSheets().map(s => s.getName()).filter(n => /^\d{4}-\d{2}$/.test(n)).sort();
-  const cols = ["ページ表示", "訪問者数", "1ページで帰った人", "1人あたりページ数", "キーワードでさがす", "キーワードでさがすの結果を開いた", "検索", "公式サイト", "経路検索", "電話", "予約ページ", "LINEで送る", "絞り込み", "リンクを送る・コピー", "送られたリンクから来た", "カードのくわしく見るを開いた", "AIから来た人", "AIから来た人の公式サイト"];
+  const cols = ["ページ表示", "訪問者数", "1ページで帰った人", "1人あたりページ数", "キーワードでさがす", "キーワードでさがすの結果を開いた", "検索", "公式サイト", "経路検索", "電話", "予約ページ", "LINEで送る", "絞り込み", "リンクを送る・コピー", "送られたリンクから来た", "カードのくわしく見るを開いた", "AIから来た人", "AIから来た人の公式サイト", "英語版のページ表示", "英語版の訪問者数", "英語版のキーワードでさがす"];
   const rows = [["月"].concat(cols)];
   let latest = null;
   const excluded = [["月", "除いた行", "うち自分", "うちボット", "二重の記録", "「人」のうちブラウザ情報なし（ボットか分からない）"]];
@@ -192,7 +192,11 @@ function updateSummary() {
     // AI（ChatGPTなど）から来た人と、その人たちが公式サイトを開いた回数（AIから来る人がおでかけにつながるかを見るため。2027年1月1日）
     const aiv = new Set(v.filter(r => r[1] === "ページ表示" && r[7] && AI_RE.test(String(r[6]))).map(r => r[7]));
     const aiOff = v.filter(r => r[1] === "公式サイト" && aiv.has(r[7])).length;
-    rows.push([m].concat(cols.map(k => k === "訪問者数" ? vids.size : k === "1ページで帰った人" ? one : k === "1人あたりページ数" ? per : k === "AIから来た人" ? aiv.size : k === "AIから来た人の公式サイト" ? aiOff : (c[k] || 0))));
+    // 英語版（/en/ と英語の専用ページ。記録の「ページ」が en で始まる）の表示・訪問者・検索（英語版がどれだけ使われているかを見るため。2027年1月1日）
+    const enPv = v.filter(r => r[1] === "ページ表示" && /^en/.test(String(r[8])));
+    const enV = new Set(enPv.filter(r => r[7]).map(r => r[7])).size;
+    const enQ = v.filter(r => r[1] === "キーワードでさがす" && /^EN: /.test(String(r[2]))).length;
+    rows.push([m].concat(cols.map(k => k === "訪問者数" ? vids.size : k === "1ページで帰った人" ? one : k === "1人あたりページ数" ? per : k === "AIから来た人" ? aiv.size : k === "AIから来た人の公式サイト" ? aiOff : k === "英語版のページ表示" ? enPv.length : k === "英語版の訪問者数" ? enV : k === "英語版のキーワードでさがす" ? enQ : (c[k] || 0))));
     // 日別（ページを直した日の前後で、見られ方が変わったかを見るため）
     all.forEach(r => {
       const d = dayOf_(r[0]), k = rowKind_(r);
