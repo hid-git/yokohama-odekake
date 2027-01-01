@@ -172,7 +172,7 @@ function dayOf_(v) { return v instanceof Date ? Utilities.formatDate(v, TZ, "yyy
 function updateSummary() {
   const ss = SpreadsheetApp.getActive();
   const months = ss.getSheets().map(s => s.getName()).filter(n => /^\d{4}-\d{2}$/.test(n)).sort();
-  const cols = ["ページ表示", "訪問者数", "1ページで帰った人", "1人あたりページ数", "キーワードでさがす", "キーワードでさがすの結果を開いた", "検索", "公式サイト", "経路検索", "電話", "予約ページ", "LINEで送る", "絞り込み"];
+  const cols = ["ページ表示", "訪問者数", "1ページで帰った人", "1人あたりページ数", "キーワードでさがす", "キーワードでさがすの結果を開いた", "検索", "公式サイト", "経路検索", "電話", "予約ページ", "LINEで送る", "絞り込み", "リンクを送る・コピー", "送られたリンクから来た", "カードのくわしく見るを開いた", "AIから来た人", "AIから来た人の公式サイト"];
   const rows = [["月"].concat(cols)];
   let latest = null;
   const excluded = [["月", "除いた行", "うち自分", "うちボット", "二重の記録", "「人」のうちブラウザ情報なし（ボットか分からない）"]];
@@ -189,7 +189,10 @@ function updateSummary() {
     const pvs = Object.values(pv);
     const one = pvs.length ? Math.round(pvs.filter(x => x === 1).length / pvs.length * 100) + "%" : "";
     const per = pvs.length ? Math.round(pvs.reduce((a, b) => a + b, 0) / pvs.length * 100) / 100 : "";
-    rows.push([m].concat(cols.map(k => k === "訪問者数" ? vids.size : k === "1ページで帰った人" ? one : k === "1人あたりページ数" ? per : (c[k] || 0))));
+    // AI（ChatGPTなど）から来た人と、その人たちが公式サイトを開いた回数（AIから来る人がおでかけにつながるかを見るため。2027年1月1日）
+    const aiv = new Set(v.filter(r => r[1] === "ページ表示" && r[7] && AI_RE.test(String(r[6]))).map(r => r[7]));
+    const aiOff = v.filter(r => r[1] === "公式サイト" && aiv.has(r[7])).length;
+    rows.push([m].concat(cols.map(k => k === "訪問者数" ? vids.size : k === "1ページで帰った人" ? one : k === "1人あたりページ数" ? per : k === "AIから来た人" ? aiv.size : k === "AIから来た人の公式サイト" ? aiOff : (c[k] || 0))));
     // 日別（ページを直した日の前後で、見られ方が変わったかを見るため）
     all.forEach(r => {
       const d = dayOf_(r[0]), k = rowKind_(r);
@@ -202,6 +205,8 @@ function updateSummary() {
   let sum = ss.getSheetByName("まとめ") || ss.insertSheet("まとめ", 0);
   sum.clear();
   sum.getRange(1, 1).setValue("月ごとの合計（毎日自動で更新・自分とボットを除いた「人」だけ）").setFontWeight("bold");
+  // 数の列は数字の表示にする（「絞り込み」が 1900-3 のように日付で出ていたため。2027年1月1日）
+  if (rows.length > 1) { sum.getRange(3, 1, rows.length - 1, 1).setNumberFormat("@"); sum.getRange(3, 2, rows.length - 1, rows[0].length - 1).setNumberFormat("0.##"); sum.getRange(3, 4, rows.length - 1, 1).setNumberFormat("0%"); }
   sum.getRange(2, 1, rows.length, rows[0].length).setValues(rows);
   sum.getRange(2, 1, 1, rows[0].length).setFontWeight("bold");
   const ec = rows[0].length + 2;
