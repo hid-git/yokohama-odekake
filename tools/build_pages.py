@@ -2313,6 +2313,10 @@ def matome_pages(d, track_url):
         KO = re.compile(r"個室|お座敷|座敷|小上がり|掘りごたつ")
         shops5 = [x for x in d["shops"] if x.get("g") and KO.search(" ".join(x.get("tags") or []) + " " + (x.get("k") or ""))]
         row = lambda k, v: f'<tr><th>{k}</th><td>{E(v)}</td></tr>' if v else ""
+        def _stay_marks(st):
+            ok = lambda v: bool(v) and not str(v).startswith("公式ページに記載なし") and not str(v).startswith("客室になし")
+            m = [lab for k, lab in (("bed", "ベビーベッド"), ("soine", "添い寝"), ("mw", "電子レンジ")) if ok((st or {}).get(k))]
+            return ("・" + "・".join(m) + "あり") if m else ""
         parts, toc = [], []
         for x in sorted(SHRINES, key=lambda x: x["kind"] != "神社"):
             g = x["g"]; sid = shrine_id(x)
@@ -2326,7 +2330,7 @@ def matome_pages(d, track_url):
             parts.append(f"""<section class="card" id="{sid}"><h2>{E(x["n"])}（{E(x["ward"])}・{E(x["kind"])}）</h2>
 <table class="info">{row("場所", x.get("addr"))}{row("お宮参り", x.get("miya"))}{row("七五三", x.get("shichi"))}{row("待合室・授乳", x.get("wait"))}{row("駐車場", x.get("park"))}{row("衣装・写真", x.get("photo"))}</table>
 {f'<p class="tip">💡 {E(x["note"])}</p>' if x.get("note") else ""}
-{('<p><b>🛏 泊まるホテル（近い順）</b>：' + "・".join(f'{lk(n)}（{_dist_txt(m)}）' for m, n in ht) + '</p>') if ht else ""}
+{('<p><b>🛏 祖父母が泊まるホテル（近い順）</b>：' + "・".join(f'{lk(n)}（{_dist_txt(m)}{_stay_marks(byn[n].get("stay"))}）' for m, n in ht) + '。<a href="/stay/">ほかのホテルとくらべる</a></p>') if ht else ""}
 {('<p><b>🚼 近くの授乳室・おむつ替え</b>：' + "・".join(f'{lk(n)}（{_dist_txt(m)}）' for m, n in bb) + '</p>') if bb else ""}
 {('<p><b>🍽 個室・お座敷のあるお店（会食に）</b>：' + "・".join(f'{E(n)}（{_dist_txt(m)}）' for m, n in fo) + '</p>') if fo else ""}
 <p class="small">情報の時点：{E(x["asof"])}　出典：{E(x["src"])}</p>
@@ -2338,6 +2342,7 @@ def matome_pages(d, track_url):
 <div class="btns"><a class="btn main" href="/stay/">子連れで泊まるホテルの一覧</a><a class="btn" href="/spot/">授乳室・おむつ替え</a><a class="btn" href="/matome/">ほかの特集</a></div>
 <p>{"・".join(toc)}</p></article>
 {"".join(parts)}
+<article class="card"><h2>祖父母が泊まりに来るなら</h2><p>お宮参り・七五三で実家の家族が泊まりに来るときは、神社の近くか、乗り換えなしで行けるホテルが楽です。横浜市内のホテル{sum(1 for b in byn.values() if b.get("stay"))}か所のベビーベッド・ベッドガード・添い寝の料金・電子レンジを、公式ページで確かめて<a href="/stay/">子連れで泊まるホテルの一覧</a>にまとめています。各ホテルのページには、近くのお宮参り・七五三の神社と授乳室も出ています。</p><div class="btns"><a class="btn main" href="/stay/">🛏 子連れで泊まるホテルの一覧</a></div></article>
 <article class="card">{note}<p class="small">載っていない神社・お寺や、間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
         title5 = f"横浜のお宮参り・七五三の神社・お寺{n5}か所｜初穂料・予約・近くの授乳室とホテル｜KidsTrip"
         desc5 = f"横浜市内の神社・お寺{n5}か所のお宮参り（初宮詣）・七五三のご祈祷の受付時間・初穂料・予約を公式ページで確かめて一覧に。近くの授乳室・おむつ替え、祖父母が泊まれるホテル、会食のお店も。"
@@ -2356,7 +2361,7 @@ def matome_pages(d, track_url):
 <article class="card"><h1>横浜の子連れおでかけ 特集・まとめ</h1>
 <p>KidsTripに載せている横浜市内の親子向けイベントを、テーマごとにまとめた特集です。今日のイベント、今週末のイベント、クリスマス、雨の日、無料、赤ちゃんと行けるものなど。どの特集も毎日の更新に合わせて自動で作り直すので、いつ開いてもこれから開かれるものだけが並びます。</p>
 <p>日にち・区・無料かどうかなどで自由に絞り込むときは<a href="/">トップの一覧</a>、いつでも行ける施設・公園は<a href="/area/">区ごとの施設・遊び場</a>からどうぞ。</p>
-<h2>特集の一覧</h2><ul class="links">{lis}</ul>
+<h2>特集の一覧</h2><ul class="links">{lis}<li><a href="/stay/"><b>横浜の子連れで泊まるホテル（ベビーベッド・ベッドガード・添い寝）</b></a>（{sum(1 for b in (d.get("_spot_by_name") or {}).values() if b.get("stay"))}か所）<div class="small">観光・帰省、お宮参りや七五三で祖父母が泊まりに来るときのホテル選びに。</div></li></ul>
 <h2>エリアごとの授乳室・おむつ替え</h2><p>{spot_area_links()}</p>
 {note}</article>"""
     out.append(("matome/", page("横浜の子連れおでかけ 特集・まとめ｜KidsTrip", "横浜の親子向けイベントをテーマ別に。今日・今週末のイベント、クリスマス、雨の日、無料、赤ちゃんと行けるイベントなど。毎日更新。", "matome/", body,
