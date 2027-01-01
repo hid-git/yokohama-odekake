@@ -2682,7 +2682,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
         trs = "".join(f'<tr><th style="min-width:7.5em"><a href="/spot/{spot_ids[n]}/#stay">{E(short(n))}</a></th>{cellv(b["stay"].get("bed"))}{cellv(b["stay"].get("guard"))}{cellv(b["stay"].get("soine"))}{cellv(b["stay"].get("mw"))}</tr>' for n, b in stays)
         body = f"""{ch}
 <article class="card"><h1>横浜の子連れで泊まるホテル（ベビーベッド・ベッドガード・添い寝）</h1>
-<p>横浜市内のホテルの、赤ちゃん・子ども向けの用意（ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジ）を、ホテルの公式ページで確かめてまとめました（{len(stays)}か所）。観光で横浜に来る家族だけでなく、実家のおじいちゃん・おばあちゃんが泊まりに来るときや、近場のホテルで1泊するときの宿選びにも使えます。ホテルの名前を押すと、くわしい内容と、近くの授乳室・ごはん・イベントが出ます。？は公式ページに記載がないものです。ベビーベッドなどは数に限りがあるので、予約のときに頼んでおいてください。</p>
+<p>横浜市内のホテルの、赤ちゃん・子ども向けの用意（ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジ）を、ホテルの公式ページで確かめてまとめました（{len(stays)}か所）。観光で横浜に来る家族だけでなく、お宮参りや七五三で実家のおじいちゃん・おばあちゃんが泊まりに来るときや、近場のホテルで1泊するときの宿選びにも使えます。ホテルの名前を押すと、くわしい内容と、近くの授乳室・ごはん・イベントが出ます。？は公式ページに記載がないものです。ベビーベッドなどは数に限りがあるので、予約のときに頼んでおいてください。</p>
 <p class="small" style="color:#6b7280">一部のリンクは広告（PR）です。</p>
 <div class="btns"><a class="btn main" href="/spot/">授乳室・おむつ替えのある施設</a><a class="btn" href="/matome/weekend/">今週末のおでかけ</a></div>
 <table class="bm"><thead><tr><th>ホテル</th><th>ベビーベッド</th><th>ベッドガード</th><th>添い寝</th><th>電子レンジ</th></tr></thead><tbody>{trs}</tbody></table>
@@ -2690,7 +2690,7 @@ def index_pages(d, spots, spot_ids, track_url, form_url):
 {"".join(f'<h2>{E(short(n))}</h2>' + stay_html(b["stay"], head=False) + rakuten_link(n) + f'<p><a href="/spot/{spot_ids[n]}/">{E(short(n))}のページへ</a></p>' for n, b in stays)}
 <p class="small">間違いに気づいたら<a href="/contact/">お問い合わせ</a>から教えてください。</p></article>"""
         out.append(("stay/", page(f"横浜の子連れで泊まるホテル（ベビーベッド・ベッドガード・添い寝）｜KidsTrip",
-                                  f"横浜市内のホテル{len(stays)}か所の、ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジを、公式ページで確かめて一覧に。みなとみらい・桜木町・中華街の子連れの宿選びや、祖父母が泊まりに来るとき・近場の1泊に。",
+                                  f"横浜市内のホテル{len(stays)}か所の、ベビーベッド・ベッドガード・添い寝の料金・子ども用アメニティ・電子レンジを、公式ページで確かめて一覧に。みなとみらい・桜木町・中華街の子連れの宿選びや、お宮参り・七五三で祖父母が泊まりに来るとき、近場の1泊に。",
                                   "stay/", body, [{"@context": "https://schema.org", "@type": "CollectionPage", "name": "横浜の子連れで泊まるホテル", "url": SITE + "stay/", "inLanguage": "ja"}, cld,
                                                   {"@context": "https://schema.org", "@type": "ItemList", "name": "横浜の子連れで泊まるホテル", "numberOfItems": len(stays),
                                                    "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}spot/{spot_ids[n]}/", "name": short(n)} for i, (n, _) in enumerate(stays)]}],
